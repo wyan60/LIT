@@ -146,3 +146,17 @@ cd ~/Downloads/LIT_GitHub
 git pull --ff-only
 python3 LIT_Phase3_ES/evidence_catalog/tools/inspect_remaining_rules.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
 ```
+
+## ES-K19F4算術照合完了・G工程開始（2026-12-21）
+
+Macからの実行結果で、地価16件と水田12件の**リンク済み観測値からの算術照合28/28一致**。詳細：[ES-K19_F3_REPRODUCTION_PLAN.md](ES-K19_F3_REPRODUCTION_PLAN.md)。原典独立取得や地理空間抽出の完全再現ではない。
+
+次に残る17値を支える使用規則14件について、式を推定する前に観測値の入力役割・単位・変数を棚卸しする。[tools/inventory_remaining_rule_inputs.py](../tools/inventory_remaining_rule_inputs.py)。元DBの閲覧だけを行い、数値やローカルパスを表示しない。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/inventory_remaining_rule_inputs.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+**独立再計算の進捗**：45値中28値でDB観測値からの算術一致。17値は`NOT_TESTED`。ルールの計算内容・資料の意味・年次・分母を確認してから順次検証する。
