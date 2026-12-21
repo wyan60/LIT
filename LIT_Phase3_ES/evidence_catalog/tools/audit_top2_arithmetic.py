@@ -46,6 +46,8 @@ def yen(x):
     u=clean_unit(x["observation_unit"])
     n=number(x["observation_value"])
     if u in {"jpy","円","yen"}: return n
+    if u in {"jpy/year","円/年","yen/year"}: return n
+    if u in {"10million_jpy/year","10million_jpy/年"}: return n*10000000
     if u in {"1000jpy","千円","thousandjpy"}: return n*1000
     if u in {"10000jpy","万円"}: return n*10000
     if u in {"millionjpy","1000000jpy","百万円"}:return n*1000000
