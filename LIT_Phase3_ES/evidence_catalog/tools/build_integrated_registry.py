@@ -18,6 +18,7 @@ SOURCES = {
     "baseline": CATALOG / "COEFFICIENT_VALUE_REGISTER_BASELINE.csv",
     "candidate": CATALOG / "COEFFICIENT_REGISTRY_K18U_RESEARCH_CANDIDATES.csv",
     "source": CATALOG / "SOURCE_REGISTER_BASELINE.csv",
+    "transfer": CATALOG / "INDICATOR_TRANSFER_PROFILES.csv",
 }
 
 def load_csv(file):
@@ -49,10 +50,21 @@ def define_table(conn, name, rows, primary):
 
 def build(output):
     data = {name: load_csv(path) for name, path in SOURCES.items()}
-    expected = {"indicator":12, "baseline":45, "candidate":249, "source":16}
+    expected = {"indicator":12, "baseline":45, "candidate":249, "source":16, "transfer":12}
     for table, count in expected.items():
         if len(data[table]) != count:
             raise ValueError(f"{table}: expected {count}, got {len(data[table])}")
+    indicator_ids = {r["item_id"] for r in data["indicator"]}
+    transfer_ids = {r["item_id"] for r in data["transfer"]}
+    if indicator_ids != transfer_ids:
+        raise ValueError("Transfer profile indicator mismatch")
+    permitted_types = {"A", "B", "C"}
+    permitted_status = {"Not_assessed", "conditional", "verified"}
+    for row in data["transfer"]:
+        if row["dependency_type_provisional"] not in permitted_types:
+            raise ValueError("Invalid dependency type for " + row["item_id"])
+        if row["transfer_status"] not in permitted_status:
+            raise ValueError("Invalid transfer status for " + row["item_id"])
     defs = {r["coefficient_id"]: r["item_id"] for r in data["indicator"]}
     missing = sorted({r["coefficient_id"] for r in data["baseline"]} - defs.keys())
     if missing:
@@ -71,8 +83,31 @@ def build(output):
         define_table(conn, "baseline_values", data["baseline"], "value_id")
         define_table(conn, "research_candidates", data["candidate"], "coefficient_id")
         define_table(conn, "sources", data["source"], "source_id")
+        define_table(conn, "indicator_transfer_profiles", data["transfer"], "item_id")
         conn.executescript("""
             CREATE INDEX baseline_coeff_index ON baseline_values(coefficient_id);
+            CREATE VIEW baseline_transfer_review AS
+              SELECT i.item_id, b.value_id, b.coefficient_id, b.value,
+                     b.unit, b.reference_year, b.region_code AS reference_region_code,
+                     b.region_name AS reference_region_name,
+                     b.applicability,
+                     t.dependency_type_provisional, t.conditioning_variables,
+                     t.local_data_requirements, t.transfer_rule_proposed,
+                     'not_assessed_per_value' AS value_transfer_status
+              FROM baseline_values b JOIN indicators i ON i.coefficient_id=b.coefficient_id
+              JOIN indicator_transfer_profiles t ON t.item_id=i.item_id;
+            CREATE VIEW candidate_transfer_review AS
+              SELECT CASE WHEN c.sector='nonresidential' THEN 'EN-04'
+                     ELSE 'EN-03' END AS item_id, c.coefficient_id,
+                     c.sector, c.geography_filter AS source_geographic_filter,
+                     c.benchmark_year, c.area_class,
+                     c.use_label, c.metric, c.median, c.unit,
+                     t.dependency_type_provisional, t.conditioning_variables,
+                     t.local_data_requirements, t.transfer_rule_proposed,
+                     'not_assessed_per_value' AS value_transfer_status
+              FROM research_candidates c JOIN indicator_transfer_profiles t
+              ON t.item_id=(CASE WHEN c.sector='nonresidential' THEN 'EN-04'
+                                   ELSE 'EN-03' END);
             CREATE INDEX candidate_use_index ON research_candidates(sector,use_label,area_class);
             CREATE VIEW baseline_with_indicators AS
               SELECT i.item_id, i.name_ja AS indicator_name, b.*
@@ -105,6 +140,9 @@ def build(output):
         assert conn.execute("SELECT COUNT(*) FROM baseline_with_indicators").fetchone()[0]==45
         assert conn.execute("SELECT COUNT(*) FROM research_with_indicators").fetchone()[0]==249
         assert conn.execute("SELECT COUNT(*) FROM all_numeric_values").fetchone()[0]==294
+        assert conn.execute("SELECT COUNT(*) FROM indicator_transfer_profiles").fetchone()[0]==12
+        assert conn.execute("SELECT COUNT(*) FROM baseline_transfer_review").fetchone()[0]==45
+        assert conn.execute("SELECT COUNT(*) FROM candidate_transfer_review").fetchone()[0]==249
         assert conn.execute("PRAGMA integrity_check").fetchone()[0]=="ok"
     return meta
 
@@ -116,7 +154,7 @@ def main():
     result=build(args.output.expanduser())
     print(json.dumps({"status":"PASS","database":str(args.output),
         "indicator_count":12,"baseline_count":45,"research_candidate_count":249,
-        "total_numeric_rows":294,"input_sha256":result},ensure_ascii=False,indent=2))
+        "total_numeric_rows":294,"transfer_profiles":12,"input_sha256":result},ensure_ascii=False,indent=2))
 
 if __name__=="__main__":
     main()
