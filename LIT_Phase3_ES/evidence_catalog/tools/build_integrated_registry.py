@@ -58,8 +58,10 @@ def build(output):
     if missing:
         raise ValueError("Missing coefficient definitions for " + ", ".join(missing))
     sectors = {r["sector"] for r in data["candidate"]}
-    if not sectors <= {"nonresidential","residential"}:
+    if not sectors <= {"nonresidential", "residential_household", "residential_multiunit"}:
         raise ValueError("Unknown candidate sector: " + str(sectors))
+    if not {"nonresidential", "residential_household", "residential_multiunit"} <= sectors:
+        raise ValueError("Missing expected candidate sector: " + str(sectors))
     output.parent.mkdir(parents=True, exist_ok=True)
     if output.exists():
         raise FileExistsError("Refusing to replace existing database: " + str(output))
@@ -78,7 +80,7 @@ def build(output):
               JOIN indicators i ON i.coefficient_id = b.coefficient_id;
             CREATE VIEW research_with_indicators AS
               SELECT CASE WHEN c.sector='nonresidential' THEN 'EN-04'
-                          WHEN c.sector='residential' THEN 'EN-03' END AS item_id,
+                          WHEN c.sector IN ('residential_household','residential_multiunit') THEN 'EN-03' END AS item_id,
                      c.* FROM research_candidates c;
             CREATE VIEW all_numeric_values AS
               SELECT i.item_id, b.coefficient_id AS record_id,
@@ -88,7 +90,7 @@ def build(output):
               FROM baseline_values b JOIN indicators i
               ON i.coefficient_id=b.coefficient_id
               UNION ALL
-              SELECT CASE c.sector WHEN 'residential' THEN 'EN-03' ELSE 'EN-04' END,
+              SELECT CASE WHEN c.sector IN ('residential_household','residential_multiunit') THEN 'EN-03' ELSE 'EN-04' END,
                      c.coefficient_id, c.coefficient_id,
                      c.median, c.unit, c.benchmark_year, c.status,
                      'K18u_research_candidate' FROM research_candidates c;
