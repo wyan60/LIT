@@ -94,3 +94,17 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_source_artifact_files.py --re
 区別する状態：`HASH_MATCH`、`HASH_MISMATCH`、`FILE_FOUND_HASH_NOT_REGISTERED`、`FILE_NOT_FOUND`、`NO_FILE_PATH`、`REMOTE_OR_UNSUPPORTED_PATH`、`MULTIPLE_CANDIDATES`、`FILE_TOO_LARGE_NOT_HASHED`、`FILE_UNREADABLE`等。
 
 **重要**：`HASH_MATCH`は登録済みSHAとローカルファイルのバイト一致だけを示す。原資料の真正性、計算式への適用妥当性、独立再計算結果は未判定。非公開ファイルはGitHubにアップロードしない。処理結果はユーザーMacで実行するまで`NOT_CHECKED`。
+
+## ES-K19E 実行受入・ES-K19F1 着手（2026-12-21）
+
+ユーザーのMac実行ログで原典23件すべてが `HASH_MATCH`、うち45係数に直接紐づく18件も全件一致。詳細は [ES-K19_PHYSICAL_AUDIT_20261221.md](ES-K19_PHYSICAL_AUDIT_20261221.md)。ただしハッシュ一致は元の計算値の再現性を証明しない。
+
+次の監査で `calculation_rules` 18件の計算式、入力JSON仕様、実装参照、検証JSON仕様の登録充足を点検する。準備ツール：[tools/audit_calculation_rule_readiness.py](../tools/audit_calculation_rule_readiness.py)（読み取り専用／計算式や原典を出力せず集計のみ表示）。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_calculation_rule_readiness.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+原単位の独立再計算は **NOT_TESTED**。充足確認後に、実装コードと規則仕様の整合、単位・分母・適用年、入力観測値の結合と再実行を監査する。
