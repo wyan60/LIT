@@ -1,28 +1,53 @@
-# LIT-ES Phase3-1 — 12指標エビデンスカタログ
+# LIT-ES — 指標・原単位・原典の統合管理（実数値を含む）
 
-基準日：2026-12-21。対象：経済性2、生産性6、環境性4。
+**基準日：2026-12-21｜対象：12指標（EC 2、PR 6、EN 4）**
 
-各指標に **整備経緯／到達点／未解決課題／次の検証** を残し、原単位の登録・科学的承認・評価への適用を区別します。
+このディレクトリは、単なるメタ情報ではなく、**指標定義 → 原単位の実数値 → 計算方法・原典・検証履歴**を再現可能なIDで結ぶためのカタログです。
 
-## 目次
-- [EC-01：土地単価](indicators/EC-01.md)
-- [EC-02：期待地代利回り](indicators/EC-02.md)
-- [PR-01：森林生産原単位](indicators/PR-01.md)
-- [PR-02：水田生産原単位](indicators/PR-02.md)
-- [PR-03：畑生産原単位](indicators/PR-03.md)
-- [PR-04：施設農業生産原単位](indicators/PR-04.md)
-- [PR-05：商業生産原単位](indicators/PR-05.md)
-- [PR-06：工業生産原単位](indicators/PR-06.md)
-- [EN-01：炭素ストック原単位](indicators/EN-01.md)
-- [EN-02：CO₂吸収原単位](indicators/EN-02.md)
-- [EN-03：住宅CO₂排出原単位](indicators/EN-03.md)
-- [EN-04：非住宅エネルギー原単位](indicators/EN-04.md)
+## 1. 指標定義・分母・適用用途
 
-## 原典管理
-- 研究用マスター（Mac）：`~/LIT/LIT_Phase3_ES/evidence_catalog/LIT_ES_MASTER/`。
-- GitHubは公開可能な研究台帳・手法・集計成果の管理先。原典全体のバックアップではありません。
-- 2026-12-21のMac監査は32件検出、31件コピー・照合成功、1件（正式版ZIP）はコピー対象外。これは網羅性の証明ではありません。
-- 正式リリース `LIT-ES v1.0-rc1` は無変更。
-- DECC非住宅・集合住宅の個票、元データZIPは一切公開しません。
+- [INDICATOR_CATALOG.csv](catalog/INDICATOR_CATALOG.csv) — 12指標の `item_id`、`coefficient_id`、分母、単位、空間範囲。
+- [個別の整備経緯](indicators/) — それぞれの達成点と未解決課題。
 
-[更新規約](maintenance/RESEARCH_RECORD_SKILL.md) | [課題一覧](maintenance/OPEN_ISSUES.md) | [工程履歴](maintenance/STAGE_REGISTER.md)
+## 2. 原単位DB・実数値台帳
+
+- **[正式版DB登録値45件](catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv)** — `value_id, coefficient_id, rule_id, value, unit, reference_year, status` など。LIT-ES v1.0-rc1のSQLite登録値を棚卸しした実体。**DBへの登録は学術的承認ではない**。
+- **[K18u研究候補249行](catalog/COEFFICIENT_REGISTRY_K18U_RESEARCH_CANDIDATES.csv)** — `coefficient_id, sector, use_label, area_class, metric, sample_n, q1, median, q3, status` など。**研究候補であり、正式版45件に自動統合・置換しない**。
+- **K18候補の指標対応**：`sector=nonresidential` → `EN-04`、`sector=residential` → `EN-03`。住宅と非住宅の値は分母と範囲を検証してから適用。
+- **標本数不足の行**：公開CSVには不足状態のみを記録。欠測・非該当と消費量ゼロを混同しない。
+
+## 3. 原典・検証・改訂履歴
+
+- [正式版DBの原典索引](catalog/SOURCE_REGISTER_BASELINE.csv) — `source_id`。
+- [制限付き出典を含む公開用参照](catalog/SOURCE_REGISTER_PUBLIC.csv) — 実データは含まない。
+- [工程監査台帳](maintenance/STAGE_REGISTER_AUDIT.csv) — ファイル所在、再計算、判定の状態。
+- [整備工程の叙述履歴](maintenance/STAGE_REGISTER.md) と [研究判断](maintenance/DECISION_LOG.md)。
+- [未解決課題](maintenance/OPEN_ISSUES.md)。
+- [更新・再現性の共通規約](maintenance/RESEARCH_RECORD_SKILL.md)。
+- [公開審査状況](maintenance/RELEASE_REVIEW.md)。
+
+## 連結キーと再現性
+
+正式版SQLite（Mac側マスター、原版は改変しない）の関係：
+```text
+evaluation_items.item_id
+  └─ coefficient_definitions.item_id → coefficient_definitions.coefficient_id
+       ├─ coefficient_values.coefficient_id → coefficient_values.value_id
+       │    ├─ coefficient_values.rule_id → calculation_rules.rule_id
+       │    └─ coefficient_lineage.value_id → source_observations.observation_id
+       │         → source_artifacts.artifact_id → data_sources.source_id
+       └─ applicability_rules.coefficient_id → classification_system + class_code
+```
+K18uは**拡張の別系列**であり、ID体系が正式DBとは異なります。正式値の `value_id` とK18uの `coefficient_id` は直接結合しません。対応は `sector` と `metric`、用途・規模・対象年等の審査後にバージョン付きの明示的クロスウォークで管理します。
+
+## 既知の保留事項
+
+1. 45件のDB登録値は正式版への収録状況であって、すべて承認されたとは限らない。
+2. K18uの研究用統計は一部で初期集計と値が異なる。計算条件の差分を解消するまで適用承認しない。
+3. DECCの原CSV・個票と限定公開資料はGitHubに含めない。
+4. Macの所在監査32件の検出は資料の網羅性を示さない。既存`LIT_ES_MASTER`保管庫との継続照合が必要。
+5. 原典と係数値の行単位完全トレーサビリティは**SQLite内のlineage・source観測・計算規則の移植検証が未完了**。ここを次の作業とする。
+
+## 管理方針
+
+原典と評価用DBの正式版はMacで維持する。GitHubのCSVは公開可能な数値スナップショットと研究経緯を追跡するための管理版で、SQLite DBの代替として即時実行することは想定しない。正式採用は用途・単位・年度・版・出典・再計算を審査して明示的に承認する。
