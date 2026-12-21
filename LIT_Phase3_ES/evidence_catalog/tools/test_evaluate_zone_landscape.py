@@ -13,16 +13,16 @@ class ESModuleContractTests(unittest.TestCase):
             p=Path(d);db=p/"catalog.sqlite"; inp=p/"input.csv"
             with sqlite3.connect(db) as c:
                 c.execute("CREATE TABLE indicators(item_id TEXT,coefficient_id TEXT,denominator TEXT)")
-                c.execute("CREATE TABLE baseline_values(value_id TEXT,coefficient_id TEXT,unit TEXT,value TEXT,status TEXT,reference_year TEXT,region_code TEXT)")
+                c.execute("CREATE TABLE baseline_values(value_id TEXT,coefficient_id TEXT,unit TEXT,value TEXT,status TEXT,reference_year TEXT,region_code TEXT,rule_id TEXT)")
                 c.execute("CREATE TABLE indicator_transfer_profiles(item_id TEXT,transfer_status TEXT,dependency_type_provisional TEXT)")
                 for i in range(12):
                     item="PR-02" if i==0 else f"SYNTH-{i}"
                     coeff="PR-PADDY" if i==0 else f"SYNTH-C-{i}"
                     c.execute("INSERT INTO indicators VALUES (?,?,?)",(item,coeff,"paddy_area" if i==0 else "land_area"))
                     c.execute("INSERT INTO indicator_transfer_profiles VALUES (?,?,?)",(item,"Not_assessed","B"))
-                c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?)",("V1","PR-PADDY","JPY/m2/year","2.5","candidate","2025","14205"))
+                c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?,?)",("V1","PR-PADDY","JPY/m2/year","2.5","candidate","2025","14205","RULE-PR-PADDY-V01"))
                 for i in range(44):
-                    c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?)",(f"V{i+2}","PR-PADDY","JPY/m2/year","1","candidate","2025",""))
+                    c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?)",(f"V{i+2}","PR-PADDY","JPY/m2/year","1","candidate","2025","","RULE-PR-PADDY-V01"))
             with inp.open("w",encoding="utf-8",newline="") as f:
                 writer=csv.writer(f)
                 writer.writerow(("zone_id","landscape_class","item_id","value_id","basis","quantity","quantity_unit","accept_provisional"))
