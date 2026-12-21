@@ -120,3 +120,29 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_top2_arithmetic.py \
 ```
 
 この検証はDBに登録済みの観測値からの**リンク算術照合**であり、外部原典の独立再取得・原資料からの転記監査・空間抽出ロジックの独立再実行ではない。
+
+## F4再実行：登録済み観測値からの算術照合28/28一致（2026-12-21）
+
+利用者のMac実行で、GitHub `main` を `7f87323` → `ad135ac` に更新し、単位換算修正後の監査器を**別ディレクトリに**実行した。
+
+```bash
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_top2_arithmetic.py \
+  --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite" \
+  --output-dir LIT_Phase3_ES/evidence_catalog/local_build/arithmetic_check_f5
+```
+
+`ES_K19F4_ARITHMETIC_COMPLETED`
+
+| 規則 | 算術一致 | 保留 | 不一致 |
+|---|---:|---:|---:|
+| `RULE-EC-URBAN-L01-MEDIAN-V01` | **16** | 0 | 0 |
+| `RULE-PR-PADDY-V01` | **12** | 0 | 0 |
+| **計** | **28** | **0** | **0** |
+
+**受入判定：リンク済み観測値からの算術整合性 PASS 28/28（45件中62.2%）**。
+
+これまでの `BLOCKED_UNIT_OR_VALUE` 12件は登録単位 `JPY/year` および `10million_JPY/year` の解釈未対応に起因し、監査器の明示換算を追加することで算術一致を確認した。**原単位の登録値、元DB、出典ファイルは変更していない。**
+
+**未実施**：国土数値情報L01の比較地点抽出（自治体・用途・5km bbox・n>=3）、原典農業統計からの数字の独立転記・分母定義、計算式・地域の科学的妥当性、残る17係数の算術照合。ゆえに「28件の完全再現性PASS」とは呼ばない。
+
+今回の出力は `local_build/arithmetic_check_f5/TOP2_ARITHMETIC_AUDIT_LOCAL.csv` に保存され、gitignore対象である。
