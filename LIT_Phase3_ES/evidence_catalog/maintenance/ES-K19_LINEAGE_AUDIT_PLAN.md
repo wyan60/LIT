@@ -60,3 +60,17 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_reference_lineage.py --refere
 45件すべての数値同一性を確認し、`rule_id` の存在を検証、出典系譜の未接続数を明示する。原典ファイル実体の所在とSHAまで確認したうえで「再現性PASS」の判断を分ける。
 
 **この文書は段階監査の計画・進捗記録。DB内部のリンク整合性PASSは原典実体の再現性PASSを意味しない。**
+
+## ES-K19D実行結果：元SQLiteスキーマ確定（2026-12-21）
+
+利用者Mac実行結果により、元SQLiteを読み取り専用で調査し、下記を確認した。
+
+| 元DBテーブル | 行数 | 実体・系譜に関わるカラム |
+|---|---:|---|
+| `coefficient_lineage` | 312 | lineage_id, value_id, observation_id, parent_value_id, input_role |
+| `source_observations` | 221 | observation_id, artifact_id, variable_name, value, unit, reference_year, region_code, region_name, locator, definition, status |
+| `source_artifacts` | 23 | artifact_id, source_id, **file_path**, source_url, **sha256**, publication_date, retrieved_at, notes |
+| `data_sources` | 16 | source_id, title, publisher, url, retrieval_method, update_frequency, notes |
+| `calculation_rules` | 18 | rule_id, coefficient_id, rule_version, formula, input_spec_json, implementation_ref, validation_spec_json, status |
+
+**判定：SCHEMA_OBSERVED。** `file_path` および `sha256` の列があることは確認したが、内容の充足・実在・ハッシュ一致は未確認。検査対象はまず23件の`source_artifacts`とする。
