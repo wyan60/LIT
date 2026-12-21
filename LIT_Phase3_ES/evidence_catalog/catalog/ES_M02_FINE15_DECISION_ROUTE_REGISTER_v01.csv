@@ -1,0 +1,16 @@
+fine15_code,ae_class,c12_label,route,evidence_priority_policy,required_evidence,functional_subtype_branch,rationale,status
+1,AE0-1,谷戸集落・農地混在型,MIXED,landuse_then_morphology,H27_LU;valley_terrain;building_coverage;institution,NONE,谷戸集落の地形・形成史は維持し住宅・農地の機能を補足,PROPOSED
+2,AE0-2,起伏地住宅混在型,MIXED,landuse_then_morphology,H27_LU;terrain;building_coverage;institution,NONE,住宅を含む起伏地の混在を保持,PROPOSED
+11,AE1-1,施設・道路混在型,FACILITY_TREE,landuse_building_institution,H27_LU;building_footprint;facility_inventory;zoning,INDUSTRIAL_EDUCATION_OTHER,工業と大学文教を識別し道路混合性を保持,PROPOSED
+12,AE1-2,大型施設,FACILITY_TREE,landuse_building_institution,H27_LU;building_area;roof_fraction;facility_inventory;zoning,INDUSTRIAL_EDUCATION_OTHER,C12大型施設の意味と500m2/75percent採用ルールの実装版を確認,PROPOSED
+21,AE2-1,畑作集積型,DIRECT_IF_MATCH,landuse_priority_if_match,H27_LU_102;GH_screen,NONE,畑102と一致する部分を畑地機能へ対応,PROPOSED
+22,AE2-2,施設・道路混在型畑作,MIXED,landuse_then_morphology,H27_LU;road_fraction;building_coverage;GH_screen,NONE,畑・施設・道路の混在を保持し単純な畑地化はしない,PROPOSED
+30,AE3,樹林主体,DIRECT_IF_MATCH,landuse_priority_if_match,H27_LU_103_104;GH_screen,NONE,林地103と斜面林104を森林機能として扱い形態は元AEに保持,PROPOSED
+40,AE4,低地水田系,DIRECT_IF_MATCH,landuse_priority_if_match,H27_LU_101;C12_paddy_revision;GH_screen,NONE,水田101一致部分を水田機能へ対応、65セル補正の採用版を照合,PROPOSED
+50,AE5,植生混在型畑作,CONDITIONAL,landuse_first_then_cover,H27_LU_102;vegetation;GH_screen,NONE,畑優勢でも草地等を一律に畑としない,PROPOSED
+60,AE6,施設・住宅混合,FACILITY_TREE,landuse_building_institution,H27_LU;building_area;coverage;facility_inventory;zoning,INDUSTRIAL_EDUCATION_OTHER,用途判定は証拠と照合、景観の混合性を保存,PROPOSED
+71,AE7-1,斜面樹林優勢型,DIRECT_IF_MATCH,landuse_priority_if_match,H27_LU_103_104;terrain;GH_screen,NONE,林地・斜面林を森林機能に対応、斜面属性保持,PROPOSED
+72,AE7-2,農地混在型樹林,MIXED,landuse_then_morphology,H27_LU_102_103_104;terrain;spatial_mixing;GH_screen,NONE,森林と農地が拮抗するため単一機能へ即時対応しない,PROPOSED
+80,AE8,畑主体・建物混在型,MIXED,landuse_then_morphology,H27_LU;residential_coverage;agricultural_fraction;institution;GH_screen,NONE,畑と住宅の構成・配置を確認,PROPOSED
+91,AE9-1,農住混合型,MIXED,landuse_then_morphology,H27_LU;road_fraction;residential_coverage;institution;GH_screen,NONE,道路と住宅の混在が大きく単純用途化しない,PROPOSED
+92,AE9-2,住宅集積型,CONDITIONAL,landuse_then_building,H27_LU_201_205;building_density;GH_screen,NONE,住宅優勢だがGH候補の重複を先行確認,PROPOSED
