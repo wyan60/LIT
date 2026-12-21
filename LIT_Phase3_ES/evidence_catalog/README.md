@@ -72,6 +72,10 @@ evaluation_items.item_id
 ```
 K18uは**拡張の別系列**であり、ID体系が正式DBとは異なります。正式値の `value_id` とK18uの `coefficient_id` は直接結合しません。対応は `sector` と `metric`、用途・規模・対象年等の審査後にバージョン付きの明示的クロスウォークで管理します。
 
+## ES-K19：既存45係数の出典系譜監査
+
+[ES-K19監査計画・Mac実行手順](maintenance/ES-K19_LINEAGE_AUDIT_PLAN.md) と [読み取り専用監査スクリプト](tools/audit_reference_lineage.py) を追加しました。数値・規則ID・系譜リンクを45件ごとに検証し、欠損は未確認のまま記録します。**現時点では正式版SQLiteとの比較結果は未取得です。**
+
 ## 既知の保留事項
 
 1. 45件のDB登録値は正式版への収録状況であって、すべて承認されたとは限らない。
