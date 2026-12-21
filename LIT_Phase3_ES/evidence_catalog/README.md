@@ -16,6 +16,24 @@
 - **K18候補の指標対応**：`sector=nonresidential` → `EN-04`、`sector=residential` → `EN-03`。住宅と非住宅の値は分母と範囲を検証してから適用。
 - **標本数不足の行**：公開CSVには不足状態のみを記録。欠測・非該当と消費量ゼロを混同しない。
 
+## ローカルで統合SQLiteを生成する
+
+リポジトリを取得後、次のコマンドで原単位値を含む**新規SQLite**を生成できます。元のv1.0-rc1 DBには触れません。
+
+```bash
+python3 LIT_Phase3_ES/evidence_catalog/tools/build_integrated_registry.py
+```
+
+生成先：`LIT_Phase3_ES/evidence_catalog/local_build/lit_es_coefficient_catalog.sqlite`（**Git管理対象外にしてください**）。
+
+- `indicators`：12定義
+- `baseline_values`：45件の登録値
+- `research_candidates`：249件の研究候補
+- `sources`：原典16件
+- `baseline_with_indicators`、`research_with_indicators`、`all_numeric_values`：横断検索用ビュー
+
+**注意**：生成SQLiteは研究資料の統合検索用です。LIT本体が実際に参照する既存DBを置換するものではありません。原典の行単位lineageと計算規則の全移植は未解決です。
+
 ## 3. 原典・検証・改訂履歴
 
 - [正式版DBの原典索引](catalog/SOURCE_REGISTER_BASELINE.csv) — `source_id`。
