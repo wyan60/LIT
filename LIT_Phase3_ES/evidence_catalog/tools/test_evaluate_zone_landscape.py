@@ -22,7 +22,7 @@ class ESModuleContractTests(unittest.TestCase):
                     c.execute("INSERT INTO indicator_transfer_profiles VALUES (?,?,?)",(item,"Not_assessed","B"))
                 c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?,?)",("V1","PR-PADDY","JPY/m2/year","2.5","candidate","2025","14205","RULE-PR-PADDY-V01"))
                 for i in range(44):
-                    c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?)",(f"V{i+2}","PR-PADDY","JPY/m2/year","1","candidate","2025","","RULE-PR-PADDY-V01"))
+                    c.execute("INSERT INTO baseline_values VALUES (?,?,?,?,?,?,?,?)",(f"V{i+2}","PR-PADDY","JPY/m2/year","1","candidate","2025","","RULE-PR-PADDY-V01"))
             with inp.open("w",encoding="utf-8",newline="") as f:
                 writer=csv.writer(f)
                 writer.writerow(("zone_id","landscape_class","item_id","value_id","basis","quantity","quantity_unit","accept_provisional"))
