@@ -1,0 +1,17 @@
+source_id,title,publisher,url,retrieval_method,update_frequency,notes
+SRC-ES-K15-C12,C12 GH-A/B 施設候補フットプリントとZ03配分,LIT-ES,https://drive.google.com/drive/folders/1184UeFEYBMkNA7nzXdBC0vpCNmJPuY06,document,,
+SRC-ES-K15-DECISION,ES-K15 研究評価の暫定採用条件,LIT-ES研究指示,,document,,
+SRC-ESTAT-CENSUS2015-HOUSING,平成27年国勢調査 小地域集計 第8表,総務省統計局,https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000031522052,document,,
+SRC-KANAGAWA-FOREST,森林面積と森林資源,神奈川県,https://www.pref.kanagawa.jp/documents/33601/summary_0_8_map_2024_20250423_3.pdf,document,,
+SRC-LEGACY-PRODUCTIVITY,配布資料8-1 生産性参考資料,,,document,,20201124資料。複数年度・複数原典の集成
+SRC-LEGACY-SHEET,エコシステム評価シート2024 ver.2.1,,,document,,旧評価方式・教育用評価モデル
+SRC-LIT-K14-ALLOCATION,LIT-ES 国勢調査主世帯Z03配分 v1,LIT,https://www.e-stat.go.jp/help/data-definition-information/download,document,,
+SRC-MAFF-CULTIVATED-AREA,神奈川県市町村別耕地面積の推移,農林水産省,https://www.maff.go.jp/kanto/chiikinet/kanagawa/chiiki_date/attach/xls/chiiki_date-3.xlsx,file,annual,公式統計Excel
+SRC-MAFF-MUNICIPAL-AGRICULTURAL-OUTPUT,令和6年市町村別農業産出額（詳細品目別）,農林水産省,https://www.maff.go.jp/j/tokei/kouhyou/sityoson_sansyutu/attach/xls/index-25.xlsx,file,annual,公式統計Excel
+SRC-MAFF-RICE-AREA,神奈川県市町村別水稲統計,農林水産省,https://www.maff.go.jp/kanto/chiikinet/kanagawa/chiiki_date/attach/xls/chiiki_date-4.xlsx,file,annual,公式統計Excel
+SRC-MLIT-L01,国土数値情報 地価公示,国土交通省,https://nlftp.mlit.go.jp/ksj/,file,annual,毎年1月1日時点の地価
+SRC-MLIT-L02,国土数値情報 都道府県地価調査,国土交通省,https://nlftp.mlit.go.jp/ksj/,file,annual,毎年7月1日時点の地価
+SRC-MOE-HOUSEHOLD-FY2023,家庭部門のCO₂排出実態統計調査 令和5年度確報,環境省,https://www.env.go.jp/earth/ondanka/kateico2tokei/co2/detail/02/,document,,
+SRC-NIES-NID2026-LULUCF,日本国温室効果ガスインベントリ報告書2026 第6章時系列,国立環境研究所,https://www.nies.go.jp/gio/archive/nirdata/qu9bd600001b3pi9-att/L5-NID-Ch6-LULUCF-2026_web.xlsx,document,,
+SRC-NIES-NIR-2014,日本国温室効果ガスインベントリ報告書 2014,国立環境研究所,https://www.nies.go.jp/gio/archive/nir/jqjm1000000j89ca-att/NIR-JPN-2014-v3.0_J.pdf,document,,教育用配布ZIPで保全された2014年版
+SRC-RINYA-TIMBER,林業産出額及び生産林業所得,林野庁,https://www.rinya.maff.go.jp/j/kikaku/toukei/attach/pdf/youran_mokuzi2026-5.pdf,document,,
