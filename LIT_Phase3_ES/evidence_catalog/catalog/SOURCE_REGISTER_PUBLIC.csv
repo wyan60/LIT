@@ -1,0 +1,20 @@
+source_id,title,publisher,access_status
+SRC-ES-K15-C12,C12 GH-A/B施設候補とZ03配分,LIT研究チーム,metadata_only
+SRC-ES-K15-DECISION,ES-K15暫定採用条件,LIT研究チーム,metadata_only
+SRC-ESTAT-CENSUS2015-HOUSING,平成27年国勢調査小地域第8表,総務省統計局,metadata_only
+SRC-KANAGAWA-FOREST,森林面積と森林資源,神奈川県,metadata_only
+SRC-LEGACY-PRODUCTIVITY,2020年配布生産性参考資料,教材資料,metadata_only
+SRC-LEGACY-SHEET,エコシステム評価シート2024 ver2.1,教材資料,metadata_only
+SRC-LIT-K14-ALLOCATION,国勢調査主世帯Z03配分,LIT研究チーム,metadata_only
+SRC-MAFF-CULTIVATED-AREA,神奈川県市町村別耕地面積の推移,農林水産省,metadata_only
+SRC-MAFF-MUNICIPAL-AGRICULTURAL-OUTPUT,令和6年市町村別農業産出額,農林水産省,metadata_only
+SRC-MAFF-RICE-AREA,神奈川県市町村別水稲統計,農林水産省,metadata_only
+SRC-MLIT-L01,国土数値情報地価公示,国土交通省,metadata_only
+SRC-MLIT-L02,国土数値情報都道府県地価調査,国土交通省,metadata_only
+SRC-MOE-HOUSEHOLD-FY2023,家庭部門CO₂排出実態統計令和5年度確報,環境省,metadata_only
+SRC-NIES-NID2026-LULUCF,日本国温室効果ガスインベントリ報告書2026,国立環境研究所,metadata_only
+SRC-NIES-NIR-2014,日本国温室効果ガスインベントリ報告書2014,国立環境研究所,metadata_only
+SRC-RINYA-TIMBER,林業産出額及び生産林業所得,林野庁,metadata_only
+SRC-DECC-NONRES,DECC非住宅個票,DECC,restricted_not_in_repo
+SRC-DECC-RES,DECC集合住宅個票,DECC,restricted_not_in_repo
+SRC-NAKAYAMA-2024,Energy Conversion and Management X 24 100765,Nakayama Yan Fujita,published_reference_only
