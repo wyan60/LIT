@@ -49,3 +49,20 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/inspect_reproduction_inputs.py --re
 **判定：観測入力の存在と式の確認PASS。独立再計算はNOT_TESTED。** 地価では同じ観測IDが複数の原単位にリンクする可能性がある。比較地点のフィルタと単位定義を抜きに中央値を算出して採用しない。水田の原資料の計上単位と変換は入力仕様に照合して確定する。
 
 元の観測値は非公開のローカル `TOP2_RULE_INPUTS_LOCAL.json` にのみ保管。GitHubへアップロードしない。
+
+## F4：原単位28件のリンク済み入力による算術照合（実行待ち）
+
+[tools/audit_top2_arithmetic.py](../tools/audit_top2_arithmetic.py) を追加した。元SQLiteを読み取り専用で開き、登録済みの `coefficient_lineage` と `source_observations` の観測値を用いて試算する。
+
+- 地価16値：`comparable_point` の `l01_price` の中央値。観測値単位の明示的な換算、最低3点、一価値内での観測ID重複なしをチェック。**5km範囲・用途・市町村条件で観測点を選んだ処理を独立に再実行するものではない**。
+- 水田12値：`numerator`（rice_outputまたはrice_output_raw）と`denominator`（paddy_area）が各1件あるときに `JPY/(ha*10000)` を計算。認識できない単位や不明な値は判定保留。
+- 結果は `LINKED_ARITHMETIC_MATCH`、`LINKED_ARITHMETIC_MISMATCH`、`BLOCKED_*` の区分で保持。**数値を推測・補完せず、対象に原典の選定妥当性を含めず、科学的再現性PASSとは呼ばない。**
+- 値や原典個票はターミナルには表示せず、ローカルCSVには値ID・規則ID・判定のみを記録する。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_top2_arithmetic.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+この結果で単位の未定義や候補点選定の不一致が見つかった場合、元DBを修正せず、原典に従う検証手順を追加する。
