@@ -51,3 +51,19 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_reference_lineage.py \
 同時に `schema` の対象テーブルと列を確認し、未連結があれば原因を分類。個別の原典レコード・利用制限付き資料はGitHubに追加しない。
 
 内部監査ファイル：`local_build/lineage_audit/BASELINE_45_LINEAGE_AUDIT_LOCAL.csv`、`AUDIT_SUMMARY_LOCAL.json`。Git管理対象外。
+
+## 追加検証：DB内部の系譜連結（利用者Mac実行ログ）
+
+実行者が `AUDIT_SUMMARY_LOCAL.json` の `result_counts` を表示し、以下を報告（2026-12-21）。
+
+| 照合範囲 | 結果 |
+|---|---|
+| `rule_exists` | PASS 45/45 |
+| `definition_exists` | PASS 45/45 |
+| `observation_links` | 312/312 リンクが解決 |
+| `artifact_links` | 312/312 リンクが解決 |
+| `source_links` | 312/312 リンクが解決 |
+
+リンク数の分布は45件分すべてに対応。監査プログラムによるIDの参照解決・各リンク先の単一行存在確認では欠落が検出されなかった。
+
+**判定：DB内参照整合性 PASS（報告ログに基づく）。** これは元ファイルの実在・内容同一性・ライセンス・公開許諾、計算式の独立再実行、適用年度・地域・分母の妥当性、科学的承認を示すものではない。これらは次の監査ゲートとして保持する。
