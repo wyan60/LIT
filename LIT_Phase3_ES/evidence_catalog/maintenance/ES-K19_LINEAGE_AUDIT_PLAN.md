@@ -108,3 +108,17 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_calculation_rule_readiness.py
 ```
 
 原単位の独立再計算は **NOT_TESTED**。充足確認後に、実装コードと規則仕様の整合、単位・分母・適用年、入力観測値の結合と再実行を監査する。
+
+## ES-K19F1実行受入・F2の実施（2026-12-21）
+
+実行ログ：18/18に計算式・版、10/18に入力仕様JSON、8/18に実装参照、3/18に検証JSON。再計算は0/18。詳細：[ES-K19_RULE_READINESS_20261221.md](ES-K19_RULE_READINESS_20261221.md)。
+
+次に、**どの規則が45件のどの係数群を支えているか**を数量化する。安全な集計スクリプト：[tools/audit_rule_coverage.py](../tools/audit_rule_coverage.py)。式の本文、実装ファイルパス、観測値は出力しない。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_rule_coverage.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+出力は`local_build/rule_coverage/`に保存。規則18件・数値45件、未参照規則、実装参照・入力仕様・検証仕様を備えた規則に割り当てられる数値の件数を表示。**これは独立再計算ではなく、優先順位を決めるメタ情報監査**。
