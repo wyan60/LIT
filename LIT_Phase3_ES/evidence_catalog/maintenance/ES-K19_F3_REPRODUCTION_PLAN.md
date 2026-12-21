@@ -66,3 +66,26 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_top2_arithmetic.py --referenc
 ```
 
 この結果で単位の未定義や候補点選定の不一致が見つかった場合、元DBを修正せず、原典に従う検証手順を追加する。
+
+## F4実行結果とF5単位診断（2026-12-21）
+
+利用者がMacで`1aa43f4`まで`git pull`し、`audit_top2_arithmetic.py`を実行。
+
+| 計算規則 | 対象 | 算術照合結果 |
+|---|---:|---|
+| `RULE-EC-URBAN-L01-MEDIAN-V01` | 16 | **LINKED_ARITHMETIC_MATCH: 16/16** |
+| `RULE-PR-PADDY-V01` | 12 | **BLOCKED_UNIT_OR_VALUE: 12/12** |
+
+地価の一致は登録済み比較地点観測からの中央値計算の一致。5km bboxや自治体・用途の候補点抽出工程の独立再実行ではない。
+
+水田12件は**算術不一致ではなく計算保留**。原因は観測値の単位や数値形式を現行の算術検査器が解釈できなかったこと（どちらかは未判定）。原単位値と元DBは不変。
+
+次に[diagnose_paddy_units.py](../tools/diagnose_paddy_units.py)をMacで実行する。原典の観測値・地域・資料IDを表示せず、観測の入力役割、変数名、単位表記、数値形式の分類と件数だけを報告する。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/diagnose_paddy_units.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+判定は`F4地価：リンク算術一致`、`F4水田：BLOCKED（原因究明中）`、`独立した原典取得・空間抽出の完全再現性：NOT_TESTED`として保持。
