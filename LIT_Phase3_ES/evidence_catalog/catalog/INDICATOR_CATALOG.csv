@@ -1,0 +1,13 @@
+item_id,axis,indicator,unit,denominator,approval_status,document
+EC-01,EC,土地単価,JPY/m2,land_area,not_established,indicators/EC-01.md
+EC-02,EC,期待地代利回り,1/year,land_value,not_established,indicators/EC-02.md
+PR-01,PR,森林生産原単位,JPY/m2/year,forest_area,not_established,indicators/PR-01.md
+PR-02,PR,水田生産原単位,JPY/m2/year,paddy_area,not_established,indicators/PR-02.md
+PR-03,PR,畑生産原単位,JPY/m2/year,open_field_area,not_established,indicators/PR-03.md
+PR-04,PR,施設農業生産原単位,JPY/m2/year,facility_agriculture_area,not_established,indicators/PR-04.md
+PR-05,PR,商業生産原単位,JPY/m2/year,commercial_floor_area,not_established,indicators/PR-05.md
+PR-06,PR,工業生産原単位,JPY/m2/year,industrial_floor_area,not_established,indicators/PR-06.md
+EN-01,EN,炭素ストック原単位,t-C/m2,land_area,not_established,indicators/EN-01.md
+EN-02,EN,CO2吸収原単位,t-CO2/m2/year,land_area,not_established,indicators/EN-02.md
+EN-03,EN,住宅CO2排出原単位,t-CO2/household/year,household,not_established,indicators/EN-03.md
+EN-04,EN,非住宅エネルギー原単位,MJ/m2/year,gross_floor_area,not_established,indicators/EN-04.md
