@@ -89,3 +89,34 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/diagnose_paddy_units.py --reference
 ```
 
 判定は`F4地価：リンク算術一致`、`F4水田：BLOCKED（原因究明中）`、`独立した原典取得・空間抽出の完全再現性：NOT_TESTED`として保持。
+
+## F5診断結果・F4算術監査器の単位対応修正（2026-12-21）
+
+利用者Macの`ES_K19F5_UNIT_DIAG_COMPLETED`結果で、24観測リンクは次の3種で全件`FLOAT_FINITE`：
+
+| input_role | variable_name | recorded_unit | 件数 |
+|---|---|---|---:|
+| denominator | paddy_area | ha | 12 |
+| numerator | rice_output | JPY/year | 4 |
+| numerator | rice_output_raw | 10million_JPY/year | 8 |
+
+従前F4の`BLOCKED_UNIT_OR_VALUE` 12件は、上記の`/year`表記を監査側の許容単位に含めていなかったことによる**実装上の解釈不足**。原単位の計算値の不一致と誤認しない。
+
+[算術照合器](../tools/audit_top2_arithmetic.py)に明示換算を追加：
+- `JPY/year` → `JPY/year`、倍率1
+- `10million_JPY/year` → `JPY/year`、倍率10,000,000
+- `ha` → `m²`、倍率10,000（既存ロジック）
+
+原単位は `JPY/m²/year`。原DB・台帳・原典データは変更なし。**修正コードをMacで再実行するまで、水田12件は判定保留のまま**。
+
+再実行では過去のローカル出力を残すため、**別の出力ディレクトリ**を指定する：
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_top2_arithmetic.py \
+  --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite" \
+  --output-dir LIT_Phase3_ES/evidence_catalog/local_build/arithmetic_check_f5
+```
+
+この検証はDBに登録済みの観測値からの**リンク算術照合**であり、外部原典の独立再取得・原資料からの転記監査・空間抽出ロジックの独立再実行ではない。
