@@ -16,9 +16,25 @@
 | D. 地域条件 | 地域コード・年度・用途等の適用判断 | 自動的に転用可能としない |
 | E. 元ファイル | 出典ファイル・実行コード・レポートの実体とSHA | Mac限定の情報をGitHubで無断公開しない |
 
+## ES-K19D：原典実体監査の準備
+
+2026-12-21、利用者のMac実行で45/45件の数値・計算規則ID、および312/312件のDB内観測値→資料→原典リンクが確認された。記録は [ES-K19_NUMERIC_AUDIT_20261221.md](ES-K19_NUMERIC_AUDIT_20261221.md) を参照。
+
+次の実体監査に先立って、元SQLite内の原典管理テーブルがどの列でファイル実体・ハッシュを管理しているかを確認する。列構造が未確定のまま、ファイル名の推測照合や形式的なPASS判定を行わない。
+
+準備プログラム：[`tools/probe_source_artifact_schema.py`](../tools/probe_source_artifact_schema.py) 。参照専用SQLiteから**テーブル名・列名・件数だけ**を表示し、原典名・パス・観測データは表示しない。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/probe_source_artifact_schema.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+この出力で確定したスキーマを根拠に、ファイル実体・版・SHAの検証プログラムを構築する。物理ファイルが未確認の場合は`NOT_CHECKED`または`NOT_FOUND`で管理し、参照URLだけで原典実在PASSとしない。
+
 ## 現状
 
-- **A〜Eの原DB照合は未実施**。GitHub上の45件のCSVと元DBのテーブル構造を、利用者のMacで照合する必要がある。
+- **A〜CのDB内照合は完了**。45件の数値・規則・定義が一致し、312件の観測値→資料→出典のDB内リンクが解決。**D・Eの地域条件と原典実体・再現性は未完了**。
 - 監査スクリプト：[`tools/audit_reference_lineage.py`](../tools/audit_reference_lineage.py)。参照DBを **SQLite URI `mode=ro`** で開く。
 - 出力：`local_build/lineage_audit/BASELINE_45_LINEAGE_AUDIT_LOCAL.csv`、`AUDIT_SUMMARY_LOCAL.json`。原典個票や原データを出力しない。
 - 監査スクリプトはDBの実スキーマと予想スキーマが異なる場合、そのまま修正せず欠落・要審査を報告する。未確認をPASSにしない。
@@ -43,4 +59,4 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_reference_lineage.py --refere
 
 45件すべての数値同一性を確認し、`rule_id` の存在を検証、出典系譜の未接続数を明示する。原典ファイル実体の所在とSHAまで確認したうえで「再現性PASS」の判断を分ける。
 
-**この文書は開始記録であり、合格報告ではない。**
+**この文書は段階監査の計画・進捗記録。DB内部のリンク整合性PASSは原典実体の再現性PASSを意味しない。**
