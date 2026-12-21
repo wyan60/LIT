@@ -134,3 +134,15 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_rule_coverage.py --reference-
 規則別集計から、地価中央値16件と水田12件の2規則で45件中28件を占めることが確定。次工程は独立再計算の前に、既存SQLiteの計算式・入力観測の役割・分母・年度・地域条件を対象2規則で把握する。
 
 [F3再計算準備計画](ES-K19_F3_REPRODUCTION_PLAN.md) ／ [読み取り専用入力確認プログラム](../tools/inspect_reproduction_inputs.py)。ローカル詳細JSONに観測値を含むため、GitHubへはアップロードしない。**再計算：未実施。**
+
+## ES-K19F4/F5完了・ES-K19F6開始（2026-12-21）
+
+ユーザーのMac再実行により地価16/16・水田12/12、計28/28値で**リンク済み観測値からの算術一致**を確認。正式記録：[ES-K19_F4_ARITHMETIC_ACCEPTANCE_20261221.md](ES-K19_F4_ARITHMETIC_ACCEPTANCE_20261221.md)。元原典からの独立抽出・科学的再現性はNOT_TESTED。
+
+次は残る17係数・14使用規則の入力メタ情報を[inspect_remaining_rules.py](../tools/inspect_remaining_rules.py)で確認する（非公開観測値・ファイルパスは表示しない）。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/inspect_remaining_rules.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
