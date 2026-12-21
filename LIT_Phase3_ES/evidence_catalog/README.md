@@ -34,6 +34,20 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/build_integrated_registry.py
 
 **注意**：生成SQLiteは研究資料の統合検索用です。LIT本体が実際に参照する既存DBを置換するものではありません。原典の行単位lineageと計算規則の全移植は未解決です。
 
+## 地域依存性・他地域への移転（暫定）
+
+- [12指標の地域移転プロファイル](catalog/INDICATOR_TRANSFER_PROFILES.csv)：A/B/C、条件変数、移転時に必要な地域データ、推奨再推定方法。
+- [地域移転の判定・保守規約](maintenance/REGIONAL_TRANSFER_POLICY.md)：原単位の値・計算規則・対象地域データを別々に管理。
+- 生成DBの `indicator_transfer_profiles`（12件）、`baseline_transfer_review`（45件）、`candidate_transfer_review`（249件）で、各係数の適用範囲を**未審査のまま**検索できます。
+- **数値の更新や移転承認は行っていません。** ほかの地域で使う場合は原典条件・用途・気候・基準年・分母を別途検証します。
+
+すでにローカルDBを作った場合、新しいファイル名を指定して生成してください。
+
+```bash
+python3 LIT_Phase3_ES/evidence_catalog/tools/build_integrated_registry.py \
+  --output LIT_Phase3_ES/evidence_catalog/local_build/lit_es_coefficient_catalog_transfer_v01.sqlite
+```
+
 ## 3. 原典・検証・改訂履歴
 
 - [正式版DBの原典索引](catalog/SOURCE_REGISTER_BASELINE.csv) — `source_id`。
