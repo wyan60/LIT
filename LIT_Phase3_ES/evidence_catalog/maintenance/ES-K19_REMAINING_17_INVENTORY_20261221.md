@@ -40,3 +40,19 @@ cd ~/Downloads/LIT_GitHub
 git pull --ff-only
 python3 LIT_Phase3_ES/evidence_catalog/tools/inspect_remaining_formulas.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
 ```
+
+## G2登録式確認の結果（Mac実行、2026-12-21）
+
+`ES_K19G2_FORMULAS_INSPECTED`：14使用規則・17値。全14規則の`formula`が確認された。旧方式7規則は入力JSONがLISTで、実装参照なし。GH・炭素・家庭・森林吸収・木材の7規則は実装参照あり、入力JSON・検証JSONなし。
+
+既存の登録式による算術照合へ進む。ただし`RULE-PR-GH-K15-FOOTPRINT-V01` の3値はシナリオの選択・Z03配分・建物面積との組合せが登録式の文章だけでは一意に定まらないため、算術一致を捏造せず`BLOCKED_GH_ALLOCATION_AND_SCENARIO_NOT_REEXECUTED` とする。
+
+新設の[tools/audit_remaining_17_arithmetic.py](../tools/audit_remaining_17_arithmetic.py)は14規則のうち、算術式が特定できるものだけ観測値から照合し、一致／不一致／条件不足を分離する。単位は既存DBの記録に従い、未知の単位や曖昧な役割を仮定しない。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_remaining_17_arithmetic.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+**上記算術照合はまだMac未実行。** 元SQLite・原単位・原典ファイルへの書込みは行わず、ローカル`local_build/remaining_arithmetic/REMAINING_17_ARITHMETIC_LOCAL.csv`にIDと判定のみ記録。元原典からの再抽出や実装再実行は別ゲート。
