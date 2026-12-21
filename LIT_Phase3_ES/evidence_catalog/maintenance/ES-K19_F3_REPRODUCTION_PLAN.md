@@ -32,3 +32,20 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/inspect_reproduction_inputs.py --re
 ## 継続する研究基盤原則
 
 式・入力の原典を優先する。非公開原本はMac内のみ。GitHubには公開安全な監査結果と実装・意思決定記録を登録。既存45係数の承認状態、版、原DB、元CSVを変更しない。
+
+## F3実行結果（2026-12-21 Macログ）
+
+ユーザーが `99c9995` まで更新したMac環境で読み取り専用プログラムを実行し、`ES_K19F3_PREFLIGHT_COMPLETED` を確認。
+
+| 規則 | 登録値 | 観測値系譜リンク | 一意な観測ID | 入力役割 |
+|---|---:|---:|---:|---|
+| `RULE-EC-URBAN-L01-MEDIAN-V01` | 16 | 244 | 119 | comparable_point 236 / price_unit_definition 8 |
+| `RULE-PR-PADDY-V01` | 12 | 24 | 20 | numerator 12 / denominator 12 |
+
+地価の変数：`l01_price`, `jpy_per_m2_factor`。DB式：`median(L01 JPY/m2, same municipality/use, urbanization, 5km bbox, n>=3)`。入力JSONなし、実装参照あり、検証JSONなし。
+
+水田の変数：`rice_output`, `rice_output_raw`, `paddy_area`。DB式：`P = rice_output_jpy / (paddy_area_ha * 10000)`。入力・検証JSONあり、実装参照なし。
+
+**判定：観測入力の存在と式の確認PASS。独立再計算はNOT_TESTED。** 地価では同じ観測IDが複数の原単位にリンクする可能性がある。比較地点のフィルタと単位定義を抜きに中央値を算出して採用しない。水田の原資料の計上単位と変換は入力仕様に照合して確定する。
+
+元の観測値は非公開のローカル `TOP2_RULE_INPUTS_LOCAL.json` にのみ保管。GitHubへアップロードしない。
