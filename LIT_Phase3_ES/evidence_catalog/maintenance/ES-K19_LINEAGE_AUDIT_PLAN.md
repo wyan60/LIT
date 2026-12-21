@@ -74,3 +74,23 @@ python3 LIT_Phase3_ES/evidence_catalog/tools/audit_reference_lineage.py --refere
 | `calculation_rules` | 18 | rule_id, coefficient_id, rule_version, formula, input_spec_json, implementation_ref, validation_spec_json, status |
 
 **判定：SCHEMA_OBSERVED。** `file_path` および `sha256` の列があることは確認したが、内容の充足・実在・ハッシュ一致は未確認。検査対象はまず23件の`source_artifacts`とする。
+
+## ES-K19E：原典23件の実ファイル・SHA-256検査（実行待ち）
+
+**読み取り専用プログラム**：[tools/audit_source_artifact_files.py](../tools/audit_source_artifact_files.py)（2026-12-21 GitHub登録）。
+
+対象は`source_artifacts`の全23件。相対`file_path`は元DBディレクトリ、`~/LIT/LIT_Phase3_ES`、`~/LIT`、`~/Downloads`から**パスそのものを使って**解決する。ファイル名のみの曖昧な推測マッチはしない。URLだけの記録は現物確認とみなさない。
+
+```bash
+cd ~/Downloads/LIT_GitHub
+git pull --ff-only
+python3 LIT_Phase3_ES/evidence_catalog/tools/audit_source_artifact_files.py --reference-db "$HOME/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite"
+```
+
+ローカルレポート：
+- `local_build/source_file_audit/ARTIFACT_PHYSICAL_AUDIT_LOCAL.csv`：23件のartifact_idと検査状態（パスは記載しない）
+- `local_build/source_file_audit/ARTIFACT_AUDIT_SUMMARY_LOCAL.json`：全体・45係数に連結する資料の件数別状態
+
+区別する状態：`HASH_MATCH`、`HASH_MISMATCH`、`FILE_FOUND_HASH_NOT_REGISTERED`、`FILE_NOT_FOUND`、`NO_FILE_PATH`、`REMOTE_OR_UNSUPPORTED_PATH`、`MULTIPLE_CANDIDATES`、`FILE_TOO_LARGE_NOT_HASHED`、`FILE_UNREADABLE`等。
+
+**重要**：`HASH_MATCH`は登録済みSHAとローカルファイルのバイト一致だけを示す。原資料の真正性、計算式への適用妥当性、独立再計算結果は未判定。非公開ファイルはGitHubにアップロードしない。処理結果はユーザーMacで実行するまで`NOT_CHECKED`。
