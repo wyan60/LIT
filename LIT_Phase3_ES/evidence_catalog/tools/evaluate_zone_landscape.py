@@ -67,6 +67,8 @@ def evaluate(catalog_db,input_csv,output_dir,region_code=None):
             elif not coeff:reason="UNKNOWN_BASELINE_VALUE"
             elif indicator["coefficient_id"]!=coeff["coefficient_id"]:
                 reason="COEFFICIENT_INDICATOR_MISMATCH"
+            elif coeff["rule_id"] in ("RULE-EN-HOUSEHOLD-K14-V01", "RULE-PR-GH-K15-FOOTPRINT-V01"):
+                reason="ES_K19_UNRESOLVED_VALUE_BLOCKED"
             elif basis!=indicator["denominator"]:
                 reason="DENOMINATOR_BASIS_MISMATCH"
             elif (row["accept_provisional"] or "").strip().lower() not in ("yes","true","1"):
