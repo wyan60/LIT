@@ -84,6 +84,15 @@ K18uは**拡張の別系列**であり、ID体系が正式DBとは異なりま�
 4. Macの所在監査32件の検出は資料の網羅性を示さない。既存`LIT_ES_MASTER`保管庫との継続照合が必要。
 5. 原典と係数値の行単位完全トレーサビリティは**SQLite内のlineage・source観測・計算規則の移植検証が未完了**。ここを次の作業とする。
 
+
+## ES-M01：Zone×土地利用景観×指標の評価プレビュー（2026-12-21）
+
+[実装と入力仕様](maintenance/ES-M01_EVALUATION_MODULE_PLAN.md)／[計算スクリプト](tools/evaluate_zone_landscape.py)／[合成契約テスト](tools/test_evaluate_zone_landscape.py)。
+
+既存の統合SQLiteを読み取り専用で使用し、明示された`value_id`・数量・分母・地域コードから**暫定評価**を生成。適用係数・景観区分の自動推定、地域移転承認は行わない。ES-K19の未解決4係数に対応する2規則は一時ブロック。**現状は合成検証のみで、実際のZ03×16区分データ接続は未実施。**
+
+ES-K19基礎監査結果は[区切り報告](maintenance/ES-K19_BASELINE_AUDIT_CLOSEOUT_20261221.md)を参照。算術一致41/45、1件不一致、3件条件保留。残件は[Issue #1](https://github.com/wyan60/LIT/issues/1)で追跡する。
+
 ## 管理方針
 
 原典と評価用DBの正式版はMacで維持する。GitHubのCSVは公開可能な数値スナップショットと研究経緯を追跡するための管理版で、SQLite DBの代替として即時実行することは想定しない。正式採用は用途・単位・年度・版・出典・再計算を審査して明示的に承認する。
