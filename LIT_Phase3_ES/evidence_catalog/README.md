@@ -13,7 +13,7 @@
 
 - **[正式版DB登録値45件](catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv)** — `value_id, coefficient_id, rule_id, value, unit, reference_year, status` など。LIT-ES v1.0-rc1のSQLite登録値を棚卸しした実体。**DBへの登録は学術的承認ではない**。
 - **[K18u研究候補249行](catalog/COEFFICIENT_REGISTRY_K18U_RESEARCH_CANDIDATES.csv)** — `coefficient_id, sector, use_label, area_class, metric, sample_n, q1, median, q3, status` など。**研究候補であり、正式版45件に自動統合・置換しない**。
-- **K18候補の指標対応**：`sector=nonresidential` → `EN-04`、`sector=residential` → `EN-03`。住宅と非住宅の値は分母と範囲を検証してから適用。
+- **K18候補の指標対応**：`sector=nonresidential` → `EN-04`、`sector=residential_household` および `residential_multiunit` → `EN-03`。住宅と非住宅の値は分母と範囲を検証してから適用。
 - **標本数不足の行**：公開CSVには不足状態のみを記録。欠測・非該当と消費量ゼロを混同しない。
 
 ## ローカルで統合SQLiteを生成する
