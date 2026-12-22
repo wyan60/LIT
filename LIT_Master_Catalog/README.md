@@ -98,3 +98,7 @@ Phase1 GEE・補助スクリプト64、Phase2ローカル工程Shell36、合計1
 
 ### DM02-2 v0.2 代表計算工程6件の実コード照合（2026-12-22）
 Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報告を選択的照合。GEEとローカルの同種演算を、方法・実装・Runに分離して管理する方針。GEEライブ、Mac本体、現行再現性は未検証。[ギャップCSV](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_GAPS.csv)・[報告MD](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_DIAGRAM_v0.2.svg)。
+
+
+### DM02-2 v0.3 再現性証跡の選択照合（2026-12-22）
+代表6工程のソース・過去Run証拠・保存結果・残課題を照合。Phase2 Technical Report III v1.1の07e1–07e4では過去の96,624行／1,792,075属性比較、不一致0。07e1の生成Python・ログ・summary・入力ハッシュ参照を回読。P2-07f1の2026-12-18利用者ブラウザPASS記録も確認。これは新規の実機再実行・GEE Asset現存確認を意味しない。[6工程証跡CSV](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_MATRIX_v0.3.csv)・[MD](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_DIAGRAM_v0.3.svg)。
