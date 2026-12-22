@@ -22,3 +22,5 @@ ES-K18t,household and apartment review,not_verified,not_independently_rerun_in_t
 ES-K18u,candidate coefficient registry,not_verified,not_independently_rerun_in_this_catalog,do_not_assume_scientific_approval,inventory physical files and compare SHA256
 ES-M02-A01,toolkit municipal-conditional fixed displacement diagnosis v0.4.1,mac_unavailable_prior_assets_REUSE,two_targeted_tile_overlay_no_new_search,HOLD_no_production_price,see ES-M02-A01_v0.4.1/PROGRESS.md
 ES-M02-A01,v0.5-v0.8.0 retrospective inventory and frozen diagnostic closeout,local_archive_Library_verified_Mac_not_reaudited,no_GIS_recalculation,user_freeze_only_not_scientific_approval,see ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md
+
+ES-M02-A02,frozen surface and C12 GH 16-class dual series diagnostic,private_archive_readback_verified_Mac_not_reaudited,new_exact_area_allocation_no_A01_reprocessing,HOLD_threshold_unit_rate_connectivity,ES-M02-A02_eval_base_v0.1/PROGRESS.md
