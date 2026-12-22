@@ -1,0 +1,189 @@
+{
+  "version": "0.8.0-diagnostic",
+  "date": "2026-12-22 JST",
+  "prior_progress": "../ES-M02-A01_surface_v0.8-preflight/PROGRESS.md",
+  "previous_acceptance": "../ES-M02-A01_extract_v0.7.3/USER_ACCEPTANCE_QGIS.md",
+  "environment": {
+    "python": "3.13.5",
+    "gdal": "3100300",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.1+dfsg1"
+  },
+  "decisions": {
+    "REUSE": [
+      "official R8 13882 features; 115833 10m grid values and distances and IDs",
+      "v0.7.2 553 road proposals and labels",
+      "v0.7.3 relative alignment",
+      "v0.8-preflight original parcel archive/CRS diagnostic",
+      "N03 and existing Z03 / Fine15"
+    ],
+    "UPDATE": [
+      "municipal nearest valued road raster for non-Fujisawa only",
+      "integrated priced segment GPKG/Shapefile"
+    ],
+    "NEW": [
+      "nearest line to whole Chigasaki parcel including second distinct price",
+      "rasterized unique parcel assignment and comparison",
+      "Z03 × Fine15 diagnostics with missing zone explicit",
+      "private report with three figures"
+    ],
+    "HOLD": [
+      "18 low-quality proposals",
+      "unit approval",
+      "absolute location & parcel datum / frontage / licence",
+      "distance threshold",
+      "IDW alternative",
+      "Viewer integration",
+      "final 16-class and homogeneous polygon aggregation"
+    ]
+  },
+  "runs": [
+    {
+      "script": "build_surface.py",
+      "exit": 0,
+      "log": "surface_run.log",
+      "validation": "exact geometric distance 150 sample; official grid and output readback"
+    },
+    {
+      "script": "build_parcels.py",
+      "exit": 0,
+      "log": "parcel_run.log",
+      "validation": "101 brute force parcel checks; 8 geometry repairs selected"
+    },
+    {
+      "script": "build_report.py",
+      "exit": 1,
+      "log": "report_run.log",
+      "reason": "incorrect expectation of 32 valid zones; Z03=3 has 0 valid cells"
+    },
+    {
+      "script": "build_report_r1.py",
+      "exit": 0,
+      "log": "report_run_r1.log",
+      "validation": "31 valid zones + Z03 coverage CSV"
+    },
+    {
+      "script": "build_report_r2.py",
+      "exit": 0,
+      "log": "report_run_r2.log",
+      "validation": "plot crop and local scale"
+    },
+    {
+      "script": "build_report_r3.py",
+      "exit": 0,
+      "log": "report_run_r3.log",
+      "validation": "vector parcel fill and original figure verification"
+    },
+    {
+      "script": "package_delivery.py",
+      "exit": 0,
+      "validation": "HTML static and output checks; browser executable missing"
+    }
+  ],
+  "code_hashes": {
+    "report_run_r1.log": {
+      "sha256": "d7bb171d1180e40c6431d45e14d40f24829c22a3ccc7572548486e09796d5fe2",
+      "bytes": 328
+    },
+    "build_report_r2.py": {
+      "sha256": "c983c59bd4a2672b7513d96ffc6a10734a56ecc50eef06a32fe9cf2c6e458bad",
+      "bytes": 14399
+    },
+    "report_run.log": {
+      "sha256": "13cf6e768950322e3264317fe5500d0efbc897c06303539ca46da6a13909232d",
+      "bytes": 335
+    },
+    "build_report_r3.py": {
+      "sha256": "cc17f130964a0206461ffdd0c9fa0c8c9048c1a9c853f2c7d1e3ecfb407713df",
+      "bytes": 15259
+    },
+    "report_run_r2.log": {
+      "sha256": "d7bb171d1180e40c6431d45e14d40f24829c22a3ccc7572548486e09796d5fe2",
+      "bytes": 328
+    },
+    "chromium.log": {
+      "sha256": "0725550a9703a1364ba01bbd0711e2863f952af00d8473fc231a889507ff80a7",
+      "bytes": 250
+    },
+    "build_report_r1.py": {
+      "sha256": "2471a1a72c1fe46cde601d1e7cb0c5efabd3b2fb4e1526ea14a8ca7ff68f4a83",
+      "bytes": 14038
+    },
+    "config.json": {
+      "sha256": "257843e80ca5106c9092f6f428f1214a2759bcac4345a09c885e9405ce103519",
+      "bytes": 1009
+    },
+    "build_report.py": {
+      "sha256": "ced4a6d9d7a389d32882f724512fd473e969759d4fda40da47ec74794fe844a2",
+      "bytes": 13464
+    },
+    "surface_run.log": {
+      "sha256": "c9e42fb8e4b5097c8f577b45585075b95a76171ba4354caed9ed3dac935ad706",
+      "bytes": 3374
+    },
+    "parcel_run.log": {
+      "sha256": "3fb62c013732012364a5da10ce21c4692f46dbd07a4f9c70ce77cc0bdbd2be33",
+      "bytes": 2872
+    },
+    "build_surface.py": {
+      "sha256": "dae125ee2e81710dc714f93e865eb7d7b947c39e4379b236966ffe8c11589179",
+      "bytes": 10331
+    },
+    "report_run_r3.log": {
+      "sha256": "d7bb171d1180e40c6431d45e14d40f24829c22a3ccc7572548486e09796d5fe2",
+      "bytes": 328
+    },
+    "package_delivery.py": {
+      "sha256": "404046c397aeda1b635db2af1a22d564288ab24985eba675de0759e4f1f4a7e0",
+      "bytes": 5666
+    },
+    "build_parcels.py": {
+      "sha256": "3fe25a371c3b43c37c4ba81205d90eb184820345259ed05cbcb5330089d86528",
+      "bytes": 8780
+    }
+  },
+  "private_manifest_sha256": "281bc4fd344592ac2bda291db3f55d7fd45abc07329401e79db4263fb79501a8",
+  "private_artifacts": [
+    {
+      "name": "ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip",
+      "bytes": 11051942,
+      "sha256": "2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd",
+      "readback": "byte_equal"
+    },
+    {
+      "name": "ES-M02-A01_PRIVATE_landprice_surface_report_v0.8.0.html",
+      "bytes": 1921565,
+      "sha256": "58988e7753819b76692291d2ec82043e9b7f8937115b9a0c2c7f250760f32659",
+      "readback": "byte_equal"
+    }
+  ],
+  "validation": {
+    "official_cells_bitwise_reused": 115833,
+    "official_segments": 13882,
+    "new_image_lines": 535,
+    "hold_image_lines": 18,
+    "integrated_lines": 14417,
+    "roi_cells": 167245,
+    "diagnostic_value_cells": 167245,
+    "formal_approved_cells": 0,
+    "nearest_line_bruteforce_checks": 150,
+    "parcel_bruteforce_checks": 101,
+    "selected_parcels": 10037,
+    "geometry_repaired": 8,
+    "parcel_nearest_intersection": 360,
+    "parcel_grid_unique_cells": 32540,
+    "no_parcel": 692,
+    "overlap_at_cell_centres": 0,
+    "changed_value_vs_grid": 4496,
+    "z03_fine15_rows": 339,
+    "z03_valid_zones": 31,
+    "z03_no_AE_valid_cells": [
+      3
+    ],
+    "html_static": "three PNGs byte verified, figure visual review, Markdown links checked",
+    "browser_render": "HOLD local Chromium binary missing",
+    "qgis": "HOLD user inspection"
+  },
+  "privacy": "No private spatial data, input filenames beyond archived package, maps, label values or private source payload in public manifest. Exact inputs and output checksums in private archive."
+}
