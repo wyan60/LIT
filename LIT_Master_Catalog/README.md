@@ -1,0 +1,30 @@
+# LIT Master Catalog v0.1
+2026-12-22 — 初期登録（所在照合段階、全資産の検証完了ではない）
+
+## 管理原則
+GitHub・Mac・Google Drive の三拠点を論理的に統合する。既存専門台帳を正本として参照し、複製しない。Downloads は登録対象外。Phase2 operations は中間レポート・検証記録・実行環境を含む保存対象であり、当面削除しない。重複のみを理由に削除しない。非公開原典・個人情報・共有権限情報は公開台帳に転記しない。
+
+## 資産索引（初期）
+| ID | 資産 | GitHub参照 | Mac/Drive所在（棚卸し報告に基づく） |
+|---|---|---|---|
+| LIT-ARC-C11-001 | C11/C12景観研究 | [C series](https://github.com/wyan60/note/tree/main/C_series_geofm_japan) | Drive: GeoAI Platform/C_series/C11_C12_Research_Archive |
+| LIT-ARC-P1-001 | Phase1 GEE Beta | [Phase1](https://github.com/wyan60/note/tree/main/C_series_geofm_japan/LIT_Landscape_Intelligence_Toolkit) | Drive: GeoAI Platform/C_series/LIT-P1-07_Phase1_Local_Archive_v01 |
+| LIT-BAK-P1-001 | Phase1 backup | Phase1 README参照 | Drive: GeoAI Platform/LIT-P1-08_Fujisawa_Backup_v01.zip |
+| LIT-P2-001 | Phase2 v1.0 Local Research Edition | [Phase2](https://github.com/wyan60/note/tree/main/LIT_Landscape_Intelligence_Toolkit/LIT-P2) | Mac: ~/LIT/LIT_Phase2_v1.0 |
+| LIT-P3-ES-001 | Phase3 ES | [ES evidence catalog](../LIT_Phase3_ES/evidence_catalog/) | Mac: ~/LIT/LIT_Phase3_ES |
+| LIT-SRC-ES-M02-001 | 藤沢市R8固定資産税路線価 | [source register](../LIT_Phase3_ES/evidence_catalog/catalog/ES_M02_FUJISAWA_ROSENKA_SOURCE_REGISTER_v01.csv) | 非公開原本所在は既存台帳参照。Drive移管未実施 |
+| LIT-AGENT-001 | Agent infrastructure | Phase2研究記録参照 | Mac: LIT_Agent_Archive / Tools / References / Control / Workspace（役割別管理） |
+
+## 既存専門台帳
+- C11/C12: Drive 完全版 SHA256SUMS.txt（509件の既存記録）、統合ルート31件の部分台帳。全数再検証未実施。
+- Phase1: Phase1 README、Asset Catalog v01、Fujisawa Manifest v12、Runbook v04。
+- Phase2: Mac release/release_manifest.json, release/SHA256SUMS.txt, documentation/FORMAL_ACCEPTANCE.md, PRESERVATION_SUMMARY.json。正式承認記録を現行状態の参照元とする。
+- Phase3: [既存ES台帳](../LIT_Phase3_ES/evidence_catalog/) と Mac evidence_catalog/LIT_ES_MASTER。公開台帳と非公開原典を区別する。
+
+## DM01 監査状態
+Mac全数調査報告: Phase2 48,515件、Phase3 1,267件、計49,782件、4,083,924,151 bytes、エラー0。これはメタデータ調査であり全数ハッシュ検証ではない。
+GitHubのnoteとLITを別リポジトリとして扱う。MacのLIT_GitHubはnoteの作業コピーでありLITリポジトリではない。
+Driveの既存台帳は部分的に確認済み。三拠点の内容一致・最新版・正本の判定は継続課題。
+
+## 次工程
+ASSET_REGISTER、LOCATION_REGISTER、CATALOG_REGISTER、DEPENDENCY_REGISTER、OPEN_ISSUES、AUDIT_LOGを整備する。所在確認と内容検証を別ステータスで管理する。新規成果は生成→検証→正式保存→台帳登録→検索確認を完了条件とする。
