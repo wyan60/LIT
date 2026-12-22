@@ -132,3 +132,6 @@ A02格子・GH被覆・既存同質ポリゴンID・C11 H27参照を再利用。
 
 ## ES-M02-A05 v0.1（2026-12-22）統合評価・検証
 A02/A03/PR03訂版/A04統合、12指標27組合せ、3系列の総量保存。105技術チェック、20地点診断候補、独立Viewerロジック検証を完了。科学的採択・独立参照・実ブラウザ検証は保留。 [報告MD](maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[検証計画](maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)・[進捗](maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md)。
+
+### A05実用性評価設計補遺（2026-12-22）
+ユーザー確認の授業原則：ストック（貯金）とフロー（利息）の循環の持続可能性を評価。実装解釈、次の説明仮説、時系列検証条件を [MD](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.html) に記録。既存計算・係数・採否は未変更。

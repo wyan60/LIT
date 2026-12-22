@@ -78,3 +78,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-A05 v0.1
 - A02/A03/PR03訂正版/A04の再利用。22入力メンバー完全一致、105機械チェック、系列別総量、不変SHA、12指標27組合せ392877行。20地点診断候補（真値なし）。Private ZIP/HTML 3件回読一致。Node VM 81組合せ・欠測/クロスウォーク合格、実ブラウザNG（実行環境欠落とfile URL制約）。図版再描画履歴を保存。正式係数・科学的受入・既存Viewerは未変更。
 - [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[計画](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)。
+
+## 2026-12-22 A05 実用性設計補遺
+- ユーザーが四段階検証を承認、授業の原点としてストック＝貯金・フロー＝利息、循環の持続可能性を明示。既存12指標のストック/フロー/負荷の解釈と次工程の提案を [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.html) に登録。新規計算・係数・重み・閾値採択なし。図版SVG原本保持。HTML実ブラウザ表示未検証。
