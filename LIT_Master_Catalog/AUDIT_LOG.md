@@ -224,3 +224,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 図版入りHTML、MD、SVGを保存。既存Viewer、Mac Knowledge DB、GEE、原単位、正式Runを変更せず、実装・実ブラウザ・AI統合はHOLD。
 - [設計](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md) [HTML](DM02_Conversational_Viewer_UX_v0.1/UX_REPORT_JA.html) [SVG](DM02_Conversational_Viewer_UX_v0.1/VIEWER_DIALOGUE_WIREFRAME.svg)。
 
+
+## 2026-12-22 DM02-6 AI対話UI の追認
+AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定モードでなく選択可能な質問ヒントとして扱う。自由質問を優先し、会話中の分析目的の転換を許す。内部Pilot A-Dとは区別。UX設計資料MD・HTMLへ追記。既存ViewerやCoreの実装変更なし。
