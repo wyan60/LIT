@@ -1,0 +1,2 @@
+fc16b66bc4459f8e70405c2e25c5e6518d2381a9ea9c37b012e54a3b12d3e7ab  ES-M02-A01_PRIVATE_extraction_report_v0.6.2.html
+e8efbd6d461ce059cc386a509daf0ac07a5466087439eeec5cb852a5abb0c288  ES-M02-A01_PRIVATE_road_label_extraction_v0.6.2.zip

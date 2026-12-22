@@ -1,0 +1,124 @@
+{
+  "version": "0.6.2-diagnostic",
+  "text_hypotheses": 1417,
+  "numeric_hypotheses": 488,
+  "supplement_numeric_hypotheses": 116,
+  "prior_distinct_labels": 348,
+  "spatially_deduplicated_labels": 434,
+  "municipal": {
+    "14207": {
+      "line_candidates": 1169,
+      "blue_line_candidates": 1072,
+      "unique_numeric_labels": 175,
+      "consensus_labels": 123,
+      "high_priority_labels": 110,
+      "nonconflicting_proposed_road_fragments": 192,
+      "older_reviewed_within_roi": 16,
+      "strong_ink_blue_candidates": 684,
+      "roi_cells": 33232,
+      "mosaic_supported_grid_centres": 26149,
+      "mosaic_unsupported_grid_centres": 7083
+    },
+    "14321": {
+      "line_candidates": 1080,
+      "blue_line_candidates": 876,
+      "unique_numeric_labels": 232,
+      "consensus_labels": 144,
+      "high_priority_labels": 124,
+      "nonconflicting_proposed_road_fragments": 213,
+      "older_reviewed_within_roi": 28,
+      "strong_ink_blue_candidates": 733,
+      "roi_cells": 13767,
+      "mosaic_supported_grid_centres": 11068,
+      "mosaic_unsupported_grid_centres": 2699
+    },
+    "14215": {
+      "line_candidates": 106,
+      "blue_line_candidates": 91,
+      "unique_numeric_labels": 27,
+      "consensus_labels": 13,
+      "high_priority_labels": 13,
+      "nonconflicting_proposed_road_fragments": 19,
+      "older_reviewed_within_roi": 10,
+      "strong_ink_blue_candidates": 73,
+      "roi_cells": 4413,
+      "mosaic_supported_grid_centres": 2830,
+      "mosaic_unsupported_grid_centres": 1583
+    }
+  },
+  "proposed_distinct_road_candidates": 430,
+  "nonconflicting_road_proposals": 424,
+  "conflicting_road_candidates": 6,
+  "formal_approved_price_count": 0,
+  "review_sample_count": 30,
+  "notes": "Numeric OCR candidates, not independent verification. Distinct road candidates may be fragments, symbols or duplicated representations; no formal linking or adopted price. The 00 pattern only prioritizes review. Fixed displacement from prior stage reused, absolute location outside Fujisawa unverified. v0.6.2 adds diagnostic strong-ink support to avoid pale cyan outlines, no OCR repeated; no formal approval.",
+  "visual_review": {
+    "v0.6": {
+      "diagnostic_proposal": {
+        "sampled": 33,
+        "visually_clear": 31,
+        "exact": 31,
+        "unreadable_or_overlap": 2,
+        "visual_mismatch": 0
+      },
+      "other": {
+        "sampled": 18,
+        "visually_clear": 8,
+        "exact": 7,
+        "unreadable_or_overlap": 10,
+        "visual_mismatch": 1
+      }
+    },
+    "v0.6.1": {
+      "diagnostic_proposal": {
+        "sampled": 18,
+        "visually_clear": 15,
+        "exact": 14,
+        "unreadable_or_overlap": 3,
+        "visual_mismatch": 1
+      },
+      "other": {
+        "sampled": 12,
+        "visually_clear": 3,
+        "exact": 3,
+        "unreadable_or_overlap": 9,
+        "visual_mismatch": 0
+      }
+    },
+    "combined": {
+      "diagnostic_proposal": {
+        "sampled": 51,
+        "visually_clear": 46,
+        "exact": 45,
+        "unreadable_or_overlap": 5,
+        "visual_mismatch": 1
+      },
+      "other": {
+        "sampled": 30,
+        "visually_clear": 11,
+        "exact": 10,
+        "unreadable_or_overlap": 19,
+        "visual_mismatch": 1
+      }
+    }
+  },
+  "prior_review_conflicting_proposals": 6,
+  "proposed_length_m": 19562.7,
+  "prior_reviewed_fragments_in_scope": 54,
+  "geopackage_readback": {
+    "label_points": 434,
+    "line_features": 2355,
+    "raw_proposal_nonnull": 424,
+    "all_approved_count": 0
+  },
+  "previous_proposed_distinct_road_candidates": 386,
+  "previous_nonconflicting_road_proposals": 382,
+  "strong_ink_support_minimum_diagnostic": 0.6,
+  "visually_mismatched_labels_held": 2,
+  "changed_label_link_proposals": 108,
+  "strong_ink_candidate_counts": {
+    "blue": 1490,
+    "red": 293
+  },
+  "mosaic_support_notes": "Existing support raster sampled at prior displacement-corrected 10m grid centres; not polygonal coverage, position unapproved."
+}
