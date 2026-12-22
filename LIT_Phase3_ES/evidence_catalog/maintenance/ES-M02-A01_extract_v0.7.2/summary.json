@@ -1,0 +1,93 @@
+{
+  "version": "0.7.2-diagnostic",
+  "priority_input": 247,
+  "priority_ocr_audit": {
+    "native_ocr_agrees": 167,
+    "weak_or_no_ocr": 75,
+    "native_ocr_disagrees": 3,
+    "no_native_margin": 2
+  },
+  "priority_final_audit": {
+    "native_ocr_agrees": 167,
+    "original_visual_agrees": 69,
+    "visual_value_discrepancy": 5,
+    "original_visual_agrees_ocr_discrepant": 2,
+    "unconfirmed": 3,
+    "correction_proposal": 1
+  },
+  "priority_manual_readable": 79,
+  "numeric_holding_input": 74,
+  "new_ocr_numeric_candidates": 13,
+  "visual_numeric_reads": 39,
+  "numeric_recovered": 18,
+  "prior_visual_only_recovered": 8,
+  "numeric_holding_remaining": 56,
+  "numeric_audit_reasons": {
+    "not_clear_visual_or_no_native": 35,
+    "visual_ocr_disagreement_or_unconfirmed": 21,
+    "recovered": 18
+  },
+  "new_verification": {
+    "final_lane_ocr_visual_exact": 5,
+    "final_digit_template_visual_exact": 10,
+    "final_visual_prior_ocr_exact": 3
+  },
+  "new_numeric_status": {
+    "text_candidate_final_road_unresolved": 5,
+    "text_candidate_final_road_link_proposed": 10,
+    "text_candidate_final_color_semantics_hold": 3
+  },
+  "road_only_new_holds_input": 8,
+  "road_only_resolved": 5,
+  "road_only_results": {
+    "visual_road_link_proposed": 5,
+    "existing_value_conflict": 2,
+    "no_clear_candidate": 1
+  },
+  "road_only_previous_holds_not_reprocessed": 8,
+  "diagnostic_text_before": 357,
+  "diagnostic_text_after": 375,
+  "registered_points_before": 382,
+  "registered_points_after": 392,
+  "registered_boxes_after": 392,
+  "road_fragments_before": 531,
+  "road_fragments_after": 553,
+  "new_road_fragments": 22,
+  "road_quality_flags": {
+    "corroborated_numeric_proposal": 535,
+    "priority_discrepancy_review": 11,
+    "priority_unconfirmed": 5,
+    "no_linked_label_provenance": 2
+  },
+  "previous_numeric_values_preserved": 357,
+  "previous_road_attributes_and_geometry_preserved": 531,
+  "digit_template_training_labels": 131,
+  "digit_template_validation_labels": 33,
+  "digit_template_exact_box_validation_correct": 33,
+  "digit_template_window_validation_correct": 30,
+  "digit_template_stable_validation_correct": 30,
+  "digit_template_stable_validation_count": 30,
+  "formal_price_approved": 0,
+  "municipal": {
+    "14207": {
+      "numeric_before": 158,
+      "numeric_recovered": 6,
+      "road_fragments_before": 238,
+      "new_road_fragments": 8
+    },
+    "14321": {
+      "numeric_before": 183,
+      "numeric_recovered": 12,
+      "road_fragments_before": 271,
+      "new_road_fragments": 14
+    },
+    "14215": {
+      "numeric_before": 16,
+      "numeric_recovered": 0,
+      "road_fragments_before": 22,
+      "new_road_fragments": 0
+    }
+  },
+  "crs": "EPSG:32654 diagnostic fixed shift, not approved",
+  "geometry_validation": "all text boxes and road geometries valid, baseline exact value/geometry preserved; count readback"
+}
