@@ -124,3 +124,8 @@ ES-M02-A03-R-EVAL,ES-M02-A03-S-EVAL,0.1,LIT_Phase3_ES/evidence_catalog/maintenan
 ES-M02-A03-R-REPORT,ES-M02-A03-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,report_static_figure_check_pass
 ES-M02-A03-R-PACKAGE,ES-M02-A03-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,private_byte_equal_readback
 ES-M02-A03-R-PR03-CORR,ES-M02-A03-S-PR03-CORR,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/RUN_MANIFEST.json,ES-M02-A03,0,six_paths_raster_readback_private_byte_equal
+ES-M02-A04-R-EVAL,ES-M02-A04-S-EVAL,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,six_paths_raster_readback_pass
+ES-M02-A04-R-REPORT-01,ES-M02-A04-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,nonzero,syntax_error_preserved
+ES-M02-A04-R-REPORT-011,ES-M02-A04-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,visual_issue_preserved
+ES-M02-A04-R-REPORT-012,ES-M02-A04-S-REPORT,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,three_figures_visual_and_static_check_pass
+ES-M02-A04-R-PACKAGE,ES-M02-A04-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,private_byte_equal
