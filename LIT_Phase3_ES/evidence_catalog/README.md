@@ -121,3 +121,6 @@ Tile 05/06の固定変位の市域別診断。06藤沢市内中央値0.661m、3m
 
 ## ES-M02-A01 v0.8.0 診断成果凍結・DM01完了（2026-12-22）
 統合14,417線、10m診断167,245セル、茅ヶ崎10,037筆を凍結。v0.5〜v0.8.0の版別コード・ログ・成果の所在を回収・索引化。追加計算0。正式価格・利用条件・絶対位置・Viewer保留。[報告MD](maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.html)・[版別系譜](maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv)・[アーカイブ索引](maintenance/ES-M02-A01_DM01_closeout_v1.0/ARCHIVE_REGISTER.csv)・[実コード索引](maintenance/ES-M02-A01_DM01_closeout_v1.0/SCRIPT_MEMBER_REGISTER.csv)・[ログ索引](maintenance/ES-M02-A01_DM01_closeout_v1.0/RUN_LOG_MEMBER_REGISTER.csv)・[再利用工程](maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json)・[凍結判断](maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md)。
+
+## ES-M02-A02 v0.1（2026-12-22）16景観区分・経済性の診断評価基盤
+凍結v0.8.0の地価代理面・C11/Z03格子・既存C12 GH315候補形状を再利用。A01の道路・地価面再計算なし。167,245セル・面積保存、GH50/75%比較、4近傍同質ポリゴン2案7,255/7,264件、Z03×16区分352行、両系列の地価代理集計一致を確認。GHコード160・分類閾値・近傍・価格単位・収益率は未承認。 [報告MD](maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json)・[進捗](maintenance/ES-M02-A02_eval_base_v0.1/PROGRESS.md)。
