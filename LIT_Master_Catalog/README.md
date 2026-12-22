@@ -102,3 +102,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 
 ### DM02-2 v0.3 再現性証跡の選択照合（2026-12-22）
 代表6工程のソース・過去Run証拠・保存結果・残課題を照合。Phase2 Technical Report III v1.1の07e1–07e4では過去の96,624行／1,792,075属性比較、不一致0。07e1の生成Python・ログ・summary・入力ハッシュ参照を回読。P2-07f1の2026-12-18利用者ブラウザPASS記録も確認。これは新規の実機再実行・GEE Asset現存確認を意味しない。[6工程証跡CSV](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_MATRIX_v0.3.csv)・[MD](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_DIAGRAM_v0.3.svg)。
+
+
+### DM02-3 共通Methodと実装の対応設計（2026-12-22）
+既存Script/Run/Workflow/Computation台帳のPhase1/2代表工程との重複を選択照合。Method候補4件とViewer Workflow候補1件、Implementation関連7行を整理。GEE版とローカル版の同種演算を方法IDで接続し、実装・Runは個別維持。科学的方法とViewer buildを分離。候補段階であり、正式4演算台帳の無断変更なし。[Method候補](DM02_Computational_Inventory_v0.1/METHOD_CANDIDATES_v0.1.csv)・[実装関係](DM02_Computational_Inventory_v0.1/METHOD_IMPLEMENTATION_LINKS_v0.1.csv)・[技術報告](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.md)・[図版HTML](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.html)・[SVG](DM02_Computational_Inventory_v0.1/DM02_3_METHOD_IMPLEMENTATION.svg)。
