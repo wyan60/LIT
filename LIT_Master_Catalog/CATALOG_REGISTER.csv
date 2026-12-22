@@ -6,3 +6,4 @@ LIT-P2-001,Formal Acceptance,Mac,~/LIT/LIT_Phase2_v1.0/documentation/FORMAL_ACCE
 LIT-P3-ES-001,ES Evidence Catalog,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog,public specialist catalog
 LIT-P3-ES-001,LIT_ES_MASTER,Mac,~/LIT/LIT_Phase3_ES/evidence_catalog/LIT_ES_MASTER,local specialist catalog
 LIT-SRC-ES-M02-001,Fujisawa Source Register,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/ES_M02_FUJISAWA_ROSENKA_SOURCE_REGISTER_v01.csv,source metadata
+LIT-DM02-001,Architecture Asset Matrix,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/DM02_Architecture_v0.1/ARCHITECTURE_ASSET_MATRIX.csv,13-row initial cross-layer inventory
