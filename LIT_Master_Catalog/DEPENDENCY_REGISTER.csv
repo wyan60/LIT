@@ -9,3 +9,8 @@ LIT-SRC-ES-M02-002,LIT-ES-M02-A01-001,Chigasaki parcel geometry source,archive_v
 LIT-TOOL-ES-M02-001,LIT-ES-M02-A01-001,diagnostic computation chain,v0.8.0_frozen_no_reprocessing
 LIT-ES-M02-A01-001,LIT-P3-ES-001,EC-01 diagnostic only,HOLD_formal_price
 LIT-ES-M02-A01-001,LIT-DM01-ES-M02-001,frozen assets and retrospective evidence,23_output_hash_matches
+
+LIT-ARC-C11-001,LIT-ES-M02-A02-001,existing C12 GH candidate geometry and C11 landscape,original_source_reused
+LIT-P2-001,LIT-ES-M02-A02-001,frozen landscape grid and Z03,original_grid_hash_matches_frozen_manifest
+LIT-ES-M02-A01-001,LIT-ES-M02-A02-001,v0.8.0 frozen 10m proxy price,readback_hash_match_no_recomputation
+LIT-ES-M02-A02-001,LIT-P3-ES-001,two_series EC-01 and EC-02 diagnostic; PR EN area basis candidate,formal_approval_HOLD
