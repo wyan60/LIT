@@ -131,3 +131,4 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-EV03 v0.1
 - ユーザーのEV01/EV02中間判断：大きなミス・常識に反する説明不能な結果は見つからず。独立精度受入ではない。
 - 基準 `b24f83602604539b9976f5560ceeac5f4bdcdb95`、EV01/EV02 ZIP SHAとmember照合。14,519ポリゴン、32型・252関係・256分解・36対照役割、393機械チェック。既存値不変、125m未使用、科学的受入保留。図版6PNG目視、循環SVG XML・埋込原本一致。初回markdown依存欠落/CJK警告を解決、描画v0.1.2を採用、試行はPrivate ZIPに保管。実ブラウザ未確認。51ファイルCRC/SHA検証・2Library回読一致。公開は手法、コード、知識候補、概念図のみ、非公開原本数値なし。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json)。
+- 33ファイルコミット `e8f2a907ffc25a0835f2314989a36f7e40ccafad` 全件blob SHA・内容回読一致、main更新成功・選択6ファイルmain回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/GITHUB_READBACK.json)。
