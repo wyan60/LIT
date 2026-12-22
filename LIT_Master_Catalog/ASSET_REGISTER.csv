@@ -26,3 +26,4 @@ LIT-ES-M02-EV02-001,同質景観ポリゴンの型内分布・対照事例・知
 LIT-ES-M02-EV03-001,経済・生産・環境三軸の型間・型内関係とストックフロー,Phase3,0.1,diagnostic_complete_independent_validation_pending,393_mechanical_51_archive_members_2_Library_byte_equal
 LIT-ES-M02-EV03A-001,農業機能別地価代理と生産性診断（EV03追補）,Phase3,0.1,diagnostic_complete_independent_validation_pending,47_checks_26_archive_members_2_Library_byte_equal
 LIT-ES-M02-EV-DM01-001,EV01–EV03A評価検証総括・知識再構造化・人間判断とViewer方針,Phase3,1.0,diagnostic_closeout_human_accepted_independent_validation_pending,67_source_checks_25_figures_61_archive_members_2_Library_byte_equal
+LIT-DM02-001,DM02-1 三層アーキテクチャ既存資産対応マトリクス,Phase3-6,v0.1,inventory_design_registered,GitHub_report_matrix_svg_readback_pending
