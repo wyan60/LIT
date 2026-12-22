@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ES-M02-A01 v0.7.1 — 保留注記の原画像再読取り・道路対応</title><style>body{font:16px/1.7 system-ui,sans-serif;color:#202e35;background:#f3f6f7;margin:0}main{max-width:1080px;margin:auto;background:white;padding:32px 5vw 60px}h1{font-size:28px;line-height:1.3}h2{border-bottom:1px solid #cbd5dc;padding:12px 0 6px;margin-top:34px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #dbe2e6;padding:8px;text-align:right}td:first-child,th:first-child{text-align:left}th{background:#edf3f6}img{max-width:100%;height:auto;display:block;margin:0 auto}figure{margin:24px 0;border:1px solid #dbe2e6;padding:12px}figcaption{font-size:.9em;color:#485e6a}summary{cursor:pointer;font-weight:600}a{color:#146c92}</style></head><body><main><h1>ES-M02-A01 v0.7.1 — 保留注記の原画像再読取り・道路対応（診断版）</h1>
+<p>2026-12-22 JST</p>
+<h2>開始地点・方針</h2>
+<p>v0.7の有力数値318件、価格付き道路断片候補480本を維持。藤沢市の既存ベクトルは処理対象外。新規処理は数値保留113件（旧目視のみ33、未判読79、近接値競合1）、道路対応のみ保留19件。既知の重複3件、旧赤線意味保留7件は対象外。モザイク・道路抽出・地価面は再計算しない。DM01の全面棚卸し・汎用ツール回収は後段に保留。</p>
+<h2>処理</h2>
+<ul>
+<li>既存の40原画像・モザイク配置・ハッシュを利用し、保留箇所だけ原画像のネイティブ画素を切り出す。113件中89件は原画像1枚、23件は複数枚、1件は必要な余白がなくモザイク参照のみ。合成平均によるぼけ・二重化を回避する狙いで、原画像にも元から重なる注記がある。</li>
+<li>既存道路方向に沿い、角度±0.14 rad、法線方向±5px、文字濃淡強調、両方向回転を試す。Tesseract word bboxを取得。5～6桁、切れ、位置・方向一致を検査。数値OCR候補58件、複数条件一致36件。</li>
+<li>OCR数値を隠した画像でAI目視判読75件。原画像OCR・AI目視一致32件、原画像目視と旧OCR一致7件。後者は新OCRボックスではなく旧推定箱。独立人間検証ではない。OCR低信頼・不一致の救済については別条件一致と旧OCR同値を必要とした場合がある。</li>
+<li>既存濃色支持道路候補を再利用し、局所接線・距離で道路対応。道路のみ保留19件は図版の候補番号をAIで確認し、11件の暫定対応を解決、5件は明瞭な候補なし、3件は別値競合のため保留。旧480本の別値を上書きしない。赤・青赤混在の数値は意味保留。</li>
+<li>初回原画像OCRは画面端のラスター範囲外読取りで停止。ログを保存し範囲制限・途中チェックポイントを追加。新規保留だけ再実行し完走。既存の318件・480本を再処理していない。</li>
+</ul>
+<h2>結果</h2>
+<table><thead><tr><th>項目</th><th>v0.7</th><th>v0.7.1</th><th>増分</th></tr></thead><tbody><tr><td>OCRと目視の裏付けがある診断候補</td><td>318</td><td>357</td><td>+39</td></tr><tr><td>全登録文字座標・方位・箱（目視のみ含む）</td><td>351</td><td>382</td><td>+31</td></tr><tr><td>別値競合のない道路断片候補</td><td>480</td><td>531</td><td>+51</td></tr></tbody></table>
+<p>数値保留の回収39件中8件は旧目視のみから格上げ、31件は新規文字位置登録。新回収39件の内訳は、道路対応26件、道路未解決6件、別値競合2件、赤・混在の意味保留5件。道路のみ保留19件は11件解決し8件残る。数値未回収74件（OCR・目視不一致または片方のみ36件、目視不明瞭38件）。旧重複3件はそのまま管理。新規道路断片51本は新回収数値と旧道路保留の両方から生成しており、注記数とは異なる。</p>
+<table><thead><tr><th>自治体</th><th>旧有力注記</th><th>今回追加</th><th>計</th><th>道路のみ追加解決</th><th>新規道路片</th></tr></thead><tbody><tr><td>茅ヶ崎市</td><td>142</td><td>16</td><td>158</td><td>4</td><td>22</td></tr><tr><td>寒川町</td><td>161</td><td>22</td><td>183</td><td>7</td><td>28</td></tr><tr><td>海老名市</td><td>15</td><td>1</td><td>16</td><td>0</td><td>1</td></tr></tbody></table>
+<figure><img src="incremental_recovery.svg" alt="保留からの増分・診断候補数"><figcaption>保留からの増分・診断候補数｜原本: incremental_recovery.svg</figcaption></figure><h2>検証・未確定</h2>
+<p>既存数値・座標・箱318件の完全一致、旧道路480件の値・幾何一致、点・箱各382件・道路531件のGPKG回読、箱・道路の幾何妥当性を確認。照合の座標基準はEPSG:32654固定変位診断版。地価単位、地図凡例、絶対位置精度、全道路対応の独立確認、抽出再現率は未確定。正式採用価格0件。今回も地価サーフェイスは更新しない。報告図は出力ファイルの構造とリンク・画像データ一致を検査。実ブラウザのレンダリングは環境に実行可能なブラウザバイナリがなく未検証。</p>
+<h2>残課題</h2>
+<p>数値保留74件を、二重注記の分離・道路位置からの個別候補箱で再検討する。数値が読めて道路のみ残る旧8件と今回8件は区別する。赤・混在意味保留は旧7＋新5＝12件。画像支持がない11,365セルは追加取得が別途必要。現段階の候補を正式価格と扱わず、既存藤沢ベクトルとの統合は抽出品質確認後に行う。</p>
+<h2>非公開成果物</h2>
+<p>個別数値・座標・原画像・OCR候補・文字箱・道路ID・判断記録は非公開の版付きZIPにのみ格納。GeoPackageの text_points / text_boxes 各382件、combined_road_proposals 531件（旧値・旧幾何480＋新51）。CSV、JSON、入力ハッシュ、実コード・設定・ログ・全図版原本を収録。GitHubには集計のみ。</p></main></body></html>
