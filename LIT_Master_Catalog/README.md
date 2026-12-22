@@ -28,3 +28,6 @@ Driveの既存台帳は部分的に確認済み。三拠点の内容一致・最
 
 ## 次工程
 ASSET_REGISTER、LOCATION_REGISTER、CATALOG_REGISTER、DEPENDENCY_REGISTER、OPEN_ISSUES、AUDIT_LOGを整備する。所在確認と内容検証を別ステータスで管理する。新規成果は生成→検証→正式保存→台帳登録→検索確認を完了条件とする。
+
+## 必須入口
+LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.md) を必ず参照する。[データセット台帳](DATASET_REGISTER.csv) と [研究原典台帳](REFERENCE_REGISTER.csv) を用途に応じて検索する。
