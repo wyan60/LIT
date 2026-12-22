@@ -71,3 +71,10 @@ ES-M02-A01-R69,ES-M02-A01-S-V041-REVIEW,0.4.1,LIT_Phase3_ES/evidence_catalog/mai
 ES-M02-A01-R70,ES-M02-A01-S-V041-REPORT,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,one_public_figure_two_private_panels
 ES-M02-A01-R71,ES-M02-A01-S-V04-STATIC,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,svg_render_six_links_static_browser_unverified
 ES-M02-A01-R72,ES-M02-A01-S-V041-HANDOFF,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,gate_actual_REUSE_two_private_images_four_archive_files_byte_verified
+ES-M02-A01-R-V080-SURFACE,ES-M02-A01-S-V080-SURFACE,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,150_exact_samples_official_115833_cells_unchanged
+ES-M02-A01-R-V080-PARCEL,ES-M02-A01-S-V080-PARCEL,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,101_exact_samples_10037_parcels_valid
+ES-M02-A01-R-V080-REPORT0,ES-M02-A01-S-V080-REPORT0,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,1,incorrect_32_valid_zones_assertion_preserved
+ES-M02-A01-R-V080-REPORT1,ES-M02-A01-S-V080-REPORT1,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,31_valid_zones_corrected
+ES-M02-A01-R-V080-REPORT2,ES-M02-A01-S-V080-REPORT2,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,plot_crop_scale
+ES-M02-A01-R-V080-REPORT3,ES-M02-A01-S-V080-REPORT3,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,vector_parcel_figure_static_3_png
+ES-M02-A01-R-V080-PACKAGE,ES-M02-A01-S-V080-PACKAGE,0.8.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,ES-M02-A01,0,private_archive_and_html_byte_equal_readback_browser_HOLD
