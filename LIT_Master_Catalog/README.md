@@ -94,3 +94,7 @@ EN03の国勢調査原典回収・細分配分（K14全31ゾーン一致）、EN
 ## DM02-2 計算資産コード所在棚卸し（2026-12-22）
 Phase1 GEE・補助スクリプト64、Phase2ローカル工程Shell36、合計100件のGitHubソース所在・Git blob SHAを登録。これはScript候補の所在確認であって、GEE/ Mac実行、入力/出力Run、科学的再現性の検証完了ではない。 [CSV](DM02_Computational_Inventory_v0.1/CODE_LOCATOR_REGISTER.csv)・[技術MD](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.html)・[図版](DM02_Computational_Inventory_v0.1/DM02_2_CODE_INVENTORY.svg)。次は代表工程のScript→Run→Workflow→Computation照合。
 
+
+
+### DM02-2 v0.2 代表計算工程6件の実コード照合（2026-12-22）
+Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報告を選択的照合。GEEとローカルの同種演算を、方法・実装・Runに分離して管理する方針。GEEライブ、Mac本体、現行再現性は未検証。[ギャップCSV](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_GAPS.csv)・[報告MD](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_DIAGRAM_v0.2.svg)。
