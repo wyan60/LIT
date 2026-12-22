@@ -40,3 +40,6 @@ ES-M02-A08-I03,LIT-ES-M02-A08-001,EN04全燃料・用途分母・契約不明,op
 ES-M02-A08-I04,LIT-ES-M02-A08-001,HTML実ブラウザ描画,open,Mac実機表示（静的埋込み原本一致済）
 ES-M02-DM01-RESULT-CATALOG-I01,LIT-DM01-ES-M02-003,A05 Viewer・A06プロファイルはA07/A08追加前のスナップショット,open,次工程で差分参照による統合更新（上流再計算なし）
 ES-M02-DM01-RESULT-CATALOG-I02,LIT-DM01-ES-M02-003,図版HTML実ブラウザ表示未確認,open,Mac実機表示; 静的図版/リンク照合済
+ES-M02-EV01-I01,LIT-ES-M02-EV01-001,EN03小地域面積配分の景観型内分布は実居住と異なりうる,open,独立住宅建物参照と割付評価をEV02で設計
+ES-M02-EV01-I02,LIT-ES-M02-EV01-001,施設農業EN04原単位の適用範囲不足・全燃料欠測,open,専用分母と原単位根拠の検証; 計算凍結
+ES-M02-EV01-I03,LIT-ES-M02-EV01-001,独立検証・GH50/75閾値・HTML実ブラウザ未確定,open,EV02対照ケースと人間判読・Mac表示

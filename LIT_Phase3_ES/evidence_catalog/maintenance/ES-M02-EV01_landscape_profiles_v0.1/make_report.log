@@ -1,0 +1,5 @@
+/workspace/scratch/ec1a390ff7c5/ES-M02-EV01_landscape_profiles_v0.1/make_report.py:28: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Noto Sans CJK JP.
+  fig.savefig(F/name,dpi=155,bbox_inches='tight',facecolor='white');plt.close(fig)
+/workspace/scratch/ec1a390ff7c5/ES-M02-EV01_landscape_profiles_v0.1/make_report.py:28: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Noto Sans CJK JP.
+  fig.savefig(F/name,dpi=155,bbox_inches='tight',facecolor='white');plt.close(fig)
+PASS 5 private PNG figures / 1 public concept SVG, exact HTML embed and internal anchors; 8 knowledge hypotheses; browser NOT VERIFIED

@@ -1,0 +1,94 @@
+{
+  "catalog": "ES-M02_DM01_result_catalog_v2.0",
+  "base_commit": "5995e0ce5842a957776d645bc6ae7e65d60b2ee3",
+  "archive_members": [
+    {
+      "stage": "A05",
+      "archive": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+      "sha256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+      "bytes": 16727397,
+      "members": [
+        {
+          "member": "evaluation_units_PRIVATE.csv",
+          "sha256": "3be3c7f27b56e15dcee7759d0a19ca6eeaef138a27b4945e38c1e68a617101dd",
+          "bytes": 1292689
+        },
+        {
+          "member": "parallel_totals_PRIVATE.csv",
+          "sha256": "1450539168e2389abc43145a7dad87a2549c18ec76ad65f3eab41531afd2550a",
+          "bytes": 8467
+        },
+        {
+          "member": "evaluation_values_PRIVATE.csv",
+          "sha256": "e79034fa37ee3c48307bdd532525d3eb9c1b26d278de4bf42df17ffd038442f4",
+          "bytes": 45598233
+        }
+      ]
+    },
+    {
+      "stage": "A06",
+      "archive": "ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip",
+      "sha256": "082a18cc1a9ddb7eaa46b506a9843628cdd6ed5f90e99f5f602f84dd27428d1d",
+      "bytes": 1030242,
+      "members": [
+        {
+          "member": "profile_values_PRIVATE.csv",
+          "sha256": "754a02d4e830921a3c17380260a4d4589a74443e354e6200d4546cf720e8266f",
+          "bytes": 413618
+        },
+        {
+          "member": "profile_units_PRIVATE.csv",
+          "sha256": "853213dea1abbe528a2c951cc9474d2836654fa5bba056ebd749ee805b9f99c3",
+          "bytes": 5317
+        }
+      ]
+    },
+    {
+      "stage": "A07",
+      "archive": "ES-M02-A07_PRIVATE_PR0506_v0.1.zip",
+      "sha256": "073e2267a0c8798ca921bc1a28bd6919dbdf9482941d1a521763746274754fb8",
+      "bytes": 2841957,
+      "members": [
+        {
+          "member": "scenario_summary_PRIVATE.csv",
+          "sha256": "1042cb05b7632c54921ce81f8fb0ca460a00c199ddf856d1a56425a388991ff4",
+          "bytes": 394
+        },
+        {
+          "member": "GH50_polygon_PR0506_PRIVATE.csv",
+          "sha256": "ab76181d81970f4d729ed586d73d5c5b88c70216bad06daac4012d5483cdcced",
+          "bytes": 69814
+        },
+        {
+          "member": "GH75_polygon_PR0506_PRIVATE.csv",
+          "sha256": "15e43726cf3c9f991f459e6936001322482a15313840d15c92faee207c8b0a48",
+          "bytes": 69695
+        }
+      ]
+    },
+    {
+      "stage": "A08",
+      "archive": "ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip",
+      "sha256": "7cbc5f26895afd7b32a59861c7e23b0c3955c2ee5ba7738f3816a6941ba7043c",
+      "bytes": 7282445,
+      "members": [
+        {
+          "member": "SUMMARY_PRIVATE.json",
+          "sha256": "af408ae85998c2d9eb2dd0e24018c4348783e5a0bf5b86b8653102abfa2519f4",
+          "bytes": 1505
+        },
+        {
+          "member": "GH50_polygon_EN_increment_PRIVATE.csv",
+          "sha256": "b18659454d8841c081b45182df430760e4a08585f5fb81c5f95ad8e12c669bd0",
+          "bytes": 518894
+        },
+        {
+          "member": "GH75_polygon_EN_increment_PRIVATE.csv",
+          "sha256": "30cab68447b9136bc042f7ebdaef30107de0cdfd4410b9d4ad94c8e0e4d57131",
+          "bytes": 519427
+        }
+      ]
+    }
+  ],
+  "unchanged": true
+}

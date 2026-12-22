@@ -20,3 +20,4 @@ LIT-DM01-ES-M02-002,ES-M02 A01〜A06 中間棚卸し・現行版／再利用・�
 LIT-ES-M02-A07-001,商業・工業の2015市町別原単位候補による欠測補完,Phase3,0.1,diagnostic_candidate_not_approved,12_series_denominator_conservation_raster_and_Library_readback_PASS
 LIT-ES-M02-A08-001,EN03細分配分・EN04電力CO₂・PR03原資料監査,Phase3,0.1,diagnostic_EN03_EN04_electric_PR03_hold,K14_31_Z03_6_series_6_band_Library_readback_PASS
 LIT-DM01-ES-M02-003,ES-M02 A01〜A08 計算結果カタログ・現行候補参照,Phase3,2.0,inventory_complete_diagnostic_not_approved,23_archives_418_members_36_metric_rows_Library_byte_equal
+LIT-ES-M02-EV01-001,EV01 景観16型の機能的プロフィール・知識候補8件,Phase3,0.1,diagnostic_interpretation_independent_validation_pending,92_checks_1152_rows_5_private_figures_Library_byte_equal

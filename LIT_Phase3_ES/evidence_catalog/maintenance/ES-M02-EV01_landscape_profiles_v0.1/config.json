@@ -1,0 +1,11 @@
+{
+ "stage":"ES-M02-EV01","version":"0.1","base_commit":"5995e0ce5842a957776d645bc6ae7e65d60b2ee3",
+ "catalog":"ES-M02_DM01_result_catalog_v2.0/private/ARTIFACT_INDEX_PRIVATE.csv",
+ "comparison_series":["GH50_polygon","GH75_polygon"],
+ "baseline_class_series":"GH50_polygon",
+ "baseline_reason":"GH50 is the prior wider footprint candidate for descriptive contrast; GH75 kept independently as sensitivity; no adoption.",
+ "no_upstream_recompute":true,
+ "tolerance":"numeric aggregation rounding: rtol=1e-9, atol=1e-7, not scientific thresholds",
+ "interpretation":"Class land area intensity and supported-function coefficient reported separately; no composite scoring, no causal inference; A05/A06 historical values preserved.",
+ "source_metrics":["EC01_mean","EC02_5","PR01_Forest2024","PR02_Paddy2015","PR03_FieldLegacy","PR04_GH_standard","PR05_Municipal2015","PR06_Municipal2015","EN01","EN02_NID","EN03_Spatial2023Factor","EN04_ElectricCO2_median","PR03_NonfacilityResidual","EN04_CO2"]
+}

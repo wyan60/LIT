@@ -155,3 +155,7 @@ ES-M02-A08-R-PACKAGE,ES-M02-A08-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/mai
 ES-M02-DM01-RESULT-CATALOG-R-CATALOG,ES-M02-DM01-RESULT-CATALOG-S-CATALOG,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,archive_crc_SHA_SQLite_NULL_member_link_PASS
 ES-M02-DM01-RESULT-CATALOG-R-COUNTS,ES-M02-DM01-RESULT-CATALOG-S-COUNTS,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,baseline_register_counts_PASS
 ES-M02-DM01-RESULT-CATALOG-R-PACKAGE,ES-M02-DM01-RESULT-CATALOG-S-PACKAGE,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,zip_member_SHA_2_Library_byte_equal
+ES-M02-EV01-R-PROFILE,ES-M02-EV01-S-PROFILE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,92_checks_PASS
+ES-M02-EV01-R-REPORT,ES-M02-EV01-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,missing_glyph_warning_preserved
+ES-M02-EV01-R-REPORT-FIX,ES-M02-EV01-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,5_figures_visual_static_embed_PASS_browser_HOLD
+ES-M02-EV01-R-PACKAGE,ES-M02-EV01-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,36_members_CRC_SHA_2_Library_byte_equal

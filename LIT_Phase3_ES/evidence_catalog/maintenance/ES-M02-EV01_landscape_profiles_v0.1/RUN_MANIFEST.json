@@ -1,0 +1,170 @@
+{
+  "stage": "ES-M02-EV01",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "5995e0ce5842a957776d645bc6ae7e65d60b2ee3",
+  "status": "diagnostic_interpretation_complete_independent_validation_pending",
+  "configuration": "config.json",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "validation": {
+    "checks": [
+      "A05 archive registered SHA",
+      "A06 archive registered SHA",
+      "A07 archive registered SHA",
+      "A08 archive registered SHA",
+      "GH50_polygon complete A06 16 × 27 profiles",
+      "GH50_polygon unit IDs unique",
+      "GH50_polygon class area vs A05 exact IDs",
+      "GH50_polygon ROI area conservation",
+      "GH50_polygon A07 unique per indicator and polygon",
+      "GH50_polygon A07 polygon class ID",
+      "GH50_polygon A08 complete unit-ID join",
+      "GH50_polygon A08 class ID",
+      "GH50_polygon A08 sum EN03_main_households_2015_area_weighted",
+      "GH50_polygon A08 sum EN03_CO2_t_year_2023_factor",
+      "GH50_polygon A08 sum EN04_eligible_conditional_GFA_m2",
+      "GH50_polygon A08 sum EN04_electric_CO2_Q1_t_year_FY2015_supplier_scenario",
+      "GH50_polygon A08 sum EN04_electric_CO2_median_t_year_FY2015_supplier_scenario",
+      "GH50_polygon A08 sum EN04_electric_CO2_Q3_t_year_FY2015_supplier_scenario",
+      "GH50_polygon A07 same eligible polygon areas PR-05",
+      "GH50_polygon A07 ROI total PR-05",
+      "GH50_polygon A07 same eligible polygon areas PR-06",
+      "GH50_polygon A07 ROI total PR-06",
+      "GH50_polygon A08 supported GFA class 1",
+      "GH50_polygon A08 supported GFA class 2",
+      "GH50_polygon A08 supported GFA class 11",
+      "GH50_polygon A08 supported GFA class 12",
+      "GH50_polygon A08 supported GFA class 21",
+      "GH50_polygon A08 supported GFA class 22",
+      "GH50_polygon A08 supported GFA class 30",
+      "GH50_polygon A08 supported GFA class 40",
+      "GH50_polygon A08 supported GFA class 50",
+      "GH50_polygon A08 supported GFA class 60",
+      "GH50_polygon A08 supported GFA class 71",
+      "GH50_polygon A08 supported GFA class 72",
+      "GH50_polygon A08 supported GFA class 80",
+      "GH50_polygon A08 supported GFA class 91",
+      "GH50_polygon A08 supported GFA class 92",
+      "GH50_polygon A08 supported GFA class 160",
+      "GH75_polygon complete A06 16 × 27 profiles",
+      "GH75_polygon unit IDs unique",
+      "GH75_polygon class area vs A05 exact IDs",
+      "GH75_polygon ROI area conservation",
+      "GH75_polygon A07 unique per indicator and polygon",
+      "GH75_polygon A07 polygon class ID",
+      "GH75_polygon A08 complete unit-ID join",
+      "GH75_polygon A08 class ID",
+      "GH75_polygon A08 sum EN03_main_households_2015_area_weighted",
+      "GH75_polygon A08 sum EN03_CO2_t_year_2023_factor",
+      "GH75_polygon A08 sum EN04_eligible_conditional_GFA_m2",
+      "GH75_polygon A08 sum EN04_electric_CO2_Q1_t_year_FY2015_supplier_scenario",
+      "GH75_polygon A08 sum EN04_electric_CO2_median_t_year_FY2015_supplier_scenario",
+      "GH75_polygon A08 sum EN04_electric_CO2_Q3_t_year_FY2015_supplier_scenario",
+      "GH75_polygon A07 same eligible polygon areas PR-05",
+      "GH75_polygon A07 ROI total PR-05",
+      "GH75_polygon A07 same eligible polygon areas PR-06",
+      "GH75_polygon A07 ROI total PR-06",
+      "GH75_polygon A08 supported GFA class 1",
+      "GH75_polygon A08 supported GFA class 2",
+      "GH75_polygon A08 supported GFA class 11",
+      "GH75_polygon A08 supported GFA class 12",
+      "GH75_polygon A08 supported GFA class 21",
+      "GH75_polygon A08 supported GFA class 22",
+      "GH75_polygon A08 supported GFA class 30",
+      "GH75_polygon A08 supported GFA class 40",
+      "GH75_polygon A08 supported GFA class 50",
+      "GH75_polygon A08 supported GFA class 60",
+      "GH75_polygon A08 supported GFA class 71",
+      "GH75_polygon A08 supported GFA class 72",
+      "GH75_polygon A08 supported GFA class 80",
+      "GH75_polygon A08 supported GFA class 91",
+      "GH75_polygon A08 supported GFA class 92",
+      "GH75_polygon A08 supported GFA class 160",
+      "2 × 16 × 36 scenario rows",
+      "unique class-metric key",
+      "GH50_polygon A06 source conservation EC01_stock",
+      "GH50_polygon A06 source conservation PR01_Forest2024",
+      "GH50_polygon A06 source conservation PR02_Paddy2015",
+      "GH50_polygon A06 source conservation PR04_GH_standard",
+      "GH50_polygon A06 source conservation EN01",
+      "GH50_polygon A06 source conservation EN02_NID",
+      "GH50_polygon A06 source conservation EN04_electric_median",
+      "GH75_polygon A06 source conservation EC01_stock",
+      "GH75_polygon A06 source conservation PR01_Forest2024",
+      "GH75_polygon A06 source conservation PR02_Paddy2015",
+      "GH75_polygon A06 source conservation PR04_GH_standard",
+      "GH75_polygon A06 source conservation EN01",
+      "GH75_polygon A06 source conservation EN02_NID",
+      "GH75_polygon A06 source conservation EN04_electric_median",
+      "A05 source file unchanged",
+      "A06 source file unchanged",
+      "A07 source file unchanged",
+      "A08 source file unchanged"
+    ],
+    "check_count": 92,
+    "class_metric_rows": 1152,
+    "class_series": 2,
+    "classes_each": 16,
+    "upstream_recomputed": false,
+    "scientific_approval": false,
+    "interpretation_only": true
+  },
+  "knowledge_candidates": 8,
+  "private_artifacts": {
+    "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip": {
+      "bytes": 2023545,
+      "sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "readback": "byte_equal"
+    },
+    "ES-M02-EV01_PRIVATE_report_v0.1.html": {
+      "bytes": 1314836,
+      "sha256": "e0c97393e32ba57f58e5f50c58b3ea0a59c92f2996bf4b4b11238c992eb23b25",
+      "readback": "byte_equal"
+    }
+  },
+  "workflow_files": {
+    "profile_eval.py": {
+      "bytes": 11757,
+      "sha256": "632767b4c7d0f2d66c3a610e16777a41f38065e0c3b0a4e369f175b88a98cff2"
+    },
+    "profile_eval_PRIVATE.log": {
+      "bytes": 7230,
+      "sha256": "360c1032f3d79cf4df1276514063fc6e1e2bfb825940dff04a4df189c9c21f1d"
+    },
+    "profile_eval_public.log": {
+      "bytes": 108,
+      "sha256": "357593dbf477e1de946fab6a5484132e129a6a0ea56f03f0d5ad62967a0ec8d7"
+    },
+    "make_report.py": {
+      "bytes": 20727,
+      "sha256": "7ae91ac06b9545601f97b988a93ef04b6ceb2a0c0850d5af9c6c996d38e40624"
+    },
+    "make_report.log": {
+      "bytes": 641,
+      "sha256": "631fed5e7ced5ff60f63ffe1db5c7bac1f4c023951e6a2b4ee30950c60dde2a8"
+    },
+    "make_report_v0.1.1.py": {
+      "bytes": 20709,
+      "sha256": "f324a59464406cda1e552a63bc8e8877f0e744cfdef3f0f7fe3667e80a7ebab4"
+    },
+    "make_report_v0.1.1.log": {
+      "bytes": 135,
+      "sha256": "f429c8070049d63087530ad38662d73480b04b55cc84a4ce7ad2cd1b536a3e59"
+    },
+    "config.json": {
+      "bytes": 993,
+      "sha256": "56469d8f03e3b34fb56cde18157625c19c75249fffd122589d0d7627ba3c75aa"
+    },
+    "package_results.py": {
+      "bytes": 1528,
+      "sha256": "a4d8674ce7411e3b39a270392f733d7e3a6ca802d084ceaff3cbf71cf4d4d158"
+    },
+    "package_results.log": {
+      "bytes": 286,
+      "sha256": "9571f5d85c6a250e83d3445cb18e10a5235d98e3392cdbaea14990ae8f6c2bcf"
+    }
+  },
+  "figure_QA": "5 private PNG visually inspected; public concept SVG; exact embed/source bytes and internal anchors; first attempt missing subscript glyphs fixed in report v0.1.1, prior attempt preserved.",
+  "actual_browser": "NOT_VERIFIED",
+  "formal_approval": false
+}

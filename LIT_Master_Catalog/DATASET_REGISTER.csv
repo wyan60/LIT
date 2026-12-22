@@ -64,3 +64,6 @@ LIT-DM01-ES-M02-003-D02,LIT-DM01-ES-M02-003,A01〜A08 21計算成果＋2管理�
 LIT-DM01-ES-M02-003-D03,LIT-DM01-ES-M02-003,GIS・単位系列・原単位参照索引,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/SERIES_LOCATOR.csv,35_exact_archive_member_locators
 LIT-DM01-ES-M02-003-D04,LIT-DM01-ES-M02-003,非公開SQLite結果カタログ・A05旧集計81行・図版原本,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,SQLite_integrity_2_NULL_Library_byte_equal
 LIT-DM01-ES-M02-003-D05,LIT-DM01-ES-M02-003,工程別実装資産棚卸し,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/STAGE_REGISTER_COUNTS.csv,182_script_149_run_29_workflow_56_computation_rows_at_base
+LIT-ES-M02-EV01-001-D01,LIT-ES-M02-EV01-001,景観16型×2系列×36指標シナリオと機能分母（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,1152_rows_92_checks_source_archive_SHA
+LIT-ES-M02-EV01-001-D02,LIT-ES-M02-EV01-001,知識候補8件・限界・独立照合計画,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/KNOWLEDGE_CANDIDATES.csv,diagnostic_hypotheses_not_approved
+LIT-ES-M02-EV01-001-D03,LIT-ES-M02-EV01-001,図版5点・16景観型解釈・GH感度・評価結果,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,5_private_figures_visual_static_embeds_Library_byte_equal
