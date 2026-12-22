@@ -40,3 +40,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 既存処理再演算0。公式13,882線の内部整合、6局所タイルの広域照合で3地点のほぼ同一約466m移動を発見。6タイル外の既存公式点5,893で固定移動後の距離中央値15.37→0.66m、p90 49.07→1.87m。正式補正・価格・閾値未採用。
 - 36候補のAI目視16路線、15非路線、5不明。価格承認なし。2失敗実装保存、14 run、6新診断ハンドオフREUSE検査。
 - 公開4図・14リンク静的検証、非公開HTML16図（実図12）、ZIP36件照合、Library2成果回読一致。実ブラウザ/実機未確認。 [進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/PROGRESS.md) · [図版報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.html) · [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json)
+
+## 2026-12-22 ES-M02-A01 v0.4.1 利用者指摘補遺
+- 既存固定変位の2タイルのみ再表示、探索再実行0。05は局所ピーク一致、06は藤沢24.74%・茅ヶ崎75.26%、藤沢市内の骨格画素3m以内89.00%・中央値0.661m。参照資料対象外を位置誤差と区別。正式補正・道路ID・価格未承認。1失敗（空境界）原コード保存。
+- 非公開比較図2原本・公開集計図1・6リンク静的検証・Library HTML/ZIP回読一致・実機未検証。 [報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/TECHNICAL_REPORT_JA.html) · [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json)

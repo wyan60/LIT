@@ -66,3 +66,8 @@ ES-M02-A01-R64,ES-M02-A01-S-V04-STATIC,0.4.0,LIT_Phase3_ES/evidence_catalog/main
 ES-M02-A01-R65,ES-M02-A01-S-V04-PRIVREPORT,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,private_HTML_16_embedded_figures
 ES-M02-A01-R66,ES-M02-A01-S-V04-PRIVCHECK,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,12_private_images_byte_equal
 ES-M02-A01-R67,ES-M02-A01-S-V04-PACKAGE,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,36_private_entries_crc_SHA_equal
+ES-M02-A01-R68,ES-M02-A01-S-V041-FAIL,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,1,empty_boundary_geometry_failure_preserved_original_code_partial_tile05_same_bytes
+ES-M02-A01-R69,ES-M02-A01-S-V041-REVIEW,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,two_tile_municipal_conditioned_diagnostic_no_new_search
+ES-M02-A01-R70,ES-M02-A01-S-V041-REPORT,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,one_public_figure_two_private_panels
+ES-M02-A01-R71,ES-M02-A01-S-V04-STATIC,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,svg_render_six_links_static_browser_unverified
+ES-M02-A01-R72,ES-M02-A01-S-V041-HANDOFF,0.4.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,ES-M02-A01,0,gate_actual_REUSE_two_private_images_four_archive_files_byte_verified

@@ -115,3 +115,6 @@ ES-K19基礎監査結果は[区切り報告](maintenance/ES-K19_BASELINE_AUDIT_C
 
 ## ES-M02-A01 第4回診断実行（2026-12-22、v0.4.0）
 藤沢3局所タイルで約466mの共通移動候補、未使用空間5,893点の転用で距離中央値15.37→0.66m。36候補線のAI目視分類、補正・道路ID・価格は未採用。 [Tool契約](maintenance/ES-M02-A01_v0.4/tool/TOOL_CONTRACT.md) · [進捗](maintenance/ES-M02-A01_v0.4/PROGRESS.md) · [報告MD](maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.md) · [図版HTML](maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.html) · [manifest](maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json)
+
+## ES-M02-A01 v0.4.1 利用者指摘補遺（2026-12-22）
+Tile 05/06の固定変位の市域別診断。06藤沢市内中央値0.661m、3m以内89.00%、市域外75.26%（茅ヶ崎）の参照資料未検証。正式補正・価格未採用。 [報告MD](maintenance/ES-M02-A01_v0.4.1/TECHNICAL_REPORT_JA.md) · [図版HTML](maintenance/ES-M02-A01_v0.4.1/TECHNICAL_REPORT_JA.html) · [Tool補遺](maintenance/ES-M02-A01_v0.4.1/tool/TOOL_CONTRACT.md) · [進捗](maintenance/ES-M02-A01_v0.4.1/PROGRESS.md)

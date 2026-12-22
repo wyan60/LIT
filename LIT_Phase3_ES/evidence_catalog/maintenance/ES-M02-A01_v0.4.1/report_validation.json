@@ -1,0 +1,18 @@
+{
+  "html_parsed": true,
+  "local_links_pass": 6,
+  "embedded_figure_count": 1,
+  "figures": [
+    {
+      "name": "figures/01_municipal_conditioned.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 325,
+      "sha256": "f919a70c4b2c59d2912388151c9f8c8e2bf3d0bc03be0c7fa2fdbea96b919880"
+    }
+  ],
+  "qt_layout_height": 1764.0,
+  "live_browser": "not_available_chromium_binary_missing",
+  "external_links": "not live-tested; relative source files checked locally or on GitHub",
+  "private_viewer_node_test": "not rerun"
+}

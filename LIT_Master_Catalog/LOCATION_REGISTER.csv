@@ -20,3 +20,6 @@ LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES
 LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/,public_code_report_figures_v0.4.0,static_validation
 LIT-ES-M02-A01-001,Private Library,owner-only archive names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,new_private_review_alignment_and_handoffs,byte_equal_readback
 LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/tool/TOOL_CONTRACT.md,tool_contract_script_id_references_and_agent_gate,6_actual_handoffs_verified
+LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/,public_code_report_figures_v0.4.1,static_validation
+LIT-ES-M02-A01-001,Private Library,owner-only archive names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,private_native_vector_overlays_and_handoff,byte_equal_readback
+LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/tool/TOOL_CONTRACT.md,municipal_conditioned_overlay_tool_extension,actual_handoff_REUSE

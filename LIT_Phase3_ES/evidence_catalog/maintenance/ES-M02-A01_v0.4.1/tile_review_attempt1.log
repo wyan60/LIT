@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ec1a390ff7c5/ES-M02-A01_v0.4.1/tile_review.py", line 63, in <module>
+    edge=fuj.Boundary().Intersection(poly);ax.add_collection(LineCollection(xy_segments(edge,xx,yy),colors='#008944',linewidths=1.7,linestyles='dashed'))
+                                                                            ~~~~~~~~~~~^^^^^^^^^^^^
+  File "/workspace/scratch/ec1a390ff7c5/ES-M02-A01_v0.4.1/tile_review.py", line 40, in xy_segments
+    return [np.array([gdal.ApplyGeoTransform(inv,*p[:2]) for p in seg])-[x+.5,y+.5] for seg in segments(g) if len(seg)>1]
+                                                                                                              ~~~^^^^^
+TypeError: object of type 'NoneType' has no len()

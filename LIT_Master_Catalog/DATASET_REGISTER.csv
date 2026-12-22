@@ -17,3 +17,4 @@ LIT-ES-M02-A01-D04,LIT-ES-M02-A01-001,OCR候補・選択目読標本・40条件V
 LIT-ES-M02-A01-D05,LIT-ES-M02-A01-001,"新モザイク色線候補・細線・5,708候補vector（非公開）",../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,raw_NULL_private_readback
 LIT-ES-M02-A01-D06,LIT-ES-M02-A01-001,空間holdout位置診断・既存OCR候補371件の相対線対応（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,global_shift_rejected_no_price_or_road_approval
 LIT-ES-M02-A01-D07,LIT-ES-M02-A01-001,"局所照合6タイル・固定移動転用5,893点・候補線36目視分類（非公開）",../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,private_readback_diagnostic_only
+LIT-ES-M02-A01-D08,LIT-ES-M02-A01-001,Tile 05・06の固定移動/行政界条件付き比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,private_readback_diagnostic_only

@@ -1,0 +1,179 @@
+{
+  "version": "0.4.1",
+  "tiles": [
+    {
+      "tile_id": 5,
+      "placements": {
+        "original": {
+          "municipal_pct": {
+            "14205": 97.71419486840375,
+            "14207": 2.2858051316055277,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 2483,
+          "all_skeleton": {
+            "n": 3241,
+            "within3m": 375,
+            "within3m_pct": 11.570502931194076,
+            "median_m": 17.30018773298039
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 3184,
+            "within3m": 375,
+            "within3m_pct": 11.777638190954773,
+            "median_m": 16.943931918973778
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 57,
+            "within3m": 0,
+            "within3m_pct": 0.0,
+            "median_m": 35.505634367359455
+          }
+        },
+        "local": {
+          "municipal_pct": {
+            "14205": 93.00418903512808,
+            "14207": 6.995810964894122,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 2357,
+          "all_skeleton": {
+            "n": 3241,
+            "within3m": 2470,
+            "within3m_pct": 76.21104597346498,
+            "median_m": 0.6610578198364656
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 2629,
+            "within3m": 2136,
+            "within3m_pct": 81.24762267021681,
+            "median_m": 0.6610578198364656
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 612,
+            "within3m": 334,
+            "within3m_pct": 54.57516339869281,
+            "median_m": 1.3221156396729312
+          }
+        },
+        "fixed": {
+          "municipal_pct": {
+            "14205": 93.00418903512808,
+            "14207": 6.995810964894122,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 2357,
+          "all_skeleton": {
+            "n": 3241,
+            "within3m": 2470,
+            "within3m_pct": 76.21104597346498,
+            "median_m": 0.6610578198364656
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 2629,
+            "within3m": 2136,
+            "within3m_pct": 81.24762267021681,
+            "median_m": 0.6610578198364656
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 612,
+            "within3m": 334,
+            "within3m_pct": 54.57516339869281,
+            "median_m": 1.3221156396729312
+          }
+        }
+      }
+    },
+    {
+      "tile_id": 6,
+      "placements": {
+        "original": {
+          "municipal_pct": {
+            "14205": 78.44640162732922,
+            "14207": 21.553598372706695,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 4096,
+          "all_skeleton": {
+            "n": 2906,
+            "within3m": 557,
+            "within3m_pct": 19.16724019270475,
+            "median_m": 9.348076681908566
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 2443,
+            "within3m": 517,
+            "within3m_pct": 21.162505116659844,
+            "median_m": 8.068845825050005
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 463,
+            "within3m": 40,
+            "within3m_pct": 8.639308855291576,
+            "median_m": 23.889499119742197
+          }
+        },
+        "local": {
+          "municipal_pct": {
+            "14205": 100.00000000000375,
+            "14207": 0.0,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 6481,
+          "all_skeleton": {
+            "n": 2906,
+            "within3m": 906,
+            "within3m_pct": 31.17687543014453,
+            "median_m": 5.451174917029371
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 2906,
+            "within3m": 906,
+            "within3m_pct": 31.17687543014453,
+            "median_m": 5.451174917029371
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 0,
+            "within3m": 0,
+            "within3m_pct": null,
+            "median_m": null
+          }
+        },
+        "fixed": {
+          "municipal_pct": {
+            "14205": 24.743313349518214,
+            "14207": 75.25668665041805,
+            "14215": 0.0,
+            "14321": 0.0
+          },
+          "native_reference_line_px": 1166,
+          "all_skeleton": {
+            "n": 2906,
+            "within3m": 1041,
+            "within3m_pct": 35.822436338609776,
+            "median_m": 70.60665676664873
+          },
+          "inside_fujisawa_skeleton": {
+            "n": 582,
+            "within3m": 518,
+            "within3m_pct": 89.00343642611683,
+            "median_m": 0.6610578198364656
+          },
+          "outside_fujisawa_skeleton": {
+            "n": 2324,
+            "within3m": 523,
+            "within3m_pct": 22.504302925989673,
+            "median_m": 114.1115677326842
+          }
+        }
+      }
+    }
+  ],
+  "note": "Fixed v0.4 translation only, no new search or fit. Compare native resolution vector overlay, corrected municipal footprint and supported skeleton distances. Same-source check, no new correction adopted, no price assigned.",
+  "attribution": "MLIT National Land Numerical Information Administrative Area 2026, processed."
+}

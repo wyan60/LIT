@@ -1,0 +1,12 @@
+{
+  "run_id": "ES-M02-A01-R69",
+  "fingerprint": "f4d698a49d77eadd81f4bffce5f2881d3ad958313f30ba264b9317431508ce1f",
+  "verified_input_count": 10,
+  "verified_output_count": 3,
+  "disposition": "REUSE",
+  "private_html_images_byte_equal": 2,
+  "archive_files_verified": 4,
+  "failed_partial_figure_duplicate_verified": true,
+  "browser_test": false,
+  "scientific_adoption": "diagnostic_only"
+}

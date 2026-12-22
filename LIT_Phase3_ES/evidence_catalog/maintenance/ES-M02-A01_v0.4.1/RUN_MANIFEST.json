@@ -1,0 +1,204 @@
+{
+  "stage": "ES-M02-A01",
+  "version": "0.4.1",
+  "date": "2026-12-22",
+  "base_commit": "6354364520f7f5b2229a2ef5a3ff91342aaacb3c",
+  "startup": {
+    "README.md": "1a3d5f63aa7235ae8a710dbb8106c4904fcf9344",
+    "MANAGEMENT_POLICY.md": "156a036f4986f03d66f57bf6e66580dae2e2d0cd",
+    "PROGRESS.md": "b09d6544a6e617214704decde4f915eceddffe4a",
+    "workflow": "e870f2d3ecf5ac227823f47d86731a101e069025"
+  },
+  "private_library": [
+    {
+      "name": "ES-M02-A01_PRIVATE_TECHNICAL_REPORT_JA_v0.4.1.html",
+      "sha256": "55a95ffd98b13499f402a1decccbf19de9b9b8987b7ccbb2cef4b6e8fad3b36c",
+      "bytes": 1996950,
+      "library_readback_byte_equal": true
+    },
+    {
+      "name": "ES-M02-A01_PRIVATE_diagnostic_v0.4.1.zip",
+      "sha256": "5d89265c05133e2efe85d96f8d3008a3dabf3481bf18b2d08c4f1f1c0ab69a06",
+      "bytes": 1474556,
+      "library_readback_byte_equal": true
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "ES-M02-A01-R68",
+      "script_id": "ES-M02-A01-S-V041-FAIL",
+      "version": "0.4.1",
+      "script": "tile_review_attempt1.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4.1/tile_review_attempt1.py ES-M02-A01_v0.4.1/tile_review_config.json",
+      "log": "tile_review_attempt1.log",
+      "validation_ref": "attempt1_pre_run_sha256.txt",
+      "decision": "empty_boundary_geometry_failure_preserved_original_code_partial_tile05_same_bytes",
+      "exit_status": 1,
+      "command_note": "Archived path (original filename tile_review.py when first run); run in fresh output folder."
+    },
+    {
+      "run_id": "ES-M02-A01-R69",
+      "script_id": "ES-M02-A01-S-V041-REVIEW",
+      "version": "0.4.1",
+      "script": "tile_review.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4.1/tile_review.py ES-M02-A01_v0.4.1/tile_review_config.json",
+      "log": "tile_review_run.log",
+      "validation_ref": "tile_review_summary.json",
+      "decision": "two_tile_municipal_conditioned_diagnostic_no_new_search",
+      "exit_status": 0
+    },
+    {
+      "run_id": "ES-M02-A01-R70",
+      "script_id": "ES-M02-A01-S-V041-REPORT",
+      "version": "0.4.1",
+      "script": "build_report.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4.1/build_report.py",
+      "log": "report_build.log",
+      "validation_ref": "TECHNICAL_REPORT_JA.html",
+      "decision": "one_public_figure_two_private_panels",
+      "exit_status": 0
+    },
+    {
+      "run_id": "ES-M02-A01-R71",
+      "script_id": "ES-M02-A01-S-V04-STATIC",
+      "version": "0.4.0",
+      "script": "../ES-M02-A01_v0.4/verify_report_static.py",
+      "command": "QT_QPA_PLATFORM=offscreen /usr/bin/python3 ES-M02-A01_v0.4/verify_report_static.py ES-M02-A01_v0.4.1/TECHNICAL_REPORT_JA.html report_render_check/v041",
+      "log": "report_validation.log",
+      "validation_ref": "report_validation.json",
+      "decision": "svg_render_six_links_static_browser_unverified",
+      "exit_status": 0
+    },
+    {
+      "run_id": "ES-M02-A01-R72",
+      "script_id": "ES-M02-A01-S-V041-HANDOFF",
+      "version": "0.4.1",
+      "script": "tool/handoff_and_package.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4.1/tool/handoff_and_package.py",
+      "log": "tool/handoff_validation.log",
+      "validation_ref": "tool/handoff_validation.json",
+      "decision": "gate_actual_REUSE_two_private_images_four_archive_files_byte_verified",
+      "exit_status": 0
+    }
+  ],
+  "previous_runs_reexecuted": 0,
+  "new_searches": 0,
+  "formal_price_cells": 0,
+  "public_files": [
+    {
+      "path": "PROGRESS.md",
+      "sha256": "68378338faf8fe2e291e53dd071dbd0de2b96f3bf1f8955c5ee89fa3fd8aabe2",
+      "bytes": 683
+    },
+    {
+      "path": "TECHNICAL_REPORT_JA.html",
+      "sha256": "b33759ae04f1b23a72175f55ac90e73bcf1020098c09686140229c12dc2b344e",
+      "bytes": 7070
+    },
+    {
+      "path": "TECHNICAL_REPORT_JA.md",
+      "sha256": "3a8796a31f2f85223c035407e9b0b4533488faba29affaffdcad2c9be2467389",
+      "bytes": 3309
+    },
+    {
+      "path": "attempt1_pre_run_sha256.txt",
+      "sha256": "f65f2fc38ea2531ac3bd0c93ce204f35b6569ed63762ac57bd13fb506604f8b6",
+      "bytes": 171
+    },
+    {
+      "path": "build_report.py",
+      "sha256": "ca7e1afccd1c8916a2149bf9c5c92fb1e47c56a44a9b8fe7382b4f934f569166",
+      "bytes": 4299
+    },
+    {
+      "path": "figures/01_municipal_conditioned.svg",
+      "sha256": "f919a70c4b2c59d2912388151c9f8c8e2bf3d0bc03be0c7fa2fdbea96b919880",
+      "bytes": 2029
+    },
+    {
+      "path": "library_readback.log",
+      "sha256": "5b1a938f3e59f1cbbd3fd05b51bd26adf98ddf3894790b5317f6833416a7f71a",
+      "bytes": 32
+    },
+    {
+      "path": "make_manifest.py",
+      "sha256": "7d8f2040de81de6dadcd4ff1c2ce34dab3da785fef268d8262987a91d05d5b3a",
+      "bytes": 2902
+    },
+    {
+      "path": "pre_run_sha256.txt",
+      "sha256": "e4d1d7e27de846788d9cc2712df5e302715ad00f0e971cea51c59a5805cde9cf",
+      "bytes": 171
+    },
+    {
+      "path": "report_build.log",
+      "sha256": "4b1b3e632cf76be8067a26a433dad25db869b05f8064f0afc4b104ad59b821d5",
+      "bytes": 56
+    },
+    {
+      "path": "report_validation.json",
+      "sha256": "2039d384dff4b32aa997feccb59a26adf125c157d76a924af9e52ddea8d4c3fc",
+      "bytes": 538
+    },
+    {
+      "path": "report_validation.log",
+      "sha256": "5ab41fb618bd875e79ecd60f23c4f4e69f3255233eadf91d332ffaf7a3bed91e",
+      "bytes": 100
+    },
+    {
+      "path": "tile_review.py",
+      "sha256": "f9dd208c0cc84bef8b9aadead61180f988b0a5e530ed98c54cb8732cb99f4cde",
+      "bytes": 5867
+    },
+    {
+      "path": "tile_review_attempt1.log",
+      "sha256": "093fd310d1cb2a32ced2cf4fac6630d42820b7d40c86f52ad843b993e8d8b396",
+      "bytes": 775
+    },
+    {
+      "path": "tile_review_attempt1.py",
+      "sha256": "04fa99cb0bc5d6c1557cf1b2ac70bc3f824456631ea343f3cdd8f1a48e382626",
+      "bytes": 5859
+    },
+    {
+      "path": "tile_review_config.json",
+      "sha256": "068e538949a0aac6d48d92b9d8f7b9587d00aa5ff5b60a8e3b0c32a6004396c1",
+      "bytes": 1046
+    },
+    {
+      "path": "tile_review_run.log",
+      "sha256": "0351e57ccc99e6450c9dfbb2d44770f05bc7c26218880cb2ac380d62c741675e",
+      "bytes": 4647
+    },
+    {
+      "path": "tile_review_summary.json",
+      "sha256": "7cb9502dd4856ab0e81af772dd46ec1379b17636aa2a5ea5f13b1f1d3976aef2",
+      "bytes": 5363
+    },
+    {
+      "path": "tool/TOOL_CONTRACT.md",
+      "sha256": "6e0015cc6f31badd94eab692c928022615e90f302bedad2a2b3b201c6985c232",
+      "bytes": 599
+    },
+    {
+      "path": "tool/WORKFLOW_STAGE_MAP.json",
+      "sha256": "cbb39117f1a83aeba0490d3d2dbf185f6b8e6a7ddbafc71ef22ca872c9f0e0c8",
+      "bytes": 6691
+    },
+    {
+      "path": "tool/handoff_and_package.py",
+      "sha256": "6a9e33a8f7fd6284d3e7d065c8d0030422d9388a1e2ec0688847f99496454758",
+      "bytes": 3937
+    },
+    {
+      "path": "tool/handoff_validation.json",
+      "sha256": "e5b685e2d41ab0827f594c9505c463d9075ec5a5ff3a4f4ca9cec4a910cc9f1a",
+      "bytes": 395
+    },
+    {
+      "path": "tool/handoff_validation.log",
+      "sha256": "e5b685e2d41ab0827f594c9505c463d9075ec5a5ff3a4f4ca9cec4a910cc9f1a",
+      "bytes": 395
+    }
+  ]
+}
