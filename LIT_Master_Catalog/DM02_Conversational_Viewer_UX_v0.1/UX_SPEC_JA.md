@@ -43,3 +43,6 @@
 
 ## 関係資産
 [上位思想](../DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.md)、[最小対話契約](../DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.md)、[Pilot A](../DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.md)、[Pilot B](../DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.md)、[Pilot C](../DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.md)、[Pilot D](../DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.md)。
+
+## 2026-12-22 追加設計決定：AI対話を一つの機能群として扱う
+ユーザー決定：AI対話は単一の統合機能群であり、A〜Dの例示は任意の質問ヒント（A この場所を知る、B 比較・分析、C 解釈・検証、D 知識をまとめる）として選択可能にする。研究者は常に自由質問を入力できる。提示候補は強制ワークフローや別個のAI Agentではない。途中の方向転換・問いの追加を許容する。既存Pilot A/B/C/Dは内部の技術実証段階であり、画面に表示するA〜Dのヒントとは区別する。候補を選ぶ操作と自由質問のいずれも同じDialogue Adapterに渡す。表示文言・候補は将来変更可能で固定Ontologyにしない。これはUX設計の承認であり、現行Viewer実装済みではない。
