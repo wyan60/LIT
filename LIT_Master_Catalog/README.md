@@ -122,3 +122,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ## DM02-5 最小AI対話アーキテクチャ（2026-12-22）
 複雑なAgent基盤を導入せず、既存MapLibre ViewerとData/Knowledge/Computation/原単位DBを薄いDialogue Adapterで接続する設計案。地図選択と質問、既存資産の検索・根拠付き分析、研究者が選択した知識の保存という3機能に限定。6対話契約と7受入試験を登録。 [契約CSV](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_CONTRACT_v0.1.csv)・[受入計画](DM02_AI_Dialogue_Minimal_v0.1/ACCEPTANCE_PLAN_v0.1.csv)・[報告MD](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_ARCHITECTURE.svg)。実装・実機試験未実施。
 
+
+### DM02-5 Pilot A：地図選択から対話Contextへの非破壊試作（2026-12-22）
+既存Phase2 07f1 Viewerの`cellAt`・クリック処理、07c5 Knowledge照会制約、07c1分類・指標台帳を実コードで選択確認。セル選択を版付きContextに変換し、未承認の知識下書きだけ作る独立ESMを新設。既存Viewer・Data/Knowledge/ES・正式Runの変更なし。 [コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/dialogue_context.mjs)・[試験](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/test_dialogue_context.mjs)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/CONTEXT_FLOW.svg)。現行Viewer統合/Node実行/実ブラウザ/AI接続は未検証。
+
