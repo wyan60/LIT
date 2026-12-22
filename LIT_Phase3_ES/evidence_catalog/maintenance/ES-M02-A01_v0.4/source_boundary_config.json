@@ -1,0 +1,12 @@
+{
+ "version":"0.4.0",
+ "official":"private_v02/crs_boundary/official_lines_tkygrid_verified.gpkg",
+ "boundary":"private_v02/crs_boundary/N03-20260101_14_GML.zip",
+ "boundary_layer":"N03-20260101_14.shp",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "tiles":"private_v04/review/review_tiles_PRIVATE.json",
+ "private_out":"private_v04/source_boundary",
+ "public_out":"ES-M02-A01_v0.4",
+ "target_codes":["14205","14207","14321","14215"],
+ "note":"Read existing official geometry, no datum or nearest grid rerun. Compare lengths within municipal polygons, tile intersections and affine projected vertex raster consistency. No raw price published."
+}

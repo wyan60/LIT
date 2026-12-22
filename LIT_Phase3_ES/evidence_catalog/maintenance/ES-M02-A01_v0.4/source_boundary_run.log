@@ -1,0 +1,68 @@
+Municipal overlap test 13620 196 66 1377833.9700742303 1364148.9883616772
+{
+  "version": "0.4.0",
+  "official_features": 13882,
+  "line_length_inside_fujisawa_pct": 99.00677570666835,
+  "fully_inside_features": 13620,
+  "partly_inside_features": 196,
+  "outside_features": 66,
+  "tile_municipality_area_percent_anonymous": [
+    {
+      "tile": 1,
+      "proportions": {
+        "14205": 99.9182312659477,
+        "14207": 0,
+        "14215": 0.08176873407282119,
+        "14321": 0
+      }
+    },
+    {
+      "tile": 2,
+      "proportions": {
+        "14205": 68.69694753358834,
+        "14207": 0,
+        "14215": 0,
+        "14321": 31.30305246636705
+      }
+    },
+    {
+      "tile": 3,
+      "proportions": {
+        "14205": 100.00000000000132,
+        "14207": 0,
+        "14215": 0,
+        "14321": 0
+      }
+    },
+    {
+      "tile": 4,
+      "proportions": {
+        "14205": 68.0269388983259,
+        "14207": 31.97306110167431,
+        "14215": 0,
+        "14321": 0
+      }
+    },
+    {
+      "tile": 5,
+      "proportions": {
+        "14205": 97.71419486840375,
+        "14207": 2.2858051316055277,
+        "14215": 0,
+        "14321": 0
+      }
+    },
+    {
+      "tile": 6,
+      "proportions": {
+        "14205": 78.44640162732922,
+        "14207": 21.553598372706695,
+        "14215": 0,
+        "14321": 0
+      }
+    }
+  ],
+  "affine_raster_geometry_sample_count": 7276,
+  "max_raster_pixel_distance": 1.0,
+  "notes": "Geometric rasterization compared to actual projected geometry; supports internal projection/raster consistency but not field accuracy or independent image registration. N03 2026 attribution MLIT, processed for boundary test."
+}

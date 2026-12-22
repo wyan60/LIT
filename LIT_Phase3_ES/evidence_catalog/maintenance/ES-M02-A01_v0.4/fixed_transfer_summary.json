@@ -1,0 +1,39 @@
+{
+  "version": "0.4.0",
+  "prior_reference_sample_count": 16043,
+  "eligible_paired_untargeted_samples": 5893,
+  "excluded_samples": 10150,
+  "shift_magnitude_m": 465.77971668324363,
+  "before": {
+    "n": 5893,
+    "median_m": 15.373955726623535,
+    "p90_m": 49.073944091796875,
+    "capped_mean_m": 11.048771858215332,
+    "within_m": {
+      "1": 238,
+      "2": 467,
+      "3": 669,
+      "5": 1055,
+      "10": 2112,
+      "15": 2887
+    }
+  },
+  "after": {
+    "n": 5893,
+    "median_m": 0.6609598398208618,
+    "p90_m": 1.8696153163909912,
+    "capped_mean_m": 0.9942496418952942,
+    "within_m": {
+      "1": 4780,
+      "2": 5373,
+      "3": 5558,
+      "5": 5677,
+      "10": 5841,
+      "15": 5889
+    }
+  },
+  "improved": 5611,
+  "worse": 210,
+  "equal": 72,
+  "note": "Freeze componentwise median of three visually matching tile translations before scoring prior official reference samples. Exclude both endpoints in any of the six reviewed tiles. Paired support only; same official source, no independent field GCP; no new price or correction."
+}

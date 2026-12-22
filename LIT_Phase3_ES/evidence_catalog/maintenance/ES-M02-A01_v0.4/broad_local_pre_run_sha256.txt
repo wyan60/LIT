@@ -1,0 +1,2 @@
+68657cbd1c6642d83baada1e93ca52db5909674ea31915f866ed76cdaf87303e  broad_local_alignment.py
+9e7ce480c534308791ac7e55b2c83bc78a894fb78618142ace8ad1f81959547a  broad_local_config.json

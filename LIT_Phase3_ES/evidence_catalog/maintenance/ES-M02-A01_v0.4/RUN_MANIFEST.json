@@ -1,0 +1,509 @@
+{
+  "stage": "ES-M02-A01",
+  "version": "0.4.0",
+  "date": "2026-12-22",
+  "base_commit": "bd41084e0c193fb7edeb379eed894320bc1740ab",
+  "tool_asset": "LIT-TOOL-ES-M02-001",
+  "startup": {
+    "README.md": "1a3d5f63aa7235ae8a710dbb8106c4904fcf9344",
+    "MANAGEMENT_POLICY.md": "156a036f4986f03d66f57bf6e66580dae2e2d0cd",
+    "PROGRESS.md": "5f73c543aaa19e99ee9143731324d04a7a187a4a",
+    "previous_stage_map": "2382fcd0108eeeed55ce177a0592ae28ce0878ed"
+  },
+  "disposition_map": "tool/WORKFLOW_STAGE_MAP.json",
+  "previous_runs_reexecuted": 0,
+  "private_library": [
+    {
+      "name": "ES-M02-A01_PRIVATE_TECHNICAL_REPORT_JA_v0.4.0.html",
+      "sha256": "785838dfe4a185c1021b2fbdddde8fb6511bfe72ef20cc9dbce6f2022f6dfd11",
+      "bytes": 14237691,
+      "library_readback_byte_equal": true
+    },
+    {
+      "name": "ES-M02-A01_PRIVATE_diagnostic_v0.4.0.zip",
+      "sha256": "4fbcf4eabc3dd6cc5fba28125a8a3f63dc5e95b3e0323213838b6783eb351e4c",
+      "bytes": 15532653,
+      "library_readback_byte_equal": true
+    }
+  ],
+  "runs": [
+    {
+      "run_id": "ES-M02-A01-R54",
+      "script_id": "ES-M02-A01-S-V04-REVIEW",
+      "version": "0.4.0",
+      "script": "make_review_tiles.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/make_review_tiles.py ES-M02-A01_v0.4/review_config.json",
+      "log": "review_run.log",
+      "validation_ref": "review_tile_summary.json",
+      "decision": "six_targeted_overlay_tiles",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R55",
+      "script_id": "ES-M02-A01-S-V04-BOUNDARY",
+      "version": "0.4.0",
+      "script": "source_boundary_audit.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/source_boundary_audit.py ES-M02-A01_v0.4/source_boundary_config.json",
+      "log": "source_boundary_run.log",
+      "validation_ref": "source_boundary_summary.json",
+      "decision": "official_within_boundary_and_raster_consistent",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R56",
+      "script_id": "ES-M02-A01-S-V04-BROAD-FAIL1",
+      "version": "0.4.0",
+      "script": "broad_local_alignment_attempt1.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/broad_local_alignment_attempt1.py ES-M02-A01_v0.4/broad_local_attempts_config.json",
+      "log": "broad_local_attempt1.log",
+      "validation_ref": "broad_local_attempt1_pre_run_sha256.txt",
+      "decision": "failed_isotropic_assert_preserved_original_code",
+      "exit_status": 1,
+      "command_note": "archived replay path for failed attempt; original executed as broad_local_alignment.py with then-current broad_local_config.json"
+    },
+    {
+      "run_id": "ES-M02-A01-R57",
+      "script_id": "ES-M02-A01-S-V04-BROAD-FAIL2",
+      "version": "0.4.0",
+      "script": "broad_local_alignment_attempt2.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/broad_local_alignment_attempt2.py ES-M02-A01_v0.4/broad_local_attempts_config.json",
+      "log": "broad_local_attempt2.log",
+      "validation_ref": "broad_local_attempt2_pre_run_sha256.txt",
+      "decision": "failed_strict_orthogonal_assert_preserved_original_code",
+      "exit_status": 1,
+      "command_note": "archived replay path for failed attempt; original executed as broad_local_alignment.py with then-current broad_local_config.json"
+    },
+    {
+      "run_id": "ES-M02-A01-R58",
+      "script_id": "ES-M02-A01-S-V04-BROAD",
+      "version": "0.4.0",
+      "script": "broad_local_alignment.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/broad_local_alignment.py ES-M02-A01_v0.4/broad_local_config.json",
+      "log": "broad_local_run.log",
+      "validation_ref": "broad_local_summary.json",
+      "decision": "three_convergent_local_hypotheses_no_adoption",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R59",
+      "script_id": "ES-M02-A01-S-V04-SAMPLE",
+      "version": "0.4.0",
+      "script": "candidate_review.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/candidate_review.py ES-M02-A01_v0.4/candidate_review_config.json",
+      "log": "candidate_review_run.log",
+      "validation_ref": "candidate_review_design.json",
+      "decision": "36_stratified_sample_review_panels",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R60",
+      "script_id": "ES-M02-A01-S-V04-LABEL",
+      "version": "0.4.0",
+      "script": "candidate_labels.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/candidate_labels.py private_v04/candidate_review/sample_selection_PRIVATE.json private_v04/candidate_review/visual_labels_PRIVATE.csv ES-M02-A01_v0.4/candidate_label_summary.json",
+      "log": "candidate_labels_run.log",
+      "validation_ref": "candidate_label_summary.json",
+      "decision": "AI_visual_16_route_15_nonroute_5_ambiguous",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R61",
+      "script_id": "ES-M02-A01-S-V04-TRANSFER",
+      "version": "0.4.0",
+      "script": "fixed_transfer.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/fixed_transfer.py ES-M02-A01_v0.4/fixed_transfer_config.json",
+      "log": "fixed_transfer_run.log",
+      "validation_ref": "fixed_transfer_summary.json",
+      "decision": "5893_paired_points_outside_reviewed_tiles_fixed_shift_diagnostic",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R62",
+      "script_id": "ES-M02-A01-S-V04-HANDOFF",
+      "version": "0.4.0",
+      "script": "tool/make_handoffs.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/tool/make_handoffs.py",
+      "log": "tool/handoff_validation.log",
+      "validation_ref": "tool/handoff_validation.json",
+      "decision": "6_actual_run_fingerprints_verified_REUSE",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R63",
+      "script_id": "ES-M02-A01-S-V04-REPORT",
+      "version": "0.4.0",
+      "script": "build_report.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/build_report.py",
+      "log": "report_build.log",
+      "validation_ref": "TECHNICAL_REPORT_JA.html",
+      "decision": "4_public_original_figures",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R64",
+      "script_id": "ES-M02-A01-S-V04-STATIC",
+      "version": "0.4.0",
+      "script": "verify_report_static.py",
+      "command": "QT_QPA_PLATFORM=offscreen /usr/bin/python3 ES-M02-A01_v0.4/verify_report_static.py ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.html report_render_check/v04",
+      "log": "report_validation.log",
+      "validation_ref": "report_validation.json",
+      "decision": "4_svg_rendered_14_local_links_pass_browser_not_tested",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R65",
+      "script_id": "ES-M02-A01-S-V04-PRIVREPORT",
+      "version": "0.4.0",
+      "script": "build_private_report.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/build_private_report.py",
+      "log": "private_report_build.log",
+      "validation_ref": "private_report_validation.json",
+      "decision": "private_HTML_16_embedded_figures",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R66",
+      "script_id": "ES-M02-A01-S-V04-PRIVCHECK",
+      "version": "0.4.0",
+      "script": "verify_private_report.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/verify_private_report.py",
+      "log": "private_report_validation.json",
+      "validation_ref": "private_report_validation.json",
+      "decision": "12_private_images_byte_equal",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    },
+    {
+      "run_id": "ES-M02-A01-R67",
+      "script_id": "ES-M02-A01-S-V04-PACKAGE",
+      "version": "0.4.0",
+      "script": "package_private.py",
+      "command": "/usr/bin/python3 ES-M02-A01_v0.4/package_private.py",
+      "log": "package_private.log",
+      "validation_ref": "package_private.log",
+      "decision": "36_private_entries_crc_SHA_equal",
+      "exit_status": 0,
+      "command_note": "actual run command (log redirection omitted)"
+    }
+  ],
+  "handoff": "tool/handoff_validation.json (private manifests included in ZIP; input/output SHA, versions, environment)",
+  "failed_versions": "two preserved assert failures; original bytes match pre-run SHA; fixed anisotropy and near orthogonality explicitly",
+  "formal_price_cells": 0,
+  "public_files": [
+    {
+      "path": "PROGRESS.md",
+      "sha256": "8035e11f5e18ed18aea61ecb3f8f258a38e1620ad6495adf44d650c3666fe5cb",
+      "bytes": 1825
+    },
+    {
+      "path": "TECHNICAL_REPORT_JA.html",
+      "sha256": "185b91e3b611392d419c9e15c64f8eaffcd9d151ac607abcbdac6408289789c8",
+      "bytes": 21199
+    },
+    {
+      "path": "TECHNICAL_REPORT_JA.md",
+      "sha256": "d9f93790d479cc0fff203b3229d8d205637a4928ddfc8bb9b68c701ee97476e1",
+      "bytes": 5226
+    },
+    {
+      "path": "broad_local_alignment.py",
+      "sha256": "68657cbd1c6642d83baada1e93ca52db5909674ea31915f866ed76cdaf87303e",
+      "bytes": 3942
+    },
+    {
+      "path": "broad_local_alignment_attempt1.py",
+      "sha256": "0d5ca5f39db09b1a0d9f85aac14c8b692abc7b1c39f180cfe505f541cf4e3754",
+      "bytes": 3833
+    },
+    {
+      "path": "broad_local_alignment_attempt2.py",
+      "sha256": "6533e6cc4b8fe8bbdbc7fad314651b530718797b9532de3924573ff7a6aeec28",
+      "bytes": 3927
+    },
+    {
+      "path": "broad_local_attempt1.log",
+      "sha256": "9b94344b5c0c1a2d5156cc8ef9839d7e759629812cd138df85148836d45d0b39",
+      "bytes": 442
+    },
+    {
+      "path": "broad_local_attempt1_pre_run_sha256.txt",
+      "sha256": "8ec35e6038730071aaedfd9de6b21c6f5d09998f76b96015c4636bc476ce4446",
+      "bytes": 181
+    },
+    {
+      "path": "broad_local_attempt2.log",
+      "sha256": "2527180d50f0d030920ca22d31769ab3ab4369692e47ca22601a4e6c60a1e4f9",
+      "bytes": 486
+    },
+    {
+      "path": "broad_local_attempt2_pre_run_sha256.txt",
+      "sha256": "0c2a1f167891b6e9fa4eb5eba129f535455015dd2f20ba94c1057d9dcdb3e62e",
+      "bytes": 181
+    },
+    {
+      "path": "broad_local_attempts_config.json",
+      "sha256": "8cf8bd3fad0933eabe3ebf79241b42b9bc6e0e4c6c714e4857c76c126864024b",
+      "bytes": 776
+    },
+    {
+      "path": "broad_local_config.json",
+      "sha256": "9e7ce480c534308791ac7e55b2c83bc78a894fb78618142ace8ad1f81959547a",
+      "bytes": 858
+    },
+    {
+      "path": "broad_local_pre_run_sha256.txt",
+      "sha256": "78987e87dd23149fbf26e15fda321fe47aac21f8e246a0be0561a9db38271f72",
+      "bytes": 181
+    },
+    {
+      "path": "broad_local_run.log",
+      "sha256": "343d56a1d76ac7f6bd89098053ba7ca5f7bbbecdf1d671d99038ad2e948ff867",
+      "bytes": 522
+    },
+    {
+      "path": "broad_local_summary.json",
+      "sha256": "27d9426c46324b072f28f0425c35cca13b96ab4902eaa7642feccd39f7eb8474",
+      "bytes": 3303
+    },
+    {
+      "path": "build_private_report.py",
+      "sha256": "a867a3bb72c35ed069eb48ddd2ef4355677dff55432a2515b69648a670797ce1",
+      "bytes": 1652
+    },
+    {
+      "path": "build_report.py",
+      "sha256": "64a09d77ddc79b50a227f1ea6196c7ffc269f5a29ba4b2ffa7ae60627677977f",
+      "bytes": 5161
+    },
+    {
+      "path": "candidate_label_summary.json",
+      "sha256": "f1d5dcac05687460d839a07f356cf962ffc2275ed25ef6d9b05873ad2a9825a0",
+      "bytes": 1174
+    },
+    {
+      "path": "candidate_labels.py",
+      "sha256": "3e63b9128865ac8005a9b9f5006d39c8b3dd48897be7cdc24c7c46fa7c6967b4",
+      "bytes": 1065
+    },
+    {
+      "path": "candidate_labels_pre_run_sha256.txt",
+      "sha256": "c3a4204b763d283ec4b90e07e1255262c3a4898034489bd2778505793f4c8d69",
+      "bytes": 86
+    },
+    {
+      "path": "candidate_labels_run.log",
+      "sha256": "f1d5dcac05687460d839a07f356cf962ffc2275ed25ef6d9b05873ad2a9825a0",
+      "bytes": 1174
+    },
+    {
+      "path": "candidate_review.py",
+      "sha256": "a26c05f52897ed98efc170409ebd63da0513750210f1a01c059953629de34849",
+      "bytes": 3233
+    },
+    {
+      "path": "candidate_review_config.json",
+      "sha256": "4feee83bcf85fbf27593abf511246d7ef64bf6528660156fca05eca0f6a64718",
+      "bytes": 592
+    },
+    {
+      "path": "candidate_review_design.json",
+      "sha256": "8493784e7e6485b644691ea8665c5f4f1aff0032f45cc5b8655edd615c9b5adf",
+      "bytes": 1116
+    },
+    {
+      "path": "candidate_review_pre_run_sha256.txt",
+      "sha256": "a3e3346485cb33b476480de57674c9cb384b3849ba2b9dbab48a1d1a59f284e6",
+      "bytes": 213
+    },
+    {
+      "path": "candidate_review_run.log",
+      "sha256": "8493784e7e6485b644691ea8665c5f4f1aff0032f45cc5b8655edd615c9b5adf",
+      "bytes": 1116
+    },
+    {
+      "path": "figures/01_boundary.svg",
+      "sha256": "3bc834353c54dda9f8adf45dd03d712ec40bf0f37c37d7344258b770c74fff46",
+      "bytes": 1050
+    },
+    {
+      "path": "figures/02_local_holdout.svg",
+      "sha256": "0067e4a95f636e65d59f80254472695b57ca5e1a8232189485905b96cffaf407",
+      "bytes": 3889
+    },
+    {
+      "path": "figures/03_transfer.svg",
+      "sha256": "830729d6274e8229f28970d9a24d55b990e0951c489ec3e569bfbd16bb6bb6d8",
+      "bytes": 2237
+    },
+    {
+      "path": "figures/04_labels.svg",
+      "sha256": "58605baea8e335980fb63dca9b093e1e517d57a12ef0ecff3652affafcd3b35f",
+      "bytes": 3462
+    },
+    {
+      "path": "fixed_transfer.py",
+      "sha256": "65db35c74474f9c6f3e4c4aafae2de0c897b5a0d671ed790b19ee0a568430794",
+      "bytes": 2458
+    },
+    {
+      "path": "fixed_transfer_config.json",
+      "sha256": "180f5beb7c215b976539198cdbea3115ba62577ddb3f02d235826c4eb9ce3614",
+      "bytes": 964
+    },
+    {
+      "path": "fixed_transfer_pre_run_sha256.txt",
+      "sha256": "03d0601a9a8309673d3ef2774bb2b0312ab86a931fcddeb56c93876ffea09d2a",
+      "bytes": 177
+    },
+    {
+      "path": "fixed_transfer_run.log",
+      "sha256": "160bcfc1d65f174c7065c4db0a862a4553927c4466242f0bc87c4a0c95db6f38",
+      "bytes": 1062
+    },
+    {
+      "path": "fixed_transfer_summary.json",
+      "sha256": "160bcfc1d65f174c7065c4db0a862a4553927c4466242f0bc87c4a0c95db6f38",
+      "bytes": 1062
+    },
+    {
+      "path": "library_readback.log",
+      "sha256": "5b1a938f3e59f1cbbd3fd05b51bd26adf98ddf3894790b5317f6833416a7f71a",
+      "bytes": 32
+    },
+    {
+      "path": "make_manifest.py",
+      "sha256": "e9f44d37b50182dc4399f426a4472a98110628262f395e847d4c10cb58120f3b",
+      "bytes": 4870
+    },
+    {
+      "path": "make_review_tiles.py",
+      "sha256": "5cf3cc8489f549c01c11b8a801904cfa130f71af7c4301646b018cd8c4deaafa",
+      "bytes": 2364
+    },
+    {
+      "path": "package_private.log",
+      "sha256": "e8a755d7a70f265d9852e3b78b9fc99a7e3dcbcce2fd90bd4af6dca41c94879c",
+      "bytes": 98
+    },
+    {
+      "path": "package_private.py",
+      "sha256": "4e7e618522a1f92fb00f95b9b2683d7aa7ee444d984117a548930899545bbfae",
+      "bytes": 1107
+    },
+    {
+      "path": "private_report_build.log",
+      "sha256": "b89f8965d914a1e35c3de23584ed823888d48be721f9e597d6c8a6d02f86f143",
+      "bytes": 68
+    },
+    {
+      "path": "private_report_validation.json",
+      "sha256": "f20a0a2732a3b90463654caf9f769e238a1d59e87c4bb76c559ee15a0cc2dfad",
+      "bytes": 2642
+    },
+    {
+      "path": "report_build.log",
+      "sha256": "ad277718fb73b15e8442b304eaac60f0813312ec3c8e7f0e5143d63580b8873e",
+      "bytes": 54
+    },
+    {
+      "path": "report_validation.json",
+      "sha256": "05209581c92cbcaf816e4f06acd8363f03ff28c311ea9b1c13637c9a1fd4e0ed",
+      "bytes": 1139
+    },
+    {
+      "path": "report_validation.log",
+      "sha256": "5ab41fb618bd875e79ecd60f23c4f4e69f3255233eadf91d332ffaf7a3bed91e",
+      "bytes": 100
+    },
+    {
+      "path": "review_config.json",
+      "sha256": "edc80fd7b6458a6c59c0c95d1a778a6f4073dde243e7c56e38ba711f1035088c",
+      "bytes": 677
+    },
+    {
+      "path": "review_pre_run_sha256.txt",
+      "sha256": "23e99cf3c5d633a7f9dc018ddf93d17387d93f4fb54bd96fca8ab9072667c725",
+      "bytes": 204
+    },
+    {
+      "path": "review_run.log",
+      "sha256": "cc09de8806e90973db6eccd0203a47e9c67bfc4e5ff58d487b18097a317326c9",
+      "bytes": 54
+    },
+    {
+      "path": "review_tile_summary.json",
+      "sha256": "55a382ffecda73e6dd839d73711cae6b6af808737ac5553c24687ac7bd04ba49",
+      "bytes": 239
+    },
+    {
+      "path": "source_boundary_audit.py",
+      "sha256": "7db13feaf7ea3a3fa71577cef85fac770f0bba5e906f01eec0de5f53ecba889a",
+      "bytes": 4258
+    },
+    {
+      "path": "source_boundary_config.json",
+      "sha256": "c17d5822946c5d29b7e3d1d150cb75d476f96e1efb7178c10bbc86fe60e79202",
+      "bytes": 699
+    },
+    {
+      "path": "source_boundary_pre_run_sha256.txt",
+      "sha256": "54d6e81517fe9340d87f20e6be6ae9d96df9d2d44609ff5430c4f33fff8e8f4a",
+      "bytes": 217
+    },
+    {
+      "path": "source_boundary_run.log",
+      "sha256": "3e09b4574010a402c4350b8a8a2fe28c527ae906b9a4bd4337a7cdac34153035",
+      "bytes": 1671
+    },
+    {
+      "path": "source_boundary_summary.json",
+      "sha256": "b738075e99a9747d24d88f7737539d064de2e65d1a2bcad08cdf4db090fbd52e",
+      "bytes": 1597
+    },
+    {
+      "path": "tool/TOOL_CONTRACT.md",
+      "sha256": "2fa5223986c4fc67363037e1f44d473f0d18c437b5325fba0d4ae8601b36b5dc",
+      "bytes": 1081
+    },
+    {
+      "path": "tool/WORKFLOW_STAGE_MAP.json",
+      "sha256": "5ab0ce6c9f8f6bcacddac2a3da2e8532549463ec3dfbb421a61e12aeb9cca6ca",
+      "bytes": 6241
+    },
+    {
+      "path": "tool/handoff_validation.json",
+      "sha256": "9d5efd07081b121106b686d2ae22fcc6f1015dce0355ba355747edb63464d2dd",
+      "bytes": 3086
+    },
+    {
+      "path": "tool/handoff_validation.log",
+      "sha256": "5d062cde4486abef7f73c2c96b9760ca94543b196da62a55affb75487c8c10e5",
+      "bytes": 2826
+    },
+    {
+      "path": "tool/make_handoffs.py",
+      "sha256": "25b685a45eefc6b17b4de613568c53f032a3690dcb9f91c7cc9433f5de31791f",
+      "bytes": 3897
+    },
+    {
+      "path": "verify_private_report.py",
+      "sha256": "2adcaaa2181145f0eb2f78938d791a509c1786023ac3eee6d89594963ab3d5f5",
+      "bytes": 771
+    },
+    {
+      "path": "verify_report_static.py",
+      "sha256": "91381ef5f7107ccf788be5ba3497c98e0fe6760597d97112e31715cd4f17be62",
+      "bytes": 1712
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "tile_count": 6,
+  "tile_pixels": 512,
+  "prior_samples_in_selected_tiles": 4065,
+  "notes": "Purposeful visually reviewable tiles selected from prior reference counts/spatial spread. Not probability sample, no correction selected."
+}

@@ -1,0 +1,179 @@
+{
+  "tool_id": "LIT-TOOL-ES-M02-001",
+  "version": "0.4.0",
+  "workflow_id": "ES-M02-A01-W02",
+  "stages": [
+    {
+      "id": "T01",
+      "name": "capture grid and viewer",
+      "script_ids": [
+        "ES-M02-A01-S-REC-GRID",
+        "ES-M02-A01-S-REC-VIEWERGRID",
+        "ES-M02-A01-S-REC-VIEWERCENTER",
+        "ES-M02-A01-S-REC-VIEWERHTML"
+      ],
+      "input": "ROI/boundary, year/map type, actual capture manifest",
+      "output": "capture grid and manually acquired images",
+      "disposition": "REUSE",
+      "hold": "live Mac and actual screenshot center not yet verified"
+    },
+    {
+      "id": "T02",
+      "name": "single image registration",
+      "script_ids": [
+        "ES-M02-A01-S-REC-REGISTER"
+      ],
+      "input": "image + roads + center + scale",
+      "output": "relative alignment and audit",
+      "disposition": "REUSE",
+      "hold": "legacy source preserved, original execution not replayed; true field GCP not verified"
+    },
+    {
+      "id": "T03",
+      "name": "image duplication/relative positioning/remosaic",
+      "script_ids": [
+        "ES-M02-A01-S-V02-13",
+        "ES-M02-A01-S-V02-11",
+        "ES-M02-A01-S-V02-14"
+      ],
+      "input": "capture images and old relative raster",
+      "output": "remosaic and support",
+      "disposition": "REUSE",
+      "hold": "original initial mosaic producing script not located; absolute georef not certified"
+    },
+    {
+      "id": "T04",
+      "name": "color extraction and candidate graph vectorization",
+      "script_ids": [
+        "ES-M02-A01-S-REC-VECTOR",
+        "ES-M02-A01-S-V03-COLOR"
+      ],
+      "input": "remosaic/support",
+      "output": "blue/red masks, skeleton, NULL-valued candidates",
+      "disposition": "REUSE",
+      "hold": "NEW visual stratification shows annotation contamination; thresholds not approved"
+    },
+    {
+      "id": "T05",
+      "name": "official geometry holdout alignment",
+      "script_ids": [
+        "ES-M02-A01-S-V03-ALIGN"
+      ],
+      "input": "official lines + skeleton + support",
+      "output": "block-held-out residual diagnostic",
+      "disposition": "REUSE",
+      "hold": "previous short search result preserved; broad diagnostic separate new steps; no global correction authorized"
+    },
+    {
+      "id": "T06",
+      "name": "OCR candidates and relative line links",
+      "script_ids": [
+        "ES-M02-A01-S-V02-19",
+        "ES-M02-A01-S-V02-20",
+        "ES-M02-A01-S-V02-21",
+        "ES-M02-A01-S-V03-OCRLINK"
+      ],
+      "input": "prior OCR coordinates and relative placements",
+      "output": "private ranked nearby candidate lines",
+      "disposition": "REUSE",
+      "hold": "OCR reused without rerun, manual road truth and units missing"
+    },
+    {
+      "id": "T07",
+      "name": "official datum and current boundary",
+      "script_ids": [
+        "ES-M02-A01-S-V02-06",
+        "ES-M02-A01-S-V02-09",
+        "ES-M02-A01-S-V02-17"
+      ],
+      "input": "official original/parameter/boundary",
+      "output": "verified official geometry and boundary grid mask",
+      "disposition": "REUSE",
+      "hold": "currency multiplier and licence"
+    },
+    {
+      "id": "T08",
+      "name": "proxy diagnostics and sensitivity; parallel Z03/Fine15",
+      "script_ids": [
+        "ES-M02-A01-S-V02-17",
+        "ES-M02-A01-S-V02-18"
+      ],
+      "input": "verified official lines/current boundary/landscape grids",
+      "output": "nearest distance, alternative margin, 40 scenarios",
+      "disposition": "REUSE",
+      "hold": "final16 and official Z03, threshold and non-residential applicability"
+    },
+    {
+      "id": "T09",
+      "name": "price integration",
+      "script_ids": [],
+      "input": "approved source, absolute geometry, unit, road match, cutoff, classification",
+      "output": "production price proxy",
+      "disposition": "HOLD",
+      "hold": "no approved price cells; no adoption by diagnostic gate"
+    },
+    {
+      "id": "T10",
+      "name": "diagnostic viewer export",
+      "script_ids": [
+        "ES-M02-A01-S-V02-31",
+        "ES-M02-A01-S-V02-32",
+        "ES-M02-A01-S-V02-30"
+      ],
+      "input": "previous 40 scenarios",
+      "output": "private local diagnostic overlays",
+      "disposition": "REUSE",
+      "hold": "full browser and Mac rollout"
+    },
+    {
+      "id": "T11",
+      "name": "agent handoff and evidence gate",
+      "script_ids": [
+        "ES-M02-A01-S-V03-GATE",
+        "ES-M02-A01-S-V03-GATETEST",
+        "ES-M02-A01-S-V03-HANDOFF"
+      ],
+      "input": "agent actual code, inputs, outputs, logs and validation",
+      "output": "verified manifest + disposition + master registry update",
+      "disposition": "REUSE",
+      "hold": "gate validates bytes, not scientific acceptance; future agent compliance required"
+    },
+    {
+      "id": "T04a",
+      "name": "stratified candidate visual review",
+      "script_ids": [
+        "ES-M02-A01-S-V04-SAMPLE",
+        "ES-M02-A01-S-V04-LABEL"
+      ],
+      "input": "prior vectors/mosaic/OCR association",
+      "output": "private sample labels and aggregate",
+      "disposition": "NEW",
+      "hold": "AI visual labels not ground truth, length bands not cutoff"
+    },
+    {
+      "id": "T05a",
+      "name": "official source and targeted visual overlay",
+      "script_ids": [
+        "ES-M02-A01-S-V04-REVIEW",
+        "ES-M02-A01-S-V04-BOUNDARY"
+      ],
+      "input": "prior official transform, mosaic, samples, current boundary",
+      "output": "private comparison panels and aggregate",
+      "disposition": "NEW",
+      "hold": "official internal consistency not independent geodetic truth"
+    },
+    {
+      "id": "T05b",
+      "name": "broad local translation and fixed transfer",
+      "script_ids": [
+        "ES-M02-A01-S-V04-BROAD",
+        "ES-M02-A01-S-V04-TRANSFER"
+      ],
+      "input": "prior skeleton, reference, reviewed tiles, paired support",
+      "output": "private displacement hypotheses and unsampled-region transfer stats",
+      "disposition": "NEW",
+      "hold": "independent GCP, capture center audit, other municipality support; no deployment"
+    }
+  ],
+  "note": "v0.4.0 incremental diagnostic; previous assets REUSE, new checks only; HOLD production. Existing Agent gate re-used."
+}

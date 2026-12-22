@@ -112,3 +112,6 @@ ES-K19基礎監査結果は[区切り報告](maintenance/ES-K19_BASELINE_AUDIT_C
 
 ## ES-M02-A01 第3回診断実行・Tool化（2026-12-22、v0.3.0）
 [Tool契約](maintenance/ES-M02-A01_v0.3/tool/TOOL_CONTRACT.md) · [Agent成果回収](maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md) · [進捗](maintenance/ES-M02-A01_v0.3/PROGRESS.md) · [報告MD](maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.md) · [図版HTML](maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html) · [manifest](maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json)。旧53 Script一致、未登録1件・原コード6件を登録。新5708候補線、公式線holdout移動不採用、既存OCR371候補を再利用。価格未採用。既存資産の再処理を省略。
+
+## ES-M02-A01 第4回診断実行（2026-12-22、v0.4.0）
+藤沢3局所タイルで約466mの共通移動候補、未使用空間5,893点の転用で距離中央値15.37→0.66m。36候補線のAI目視分類、補正・道路ID・価格は未採用。 [Tool契約](maintenance/ES-M02-A01_v0.4/tool/TOOL_CONTRACT.md) · [進捗](maintenance/ES-M02-A01_v0.4/PROGRESS.md) · [報告MD](maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.md) · [図版HTML](maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.html) · [manifest](maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json)

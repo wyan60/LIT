@@ -52,3 +52,17 @@ ES-M02-A01-R50,ES-M02-A01-S-V02-26,0.2.1,LIT_Phase3_ES/evidence_catalog/maintena
 ES-M02-A01-R51,ES-M02-A01-S-V03-PRIVREPORT,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,6_figures_including_private_maps
 ES-M02-A01-R52,ES-M02-A01-S-V03-PRIVCHECK,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,2_private_figure_bytes_equal
 ES-M02-A01-R53,ES-M02-A01-S-V03-PACKAGE,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,13_private_zip_entries_sha_equal
+ES-M02-A01-R54,ES-M02-A01-S-V04-REVIEW,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,six_targeted_overlay_tiles
+ES-M02-A01-R55,ES-M02-A01-S-V04-BOUNDARY,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,official_within_boundary_and_raster_consistent
+ES-M02-A01-R56,ES-M02-A01-S-V04-BROAD-FAIL1,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,1,failed_isotropic_assert_preserved_original_code
+ES-M02-A01-R57,ES-M02-A01-S-V04-BROAD-FAIL2,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,1,failed_strict_orthogonal_assert_preserved_original_code
+ES-M02-A01-R58,ES-M02-A01-S-V04-BROAD,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,three_convergent_local_hypotheses_no_adoption
+ES-M02-A01-R59,ES-M02-A01-S-V04-SAMPLE,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,36_stratified_sample_review_panels
+ES-M02-A01-R60,ES-M02-A01-S-V04-LABEL,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,AI_visual_16_route_15_nonroute_5_ambiguous
+ES-M02-A01-R61,ES-M02-A01-S-V04-TRANSFER,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,5893_paired_points_outside_reviewed_tiles_fixed_shift_diagnostic
+ES-M02-A01-R62,ES-M02-A01-S-V04-HANDOFF,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,6_actual_run_fingerprints_verified_REUSE
+ES-M02-A01-R63,ES-M02-A01-S-V04-REPORT,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,4_public_original_figures
+ES-M02-A01-R64,ES-M02-A01-S-V04-STATIC,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,4_svg_rendered_14_local_links_pass_browser_not_tested
+ES-M02-A01-R65,ES-M02-A01-S-V04-PRIVREPORT,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,private_HTML_16_embedded_figures
+ES-M02-A01-R66,ES-M02-A01-S-V04-PRIVCHECK,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,12_private_images_byte_equal
+ES-M02-A01-R67,ES-M02-A01-S-V04-PACKAGE,0.4.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,ES-M02-A01,0,36_private_entries_crc_SHA_equal

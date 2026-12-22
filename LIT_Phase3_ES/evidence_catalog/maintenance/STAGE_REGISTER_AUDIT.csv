@@ -20,4 +20,4 @@ ES-K18r,full-city and Z03 integration,not_verified,not_independently_rerun_in_th
 ES-K18s,23-type DECC EUI candidates,not_verified,not_independently_rerun_in_this_catalog,do_not_assume_scientific_approval,inventory physical files and compare SHA256
 ES-K18t,household and apartment review,not_verified,not_independently_rerun_in_this_catalog,do_not_assume_scientific_approval,inventory physical files and compare SHA256
 ES-K18u,candidate coefficient registry,not_verified,not_independently_rerun_in_this_catalog,do_not_assume_scientific_approval,inventory physical files and compare SHA256
-ES-M02-A01,toolkit and incremental road price diagnostic v0.3.0,mac_unavailable_library_original_code_recovered,new_color_vector_holdout_OCR_relative_links_gate_previous_results_REUSE,HOLD_no_production_price,see ES-M02-A01_v0.3/PROGRESS.md
+ES-M02-A01,toolkit and incremental road price diagnostic v0.4.0,mac_unavailable_prior_assets_REUSE,local_alignment_fixed_transfer_stratified_review_only,HOLD_no_production_price,see ES-M02-A01_v0.4/PROGRESS.md

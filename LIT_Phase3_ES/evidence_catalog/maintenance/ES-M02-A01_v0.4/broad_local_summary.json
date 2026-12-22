@@ -1,0 +1,100 @@
+{
+  "version": "0.4.0",
+  "tile_count": 6,
+  "coarse_pixel_xy_m": [
+    1.9831734595093968,
+    1.982879577299986
+  ],
+  "actual_radius_xy_m": [
+    1199.819943003185,
+    1199.6421442664916
+  ],
+  "scores": [
+    {
+      "tile_id": 1,
+      "shift_magnitude_m": 846.9288144904684,
+      "train_n": 586,
+      "holdout_n": 559,
+      "baseline_train": 0.11075526093782513,
+      "baseline_holdout": 0.08108776030533583,
+      "fit_train": 0.40633355324462334,
+      "fit_holdout": 0.32310727310062404,
+      "runner_up_gap": 0.040210430261929164,
+      "holdout_best_distance_m": 501.12801216578225,
+      "holdout_best_score": 0.3584340622850011,
+      "search_edge": false
+    },
+    {
+      "tile_id": 2,
+      "shift_magnitude_m": 1508.470254890991,
+      "train_n": 742,
+      "holdout_n": 828,
+      "baseline_train": 0.16093630203078427,
+      "baseline_holdout": 0.14304644205898218,
+      "fit_train": 0.3068651393530018,
+      "fit_holdout": 0.21351393167183302,
+      "runner_up_gap": 0.0014875400122148497,
+      "holdout_best_distance_m": 1497.2328730460936,
+      "holdout_best_score": 0.2974706752853784,
+      "search_edge": false
+    },
+    {
+      "tile_id": 3,
+      "shift_magnitude_m": 465.77971668324363,
+      "train_n": 617,
+      "holdout_n": 462,
+      "baseline_train": 0.15307554734548143,
+      "baseline_holdout": 0.1069454094100573,
+      "fit_train": 0.9079022780189335,
+      "fit_holdout": 0.9007677289747424,
+      "runner_up_gap": 0.5173733749479932,
+      "holdout_best_distance_m": 0.0,
+      "holdout_best_score": 0.9007677289747424,
+      "search_edge": false
+    },
+    {
+      "tile_id": 4,
+      "shift_magnitude_m": 464.22814400151333,
+      "train_n": 564,
+      "holdout_n": 688,
+      "baseline_train": 0.08756210116077676,
+      "baseline_holdout": 0.0533893891193012,
+      "fit_train": 0.6242594776133435,
+      "fit_holdout": 0.5956340039875931,
+      "runner_up_gap": 0.28186885351832974,
+      "holdout_best_distance_m": 0.0,
+      "holdout_best_score": 0.5956340039875931,
+      "search_edge": false
+    },
+    {
+      "tile_id": 5,
+      "shift_magnitude_m": 465.77971668324363,
+      "train_n": 602,
+      "holdout_n": 630,
+      "baseline_train": 0.11124488801544147,
+      "baseline_holdout": 0.15315996379366079,
+      "fit_train": 0.6983847726410521,
+      "fit_holdout": 0.7386361308349573,
+      "runner_up_gap": 0.25563964333334455,
+      "holdout_best_distance_m": 0.0,
+      "holdout_best_score": 0.7386361308349573,
+      "search_edge": false
+    },
+    {
+      "tile_id": 6,
+      "shift_magnitude_m": 730.5032211049302,
+      "train_n": 512,
+      "holdout_n": 597,
+      "baseline_train": 0.27206680427944285,
+      "baseline_holdout": 0.18095028849248432,
+      "fit_train": 0.4380383240106004,
+      "fit_holdout": 0.28913056526402464,
+      "runner_up_gap": 0.010463192261639997,
+      "holdout_best_distance_m": 99.15867297546984,
+      "holdout_best_score": 0.44046828527198717,
+      "search_edge": false
+    }
+  ],
+  "adopted_corrections": 0,
+  "note": "Diagnostic only. Square +/-1200m per axis; fit spatial checkerboard train, evaluate withheld stroke blocks. Distance score approximates near-orthogonal axes; bounded absolute cosine 0.0002. Shared road source and multiple comparisons; not GCP, no correction authorized."
+}

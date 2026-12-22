@@ -1,0 +1,12 @@
+{
+ "version":"0.4.0",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "support":"private_v02/image_reconcile/remosaic_v021/remosaic_pixel_support_DIAGNOSTIC_PRIVATE.tif",
+ "official":"private_v02/crs_boundary/official_lines_tkygrid_verified.gpkg",
+ "prior_samples":"private_v03/alignment/reference_samples_PRIVATE.npz",
+ "tile_pixels":512,
+ "review_tiles_row_col":[[1,3],[3,0],[6,3],[8,4],[8,10],[11,10]],
+ "private_out":"private_v04/review",
+ "public_out":"ES-M02-A01_v0.4",
+ "notes":"Purposeful visually reviewable tiles selected from prior reference counts/spatial spread. Not probability sample, no correction selected."
+}

@@ -1,0 +1,39 @@
+{
+  "html_parsed": true,
+  "local_links_pass": 14,
+  "embedded_figure_count": 4,
+  "figures": [
+    {
+      "name": "figures/01_boundary.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 224,
+      "sha256": "3bc834353c54dda9f8adf45dd03d712ec40bf0f37c37d7344258b770c74fff46"
+    },
+    {
+      "name": "figures/02_local_holdout.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 744,
+      "sha256": "0067e4a95f636e65d59f80254472695b57ca5e1a8232189485905b96cffaf407"
+    },
+    {
+      "name": "figures/03_transfer.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 432,
+      "sha256": "830729d6274e8229f28970d9a24d55b990e0951c489ec3e569bfbd16bb6bb6d8"
+    },
+    {
+      "name": "figures/04_labels.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 430,
+      "sha256": "58605baea8e335980fb63dca9b093e1e517d57a12ef0ecff3652affafcd3b35f"
+    }
+  ],
+  "qt_layout_height": 4663.78125,
+  "live_browser": "not_available_chromium_binary_missing",
+  "external_links": "not live-tested; relative source files checked locally or on GitHub",
+  "private_viewer_node_test": "not rerun"
+}

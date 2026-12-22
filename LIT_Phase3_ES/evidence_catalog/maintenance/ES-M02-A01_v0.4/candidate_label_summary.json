@@ -1,0 +1,60 @@
+{
+  "reviewer": "AI visual review (not independently validated by human or road reference)",
+  "n": 36,
+  "strata": [
+    {
+      "color": "blue",
+      "band": "02_10",
+      "n": 6,
+      "ambiguous": 3,
+      "non_route": 3,
+      "route_stroke": 0
+    },
+    {
+      "color": "blue",
+      "band": "10_30",
+      "n": 6,
+      "ambiguous": 0,
+      "non_route": 2,
+      "route_stroke": 4
+    },
+    {
+      "color": "blue",
+      "band": "30_plus",
+      "n": 6,
+      "ambiguous": 0,
+      "non_route": 1,
+      "route_stroke": 5
+    },
+    {
+      "color": "red",
+      "band": "02_10",
+      "n": 6,
+      "ambiguous": 1,
+      "non_route": 5,
+      "route_stroke": 0
+    },
+    {
+      "color": "red",
+      "band": "10_30",
+      "n": 6,
+      "ambiguous": 1,
+      "non_route": 3,
+      "route_stroke": 2
+    },
+    {
+      "color": "red",
+      "band": "30_plus",
+      "n": 6,
+      "ambiguous": 0,
+      "non_route": 1,
+      "route_stroke": 5
+    }
+  ],
+  "total": {
+    "ambiguous": 5,
+    "non_route": 15,
+    "route_stroke": 16
+  },
+  "note": "Descriptive stratified sample only; do not extrapolate, set length threshold, train model, or assign prices."
+}

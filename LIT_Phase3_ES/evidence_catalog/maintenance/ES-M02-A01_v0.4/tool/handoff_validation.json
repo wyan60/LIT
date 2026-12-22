@@ -1,0 +1,72 @@
+{
+  "actual_runs_verified": 6,
+  "runs": [
+    {
+      "run_id": "ES-M02-A01-R54",
+      "stage": "ES-M02-A01-REVIEW",
+      "fingerprint": "62e12f900bd4ed1d54fbaa717eb1dfc2bd0113bacc56bfe12114878c954ddc32",
+      "verified_inputs": 4,
+      "verified_outputs": 13,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "REVIEW_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "9444462ba464069e3f6740228553e95adc229473d460b760ceeca48199ff0da7",
+      "decision": "six targeted tiles, not probability sample"
+    },
+    {
+      "run_id": "ES-M02-A01-R55",
+      "stage": "ES-M02-A01-BOUNDARY",
+      "fingerprint": "d6c8c334d0f814921aef37bbf09564be8e048b09af4df3f0d606faf0449980d2",
+      "verified_inputs": 4,
+      "verified_outputs": 1,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "BOUNDARY_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "16a4613daa9f93469b65cc05b4ffe47ae9a468f91ae48b8ae3319db27caf747f",
+      "decision": "internal official geometry/municipality and raster diagnostic"
+    },
+    {
+      "run_id": "ES-M02-A01-R58",
+      "stage": "ES-M02-A01-BROAD",
+      "fingerprint": "e80171d0baab9544d1f90978ebefb70d4e6b028bdca7fd938a5ad666166ac157",
+      "verified_inputs": 11,
+      "verified_outputs": 7,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "BROAD_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "060ce3bc333c05104a758d90bfd424bdb93ec208c4bb2485e2c979c4d2ffbc2e",
+      "decision": "three convergent local shape shifts; no correction adopted"
+    },
+    {
+      "run_id": "ES-M02-A01-R59",
+      "stage": "ES-M02-A01-SAMPLE",
+      "fingerprint": "37885bb3639ecc57775290e7daaec2876febe4e8e234b8222c6de2acce8dac30",
+      "verified_inputs": 3,
+      "verified_outputs": 7,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "SAMPLE_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "695cdec832f696e7a75cadbb56be32327a74ffecb87c68dca92e37ce9141f04a",
+      "decision": "stratified rendering only"
+    },
+    {
+      "run_id": "ES-M02-A01-R60",
+      "stage": "ES-M02-A01-LABEL",
+      "fingerprint": "7840f8f4a5c27dbe95f852f2d2775ba8d2427b232986154a7c2cc8e0f1dcedec",
+      "verified_inputs": 2,
+      "verified_outputs": 1,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "LABEL_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "b00c4aeb852e4939ad1f483a5835bb68d804aedea2bcdc1f7ae9fbb18ec963e9",
+      "decision": "AI visual sample not independent truth"
+    },
+    {
+      "run_id": "ES-M02-A01-R61",
+      "stage": "ES-M02-A01-TRANSFER",
+      "fingerprint": "7f695e46b11fe54cf7a505338d9f28d2a08d703eec5e37a34da0df5864891f20",
+      "verified_inputs": 7,
+      "verified_outputs": 1,
+      "same_request_disposition": "REUSE",
+      "handoff_basename": "TRANSFER_HANDOFF_PRIVATE.json",
+      "handoff_sha256": "42de94e250d80f9b5dbf4554fe5967eb140d06c7caa291b8a7a9a33d233cdddd",
+      "decision": "fixed translation transfer outside reviewed tiles; no production adoption"
+    }
+  ],
+  "qualification": "byte evidence verified; not scientific or licensing approval"
+}

@@ -35,3 +35,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 旧53 Script SHA一致・未登録1件特定・6原コード回収と登録。前回のモザイク・公式線・40感度・OCR再計算なし。新候補5708本raw全NULL、公式線16,043点空間holdoutで全体移動不採用、旧OCR371件相対近接照合（複数282）。正式価格0。
 - Tool ID LIT-TOOL-ES-M02-001、11工程のScript ID参照。REUSE/UPDATE/NEW/HOLD・Agent成果回収契約を管理規程へ追加。Gate合成10ケース、実3runの証跡検査PASS。旧欠落はHOLD、再構成は別版。
 - 公開HTML4図SVG描画・内部15リンク、非公開HTML6図・ZIP13件SHA一致、Library2成果回読一致。実ブラウザ/実機未試験。 [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.md) ・ [図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html) ・ [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json)。
+
+## 2026-12-22 ES-M02-A01 v0.4.0
+- 既存処理再演算0。公式13,882線の内部整合、6局所タイルの広域照合で3地点のほぼ同一約466m移動を発見。6タイル外の既存公式点5,893で固定移動後の距離中央値15.37→0.66m、p90 49.07→1.87m。正式補正・価格・閾値未採用。
+- 36候補のAI目視16路線、15非路線、5不明。価格承認なし。2失敗実装保存、14 run、6新診断ハンドオフREUSE検査。
+- 公開4図・14リンク静的検証、非公開HTML16図（実図12）、ZIP36件照合、Library2成果回読一致。実ブラウザ/実機未確認。 [進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/PROGRESS.md) · [図版報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/TECHNICAL_REPORT_JA.html) · [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json)

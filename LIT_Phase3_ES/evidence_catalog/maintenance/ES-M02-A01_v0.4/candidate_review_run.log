@@ -1,0 +1,51 @@
+{
+  "version": "0.4.0",
+  "population_total": 5708,
+  "strata": [
+    {
+      "color": "blue",
+      "band": "02_10",
+      "n": 2129,
+      "sample_n": 6,
+      "median_length_m": 5.174794704997684
+    },
+    {
+      "color": "blue",
+      "band": "10_30",
+      "n": 1328,
+      "sample_n": 6,
+      "median_length_m": 17.264322202261944
+    },
+    {
+      "color": "blue",
+      "band": "30_plus",
+      "n": 1589,
+      "sample_n": 6,
+      "median_length_m": 59.2896733667231
+    },
+    {
+      "color": "red",
+      "band": "02_10",
+      "n": 446,
+      "sample_n": 6,
+      "median_length_m": 4.626719013819457
+    },
+    {
+      "color": "red",
+      "band": "10_30",
+      "n": 116,
+      "sample_n": 6,
+      "median_length_m": 13.885151041001258
+    },
+    {
+      "color": "red",
+      "band": "30_plus",
+      "n": 100,
+      "sample_n": 6,
+      "median_length_m": 51.06915203894745
+    }
+  ],
+  "selected_count": 36,
+  "note": "Purposeful length/color stratification with deterministic random sample within strata; 36 selected lines; diagnostic bands, not adoption cutoff.",
+  "new_price_cells": 0
+}

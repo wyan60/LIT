@@ -1,0 +1,13 @@
+{
+ "version":"0.4.0",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "vectors":"private_v03/color_vector/road_candidates_PRIVATE.gpkg",
+ "ocr_links":"private_v03/ocr_link/relative_ocr_candidate_links_PRIVATE.json",
+ "length_bands_m":[2,10,30],
+ "seed":220426,
+ "per_stratum":6,
+ "crop_half_width_px":80,
+ "private_out":"private_v04/candidate_review",
+ "public_out":"ES-M02-A01_v0.4",
+ "note":"Purposeful length/color stratification with deterministic random sample within strata; 36 selected lines; diagnostic bands, not adoption cutoff."
+}

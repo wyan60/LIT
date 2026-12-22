@@ -1,0 +1,6 @@
+tile 1 train 0.406 holdout 0.323 baseline holdout 0.081 holdout peak separation m 501.1
+tile 2 train 0.307 holdout 0.214 baseline holdout 0.143 holdout peak separation m 1497.2
+tile 3 train 0.908 holdout 0.901 baseline holdout 0.107 holdout peak separation m 0.0
+tile 4 train 0.624 holdout 0.596 baseline holdout 0.053 holdout peak separation m 0.0
+tile 5 train 0.698 holdout 0.739 baseline holdout 0.153 holdout peak separation m 0.0
+tile 6 train 0.438 holdout 0.289 baseline holdout 0.181 holdout peak separation m 99.2

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/ec1a390ff7c5/ES-M02-A01_v0.4/broad_local_alignment.py", line 13, in <module>
+    b=gdal.Open(c['blue']);r=gdal.Open(c['red']);k=c['downsample'];pix=math.hypot(gt[1],gt[4])*k;assert abs(math.hypot(gt[2],gt[5])*k-pix)<1e-4
+                                                                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

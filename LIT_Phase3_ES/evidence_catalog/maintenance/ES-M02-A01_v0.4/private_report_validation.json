@@ -1,0 +1,102 @@
+{
+  "private_images_equal": [
+    {
+      "name": "broad_alignment/tile_01_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "7bea8482d0b3a3e2cd511fd4060d67f81c9281d272a6e78c09f66cf3fab5cc46"
+    },
+    {
+      "name": "broad_alignment/tile_02_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "2c37de5d78c2b0fc4b8d13dc656a78bb9079eff0f4cbd2ec2207d1be769a41aa"
+    },
+    {
+      "name": "broad_alignment/tile_03_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "6bbc90fa19b2d52b486ef0a262d3823326db387d9a0fb0c3ab9b82fe88f15e6d"
+    },
+    {
+      "name": "broad_alignment/tile_04_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "9f2b456962335e9f793b5ee436ca1cfdf0945dcf2f8c960dee0722d74b21b7dc"
+    },
+    {
+      "name": "broad_alignment/tile_05_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "c84f26b9dde66a1f1bfb178ba2c7083d02dde360d40565d32c8a77da433c1dcb"
+    },
+    {
+      "name": "broad_alignment/tile_06_fit_PRIVATE.png",
+      "dimensions": [
+        1540,
+        770
+      ],
+      "sha256": "4908aae12bfb2a29393aafb4b06b2d6e5e109d9b91f35eb300dec675e6393db3"
+    },
+    {
+      "name": "candidate_review/review_sheet_01_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "9080e49d4d4224ac860e34826f8587fa1531c85e06c71c235549360801cb8436"
+    },
+    {
+      "name": "candidate_review/review_sheet_02_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "fca1c223c6539e098467dca4e17b55251231c6d7068acef9cf6ed9d9bdeaea69"
+    },
+    {
+      "name": "candidate_review/review_sheet_03_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "c8c0639f0b1dacec36bf4950b4d09e09948040b2dedbccc69802e5d00d2ad488"
+    },
+    {
+      "name": "candidate_review/review_sheet_04_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "fdd4ea5b1021fc09c20b730f873f3d7abab8e9e2a3fbb60e3e77769e078084a1"
+    },
+    {
+      "name": "candidate_review/review_sheet_05_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "73107f4b7d5ad0c5fd49a08f8031018cb59b56e3af5d916b30cc9ca217020e71"
+    },
+    {
+      "name": "candidate_review/review_sheet_06_PRIVATE.png",
+      "dimensions": [
+        2430,
+        855
+      ],
+      "sha256": "c806b59a30bbee42d563c4abcb82341b96a9e2ba22f50e91a4db21aee16354d7"
+    }
+  ],
+  "total_embedded_figures": 16,
+  "browser_test": false
+}
