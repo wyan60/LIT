@@ -1,0 +1,8 @@
+{
+  "stage": "ES-M02-A08",
+  "verified_commit": "743a4dfdc67b6a56873bd447c8952723ba0e9162",
+  "paths_verified": 34,
+  "blob_sha_and_content_equal": true,
+  "main_readback_paths": 4,
+  "library_files_readback": 2
+}
