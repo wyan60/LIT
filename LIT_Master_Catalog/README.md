@@ -90,3 +90,7 @@ EN03の国勢調査原典回収・細分配分（K14全31ゾーン一致）、EN
 ## DM02-1 三層アーキテクチャ・資産対応（2026-12-22）
 ユーザー承認: L1 Tool（GEE、Python/GDAL、Road Price Toolkit）、L2 Core（Data、Knowledge、原単位DB、Computation）、L3 Application（Viewer、ES、将来Nexus）。既存Phase2仕様を置換しない横断的整理。13対象の初期棚卸しを登録。GEE Asset Catalogの歴史的参照を確認、GEEライブ資産・Phase2の実コード全数は未検証。 [対応CSV](DM02_Architecture_v0.1/ARCHITECTURE_ASSET_MATRIX.csv)・[報告MD](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.md)・[図版入りHTML](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.html)・[構成図](DM02_Architecture_v0.1/LIT_3L_ARCHITECTURE.svg)。次工程DM02-2は計算資産の選択的監査。
 
+
+## DM02-2 計算資産コード所在棚卸し（2026-12-22）
+Phase1 GEE・補助スクリプト64、Phase2ローカル工程Shell36、合計100件のGitHubソース所在・Git blob SHAを登録。これはScript候補の所在確認であって、GEE/ Mac実行、入力/出力Run、科学的再現性の検証完了ではない。 [CSV](DM02_Computational_Inventory_v0.1/CODE_LOCATOR_REGISTER.csv)・[技術MD](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.html)・[図版](DM02_Computational_Inventory_v0.1/DM02_2_CODE_INVENTORY.svg)。次は代表工程のScript→Run→Workflow→Computation照合。
+
