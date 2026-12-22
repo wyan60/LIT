@@ -48,3 +48,6 @@ LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.m
 
 ## 再利用Tool・Agent計算Asset（2026-12-22）
 [LIT Road Price Map Toolkit v0.3.0](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/TOOL_CONTRACT.md)を開発版として登録。取得Viewerから評価までのScript IDを工程マップで連結し、既存実行はREUSE、新規・変更依存のみ処理する。[Agent成果回収契約](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md)を管理規程に追加。検証済み実体の回収・登録を完了条件とする。
+
+## ES-M02-A01 現行成果とTool凍結（2026-12-22）
+計算成果v0.8.0を凍結しDM01補完棚卸しを実施。追加地理計算なし。[報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.html)・[凍結判断](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md)・[演算索引](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/SCRIPT_MEMBER_REGISTER.csv)・[再利用工程](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json)・[補完保存照合](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json)。50実コードの版・SHA・保存ZIPメンバーを索引化（旧43件追補）、15中間成果のみ補完。今後は当該版の検証済み既存資産を最優先でREUSEし、明確な再開・依存変更がなければ再処理しない。診断価格単位等の未承認は維持。
