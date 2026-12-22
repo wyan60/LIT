@@ -130,3 +130,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ### DM02-5 Pilot B｜Knowledge Core読み取り専用検索（2026-12-22）
 既存07c1 SQLiteの分類辞書・指標定義・未検証関係候補を、Pilot Aの選択Contextから固定SQLで参照する独立Pythonアダプタを登録。元DB変更、AI自動推論、Claim承認は行わない。[コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/knowledge_lookup.py)・[一時DBテスト](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/test_knowledge_lookup.py)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/KNOWLEDGE_LOOKUP_FLOW.svg)。実DB・Viewerへの統合、テスト実行は未完了。
 
+
+### DM02-5 Pilot C｜根拠付き説明パケット v0.1（2026-12-22）
+Pilot A/Bの選択ContextとKnowledge辞書に基づき、分類情報・出典付き観測候補・追加検証・人間判断待ちを分離する独立Pythonモジュールを登録。実証用合成fixtureで5試験PASS（現在のMac実DB・Viewer・AI接続は未実施）。分類ラベルだけで施設農業や因果を断定しない。[コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/explanation_packet.py)・[試験](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/test_explanation_packet.py)・[報告MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/EXPLANATION_GATE.svg)。既存資産変更なし。
+
