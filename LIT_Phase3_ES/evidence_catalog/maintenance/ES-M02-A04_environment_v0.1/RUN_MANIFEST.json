@@ -1,0 +1,228 @@
+{
+  "stage": "ES-M02-A04",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "prior_stage_commit": "05652b40baacf51c9f00e5f9cff9044dd08bae36",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "inputs": {
+    "landscape": {
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "zones": {
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    },
+    "polygon_ids": {
+      "bytes": 91786,
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb"
+    },
+    "class_candidates": {
+      "bytes": 52190,
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1"
+    },
+    "land": {
+      "bytes": 10252288,
+      "sha256": "23f0a1325cb6f3a94ffd4e22d4e01e692ccfaef646da85473cfb3d5799607eaa"
+    },
+    "buildings": {
+      "bytes": 5885952,
+      "sha256": "b4b035ff4ca098db90ce9309b8c6985c731b1621f826c475ef645238ffba341b"
+    },
+    "k14": {
+      "bytes": 389392,
+      "sha256": "12432a283b95b94f38d3be929e03cc943208ac9cb1e7ab6aa784c3d6d554b505"
+    },
+    "k18r": {
+      "bytes": 8183,
+      "sha256": "33c4058f4ac8cabb09f49e3a553ee1549fad06e1a064c2e68340ec355fb18988"
+    },
+    "k18u": {
+      "bytes": 16597,
+      "sha256": "9e941d9d79a990441d8269f63bd5e4a4d3ffbb83339880ce2991e9c773ac536c"
+    },
+    "baseline": {
+      "bytes": 13996,
+      "sha256": "e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462"
+    },
+    "a02_archive": {
+      "bytes": 3470489,
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9"
+    }
+  },
+  "scripts": {
+    "make_report.py": {
+      "sha256": "503db8285f312ee2bc3eaef53360b693a9be88674488267cf4fc74cb9b630539",
+      "bytes": 13440
+    },
+    "package_results.py": {
+      "sha256": "2068966817ab727ea4146c8103d083ac93602a6e632fd9e33fca00c2b3e6c0a3",
+      "bytes": 2280
+    },
+    "evaluate_environment.py": {
+      "sha256": "788548bde72cf1d271680e19e9219b3b06227fb6ee329081b745fca7572afb4c",
+      "bytes": 13624
+    },
+    "make_report_v0.1.1.py": {
+      "sha256": "26f3515fbc56fb8b3121d516a53d420b3f18f9d3088e1d18a858465e6e0e71d0",
+      "bytes": 13440
+    },
+    "make_report_v0.1.2.py": {
+      "sha256": "4779b5e33dee886ade68816c76412bd3ac0cf1c6a894f49f154f459c6e9091a2",
+      "bytes": 13559
+    }
+  },
+  "logs": {
+    "make_report_v0.1.2.log": {
+      "sha256": "34d44c19e3d08539c49043ab7f33584122b5d1a1a3963c38693b2749b229e5f9",
+      "bytes": 718
+    },
+    "package_results.log": {
+      "sha256": "537469d653104756ca63d1790079ba9b00470b38d8d3de39fd4c91fe08440af6",
+      "bytes": 453
+    },
+    "make_report.log": {
+      "sha256": "df3f65fa7333b586965c1cb699a6a0ffb8e8f0a50039d8f9a3462cec7c30067b",
+      "bytes": 1546
+    },
+    "make_report_v0.1.1.log": {
+      "sha256": "5a962ea5795795f9228848b572d168161ab4028d6529e8e1c54b1a88219efcc2",
+      "bytes": 973
+    },
+    "evaluate_environment.log": {
+      "sha256": "579cb28b6f78a6b592c13d9066afc656f433fb5ab10d461dacc91cd6f0fccf94",
+      "bytes": 2752
+    }
+  },
+  "commands": [
+    "/usr/bin/python3 ES-M02-A04_environment_v0.1/evaluate_environment.py ES-M02-A04_environment_v0.1",
+    "/usr/bin/python3 ES-M02-A04_environment_v0.1/make_report.py",
+    "/usr/bin/python3 ES-M02-A04_environment_v0.1/make_report_v0.1.1.py",
+    "/usr/bin/python3 ES-M02-A04_environment_v0.1/make_report_v0.1.2.py",
+    "/usr/bin/python3 ES-M02-A04_environment_v0.1/package_results.py"
+  ],
+  "run_validation": {
+    "evaluation_exit_status": 0,
+    "report_initial_exit_status": "syntax_error",
+    "report_v0.1.1_exit_status": 0,
+    "report_v0.1.1_superseded": "font and legend issue, preserve original",
+    "report_v0.1.2_exit_status": 0,
+    "package_exit_status": 0,
+    "six_aggregation_paths": "PASS",
+    "raster_readback": "PASS",
+    "old_K14_reuse": "exact archive records stored; arithmetic household scalar match only",
+    "input_hash_unchanged": "PASS",
+    "private_illustrations": "3 checked visually, embedded bytes match",
+    "public_figure": "XML valid and embedded",
+    "private_library_readback": "byte_equal_and_CRC_PASS",
+    "html_browser": "not tested",
+    "scientific_coefficients": "not approved"
+  },
+  "public_files": {
+    "TECHNICAL_REPORT_JA.md": {
+      "sha256": "0fd49b80c8efb57c88e204b2d1da08ec740552a6150ae6bfbd6526f3091afc8e",
+      "bytes": 1198
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "sha256": "29b827d51103fdf107818e6d0c84da8c762367be33eca94fd539eba2b306e164",
+      "bytes": 3022
+    },
+    "PROGRESS.md": {
+      "sha256": "21faa013d175370ac35a5de764f508480eea31f1fa53d9a98e42598c2c4df09e",
+      "bytes": 1311
+    },
+    "EN_workflow.svg": {
+      "sha256": "10710dbde2af506b31a81c77c738a4242b8a0ca3ed8c9d12995904d0ab1b9355",
+      "bytes": 1330
+    }
+  },
+  "private_archive_member_index": {
+    "Z03_EN_PRIVATE.csv": {
+      "sha256": "8225bb2e629dc9f8f9337fefe846d27148d2a61e8214fb59d2ea8bd8a4e5c206",
+      "bytes": 7170
+    },
+    "TECHNICAL_REPORT_JA.md": {
+      "sha256": "8fe43bfba2840ffa478aef8ba89e5aaabf7df52a7092e339e81c0ed24da5f8f8",
+      "bytes": 3801
+    },
+    "K14_Z03_EN01_EN02_EN03_REUSE_PRIVATE.json": {
+      "sha256": "edc1ccb05cd68ec7ea8c5515e6f2d2aa024ee1b01bd5eb45fb6b8c675c0de58c",
+      "bytes": 156002
+    },
+    "Z03_Fine15_EN_PRIVATE.csv": {
+      "sha256": "24ed28c71c27c215657060eba5b1209a590ae8782af6623e61f46d2478c43ef0",
+      "bytes": 55002
+    },
+    "GFA_use_size_dual_series_PRIVATE.csv": {
+      "sha256": "c0d9b12841750f7a44554065cd8f7aae871ef1f22fc76f5c87f0012451786db3",
+      "bytes": 902853
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "sha256": "eccf13661f2f7107bd84328dd6b9e51bfd15b278c2c460946a5466f480fae920",
+      "bytes": 1252980
+    },
+    "Z03_GH75_class16_EN_PRIVATE.csv": {
+      "sha256": "b9c93964bb75ce528d19f7c7d91ffb977852e3a71677c8fd403717b7fbcc5a3c",
+      "bytes": 58263
+    },
+    "GH50_polygon_EN_PRIVATE.csv": {
+      "sha256": "6efd62f7d1ba1768e5289260afede5d0fcc40f59cb5e144e5d9e33de184a6e1e",
+      "bytes": 679311
+    },
+    "GFA_invalid_records_PRIVATE.csv": {
+      "sha256": "783249e94947575781919817eb2cb6c06eb3058c085c0f506884fe2d83c504be",
+      "bytes": 23
+    },
+    "Z03_GH50_class16_EN_PRIVATE.csv": {
+      "sha256": "933d64bf96d14159977a2d59d51585121eee478a08aa91e436d3650b8681581a",
+      "bytes": 58718
+    },
+    "SUMMARY_PRIVATE.json": {
+      "sha256": "0622b2438451c726f4c3069368cd9947f776a11469ecab93fa219bcce8bd7912",
+      "bytes": 2646
+    },
+    "GH75_polygon_EN_PRIVATE.csv": {
+      "sha256": "df3e2095155aff999286042828c51240793d783778a2e2ea08cbcc2cc26bd691",
+      "bytes": 678788
+    },
+    "K14_K18r_comparison_PRIVATE.csv": {
+      "sha256": "81312f84e8c1ce08537d057ddf7994e52fb2bfddcc4046bf6af96408bd6a751b",
+      "bytes": 2786
+    },
+    "K14_Z03_ENVIRONMENT_REUSE_PRIVATE.csv": {
+      "sha256": "50fe24f834877843a213b7b18320a63864e964b73cea32e0c17a929e321a91bc",
+      "bytes": 38580
+    },
+    "EN_cell_diagnostic_PRIVATE.tif": {
+      "sha256": "f06869cf3ec548f8325a321c36fd6d7241f6727abf11702474f9f30c5c886d1c",
+      "bytes": 1344383
+    },
+    "figures/energy_coverage_PRIVATE.png": {
+      "sha256": "10e4fcf93d02e3034ea37437e6124d1c019baa4524879e2b84986400fe914608",
+      "bytes": 128223
+    },
+    "figures/carbon_maps_PRIVATE.png": {
+      "sha256": "0676827a017ac0a83f9a19919dd35144f1522fc63bb12f2378ee6886885544ce",
+      "bytes": 669478
+    },
+    "figures/household_z03_REUSE_PRIVATE.png": {
+      "sha256": "b56b8e0d3fe0ce3c748866b15dbe9bd2b545597aa568d683042ef21ba3853f13",
+      "bytes": 138519
+    }
+  },
+  "private_archives": {
+    "ES-M02-A04_PRIVATE_environment_report_v0.1.html": {
+      "sha256": "eccf13661f2f7107bd84328dd6b9e51bfd15b278c2c460946a5466f480fae920",
+      "bytes": 1252980
+    },
+    "ES-M02-A04_PRIVATE_environment_v0.1.zip": {
+      "sha256": "ba6e5dba33ed738dac4b3df0470d5c83e26aad32d71c021c04d3592aeca03e65",
+      "bytes": 5730880
+    }
+  },
+  "remaining": [
+    "EN03 original small-area census activity required for independent polygon allocation; K19 lineage arithmetic unresolved",
+    "EN04 original full building geometry/denominator mismatch; limited use class candidate coverage; total CO2 missing; scientific approval HOLD",
+    "EN01/02 national proxy and new spatial distribution not formally adopted; K14 authoritative historical record"
+  ]
+}
