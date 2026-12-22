@@ -1,0 +1,46 @@
+{
+  "stage": "ES-M02-A03",
+  "version": "0.1-diagnostic",
+  "scenarios": 9,
+  "validation": {
+    "input_hashes_unchanged": true,
+    "A02_member_sha_match": true,
+    "base_grid_match": true,
+    "H27_coverage_matches_prior_audit": true,
+    "series_conservation_all_9_scenarios": true,
+    "raster_readback_pass": true,
+    "formal_approval": false,
+    "reports": {
+      "private": {
+        "embedded_images": 4,
+        "source_links": 5,
+        "static": "PASS",
+        "browser": "HOLD Chromium executable unavailable"
+      },
+      "public": {
+        "embedded_images": 1,
+        "source_links": 5,
+        "static": "PASS",
+        "browser": "HOLD Chromium executable unavailable"
+      }
+    }
+  },
+  "coverage": {
+    "valid_cells": 167245,
+    "H27_known_cells": 167114,
+    "H27_missing_cells": 131,
+    "H27_unique_city_in_known_cells": 167102,
+    "H27_city_overlap_known_cells": 12,
+    "H27_city_missing_known_cells": 0,
+    "counts_by_series": {
+      "Z03": 148,
+      "Z03_class16": 870,
+      "class16": 89,
+      "GH50_polygon": 7698,
+      "GH75_polygon": 7735,
+      "municipality_H27": 35
+    }
+  },
+  "formal_approval": false,
+  "private_values": "not published"
+}
