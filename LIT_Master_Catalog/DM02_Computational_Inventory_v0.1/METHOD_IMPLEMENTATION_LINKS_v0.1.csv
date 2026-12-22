@@ -1,0 +1,8 @@
+case_id,candidate_method_id,stage,implementation_type,source_filename,lineage_evidence,action
+"DM02-C01","LIT-METHOD-LANDSCAPE-AUDIT","P1-03e","GEE_JS","LIT-P1-03e_Final_Asset_Audit_Export_v01.js","script_archived_historical_run","HOLD_live_GEE"
+"DM02-C02","LIT-METHOD-DIVERSITY","P1-04d1","GEE_JS","LIT-P1-04d1_Composition_Diversity_v01.js","script_archived_and_downstream_audited","REGISTER"
+"DM02-C04","LIT-METHOD-DIVERSITY","ENV-07e1","Shell_generated_Python","LIT_ENV-07e1_Composition_Diversity_Reproduction_v1.0.sh","run_summary_and_log_archived","REGISTER"
+"DM02-C03","LIT-METHOD-ADJACENCY4","P1-04d2","GEE_JS","LIT-P1-04d2_Adjacency_Mixing_v01.js","script_archived_and_downstream_audited","REGISTER"
+"DM02-C03-P2","LIT-METHOD-ADJACENCY4","ENV-07e2","Shell_generated_Python","LIT_ENV-07e2_Adjacency_Reproduction_v1.0.sh","historical_report_and_run_evidence_indexed","LOCATOR_CHECK_REQUIRED"
+"DM02-C05","LIT-METHOD-ARBITRARY-REGION","ENV-07e6","Shell_generated_Python","LIT_ENV-07e6_Arbitrary_Region_Analysis_v1.0.sh","run_report_and_zip_hash_archived","REGISTER"
+"DM02-C06","LIT-WORKFLOW-VIEWER-PACKAGING","ENV-07f1","Shell_generated_Python_JS","LIT_ENV-07f1_MapLibre_Full_Grid_Viewer_v1.1.sh","browser_acceptance_historical","WORKFLOW_REGISTER"
