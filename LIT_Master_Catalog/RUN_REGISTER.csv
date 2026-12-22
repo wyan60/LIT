@@ -112,3 +112,10 @@ ES-M02-A01-R-DM01-AUDIT,ES-M02-A01-S-DM01-AUDIT,1.0,LIT_Phase3_ES/evidence_catal
 ES-M02-A01-R-DM01-CATALOG,ES-M02-A01-S-DM01-CATALOG,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json,ES-M02-A01,0,executed_superseded
 ES-M02-A01-R-DM01-CATALOG-R1,ES-M02-A01-S-DM01-CATALOG-R1,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json,ES-M02-A01,0,executed_final_indexes
 ES-M02-A01-R-DM01-PACKAGE,ES-M02-A01-S-DM01-PACKAGE,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json,ES-M02-A01,0,executed_private_delivery_verified
+
+ES-M02-A02-R-PREFLIGHT,ES-M02-A02-S-PREFLIGHT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,input_manifest_pass
+ES-M02-A02-R-EVAL,ES-M02-A02-S-EVAL,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,area_price_proxy_conservation_pass
+ES-M02-A02-R-REPORT,ES-M02-A02-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,initial_report
+ES-M02-A02-R-REPORT-R1,ES-M02-A02-S-REPORT-R1,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,1,failed_GDAL_dataset_lifetime_presentation_only
+ES-M02-A02-R-REPORT-R2,ES-M02-A02-S-REPORT-R2,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,corrected_figures_static_check_pass
+ES-M02-A02-R-PACKAGE,ES-M02-A02-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,private_archive_readback_byte_equal
