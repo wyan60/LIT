@@ -1,0 +1,120 @@
+{
+  "stage": "ES-M02-A06",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "content_commit": "daed8dac01cb09481f040509545466ca59ae9b1c",
+  "base_commit": "76bbbacaf94eb4b79b44139dba7309a08cf89cf2",
+  "git_changes": 25,
+  "commit_readback": [
+    {
+      "path": "LIT_Master_Catalog/ASSET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/AUDIT_LOG.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/DATASET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/LOCATION_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/OPEN_ISSUES.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/README.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/RUN_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/SCRIPT_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/WORKFLOW_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/README.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/INPUT_MANIFEST.json",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/PROGRESS.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.html",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/browser_check.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/compare_profiles.py",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/config.json",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/make_report.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/package_results.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/package_results.py",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/profile_workflow.svg",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md",
+      "exact": true
+    }
+  ],
+  "branch_update": "main verified after expected-parent update",
+  "library_readback": "2 files SHA-256 and byte-for-byte equal",
+  "archive": "CRC and 26 manifest members verified",
+  "html": {
+    "embedded_figures": "private 5, public 1, exact byte equality",
+    "links": "public relative targets verified",
+    "browser": "Chromium executable unavailable, exit 127; actual rendering pending"
+  },
+  "scientific_acceptance": "pending",
+  "original_inputs": "unchanged; no upstream rerun"
+}
