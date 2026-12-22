@@ -11,3 +11,4 @@ LIT-DM02-002,Phase1 Phase2 Code Locator Register,GitHub,https://github.com/wyan6
 LIT-DM02-004,Cross Layer Interface Contracts,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Interface_Contracts_v0.1,13 contracts and 10 validation gates
 LIT-DM02-KC-001,Knowledge-centered AI Dialogue Principle,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Knowledge_Dialogue_Principles_v0.1,approved architecture principle; implementation pending
 LIT-DM02-DIA-001,Minimal AI Dialogue Architecture,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1,6 interface contracts 7 acceptance tests and illustrated report
+LIT-DM02-DIA-PILOT-001,Map Selection Context Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1,read-only ESM module test script and illustrated evidence
