@@ -134,3 +134,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ### DM02-5 Pilot C｜根拠付き説明パケット v0.1（2026-12-22）
 Pilot A/Bの選択ContextとKnowledge辞書に基づき、分類情報・出典付き観測候補・追加検証・人間判断待ちを分離する独立Pythonモジュールを登録。実証用合成fixtureで5試験PASS（現在のMac実DB・Viewer・AI接続は未実施）。分類ラベルだけで施設農業や因果を断定しない。[コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/explanation_packet.py)・[試験](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/test_explanation_packet.py)・[報告MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/EXPLANATION_GATE.svg)。既存資産変更なし。
 
+
+### DM02-5 Pilot D｜縦断契約試験（2026-12-22）
+スマートフォン対話中のためMac正本・Viewer実機試験を保留。既存Mac Knowledge DB所在と過去SHAを照合、合成Context→一時SQLite Lookup→根拠保留Packetの結合試験スクリプトおよび報告を保存。 [runner](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/vertical_pilot.py)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/VERTICAL_FLOW.svg)。実DB読込・JS→Python接続・実AI対話はHOLD。既存データ上書きなし。
+
