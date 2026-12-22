@@ -1,0 +1,37 @@
+{
+  "inputs": [
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "CLASS_METRICS_PRIVATE.csv",
+      "member_sha256": "9f6635e77a6c695a3ce1028ee454ae6dd03e57961aea524ed3aa3ad884b2df83",
+      "bytes": 387162
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "FUNCTION_BASIS_PRIVATE.csv",
+      "member_sha256": "fdf05470ffc3178580006f2daf3357164450b6249c52e71d40caf70949a05c8e",
+      "bytes": 7823
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/POLYGON_PROFILES_PRIVATE.csv",
+      "member_sha256": "030d8387c0ba87a780a0b18c51367941e0c806dff8ffaec449af77e464e05d27",
+      "bytes": 10284910
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/PAIR_SELECTION_PRIVATE.csv",
+      "member_sha256": "2bb649107f54829cedbf498670f21c6a39c388d45015900a59e27c865d4e7c3e",
+      "bytes": 2421
+    }
+  ],
+  "base_commit": "b24f83602604539b9976f5560ceeac5f4bdcdb95"
+}

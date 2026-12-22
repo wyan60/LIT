@@ -1,0 +1,12 @@
+{
+ "stage":"ES-M02-EV03","version":"0.1","base_commit":"b24f83602604539b9976f5560ceeac5f4bdcdb95",
+ "frozen_inputs":["EV01 class metrics and function basis","EV02 polygon profiles and pair selection"],
+ "series":["GH50_polygon","GH75_polygon"],"primary_series":"GH50_polygon",
+ "core":["price","forest_income","paddy_output","GH_output","commerce","industry","carbon","uptake"],
+ "secondary":["field_legacy","household_CO2","electric_CO2","rent_5pct"],
+ "class_association":"unweighted average-rank Spearman on 16 classes, area-weighted rank correlation sensitivity",
+ "polygon_association":"area-weighted midrank correlation; pooled ranks and within-class ranks (within-class ranks centered separately); price sensitivity on official-source-only polygons",
+ "zero_policy":"only explicit eligible_quantity=0 for additive account components (structural zero contribution, not actual absence); no missing eligible values imputed; field legacy partial and electricity supported only strict separate diagnostic",
+ "case_rule":"reuse EV02 selected examples; no new upstream processing; class comparison of all 16; no causality or global ranking",
+ "no_recalculation":true,"no_125m":true,"no_nexus":true
+}

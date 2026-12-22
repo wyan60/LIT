@@ -1,0 +1,8 @@
+/workspace/scratch/ec1a390ff7c5/ES-M02-EV03_tradeoffs_v0.1/make_report.py:21: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Noto Sans CJK JP.
+  def save(fig,name):fig.savefig(F/name,dpi=160,bbox_inches='tight',pad_inches=.18);plt.close(fig)
+/workspace/scratch/ec1a390ff7c5/ES-M02-EV03_tradeoffs_v0.1/make_report.py:21: UserWarning: Glyph 8322 (\N{SUBSCRIPT TWO}) missing from font(s) Noto Sans CJK JP.
+  def save(fig,name):fig.savefig(F/name,dpi=160,bbox_inches='tight',pad_inches=.18);plt.close(fig)
+Traceback (most recent call last):
+  File "/workspace/scratch/ec1a390ff7c5/ES-M02-EV03_tradeoffs_v0.1/make_report.py", line 114, in <module>
+    import markdown
+ModuleNotFoundError: No module named 'markdown'

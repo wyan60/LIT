@@ -73,3 +73,7 @@ LIT-ES-M02-EV02-001-D01,LIT-ES-M02-EV02-001,既存ポリゴン機能プロファ
 LIT-ES-M02-EV02-001-D02,LIT-ES-M02-EV02-001,16景観型×2系列×16分布指標 512行・18対照組,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,area_weighted_diagnostic_not_probability_sample
 LIT-ES-M02-EV02-001-D03,LIT-ES-M02-EV02-001,対照ポリゴン32件 GPKG・H27構成・図版8点,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,EPSG32654_WKB_cell_class_exact
 LIT-ES-M02-EV02-001-D04,LIT-ES-M02-EV02-001,9知識候補・32独立判読候補,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/KNOWLEDGE_CANDIDATES.csv,hypotheses_independent_review_NOT_PERFORMED
+LIT-ES-M02-EV03-001-D01,LIT-ES-M02-EV03-001,32景観型プロフィールと三軸比較,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,frozen_EV01_EV02_14519_polygon_area_aggregate
+LIT-ES-M02-EV03-001-D02,LIT-ES-M02-EV03-001,順位相関252行（集計尺度別・GH感度・価格由来限定）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,diagnostic_not_causal_or_probability_sample
+LIT-ES-M02-EV03-001-D03,LIT-ES-M02-EV03-001,256分母原単位分解・二次指標適用率,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,formula_readback_exact_no_missing_imputation
+LIT-ES-M02-EV03-001-D04,LIT-ES-M02-EV03-001,18既存対照事例再参照・7知識候補・6グラフ＋循環図,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/KNOWLEDGE_CANDIDATES.csv,hypotheses_independent_review_pending

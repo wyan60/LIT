@@ -127,3 +127,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 基準 `399bdfe75f6f6e3a77bc32f3aaaa30ee31903b00`。既存成果5 ZIPと表示原本のSHA照合、14,519行・512分布・18診断対照組・32固有ポリゴン。85機械チェック＋8 GIS表示チェック、WKB・CRS一致。図版8点と公開SVG、MD/HTML、実コード・設定・manifest・ログを保存。図版埋込とリンク静的照合、実ブラウザ未検証。Private ZIP39ファイルCRC/SHA・Libraryの2ファイル回読一致。公開は手法・知識候補のみ、非公開原本・数値・地図なし。
 - 9知識候補は科学採用前、独立判読32件は未実施。H27は推定入力、2015/2017時点差を区別。比較選択は極端対照で無作為標本ではない。125m・元計算・係数・分類は凍結。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json)。
 - 31ファイルのコミット `4b3355f97d3ab55af10fb5787d32ab7b454adae5` を全件blob SHA・内容回読一致、main更新成功・選択6ファイルmain回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/GITHUB_READBACK.json)。
+
+## 2026-12-22 ES-M02-EV03 v0.1
+- ユーザーのEV01/EV02中間判断：大きなミス・常識に反する説明不能な結果は見つからず。独立精度受入ではない。
+- 基準 `b24f83602604539b9976f5560ceeac5f4bdcdb95`、EV01/EV02 ZIP SHAとmember照合。14,519ポリゴン、32型・252関係・256分解・36対照役割、393機械チェック。既存値不変、125m未使用、科学的受入保留。図版6PNG目視、循環SVG XML・埋込原本一致。初回markdown依存欠落/CJK警告を解決、描画v0.1.2を採用、試行はPrivate ZIPに保管。実ブラウザ未確認。51ファイルCRC/SHA検証・2Library回読一致。公開は手法、コード、知識候補、概念図のみ、非公開原本数値なし。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json)。
