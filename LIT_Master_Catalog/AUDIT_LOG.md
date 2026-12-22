@@ -173,3 +173,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - Script208・Run175・Workflow37・Computation76行の現行台帳を選択検索し、Phase1/2代表工程の既存ID該当なし（履歴行を含む、全面のID体系受入ではない）。共通Method4候補、Viewer packaging Workflow1候補、GEE/LocalのImplementation関連7行を保存。既存ES計算台帳は不変。
 - 多様性のGEE/Local、隣接4近傍のGEE/Localの対応を提案。GEEライブとMac実再実行は未確認、正式Methodへの昇格は保留。凍結データ・コードの再実行なし。
 - [Method CSV](DM02_Computational_Inventory_v0.1/METHOD_CANDIDATES_v0.1.csv)・[実装関係CSV](DM02_Computational_Inventory_v0.1/METHOD_IMPLEMENTATION_LINKS_v0.1.csv)・[MD](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.md)・[HTML](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.html)・[SVG](DM02_Computational_Inventory_v0.1/DM02_3_METHOD_IMPLEMENTATION.svg)。
+
+
+## 2026-12-22 DM02-3 v0.2 Phase役割境界・共通資産と固有Method
+- ユーザー承認：Phase3はPhase2と計算・研究上の性質が異なる。計算資産の低重複を管理欠落と見なさず、共通Core（Data/Knowledge/原単位/Computation）の契約・依存関係を管理し、ES固有Method・シナリオを独立維持する。Phase1とPhase2の同種演算の共通Method検討とは別の問題と明確化。
+- [Phase境界CSV](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_MATRIX_v0.2.csv)、[MD](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.md)、[図版HTML](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.html)、[SVG](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_DIAGRAM_v0.2.svg)を追加。新規解析、再実行、正式Method/Script/Run変更なし。次はCross-phase Interface Matrix。
