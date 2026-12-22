@@ -151,3 +151,7 @@ LITの基本表現構成を①地図、②図表、③知識グラフ、④解�
 
 ## Phase3-6 P6-01 共通契約草案（2026-12-23）
 5領域（Viewer・LIT統合・知識グラフ・原単位DB・Tool Layer）の接続境界、既存ID維持、係数の非破壊シナリオ変更、Tool成果の受入gate、P6-T01〜07試験案を整理した設計草案。既存実装・係数・計算値は変更しない。DM02の5つの連動表現と共通研究Contextの決定に反しないよう、次版でContextインターフェースを明示する。[仕様MD](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.1.md)・[図版HTML](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.1.html)。実装・受入試験は未実施。
+
+
+## P6-01 v0.2 多主題・多尺度Data Core（2026-12-23）
+Data CoreをES専用でなく多主題・多尺度（景観、人口・世帯、経済、地価、地形、インフラ、評価結果）の基盤とする設計草案。Spatial Unit / Dataset / Crosswalk / Derived Datasetの4契約とDM02共通研究Context連携、P6-T08〜12を追加。2015/2020の125m人口・世帯国勢調査原資料は既に登録・CRC/SHA確認済み（LIT-SRC-ES-M02-EN03-MESH125-001、-D01/-D02）だが、共通GIS派生層は未作成・HOLD。既存EN03・EV01/A08は無変更。 [MD](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.2.md)・[図版HTML](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.2.html)。実装・科学的受入未実施。v0.1保持。
