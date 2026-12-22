@@ -4,3 +4,5 @@ LIT-REF-NEXUS-002,LIT-P3-ES-001,小田原ネクサス20220225,https://drive.goog
 LIT-REPORT-P2-VIII-001,LIT-P2-001,Phase2 Technical Report VIII,~/LIT/LIT_Phase2_v1.0/research_archive/Technical_Report_VIII_v1.0/report/index.html,historical_acceptance_record
 LIT-REF-KG-001,LIT-P2-001,GeoKnowledgeGraph Fujisawa v0.1,https://github.com/wyan60/note/tree/main/LIT_Landscape_Intelligence_Toolkit/LIT-P2/04_ontology,design_record_confirmed
 LIT-REF-P2-001,LIT-P2-001,Phase2統合報告入口,https://github.com/wyan60/note/blob/main/LIT_Landscape_Intelligence_Toolkit/LIT-P2/index.html,readme_reference
+LIT-REF-DM01-001,LIT-P3-ES-001,DM01資産知識演算統合技術報告,../reports/DM01_Asset_Knowledge_Computation_Report_v1.0.md,readback_verified
+LIT-REF-SPEC-006,LIT-P3-ES-001,LIT横断仕様v0.6補遺,../specifications/LIT_Cross_Phase_Specification_v0.6.md,readback_verified
