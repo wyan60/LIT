@@ -184,3 +184,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - L1 ToolからL2 Dataへの資産登録、L2 Data/Knowledge/原単位DB/ComputationのID連携、L3 Viewerの基準シナリオとoverride分離を提案。GEE現行実体、路線価通貨倍率、係数科学承認、ブラウザ実機は引き続きHOLD。
 - [Interface](DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv) [Gates](DM02_Interface_Contracts_v0.1/GATE_REGISTER_v0.1.csv) [MD](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.md) [図版HTML](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_Interface_Contracts_v0.1/DM02_4_INTERFACE_ARCHITECTURE.svg)。
 
+
+## 2026-12-22 DM02 Knowledge-centered AI Dialogue 上位原則
+- ユーザー判断：GeoAIはボトムアップ表現学習とトップダウン経験学習を統合し、地理的目的・認知・経験が問題設定と方法選択を方向づける。LITは結果を表示するだけでなく、対話を通じて問い・分析・解読・反例検証・人間判断・知識更新を実現する。
+- [MD](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.md) [図版HTML](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.html) [SVG](DM02_Knowledge_Dialogue_Principles_v0.1/DUAL_LEARNING_DIALOGUE.svg)を新規保存。L1/L2/L3・既存DM02-4契約の拡張方針とし、Knowledge CoreとAI Dialogue Engineは分離。計算資産、原単位DB、既存Viewerは変更なし。AI対話の実装・ブラウザ受入は未実施。
+
