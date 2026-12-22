@@ -178,3 +178,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 DM02-3 v0.2 Phase役割境界・共通資産と固有Method
 - ユーザー承認：Phase3はPhase2と計算・研究上の性質が異なる。計算資産の低重複を管理欠落と見なさず、共通Core（Data/Knowledge/原単位/Computation）の契約・依存関係を管理し、ES固有Method・シナリオを独立維持する。Phase1とPhase2の同種演算の共通Method検討とは別の問題と明確化。
 - [Phase境界CSV](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_MATRIX_v0.2.csv)、[MD](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.md)、[図版HTML](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.html)、[SVG](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_DIAGRAM_v0.2.svg)を追加。新規解析、再実行、正式Method/Script/Run変更なし。次はCross-phase Interface Matrix。
+
+## 2026-12-22 DM02-4 共通インターフェース契約 v0.1
+- 横断仕様v0.7、Phase境界v0.2、Data/Dependency/ES専門指標・原単位台帳を選択照合し、13インターフェース・10事前検証ゲートを設計。既存の原単位IDやPhase1/2/3資産、正式計算台帳は変更なし。Python/GEE/路線価Toolの実行、API/Viewer実装、GIS再計算なし。
+- L1 ToolからL2 Dataへの資産登録、L2 Data/Knowledge/原単位DB/ComputationのID連携、L3 Viewerの基準シナリオとoverride分離を提案。GEE現行実体、路線価通貨倍率、係数科学承認、ブラウザ実機は引き続きHOLD。
+- [Interface](DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv) [Gates](DM02_Interface_Contracts_v0.1/GATE_REGISTER_v0.1.csv) [MD](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.md) [図版HTML](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_Interface_Contracts_v0.1/DM02_4_INTERFACE_ARCHITECTURE.svg)。
+
