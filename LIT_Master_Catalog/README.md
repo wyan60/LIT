@@ -37,3 +37,6 @@ LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.m
 
 ## 横断設計
 [DM01技術報告](../reports/DM01_Asset_Knowledge_Computation_Report_v1.0.md)・[横断仕様v0.6補遺](../specifications/LIT_Cross_Phase_Specification_v0.6.md)。
+
+## 現行横断設計・演算再現性
+[報告v1.1](../reports/DM01_Asset_Knowledge_Computation_Report_v1.1.md)・[仕様v0.7](../specifications/LIT_Cross_Phase_Specification_v0.7.md)。[Script](SCRIPT_REGISTER.csv)、[Run](RUN_REGISTER.csv)、[Workflow](WORKFLOW_REGISTER.csv)、[Computation](COMPUTATIONAL_ASSET_REGISTER.csv) は初期空台帳。必要時のみ参照する。
