@@ -1,0 +1,59 @@
+{
+  "version": "0.7.0-diagnostic",
+  "pending_input": 187,
+  "prior_priority_preserved": 247,
+  "pending_numeric_boxes": 143,
+  "pending_multivote_boxes": 78,
+  "ai_visual_readable": 108,
+  "new_unique_text_coordinate_candidates": 104,
+  "new_ocr_visually_corroborated": 71,
+  "new_visual_only_hold": 33,
+  "new_verified_exact_ocr_bbox": 58,
+  "new_prior_estimated_bbox_corroborated": 13,
+  "pending_held_reasons": {
+    "unreadable_or_overlapping": 79,
+    "nearby_value_conflict": 1,
+    "same_annotation_duplicate": 3
+  },
+  "new_status": {
+    "text_candidate_link_proposed": 45,
+    "text_candidate_road_unresolved": 16,
+    "text_candidate_red_semantics_hold": 7,
+    "visual_only_hold": 33,
+    "text_candidate_road_conflict": 3
+  },
+  "new_verification": {
+    "visual_prior_ocr_exact": 13,
+    "visual_ocr_exact": 58,
+    "visual_only_hold": 33
+  },
+  "road_proposals_before": 424,
+  "new_distinct_road_proposal_count": 56,
+  "combined_nonconflicting_proposed_roads": 480,
+  "registered_text_points": 351,
+  "registered_text_boxes": 351,
+  "diagnostic_text_candidates_prior_plus_corroborated": 318,
+  "formal_price_approved": 0,
+  "municipal": {
+    "14207": {
+      "prior_priority": 110,
+      "new_corroborated": 32,
+      "new_visual_only_hold": 10,
+      "new_road_proposals": 24
+    },
+    "14321": {
+      "prior_priority": 124,
+      "new_corroborated": 37,
+      "new_visual_only_hold": 22,
+      "new_road_proposals": 30
+    },
+    "14215": {
+      "prior_priority": 13,
+      "new_corroborated": 2,
+      "new_visual_only_hold": 1,
+      "new_road_proposals": 2
+    }
+  },
+  "projected_crs": "32654",
+  "coord_status": "fixed displacement diagnostic; absolute position unapproved. Directed text azimuth clockwise from projected north, axial azimuth modulo 180. Prior boxes estimated, exact OCR boxes from word bounds."
+}

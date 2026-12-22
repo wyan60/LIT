@@ -1,0 +1,2 @@
+c12e52ce7186fa7ad409a007ba11abf3e5ff49d8c2d93a8a295f149f75b1ed48  ES-M02-A01_PRIVATE_oriented_text_report_v0.7.html
+98b3ee48b65c1f9c0a3d8b1be48326de0a9a9a96b448e986d838b18273425c61  ES-M02-A01_PRIVATE_oriented_text_register_v0.7.zip
