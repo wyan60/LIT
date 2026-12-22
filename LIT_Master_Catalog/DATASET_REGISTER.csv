@@ -22,3 +22,14 @@ LIT-SRC-ES-M02-002,LIT-P3-ES-001,茅ヶ崎地番図188488筆（非公開）,"../
 LIT-ES-M02-A01-D09,LIT-ES-M02-A01-001,統合14417線・10m代理面167245セル・距離と由来（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,byte_equal_readback_diagnostic_only
 LIT-ES-M02-A01-D10,LIT-ES-M02-A01-001,茅ヶ崎10037筆と10m筆比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,byte_equal_readback_diagnostic_not_verified_frontage
 LIT-ES-M02-A01-D11,LIT-ES-M02-A01-001,Z03×既存Fine15 339組集計（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,diagnostic_31_valid_zones_32_total
+LIT-ES-M02-A01-D12,LIT-ES-M02-A01-001,旧v0.5統合面と手動判読（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.5,historical_intermediate_archive_sha_recorded
+LIT-ES-M02-A01-D13,LIT-ES-M02-A01-001,v0.5.1ギャップ追加統合面（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.5.1,historical_surface_archive_sha_recorded
+LIT-ES-M02-A01-D14,LIT-ES-M02-A01-001,v0.6方向付き注記候補と道路提案（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.6,historical_intermediate_archive_sha_recorded
+LIT-ES-M02-A01-D15,LIT-ES-M02-A01-001,v0.6.1補完候補と道路対応（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.6.1,historical_intermediate_archive_sha_recorded
+LIT-ES-M02-A01-D16,LIT-ES-M02-A01-001,v0.6.2青線支持・424道路候補（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.6.2,historical_archive_sha_recorded
+LIT-ES-M02-A01-D17,LIT-ES-M02-A01-001,v0.7方向付き注記318・道路候補480（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.7,historical_archive_sha_recorded
+LIT-ES-M02-A01-D18,LIT-ES-M02-A01-001,v0.7.1保留文字回収・道路候補531（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.7.1,historical_archive_sha_recorded
+LIT-ES-M02-A01-D19,LIT-ES-M02-A01-001,v0.7.2注記375・道路候補553（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.7.2,REUSE_current_extraction_archive_sha_recorded
+LIT-ES-M02-A01-D20,LIT-ES-M02-A01-001,v0.7.3相対整合TIFFとQGIS比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.7.3,REUSE_current_alignment_archive_sha_recorded
+LIT-ES-M02-A01-D21,LIT-ES-M02-A01-001,v0.8-preflight地番図原本のCRS監査（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.8-preflight,REUSE_current_preflight_archive_sha_recorded
+LIT-ES-M02-A01-D22,LIT-ES-M02-A01-001,旧中間成果15件の補完保存（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json,byte_equal_readback_all_15
