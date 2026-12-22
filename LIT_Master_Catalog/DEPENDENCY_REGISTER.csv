@@ -1,0 +1,6 @@
+upstream_asset_id,downstream_asset_id,relationship,verification
+LIT-ARC-C11-001,LIT-ARC-P1-001,landscape classification and validation foundation,documented_lineage
+LIT-ARC-P1-001,LIT-P2-001,local implementation foundation,documented_lineage
+LIT-P2-001,LIT-P3-ES-001,data and viewer foundation,documented_lineage
+LIT-SRC-ES-M02-001,LIT-P3-ES-001,EC-01 land value input,source_register
+LIT-AGENT-001,LIT-P2-001,development and acceptance support,inventory_report
