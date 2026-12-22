@@ -161,3 +161,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - GitHub原本からP1-03e景観分類監査、P1-04d1構成/多様性、P1-04d2隣接、P2-07e1ローカル多様性再現、P2-07e6任意領域、P2-07f1 MapLibre生成コードを確認。P1-03e監査PASSとP1-04e1統合監査PASSの歴史的報告を回読。GEE実体、Mac実行、当時Export実行完了の全履歴は独立確認していない。
 - 同一演算方法に複数実装があること、Phase2 Shellの内包Python/JSを単体Shellだけで管理しないことを設計課題として抽出。上流計算再実行なし、正式Computation台帳への未検証昇格なし。
 - [6工程CSV](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_GAPS.csv)・[MD](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_DIAGRAM_v0.2.svg)。
+
+
+## 2026-12-22 DM02-2 v0.3 計算資産の再現性証跡
+- 既存Phase1 P1-03e/04e1監査JSON、Phase2 Technical Report III v1.1/IV、ENV-07e1実行ログ・summary・生成コード保存所在、ENV-07f1既存buildログと利用者ブラウザ合格記録を選択回読。6工程の過去証跡と未確認を分離して登録。P1-03eのExportタスク生成時点は登録保留だが後続Asset Catalogに登録記録あり（時系列として併記）。
+- 過去のPhase2 07e1–07e4比較96,624行・1,792,075属性・不一致0は歴史的成果であり今回再実行していない。Mac現在環境・GEEライブ・新規DM-T08/T09試験、科学的受入はHOLD。変更・再計算なし。
+- [証跡CSV](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_MATRIX_v0.3.csv)、[MD](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.md)、[図版HTML](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.html)、[図原本](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_DIAGRAM_v0.3.svg)。
