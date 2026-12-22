@@ -41,3 +41,4 @@ LIT-ES-M02-A02-D04,LIT-ES-M02-A02-001,Z03×16区分と区分別・Z03別経済�
 LIT-ES-M02-A03-D01,LIT-ES-M02-A03-001,H27市町所属格子と用途別面積・条件付き金額ラスタ（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,raster_readback_pass_unique_municipality_12_overlap_hold
 LIT-ES-M02-A03-D02,LIT-ES-M02-A03-001,PR9シナリオZ03・景観16・同質ポリゴン・市町集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,six_paths_conservation
 LIT-ES-M02-A03-D03,LIT-ES-M02-A03-001,H27×Fine15用途面積クロスウォーク（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,center_class_not_full_geometry_intersection
+LIT-ES-M02-A03-D04,LIT-ES-M02-A03-001,PR03訂正2バンドラスタと6系列差替表（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/RUN_MANIFEST.json,six_paths_conservation_raster_readback
