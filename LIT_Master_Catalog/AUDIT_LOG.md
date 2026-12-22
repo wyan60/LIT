@@ -115,3 +115,4 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 EN03 125mメッシュ改善候補（ユーザー判断）
 - 2015/2020国勢調査125m参考表ZIPと項目PDFの計4原本を受領。PDF定義・ヘッダ・ZIP CRC・提供ファイルSHAのみ確認し、[受領メタデータ](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/EN03_125M_REVISION_CANDIDATE.json)と関連台帳に登録。Library既存原本を再入庫せず、公開原本転載なし。
 - 全検証後の見直し方針決定までHOLD。空間処理・統計集計・メッシュ変換・原単位採用・既存計算変更を一切行っていない。EN03現行A08/EV01は凍結。
+- 受領索引と関連台帳8ファイルのコミット `9113246b6db773775087b803bc63480a34818b80` を全ファイル内容・blob SHA回読一致、main更新および受領索引・所在・OPEN_ISSUES再回読一致。
