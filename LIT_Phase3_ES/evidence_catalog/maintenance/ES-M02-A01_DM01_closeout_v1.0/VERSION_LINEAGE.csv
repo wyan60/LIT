@@ -1,0 +1,12 @@
+version,output_aggregate,stage,successor,decision
+0.5,53 image fragments; 13935 integrated lines,manual label/road review and original diagnostic surface,0.5.1,historical_intermediate
+0.5.1,82 image fragments; 13964 integrated lines,add eight gap panels; reuse official grid,0.6,historical_surface
+0.6,372 numeric hypotheses; 344 nonconflicting road proposals,oriented scan and candidate review,0.6.1,historical_intermediate
+0.6.1,488 numeric hypotheses; 382 nonconflicting road proposals,supplement and link review,0.6.2,historical_intermediate
+0.6.2,424 nonconflicting road proposals,blue stroke/ink and link refinement,0.7,historical
+0.7,318 diagnostic text; 480 road proposals,oriented pending boxes and OCR review,0.7.1,historical
+0.7.1,357 diagnostic text; 531 road fragments,native capture holding recovery,0.7.2,historical
+0.7.2,375 diagnostic text; 553 road fragments; 535 corroborated and 18 held,priority/holding audit and template review,0.7.3 and 0.8.0,REUSE_current_extraction
+0.7.3,relative QGIS frame passed user inspection,fixed shift without resampling; exact-copy raster,0.8.0,REUSE_current_alignment
+0.8-preflight,188488 parcel polygons; CRS hypothesis,parcel source audit only,0.8.0,REUSE_current_preflight
+0.8.0,14417 integrated segments; 167245 diagnostic cells; 10037 parcels,incremental nearest-road and parcel proxy; Z03/Fine15,none_frozen,FROZEN_diagnostic_not_production
