@@ -1,0 +1,159 @@
+{
+  "tool_id": "LIT-TOOL-ES-M02-001",
+  "workflow_id": "ES-M02-A01-W02",
+  "version": "0.8.0-frozen-diagnostic",
+  "prior_contract": "../ES-M02-A01_v0.3/tool/WORKFLOW_STAGE_MAP.json",
+  "stages": [
+    {
+      "stage": "T01",
+      "name": "capture grid / Viewer handoff",
+      "script_ids": [
+        "ES-M02-A01-S-REC-GRID",
+        "ES-M02-A01-S-REC-VIEWERGRID",
+        "ES-M02-A01-S-REC-VIEWERCENTER",
+        "ES-M02-A01-S-REC-VIEWERHTML"
+      ],
+      "action": "REUSE",
+      "output": "capture grid and actual image manifest",
+      "hold": "Mac live viewer rollout and capture-center ground truth"
+    },
+    {
+      "stage": "T02",
+      "name": "single image registration",
+      "script_ids": [
+        "ES-M02-A01-S-REC-REGISTER"
+      ],
+      "action": "REUSE",
+      "output": "relative image registration",
+      "hold": "original nine-control implementation/in-situ GCP incomplete"
+    },
+    {
+      "stage": "T03",
+      "name": "deduplication / mosaic / support",
+      "script_ids": [
+        "ES-M02-A01-S-V02-13",
+        "ES-M02-A01-S-V02-11",
+        "ES-M02-A01-S-V02-14"
+      ],
+      "action": "REUSE",
+      "output": "v0.2.1 remosaic and support",
+      "hold": "initial raw mosaic original code not recovered"
+    },
+    {
+      "stage": "T04",
+      "name": "color masks / skeleton / vector candidates",
+      "script_ids": [
+        "ES-M02-A01-S-REC-VECTOR",
+        "ES-M02-A01-S-V03-COLOR"
+      ],
+      "action": "REUSE",
+      "output": "v0.3 candidate vector and masks",
+      "hold": "original standalone mask code not found"
+    },
+    {
+      "stage": "T05",
+      "name": "official and relative frame alignment",
+      "script_ids": [
+        "ES-M02-A01-S-V03-ALIGN",
+        "ES-M02-A01-S-HIST-V073-ALIGN_FRAMES",
+        "ES-M02-A01-S-HIST-V073-COMPACT_EXACT_COPY"
+      ],
+      "action": "REUSE",
+      "output": "v0.7.3 fixed-frame TIFF; v0.7.2 GPKG for analysis",
+      "hold": "absolute position, not same as relative QGIS user PASS"
+    },
+    {
+      "stage": "T06a",
+      "name": "road-oriented OCR / supplemental OCR / stroke links",
+      "script_ids": [
+        "ES-M02-A01-S-HIST-V060-SCAN",
+        "ES-M02-A01-S-HIST-V060-LINK_REVIEW",
+        "ES-M02-A01-S-HIST-V061-SUPPLEMENT",
+        "ES-M02-A01-S-HIST-V061-LINK_REVIEW",
+        "ES-M02-A01-S-HIST-V062-STROKE_REFINE",
+        "ES-M02-A01-S-HIST-V062-SUPPORT_AUDIT"
+      ],
+      "action": "REUSE",
+      "output": "historical v0.6.2 review register",
+      "hold": "all road label truth not independently verified"
+    },
+    {
+      "stage": "T06b",
+      "name": "pending OCR / native captures / template / holds",
+      "script_ids": [
+        "ES-M02-A01-S-HIST-V070-PENDING_BOX_OCR",
+        "ES-M02-A01-S-HIST-V070-FINALIZE_PENDING",
+        "ES-M02-A01-S-HIST-V071-NATIVE_PATCH_OCR",
+        "ES-M02-A01-S-HIST-V071-FINALIZE_HOLDS",
+        "ES-M02-A01-S-HIST-V072-FINAL_ROUND_OCR",
+        "ES-M02-A01-S-HIST-V072-DIGIT_TEMPLATE_VALIDATION",
+        "ES-M02-A01-S-HIST-V072-DIGIT_TEMPLATE_TRIAL",
+        "ES-M02-A01-S-HIST-V072-FINALIZE_LAST_ROUND"
+      ],
+      "action": "REUSE",
+      "output": "v0.7.2 535 corroborated proposals and 18 HOLD; no OCR redo",
+      "hold": "remaining OCR and semantic holds not reopened"
+    },
+    {
+      "stage": "T07",
+      "name": "official datum and municipal boundary",
+      "script_ids": [
+        "ES-M02-A01-S-V02-06",
+        "ES-M02-A01-S-V02-09",
+        "ES-M02-A01-S-V02-17"
+      ],
+      "action": "REUSE",
+      "output": "official verified geographic representation and prior grid",
+      "hold": "currency/unit and licence not approved"
+    },
+    {
+      "stage": "T08",
+      "name": "diagnostic grid sensitivity and prior 10m output",
+      "script_ids": [
+        "ES-M02-A01-S-V080-SURFACE"
+      ],
+      "action": "REUSE",
+      "output": "v0.8.0 10m proxy + distance and provenance; Z03/Fine15",
+      "hold": "distance cutoff / revised 16 classification / homogeneous polygon evaluation"
+    },
+    {
+      "stage": "T09",
+      "name": "price integration and parcel comparison",
+      "script_ids": [
+        "ES-M02-A01-S-HIST-V08P-PARCEL_AUDIT",
+        "ES-M02-A01-S-V080-SURFACE",
+        "ES-M02-A01-S-V080-PARCEL"
+      ],
+      "action": "REUSE_FROZEN_DIAGNOSTIC",
+      "output": "v0.8.0 road, parcel GPKG and TIF",
+      "hold": "production price, absolute parcel position, frontage, threshold, unit; no new calculation"
+    },
+    {
+      "stage": "T10",
+      "name": "diagnostic viewer export",
+      "script_ids": [
+        "ES-M02-A01-S-V02-31",
+        "ES-M02-A01-S-V02-32",
+        "ES-M02-A01-S-V02-30"
+      ],
+      "action": "HOLD_PRODUCTION",
+      "output": "old diagnostic overlays retained",
+      "hold": "main Viewer v0.8.0 integration not executed"
+    },
+    {
+      "stage": "T11",
+      "name": "agent handoff / inventory and reporting gate",
+      "script_ids": [
+        "ES-M02-A01-S-V03-GATE",
+        "ES-M02-A01-S-V03-GATETEST",
+        "ES-M02-A01-S-V03-HANDOFF",
+        "ES-M02-A01-S-DM01-AUDIT",
+        "ES-M02-A01-S-DM01-CATALOG-R1"
+      ],
+      "action": "REUSE",
+      "output": "versioned manifests, checksum indexed outputs, future reuse gate",
+      "hold": "execution replay of entire tool not performed"
+    }
+  ],
+  "instruction": "Do not rerun by default; match version/input/code/config/hash and validation. No new changes to frozen surface."
+}
