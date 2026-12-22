@@ -60,3 +60,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 凍結v0.8.0の地価代理面・C11/Z03格子・既存C12 GH315候補形状を再利用。A01の道路・地価面再計算なし。167,245セル・面積保存、GH50/75%比較、4近傍同質ポリゴン2案7,255/7,264件、Z03×16区分352行、両系列の地価代理集計一致を確認。GHコード160・分類閾値・近傍・価格単位・収益率は未承認。
 - 6実コード・6run登録。報告補正r1失敗1件を保存、r2成功。GIS成果再計算なし。Private Library ZIP/HTML完全バイト一致、図版・リンク静的検証。実ブラウザ未確認。
 - [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/PROGRESS.md)。
+
+## 2026-12-22 EC-02 仮説パラメータへの利用者了承
+- 5%は仮説として利用者了承。基準シナリオ5%・既存3%/7%感度を維持。実測収益率や正式価格の承認ではない。GH分類・近傍等の個別承認は別途。評価成果・コード・凍結地価面は無変更、再計算なし。[判断記録](../LIT_Phase3_ES/evidence_catalog/maintenance/DECISION_LOG.md)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/PROGRESS.md)。
