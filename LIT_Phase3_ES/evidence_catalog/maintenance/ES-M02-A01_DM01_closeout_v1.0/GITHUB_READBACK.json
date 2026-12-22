@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-22 JST",
+  "verified_commit": "659e7b78d3393d97a8efe27c11a317a0f37359ef",
+  "files_checked": 33,
+  "exact_content_matches": 33,
+  "public_files_new": 17,
+  "catalog_files_updated": 16,
+  "script_sha_and_stage_reference_checks": "PASS",
+  "historical_script_rows_added": 43,
+  "historical_run_rows_added": 30,
+  "closeout_script_rows_added": 4,
+  "closeout_run_rows_added": 4,
+  "recovered_private_originals": 15,
+  "html_links": "7 targets exist; embedded figure SVGs 2 rendered via Inkscape and visually reviewed; full browser display not verified",
+  "checks": [
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/ARCHIVE_REGISTER.csv",
+      "blob_sha": "1f56be303fbbca81cd020d25c5864b8faa653c07",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md",
+      "blob_sha": "0823bfdbb7211f53fbcb122aa559a3e973e3e824",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json",
+      "blob_sha": "c9eea23d6d67469c3f2bba59f9fb99b2cb78b811",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RUN_LOG_MEMBER_REGISTER.csv",
+      "blob_sha": "22e2d686150cbdfac8215747af23cff2a47ca0fa",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/SCRIPT_MEMBER_REGISTER.csv",
+      "blob_sha": "c3fce86732762d8b23905084391ffb4baeb933f3",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/SUMMARY.json",
+      "blob_sha": "54170cde67570c18140adc59efb04cc0e675f9b7",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.html",
+      "blob_sha": "d714691d607052f36293648fcf9a45dcad2dc829",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md",
+      "blob_sha": "50f95ac93b30ca9d84400a172b33e49bd8e5206d",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv",
+      "blob_sha": "c860796bb4b16c97f380a7fa9be71fa00616f12a",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json",
+      "blob_sha": "84b9eded2ffde3e9fc417022e24260361bcfe634",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/frozen_workflow.svg",
+      "blob_sha": "8c233776fbfb831ad7139b543c53293510a327df",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/inventory_disposition.svg",
+      "blob_sha": "d788ecdc49b915e31ac4170c11c1a52d5b7e1348",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/audit_inventory.py",
+      "blob_sha": "6680197208833da1d2d4ac5ad308353c3253bd68",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/build_catalog.py",
+      "blob_sha": "27929f2c68ccadf651b8bd06c358587d66455a07",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/build_catalog_r1.py",
+      "blob_sha": "29eebccba3abb16b05e6e78a71309f20eda48a28",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/package_closeout.py",
+      "blob_sha": "7a2a282578f89a2d950cb439ad8f607881b75b0d",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json",
+      "blob_sha": "1274144d53f997b4ee2496de7e85423af276f714",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/SCRIPT_REGISTER.csv",
+      "blob_sha": "d145f61fb10fcf3888689114449061f2dd10f1ab",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/RUN_REGISTER.csv",
+      "blob_sha": "ce735962815c877b67a6af994e55402d6f2c3ec6",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/WORKFLOW_REGISTER.csv",
+      "blob_sha": "df8f27a47a50176793215cceb248c2d0f32c9f98",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv",
+      "blob_sha": "5e15b2c12feb0e78249efb96c9f114076785dc98",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/DATASET_REGISTER.csv",
+      "blob_sha": "cb092965e641355d03d4cdfff554271b5525ccd4",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/ASSET_REGISTER.csv",
+      "blob_sha": "0a9db04da336b9f383816e5ffff2e229f0ca948e",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/LOCATION_REGISTER.csv",
+      "blob_sha": "d28123b787ee098fbe016d6c138549f1c05d71f6",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/DEPENDENCY_REGISTER.csv",
+      "blob_sha": "ede90f444042acb44c6836177e506d14983ab668",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/OPEN_ISSUES.csv",
+      "blob_sha": "3387e9ea38d7982c7b2e0da17a007f221cadcf3f",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/AUDIT_LOG.md",
+      "blob_sha": "bed257b313a244fa16b2f6c372b54819cdc3b7c0",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Master_Catalog/README.md",
+      "blob_sha": "2e717d9f1c51c948dc3d2955fe173e86fb29fac5",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/README.md",
+      "blob_sha": "34a3e43ab12fa8211c73f206348cf565b00ee5e4",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/STAGE_REGISTER.md",
+      "blob_sha": "0099e7ea6eb1c00c57b2fbc7e5f1d1d9fb6d22a4",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/STAGE_REGISTER_AUDIT.csv",
+      "blob_sha": "8e0a8460cc184547193a444b19144115b38ee442",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/DECISION_LOG.md",
+      "blob_sha": "1e31e5adffb45e3e3d01ac712a326bf451eb32a8",
+      "exact_content_match": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md",
+      "blob_sha": "de39122c605b0eeb7c38591363becdb82c601fcf",
+      "exact_content_match": true
+    }
+  ]
+}
