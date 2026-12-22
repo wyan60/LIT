@@ -1,0 +1,31 @@
+{
+  "computational_artifacts": 21,
+  "management_artifacts": 2,
+  "archives": 23,
+  "zip_members": 418,
+  "metric_rows": 36,
+  "indicators": 12,
+  "role_counts": {
+    "CURRENT_DIAGNOSTIC": 14,
+    "SENSITIVITY": 12,
+    "REFERENCE_NONADDITIVE": 1,
+    "SUPERSEDED_LEGACY": 3,
+    "REFERENCE": 2,
+    "HOLD": 2,
+    "AUXILIARY": 2
+  },
+  "historical_parallel_total_rows": 81,
+  "series_locators": 35,
+  "NULL_rows": 2,
+  "upstream_recomputed": false,
+  "scientific_approval": false,
+  "input_hashes_unchanged": true,
+  "sqlite_integrity": "PASS",
+  "zip_crc": "PASS",
+  "source_member_joins": "PASS",
+  "old_Library_fresh_readback": "NOT_PERFORMED",
+  "HTML_static_embeds_and_links": "PASS",
+  "actual_browser": "NOT_VERIFIED",
+  "private_figures": 3,
+  "public_figures": 1
+}

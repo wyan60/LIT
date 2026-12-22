@@ -59,3 +59,8 @@ LIT-ES-M02-A07-001-D02,LIT-ES-M02-A07-001,10m PR05/06 GISと6系列CSV（非公�
 LIT-ES-M02-A08-001-D01,LIT-ES-M02-A08-001,国勢調査2015第8表・同年神奈川県境界と合算照合,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_MANIFEST.json,official_source_hash_and_K14_31_zone_match
 LIT-ES-M02-A08-001-D02,LIT-ES-M02-A08-001,EN03・EN04電力10m GISと6系列集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/RUN_MANIFEST.json,six_series_6_bands_readback_PASS
 LIT-ES-M02-A08-001-D03,LIT-ES-M02-A08-001,2015市町別農業産出額と露地施設作付面積監査,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/PR03_SOURCE_AUDIT.csv,official_source_vegetable_facility_suppressed
+LIT-DM01-ES-M02-003-D01,LIT-DM01-ES-M02-003,12指標36シナリオの現行候補・代替・保留索引,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv,36_rows_12_indicators_archive_member_join_PASS
+LIT-DM01-ES-M02-003-D02,LIT-DM01-ES-M02-003,A01〜A08 21計算成果＋2管理成果のアーカイブ索引,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/ARCHIVE_INDEX.csv,23_SHA_418_member_index_CRC_PASS
+LIT-DM01-ES-M02-003-D03,LIT-DM01-ES-M02-003,GIS・単位系列・原単位参照索引,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/SERIES_LOCATOR.csv,35_exact_archive_member_locators
+LIT-DM01-ES-M02-003-D04,LIT-DM01-ES-M02-003,非公開SQLite結果カタログ・A05旧集計81行・図版原本,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,SQLite_integrity_2_NULL_Library_byte_equal
+LIT-DM01-ES-M02-003-D05,LIT-DM01-ES-M02-003,工程別実装資産棚卸し,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/STAGE_REGISTER_COUNTS.csv,182_script_149_run_29_workflow_56_computation_rows_at_base

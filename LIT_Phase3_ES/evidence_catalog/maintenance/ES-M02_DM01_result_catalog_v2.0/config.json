@@ -1,0 +1,10 @@
+{
+  "version": "2.0",
+  "stage": "ES-M02-DM01-RESULT-CATALOG",
+  "base_commit": "9821afb65150e60a8184344e0509d923d2f0dbb6",
+  "checkpoint": "ES-M02_DM01_checkpoint_v1.0",
+  "increments": {"A07":"ES-M02-A07_completion_preflight_v0.1", "A08":"ES-M02-A08_remaining_candidates_v0.1"},
+  "selection_policy": "Latest diagnostic by metric and scope, not scientific adoption. Historical or sensitivity rows retained. Missing is NULL, no new GIS computation, no mixed-unit or parallel-series summation.",
+  "source_preference": ["A05 archived totals", "A07 archived scenario summary", "A08 archived summary"],
+  "upstream_recomputed": false
+}

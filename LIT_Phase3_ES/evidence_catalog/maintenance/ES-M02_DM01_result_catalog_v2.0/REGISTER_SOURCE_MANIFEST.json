@@ -1,0 +1,26 @@
+{
+  "base_commit": "9821afb65150e60a8184344e0509d923d2f0dbb6",
+  "registers": {
+    "SCRIPT_REGISTER.csv": {
+      "sha256": "846ef550c3638921b7126304f0a7a0c0811bd4a406e59af02344c0c63d88e1aa",
+      "bytes": 44983
+    },
+    "RUN_REGISTER.csv": {
+      "sha256": "c68c35ce0933724759787f9f67b5afac0a9e2e068c19f9aa86824470e9dd3cc4",
+      "bytes": 29630
+    },
+    "WORKFLOW_REGISTER.csv": {
+      "sha256": "b42c116469a0503ba08a9dcd5495a7127f9cc5cdf2243123f1677e9b0787ed63",
+      "bytes": 7560
+    },
+    "COMPUTATIONAL_ASSET_REGISTER.csv": {
+      "sha256": "3995251e703402790ba4221d35f8bd8258a6a998fd3eadd603992e1fcdde59ce",
+      "bytes": 13426
+    },
+    "OPEN_ISSUES.csv": {
+      "sha256": "2e2dfa8b2e293f043ac45ffa99fc915325199e99ba2e5679c4d9f907ea452e46",
+      "bytes": 6205
+    }
+  },
+  "scope": "prefix ES-M02-A01 through A08; prior checkpoint separate, issue records not open count"
+}

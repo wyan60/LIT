@@ -102,3 +102,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-A08 v0.1
 - 既存格子・A04電力・A03訂正・K14を再利用。2015国勢調査第8表・境界公表原典からEN03新規配分、K14全31ゾーン一致、6系列・6バンド保存／回読PASS。EN04は電力のみFY2015供給者仮定換算。PR03は2015原典4市町施設野菜面積Xを確認し残差HOLD・参考上限非採用、秘匿逆算なし。初回境界検索パラメータ修正・KEY_CODE探索失敗を記録。非公開Library2件回読一致、実ブラウザHOLD。 [報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/TECHNICAL_REPORT_JA.md)。
 - A08成果・台帳34ファイルをコミット `743a4dfdc67b6a56873bd447c8952723ba0e9162` のblob SHA・内容で全件一致。main移動成功後manifest・PR03監査・所在・監査台帳の回読一致確認。
+
+## 2026-12-22 ES-M02 DM01 result catalog v2.0
+- 基準コミット `9821afb65150e60a8184344e0509d923d2f0dbb6`。A01〜A08既存21成果＋管理2成果の登録SHA/既回読コピー一致・ZIP CRC、418メンバーSHA、12指標36行・81旧系列行・参照35件、SQLite integrity/NULL2行PASS。上流再計算なし。旧Library今回の新規回読なし。
+- 新規Library ZIP/図版HTMLの実保存・回読双方byte_equal（SHAはmanifest）。公開MD/HTML・図版原本・コード・設定・ログ・入力manifestと横断台帳を登録。科学的正式承認なし、実ブラウザ未確認。

@@ -1,0 +1,6 @@
+{
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "platform": "Linux",
+  "dependencies": "Python stdlib only"
+}

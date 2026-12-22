@@ -1,0 +1,91 @@
+{
+  "stage": "ES-M02-DM01-RESULT-CATALOG",
+  "version": "2.0",
+  "date_JST": "2026-12-22",
+  "base_commit": "9821afb65150e60a8184344e0509d923d2f0dbb6",
+  "status": "inventory_complete_diagnostic_not_scientific_approval",
+  "config": "config.json",
+  "inputs": [
+    "INPUT_MANIFEST.json",
+    "REGISTER_SOURCE_MANIFEST.json"
+  ],
+  "validation": {
+    "computational_artifacts": 21,
+    "management_artifacts": 2,
+    "archives": 23,
+    "zip_members": 418,
+    "metric_rows": 36,
+    "indicators": 12,
+    "role_counts": {
+      "CURRENT_DIAGNOSTIC": 14,
+      "SENSITIVITY": 12,
+      "REFERENCE_NONADDITIVE": 1,
+      "SUPERSEDED_LEGACY": 3,
+      "REFERENCE": 2,
+      "HOLD": 2,
+      "AUXILIARY": 2
+    },
+    "historical_parallel_total_rows": 81,
+    "series_locators": 35,
+    "NULL_rows": 2,
+    "upstream_recomputed": false,
+    "scientific_approval": false,
+    "input_hashes_unchanged": true,
+    "sqlite_integrity": "PASS",
+    "zip_crc": "PASS",
+    "source_member_joins": "PASS",
+    "old_Library_fresh_readback": "NOT_PERFORMED",
+    "HTML_static_embeds_and_links": "PASS",
+    "actual_browser": "NOT_VERIFIED",
+    "private_figures": 3,
+    "public_figures": 1
+  },
+  "private_artifacts": {
+    "ES-M02_DM01_PRIVATE_result_catalog_v2.0.zip": {
+      "bytes": 422437,
+      "sha256": "90009449bb489a83ec92a23f8c84b1a8630b9fd3fcd768b1fada26e7b0d13bf5",
+      "readback": "byte_equal"
+    },
+    "ES-M02_DM01_PRIVATE_result_catalog_report_v2.0.html": {
+      "bytes": 217891,
+      "sha256": "3d2e05501ba1fdb7cf7b6890e8e2e887152c63daa593aa709d98640fdb2500cd",
+      "readback": "byte_equal"
+    }
+  },
+  "workflow_files": {
+    "build_catalog.py": {
+      "bytes": 24511,
+      "sha256": "586dfb890eef3d3b0cbcfedae9ded796984ea3bdf059577ffa307c9a592a30f2"
+    },
+    "register_counts.py": {
+      "bytes": 1489,
+      "sha256": "8af45556852818f53f49df5169c2ca7e4221aa96d21007f0b48b6b4d8301a1b5"
+    },
+    "package_catalog.py": {
+      "bytes": 1398,
+      "sha256": "96e0cc37027196d0647102dacc337d140dbd9e0cbea964c2534cbfb3edaf904c"
+    },
+    "config.json": {
+      "bytes": 634,
+      "sha256": "49bf41f63ce603fec22d49ecbf15e9228a2da10dbbef5b93bd9bc5b9ab0d5174"
+    },
+    "build_catalog.log": {
+      "bytes": 776,
+      "sha256": "baf227110facabf1402edb4480426d4ce50510545a55ce1110d403537bcebdb1"
+    },
+    "register_counts.log": {
+      "bytes": 114,
+      "sha256": "52462286036585663d8626a7430255f04e791f333e41e03c0d42c6ee8a86da9a"
+    },
+    "package_catalog.log": {
+      "bytes": 311,
+      "sha256": "455842fdae82984ed1813e0a3d31f4bbf5da18573d913459cd3400b135088af2"
+    }
+  },
+  "decision": "DECISIONS.md",
+  "base_stage_register_counts": "STAGE_REGISTER_COUNTS.csv",
+  "public_report": "TECHNICAL_REPORT_JA.html",
+  "private_catalog": "RESULT_CATALOG_PRIVATE.sqlite inside ZIP",
+  "actual_browser": "HOLD: /usr/bin/chromium launcher present, binary missing; embedded source and internal anchors static PASS",
+  "old_originals": "existing prior readback local copies rehashed; no new upstream calculation or new old Library fetch"
+}

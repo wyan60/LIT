@@ -38,3 +38,5 @@ ES-M02-A08-I01,LIT-ES-M02-A08-001,PR03施設野菜面積4市町秘匿・非施�
 ES-M02-A08-I02,LIT-ES-M02-A08-001,EN03面積均等配分妥当性・年度差・K19系譜,open,独立参照と係数審査
 ES-M02-A08-I03,LIT-ES-M02-A08-001,EN04全燃料・用途分母・契約不明,open,許諾済み燃料別集計と用途分母照合
 ES-M02-A08-I04,LIT-ES-M02-A08-001,HTML実ブラウザ描画,open,Mac実機表示（静的埋込み原本一致済）
+ES-M02-DM01-RESULT-CATALOG-I01,LIT-DM01-ES-M02-003,A05 Viewer・A06プロファイルはA07/A08追加前のスナップショット,open,次工程で差分参照による統合更新（上流再計算なし）
+ES-M02-DM01-RESULT-CATALOG-I02,LIT-DM01-ES-M02-003,図版HTML実ブラウザ表示未確認,open,Mac実機表示; 静的図版/リンク照合済

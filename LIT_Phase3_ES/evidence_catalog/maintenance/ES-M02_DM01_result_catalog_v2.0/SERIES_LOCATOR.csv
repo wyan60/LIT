@@ -1,0 +1,36 @@
+stage,archive_name,member,scope,role
+A05,ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip,evaluation_PRIVATE.sqlite,A05 Z03 / GH50 / GH75,baseline snapshot; A07/A08 update separately
+A05,ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip,evaluation_values_PRIVATE.csv,A05 Z03 / GH50 / GH75,baseline snapshot; A07/A08 update separately
+A05,ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip,evaluation_units_PRIVATE.csv,A05 Z03 / GH50 / GH75,baseline snapshot; A07/A08 update separately
+A05,ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip,parallel_totals_PRIVATE.csv,A05 Z03 / GH50 / GH75,baseline snapshot; A07/A08 update separately
+A05,ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip,viewer_payload_PRIVATE.json,A05 Z03 / GH50 / GH75,baseline snapshot; A07/A08 update separately
+A06,ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip,profile_units_PRIVATE.csv,stock-flow profiles,historical A05 snapshot; not refreshed with A07/A08
+A06,ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip,profile_values_PRIVATE.csv,stock-flow profiles,historical A05 snapshot; not refreshed with A07/A08
+A06,ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip,zone_class_composition_PRIVATE.csv,stock-flow profiles,historical A05 snapshot; not refreshed with A07/A08
+A06,ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip,GH50_GH75_sensitivity_PRIVATE.csv,stock-flow profiles,historical A05 snapshot; not refreshed with A07/A08
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,Z03_PR0506_PRIVATE.csv,Z03,latest PR05/06 diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,Z03_class16_PR0506_PRIVATE.csv,Z03_class16,latest PR05/06 diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,class16_PR0506_PRIVATE.csv,class16,latest PR05/06 diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,GH50_polygon_PR0506_PRIVATE.csv,GH50_polygon,latest PR05/06 diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,GH75_polygon_PR0506_PRIVATE.csv,GH75_polygon,latest PR05/06 diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,municipality_H27_PR0506_PRIVATE.csv,municipality_H27,latest PR05/06 diagnostic
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,Z03_EN_increment_PRIVATE.csv,Z03,EN03 allocation / EN04 electricity conditional
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,Z03_Fine15_EN_increment_PRIVATE.csv,Z03_Fine15,EN03 allocation / EN04 electricity conditional
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,GH50_polygon_EN_increment_PRIVATE.csv,GH50_polygon,EN03 allocation / EN04 electricity conditional
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,GH75_polygon_EN_increment_PRIVATE.csv,GH75_polygon,EN03 allocation / EN04 electricity conditional
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,Z03_GH50_class16_EN_increment_PRIVATE.csv,Z03_GH50_class16,EN03 allocation / EN04 electricity conditional
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,Z03_GH75_class16_EN_increment_PRIVATE.csv,Z03_GH75_class16,EN03 allocation / EN04 electricity conditional
+A01,ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip,GIS_and_report/landprice_surface_10m_v080_DIAGNOSTIC_PRIVATE.tif,10m land-price,original frozen diagnostic
+A01,ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip,GIS_and_report/integrated_road_segments_v080_DIAGNOSTIC_PRIVATE.gpkg,road segments,original frozen diagnostic
+A01,ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip,GIS_and_report/chigasaki_parcel_proxy_v080_DIAGNOSTIC_PRIVATE.gpkg,parcels,original frozen diagnostic
+A02,ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip,GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif,landscape 16,candidate class grid
+A02,ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip,GIS_and_report/homogeneous_polygons_candidates_PRIVATE.gpkg,GH50/GH75,candidate polygon IDs
+A03,ES-M02-A03_PRIVATE_productivity_v0.1.zip,GIS_and_report/PR_denominator_and_proxy_PRIVATE.tif,productivity,original except PR03 correction; A07 increments separate
+A03-correction,ES-M02-A03_PRIVATE_PR03_correction_v0.1.1.zip,correction/PR03_replacement_PRIVATE.tif,PR03,legacy diagnostic only; nonfacility HOLD
+A04,ES-M02-A04_PRIVATE_environment_v0.1.zip,GIS_and_report/EN_cell_diagnostic_PRIVATE.tif,environment,original diagnostic
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,PR0506_municipal2015_PRIVATE.tif,10m PR05/06,latest candidate raster
+A07,ES-M02-A07_PRIVATE_PR0506_v0.1.zip,workflow/COEFFICIENT_CANDIDATES.csv,municipal coefficient candidates,not approved
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,EN03_EN04_increment_PRIVATE.tif,10m EN03 / EN04,latest 6-band candidate raster
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,PR03_SOURCE_AUDIT.csv,PR03 source audit,HOLD; no residual
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,PR03_ROI_CEILING_PRIVATE.csv,PR03 gross ceiling,reference only; never substitute or add
+A08,ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip,workflow/SOURCE_MANIFEST.json,original source lineage,private original snapshots

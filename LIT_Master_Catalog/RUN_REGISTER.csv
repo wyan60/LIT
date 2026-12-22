@@ -152,3 +152,6 @@ ES-M02-A08-R-EN,ES-M02-A08-S-EN,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/E
 ES-M02-A08-R-PR,ES-M02-A08-S-PR,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/RUN_MANIFEST.json,ES-M02-A08,0,source_audit_PASS_nonfacility_HOLD
 ES-M02-A08-R-REPORT,ES-M02-A08-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/RUN_MANIFEST.json,ES-M02-A08,0,1_public_3_private_figures_static_PASS_browser_HOLD
 ES-M02-A08-R-PACKAGE,ES-M02-A08-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/RUN_MANIFEST.json,ES-M02-A08,0,47_members_CRC_2_Library_byte_equal
+ES-M02-DM01-RESULT-CATALOG-R-CATALOG,ES-M02-DM01-RESULT-CATALOG-S-CATALOG,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,archive_crc_SHA_SQLite_NULL_member_link_PASS
+ES-M02-DM01-RESULT-CATALOG-R-COUNTS,ES-M02-DM01-RESULT-CATALOG-S-COUNTS,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,baseline_register_counts_PASS
+ES-M02-DM01-RESULT-CATALOG-R-PACKAGE,ES-M02-DM01-RESULT-CATALOG-S-PACKAGE,2.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/RUN_MANIFEST.json,ES-M02-DM01-RESULT-CATALOG,0,zip_member_SHA_2_Library_byte_equal
