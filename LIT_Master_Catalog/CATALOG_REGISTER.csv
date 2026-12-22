@@ -1,0 +1,8 @@
+asset_id,catalog,location_type,locator,role
+LIT-ARC-C11-001,SHA256SUMS,Drive,GeoAI Platform/C_series/C11_C12_Research_Archive/C11_C12_Research_Archive_完全版/SHA256SUMS.txt,509 historical checksums
+LIT-ARC-P1-001,Asset Catalog,GitHub,https://github.com/wyan60/note/blob/main/C_series_geofm_japan/LIT_Landscape_Intelligence_Toolkit/LIT-P1_GEE_Beta/LIT-P1-07_Reports/data/LIT-P1-07_Asset_Catalog_v01.json,asset index
+LIT-P2-001,Release Manifest,Mac,~/LIT/LIT_Phase2_v1.0/release/release_manifest.json,release index
+LIT-P2-001,Formal Acceptance,Mac,~/LIT/LIT_Phase2_v1.0/documentation/FORMAL_ACCEPTANCE.md,current acceptance
+LIT-P3-ES-001,ES Evidence Catalog,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog,public specialist catalog
+LIT-P3-ES-001,LIT_ES_MASTER,Mac,~/LIT/LIT_Phase3_ES/evidence_catalog/LIT_ES_MASTER,local specialist catalog
+LIT-SRC-ES-M02-001,Fujisawa Source Register,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/ES_M02_FUJISAWA_ROSENKA_SOURCE_REGISTER_v01.csv,source metadata
