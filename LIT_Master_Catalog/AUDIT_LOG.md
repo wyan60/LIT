@@ -63,3 +63,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 EC-02 仮説パラメータへの利用者了承
 - 5%は仮説として利用者了承。基準シナリオ5%・既存3%/7%感度を維持。実測収益率や正式価格の承認ではない。GH分類・近傍等の個別承認は別途。評価成果・コード・凍結地価面は無変更、再計算なし。[判断記録](../LIT_Phase3_ES/evidence_catalog/maintenance/DECISION_LOG.md)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/PROGRESS.md)。
+## ES-M02-A03 v0.1（2026-12-22）生産性診断
+- A02格子・GH被覆・既存同質ポリゴンID・C11 H27参照を再利用。H27市町所属だけ新規付与。PR6指標9シナリオを条件付き実行し6経路の面積・金額代理総量一致。PR03/05/06藤沢旧係数限定、GH-A/B 3仮説は正式HOLD、GH-C未算入。異年度・売上・出荷額は合算せず、正式採用なし。A01/A02・原単位DB無変更。
+- 4実コード・4run・3再利用演算。Private Library ZIP/HTML回読バイト一致、図版4点目視、HTML静的検査。ブラウザ実行環境なし。[報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json)。
