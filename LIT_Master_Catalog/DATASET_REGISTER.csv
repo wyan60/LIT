@@ -18,3 +18,7 @@ LIT-ES-M02-A01-D05,LIT-ES-M02-A01-001,"新モザイク色線候補・細線・5,
 LIT-ES-M02-A01-D06,LIT-ES-M02-A01-001,空間holdout位置診断・既存OCR候補371件の相対線対応（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,global_shift_rejected_no_price_or_road_approval
 LIT-ES-M02-A01-D07,LIT-ES-M02-A01-001,"局所照合6タイル・固定移動転用5,893点・候補線36目視分類（非公開）",../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4/RUN_MANIFEST.json,private_readback_diagnostic_only
 LIT-ES-M02-A01-D08,LIT-ES-M02-A01-001,Tile 05・06の固定移動/行政界条件付き比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,private_readback_diagnostic_only
+LIT-SRC-ES-M02-002,LIT-P3-ES-001,茅ヶ崎地番図188488筆（非公開）,"../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/PROGRESS.md",private_source_CRShypothesis_no_price_attribute
+LIT-ES-M02-A01-D09,LIT-ES-M02-A01-001,統合14417線・10m代理面167245セル・距離と由来（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,byte_equal_readback_diagnostic_only
+LIT-ES-M02-A01-D10,LIT-ES-M02-A01-001,茅ヶ崎10037筆と10m筆比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,byte_equal_readback_diagnostic_not_verified_frontage
+LIT-ES-M02-A01-D11,LIT-ES-M02-A01-001,Z03×既存Fine15 339組集計（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,diagnostic_31_valid_zones_32_total
