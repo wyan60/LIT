@@ -1,0 +1,12 @@
+asset_id,location_type,locator,role,verification
+LIT-ARC-C11-001,GitHub,https://github.com/wyan60/note/tree/main/C_series_geofm_japan,research_records,tree_confirmed
+LIT-ARC-C11-001,Drive,GeoAI Platform/C_series/C11_C12_Research_Archive,archive,listing_confirmed
+LIT-ARC-P1-001,GitHub,https://github.com/wyan60/note/tree/main/C_series_geofm_japan/LIT_Landscape_Intelligence_Toolkit,design_and_code,tree_confirmed
+LIT-ARC-P1-001,Drive,GeoAI Platform/C_series/LIT-P1-07_Phase1_Local_Archive_v01,archive,listing_confirmed
+LIT-BAK-P1-001,Drive,GeoAI Platform/LIT-P1-08_Fujisawa_Backup_v01.zip,backup,listing_confirmed
+LIT-P2-001,GitHub,https://github.com/wyan60/note/tree/main/LIT_Landscape_Intelligence_Toolkit/LIT-P2,research_records,tree_confirmed
+LIT-P2-001,Mac,~/LIT/LIT_Phase2_v1.0,release_and_history,inventory_report
+LIT-P3-ES-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog,public_catalog,tree_confirmed
+LIT-P3-ES-001,Mac,~/LIT/LIT_Phase3_ES,active_development,inventory_report
+LIT-SRC-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/ES_M02_FUJISAWA_ROSENKA_SOURCE_REGISTER_v01.csv,source_locator,register_confirmed
+LIT-AGENT-001,Mac,~/LIT_Agent_Archive,accepted_records,inventory_report
