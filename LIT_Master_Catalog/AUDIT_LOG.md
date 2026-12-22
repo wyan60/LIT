@@ -55,3 +55,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 8版のZIP/HTML各8件を回読コピーに照合、331アーカイブメンバー全数CRC/SHA確認。50実コード・37ログ全件一致、旧43コード・対応ログ30を追補。旧5失敗・1空ログ・13対応ログ欠落を区別。現在SHAと実行時SHAを混同しない。
 - 339対象ローカルファイル：312既存ZIP・12 GitHub同一・15未登録のみ補完。補完ZIP52メンバー検証、Library ZIP/HTML再回読完全一致。新棚卸し・整理・修正版・梱包コード4件とrunを追加。
 - [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.html)・[凍結判断](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md)・[演算索引](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/SCRIPT_MEMBER_REGISTER.csv)・[再利用工程](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json)・[補完保存照合](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json)。公開図版2原本、7 HTMLリンク静的検証、実ブラウザ未確認。価格・絶対真値・実接道・Viewer等のHOLD継承。
+
+## ES-M02-A02 v0.1（2026-12-22）16景観区分・経済性の診断評価基盤
+- 凍結v0.8.0の地価代理面・C11/Z03格子・既存C12 GH315候補形状を再利用。A01の道路・地価面再計算なし。167,245セル・面積保存、GH50/75%比較、4近傍同質ポリゴン2案7,255/7,264件、Z03×16区分352行、両系列の地価代理集計一致を確認。GHコード160・分類閾値・近傍・価格単位・収益率は未承認。
+- 6実コード・6run登録。報告補正r1失敗1件を保存、r2成功。GIS成果再計算なし。Private Library ZIP/HTML完全バイト一致、図版・リンク静的検証。実ブラウザ未確認。
+- [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/PROGRESS.md)。
