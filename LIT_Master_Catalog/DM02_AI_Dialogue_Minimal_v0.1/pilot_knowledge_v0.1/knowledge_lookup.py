@@ -3,6 +3,7 @@ No AI call, writes, arbitrary SQL, full-text inference, or auto-promotion.
 Python 3.12+ standard library only.
 """
 import json
+from contextlib import closing
 import sqlite3
 from pathlib import Path
 
@@ -41,7 +42,7 @@ def lookup(context, db_path, max_indicators=8):
         if type(a.get(band)) is not int:
             raise ValueError("Class code missing: " + band)
 
-    with _open_existing(db_path) as db:
+    with closing(_open_existing(db_path)) as db:
         db.row_factory = sqlite3.Row
         _assert_schema(db)
         db.execute("PRAGMA query_only=ON")
