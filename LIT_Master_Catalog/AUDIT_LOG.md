@@ -218,3 +218,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - Pilot Aの契約と同形式の合成Context、Pilot B辞書検索、Pilot C説明制限を結ぶrunnerを新規保存。合成データ試験は実Mac/JS/AI縦断試験の代替ではない。ユーザーはスマートフォンから対話中のためMac操作・ブラウザ実機を要求せずHOLD。
 - [Runner](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/vertical_pilot.py) [MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/VERTICAL_FLOW.svg)。新規実データ演算なし。
 
+
+## 2026-12-22 DM02-6 Conversational Viewer UX
+- 既存Viewer中心に三領域（地図・選択Inspector・AI研究対話）で構成するUXを設計し、4段階操作・モバイル下部シート・科学的判断の保留/保存を明文化。
+- 図版入りHTML、MD、SVGを保存。既存Viewer、Mac Knowledge DB、GEE、原単位、正式Runを変更せず、実装・実ブラウザ・AI統合はHOLD。
+- [設計](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md) [HTML](DM02_Conversational_Viewer_UX_v0.1/UX_REPORT_JA.html) [SVG](DM02_Conversational_Viewer_UX_v0.1/VIEWER_DIALOGUE_WIREFRAME.svg)。
+
