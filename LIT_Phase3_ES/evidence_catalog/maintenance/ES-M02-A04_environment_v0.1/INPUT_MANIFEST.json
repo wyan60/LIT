@@ -1,0 +1,79 @@
+{
+  "stage": "ES-M02-A04",
+  "version": "0.1",
+  "code": {
+    "bytes": 13624,
+    "sha256": "788548bde72cf1d271680e19e9219b3b06227fb6ee329081b745fca7572afb4c"
+  },
+  "config": {
+    "bytes": 1992,
+    "sha256": "9f8b833708af841ccbe125fc5c06bff8391f21624e6dde80127c26cd13dfd5d4"
+  },
+  "inputs": {
+    "landscape": {
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "zones": {
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    },
+    "polygon_ids": {
+      "bytes": 91786,
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb"
+    },
+    "class_candidates": {
+      "bytes": 52190,
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1"
+    },
+    "land": {
+      "bytes": 10252288,
+      "sha256": "23f0a1325cb6f3a94ffd4e22d4e01e692ccfaef646da85473cfb3d5799607eaa"
+    },
+    "buildings": {
+      "bytes": 5885952,
+      "sha256": "b4b035ff4ca098db90ce9309b8c6985c731b1621f826c475ef645238ffba341b"
+    },
+    "k14": {
+      "bytes": 389392,
+      "sha256": "12432a283b95b94f38d3be929e03cc943208ac9cb1e7ab6aa784c3d6d554b505"
+    },
+    "k18r": {
+      "bytes": 8183,
+      "sha256": "33c4058f4ac8cabb09f49e3a553ee1549fad06e1a064c2e68340ec355fb18988"
+    },
+    "k18u": {
+      "bytes": 16597,
+      "sha256": "9e941d9d79a990441d8269f63bd5e4a4d3ffbb83339880ce2991e9c773ac536c"
+    },
+    "baseline": {
+      "bytes": 13996,
+      "sha256": "e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462"
+    },
+    "a02_archive": {
+      "bytes": 3470489,
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9"
+    }
+  },
+  "environment": {
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "gdal": "3100300",
+    "numpy": "2.2.4"
+  },
+  "reuse": [
+    "K14 Z03 forest/paddy/household results",
+    "K18r office total and K18u candidate coefficients",
+    "A02 fixed grid and polygon IDs",
+    "A03 input land geometry"
+  ],
+  "new": [
+    "exact H27 polygon-cell overlap for forest/paddy candidate",
+    "building use-size-m2 allocation for candidate sites",
+    "independent conservation and K14 comparison"
+  ],
+  "hold": [
+    "EN03 new polygon allocation without original census geometries",
+    "K19 household coefficient arithmetic mismatch",
+    "EN04 fuel CO2 and formal approval"
+  ]
+}
