@@ -1,0 +1,140 @@
+{
+  "stage": "ES-M02-EV-DM01",
+  "version": "1.0",
+  "date_JST": "2026-12-22",
+  "base_commit": "5234f8c113870fac6e8c4735da8d1871f5e76d8b",
+  "status": "diagnostic_validation_closeout_human_confirmed_independent_scientific_validation_pending",
+  "configuration": "config.json",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "validation": {
+    "checks": [
+      "EV01 ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip registered SHA",
+      "EV01 ES-M02-EV01_PRIVATE_report_v0.1.html registered SHA",
+      "EV01 prior check count",
+      "EV01 archive CRC",
+      "EV01 source exact TECHNICAL_REPORT_JA.md",
+      "EV01 source exact public/KNOWLEDGE_CANDIDATES.csv",
+      "EV01 knowledge count",
+      "EV01 source exact KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "EV01 figure count",
+      "EV01 source exact figures/01_stock_profiles_PRIVATE.png",
+      "EV01 source exact figures/02_production_profiles_PRIVATE.png",
+      "EV01 source exact figures/03_function_basis_PRIVATE.png",
+      "EV01 source exact figures/04_environment_support_PRIVATE.png",
+      "EV01 source exact figures/05_GH_sensitivity_PRIVATE.png",
+      "EV02 ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip registered SHA",
+      "EV02 ES-M02-EV02_PRIVATE_report_v0.1.html registered SHA",
+      "EV02 prior check count",
+      "EV02 prior GIS checks",
+      "EV02 archive CRC",
+      "EV02 source exact private/TECHNICAL_REPORT_JA.md",
+      "EV02 source exact public/KNOWLEDGE_CANDIDATES.csv",
+      "EV02 knowledge count",
+      "EV02 source exact private/KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "EV02 figure count",
+      "EV02 source exact private/figures/cases_01_PRIVATE.png",
+      "EV02 source exact private/figures/cases_02_PRIVATE.png",
+      "EV02 source exact private/figures/cases_03_PRIVATE.png",
+      "EV02 source exact private/figures/cases_04_PRIVATE.png",
+      "EV02 source exact private/figures/cases_05_PRIVATE.png",
+      "EV02 source exact private/figures/distribution_intervals_PRIVATE.png",
+      "EV02 source exact private/figures/functional_absence_PRIVATE.png",
+      "EV02 source exact private/figures/overview_PRIVATE.png",
+      "EV03 ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip registered SHA",
+      "EV03 ES-M02-EV03_PRIVATE_report_v0.1.html registered SHA",
+      "EV03 prior check count",
+      "EV03 archive CRC",
+      "EV03 source exact private/TECHNICAL_REPORT_JA.md",
+      "EV03 source exact public/KNOWLEDGE_CANDIDATES.csv",
+      "EV03 knowledge count",
+      "EV03 source exact private/KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "EV03 figure count",
+      "EV03 source exact private/figures/01_multiscale_matrix_PRIVATE.png",
+      "EV03 source exact private/figures/02_scale_sensitivity_PRIVATE.png",
+      "EV03 source exact private/figures/03_class_tradeoffs_PRIVATE.png",
+      "EV03 source exact private/figures/04_stock_flow_PRIVATE.png",
+      "EV03 source exact private/figures/05_support_limits_PRIVATE.png",
+      "EV03 source exact private/figures/06_driver_decomposition_PRIVATE.png",
+      "EV03 source exact private/figures/stock_flow_cycle.svg",
+      "EV03A ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip registered SHA",
+      "EV03A ES-M02-EV03A_PRIVATE_report_v0.1.html registered SHA",
+      "EV03A prior check count",
+      "EV03A archive CRC",
+      "EV03A source exact private/TECHNICAL_REPORT_JA.md",
+      "EV03A source exact public/KNOWLEDGE_CANDIDATES.csv",
+      "EV03A knowledge count",
+      "EV03A figure count",
+      "EV03A source exact private/figures/01_context_price_PRIVATE.png",
+      "EV03A source exact private/figures/02_class_agriculture_PRIVATE.png",
+      "EV03A source exact private/figures/03_rates_and_price_PRIVATE.png",
+      "EV03A source exact private/figures/04_paddy_rate_selection_PRIVATE.png",
+      "EV03A source exact private/figures/agriculture_dimensions.svg",
+      "EV01 original archive unchanged",
+      "EV02 original archive unchanged",
+      "EV03 original archive unchanged",
+      "EV03A original archive unchanged",
+      "28 unique original knowledge candidates",
+      "25 source figures copied"
+    ],
+    "check_count": 67,
+    "prior_mechanical_checks": 617,
+    "prior_GIS_checks": 8,
+    "stages": 4,
+    "knowledge_candidates": 28,
+    "source_figures": 25,
+    "no_calculation": true,
+    "EV04_not_started": true,
+    "scientific_acceptance": false
+  },
+  "human_decisions": 16,
+  "improvement_queue": 10,
+  "stage_index": "STAGE_INDEX.csv",
+  "knowledge_index": "KNOWLEDGE_CANDIDATES.csv",
+  "private_artifacts": {
+    "ES-M02-EV_DM01_PRIVATE_validation_closeout_v1.0.zip": {
+      "bytes": 7905496,
+      "sha256": "425f6ec7924b5276bf9dfc7fac9fc8ab49240d1a5c0e4c5bc3106696e0bf3cbb",
+      "readback": "byte_equal"
+    },
+    "ES-M02-EV_DM01_PRIVATE_validation_closeout_report_v1.0.html": {
+      "bytes": 5988042,
+      "sha256": "b7ed4072c6f787f042f755df492732bfdd6d7cee854bb4996dd05273b9004e73",
+      "readback": "byte_equal"
+    }
+  },
+  "zip_verified_members": 61,
+  "workflow_files": {
+    "config.json": {
+      "bytes": 869,
+      "sha256": "927b232595d85347dda43f4576819c9baab9f180f7fc3ebf3426f6927c53a618"
+    },
+    "collect_sources.py": {
+      "bytes": 5998,
+      "sha256": "47183abdcb8b36c72dee13f3b306229efa1de739048230a51ea53a2cb35544b7"
+    },
+    "make_report.py": {
+      "bytes": 8705,
+      "sha256": "b2a5c945c2c86aeec8bb532e7ada2c308bb5e8c0d46eabcfdfb83719d8099e7e"
+    },
+    "package_results.py": {
+      "bytes": 1322,
+      "sha256": "8c7e32afc152782f53ec9a77dd4b5fa29ea9fcf208f075034a2565604558b81e"
+    },
+    "collect_sources.log": {
+      "bytes": 154,
+      "sha256": "efb2b71d7fe78d5aabe0ca1b48c372948223035b9ce52e1dd2004fda4bf86eca"
+    },
+    "make_report.log": {
+      "bytes": 203,
+      "sha256": "2762c68f4721f106576ed5575269bd2b10bee3189c3b2c1c133f07092312fd2d"
+    },
+    "package_results.log": {
+      "bytes": 414,
+      "sha256": "6e9d24bcdd759e819d5567863f5b3005af2570ffa748624856992648bc921e75"
+    }
+  },
+  "figure_QA": "25 original figures exact frozen bytes; original stage inspection status retained; public conceptual SVG XML; all HTML embedded bytes and internal anchor links matched; actual browser NOT_VERIFIED",
+  "scientific_approval": false,
+  "EV04_started": false,
+  "viewer_implemented": false
+}

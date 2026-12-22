@@ -1,0 +1,293 @@
+{
+  "base_commit": "5234f8c113870fac6e8c4735da8d1871f5e76d8b",
+  "inputs": [
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "TECHNICAL_REPORT_JA.md",
+      "member_sha256": "542bc47be3e29460cff1f33136a3bba2b280a2f84834dacc02eed86ee4053d7e",
+      "bytes": 8534
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "public/KNOWLEDGE_CANDIDATES.csv",
+      "member_sha256": "ca8e322b8c9c902c100d0810ecb1042219f31779bc1a994a43b427fb744b8bf7",
+      "bytes": 2532
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "member_sha256": "f5a85cdfd29987afada1451a2876e1cd6c052f3cddf06d589165671145275b89",
+      "bytes": 3559
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "figures/01_stock_profiles_PRIVATE.png",
+      "member_sha256": "57ded41cd41e8801d22b3121cbad9af1f77fddc4ebf38c7b784e587b9dadde2d",
+      "bytes": 154336
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "figures/02_production_profiles_PRIVATE.png",
+      "member_sha256": "400fee9350ee69fa6db7f89c0a655ac8de274cd8e143d60c9431f1db4f366669",
+      "bytes": 304572
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "figures/03_function_basis_PRIVATE.png",
+      "member_sha256": "73c0e5ad5b3b90f73cd554c480400ef390ad51decfc0546b7c3d39136789a398",
+      "bytes": 280513
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "figures/04_environment_support_PRIVATE.png",
+      "member_sha256": "f08762ad4cbe85f98316f18a3a9315dff6738bdaa4e634107a6019bca524b7cb",
+      "bytes": 162771
+    },
+    {
+      "stage": "EV01",
+      "archive": "ES-M02-EV01_PRIVATE_landscape_profiles_v0.1.zip",
+      "archive_sha256": "a014dfdfff05556410110de2ca9b53cf4981e65936e5f242dcfb266e404dba23",
+      "member": "figures/05_GH_sensitivity_PRIVATE.png",
+      "member_sha256": "5499871810183d4691b8c2a1d8262891435616000c30322c2167eb2a9641b22a",
+      "bytes": 75298
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/TECHNICAL_REPORT_JA.md",
+      "member_sha256": "5f374275ffa76914cccd66afbe091a99f5866c9d570047835304fd3f349eaa9c",
+      "bytes": 10715
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "public/KNOWLEDGE_CANDIDATES.csv",
+      "member_sha256": "51cd41a73c091ac83666d80816404eac14ac6af0f229156cec1973c0598c247b",
+      "bytes": 3435
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "member_sha256": "e2ac762cfcf688fa584474ddf20dddcf7e47d1e84d4d714ccb5da64d1e7a872f",
+      "bytes": 5701
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/cases_01_PRIVATE.png",
+      "member_sha256": "e70aba79b1772f25145a90878725b6baccf5a6c7d0980e1d51fb22cbc176b2ee",
+      "bytes": 308670
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/cases_02_PRIVATE.png",
+      "member_sha256": "1c30c365a0dc3721cc227260601f1fa30f0e4514073db62f87ab1f772a4f25ff",
+      "bytes": 355116
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/cases_03_PRIVATE.png",
+      "member_sha256": "ecbb5a2abdd049a398036be3adf29dce543af5b5022f1f815811cf1905c34571",
+      "bytes": 346724
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/cases_04_PRIVATE.png",
+      "member_sha256": "839933a31972b5e714e75be43d80e36cf6fc48bc2b73f360cf16f9997180f0f5",
+      "bytes": 330103
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/cases_05_PRIVATE.png",
+      "member_sha256": "0f0c9ec61d5e5b85187fdffb4f5668e8947c6cc325f20c8ffc05116a19cbbaf8",
+      "bytes": 209323
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/distribution_intervals_PRIVATE.png",
+      "member_sha256": "7f7448603f6b438f7800f9f346626735563fb8d283571a45ec9062d03215629e",
+      "bytes": 187144
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/functional_absence_PRIVATE.png",
+      "member_sha256": "58c8b5c3921055ac5b1d0795fed0f349eac7684ffed4ad177fb145c7eeed5e49",
+      "bytes": 216796
+    },
+    {
+      "stage": "EV02",
+      "archive": "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip",
+      "archive_sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "member": "private/figures/overview_PRIVATE.png",
+      "member_sha256": "2d198ce97edf4292bd8d9a31c977f61f94a00186c7c4dcb3ffeb5b124b2a26cb",
+      "bytes": 143159
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/TECHNICAL_REPORT_JA.md",
+      "member_sha256": "d6fa08a17d186dc6a4a1d6dd23c09ead35f08966a7d85ca45b7c7451f37ca943",
+      "bytes": 6685
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "public/KNOWLEDGE_CANDIDATES.csv",
+      "member_sha256": "232646b6ae7beb78664f5202f66a7cc4c7d673cdc36d64df99bf6b16cdcf4862",
+      "bytes": 1711
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/KNOWLEDGE_FINDINGS_PRIVATE.csv",
+      "member_sha256": "c2534eb864eb24afa5022ba5d2269adcbe3ef1fff034b266bddb190c3857a88f",
+      "bytes": 2750
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/01_multiscale_matrix_PRIVATE.png",
+      "member_sha256": "ee2264f6fd049ac1dee196b86d1d805e55ae619303086e544533f823f8fe54a7",
+      "bytes": 292232
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/02_scale_sensitivity_PRIVATE.png",
+      "member_sha256": "e2144be6122ad0e3063e26f2f7b36be607b0dca40e49a604db0941ea7604afd3",
+      "bytes": 119592
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/03_class_tradeoffs_PRIVATE.png",
+      "member_sha256": "9be65619e122bed9c323dada03c295f412a4d4ef04befb2f5a3b3d803806ee19",
+      "bytes": 213441
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/04_stock_flow_PRIVATE.png",
+      "member_sha256": "e9dd99ffb15ea1c41fb73c21adb55d7c0d2be1103ddeec5b22cec39c6a55712b",
+      "bytes": 101682
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/05_support_limits_PRIVATE.png",
+      "member_sha256": "8bf5720ba53c8dbb7624b95165d06010d05c16762cc2bc5eb71d92568c8dd3da",
+      "bytes": 176602
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/06_driver_decomposition_PRIVATE.png",
+      "member_sha256": "5ed753cea814665efefd1cb430fcae033faeee3f7400e01990290f1035afdd79",
+      "bytes": 97317
+    },
+    {
+      "stage": "EV03",
+      "archive": "ES-M02-EV03_PRIVATE_tradeoffs_v0.1.zip",
+      "archive_sha256": "94be4d9bdcdbacf20052e0c5c206ae6aa2fe44c52236c97e9d14c6d508ee68b4",
+      "member": "private/figures/stock_flow_cycle.svg",
+      "member_sha256": "5a30e03078b6935ccef03d05339fa77305d97bd52766497cd721c6ae63225a28",
+      "bytes": 1435
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/TECHNICAL_REPORT_JA.md",
+      "member_sha256": "7137eef790e15c5c0f3336be98afe2926ccdee3b2d0526eeb904bcdf02612c69",
+      "bytes": 3874
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "public/KNOWLEDGE_CANDIDATES.csv",
+      "member_sha256": "3c1b26797d713a577dd86a2a3cbb7153478d39b6357c5945538e66e5130137de",
+      "bytes": 910
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/figures/01_context_price_PRIVATE.png",
+      "member_sha256": "bf031c575c5bcb12f06586b179ad48a3d88a0495a81ac27a3648c34cdc16442e",
+      "bytes": 79666
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/figures/02_class_agriculture_PRIVATE.png",
+      "member_sha256": "0eda6b76f7c2ce88c17d835b4e8e1356b49f2b4d601902f7c8bbe9b280c21d15",
+      "bytes": 112872
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/figures/03_rates_and_price_PRIVATE.png",
+      "member_sha256": "cb85c7d736f03d95cab78bab725452e5f317c9426c9564cff8802cf5949e54dc",
+      "bytes": 106888
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/figures/04_paddy_rate_selection_PRIVATE.png",
+      "member_sha256": "5bda809db09af9f07b66c53c43f090b94f517292dd5561768aafa5662afa5ff2",
+      "bytes": 83425
+    },
+    {
+      "stage": "EV03A",
+      "archive": "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip",
+      "archive_sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "member": "private/figures/agriculture_dimensions.svg",
+      "member_sha256": "146fe4eb286ce1b78d8455268f06acf309f1ea4132c9779d8200616b36df770f",
+      "bytes": 1008
+    }
+  ]
+}

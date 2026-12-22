@@ -1,0 +1,13 @@
+{
+  "members_verified": 61,
+  "archive": {
+    "file": "ES-M02-EV_DM01_PRIVATE_validation_closeout_v1.0.zip",
+    "bytes": 7905496,
+    "sha256": "425f6ec7924b5276bf9dfc7fac9fc8ab49240d1a5c0e4c5bc3106696e0bf3cbb"
+  },
+  "html": {
+    "file": "ES-M02-EV_DM01_PRIVATE_validation_closeout_report_v1.0.html",
+    "bytes": 5988042,
+    "sha256": "b7ed4072c6f787f042f755df492732bfdd6d7cee854bb4996dd05273b9004e73"
+  }
+}

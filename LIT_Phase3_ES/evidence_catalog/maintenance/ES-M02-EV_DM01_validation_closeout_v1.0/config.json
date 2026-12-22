@@ -1,0 +1,8 @@
+{
+ "stage":"ES-M02-EV-DM01","version":"1.0","base_commit":"5234f8c113870fac6e8c4735da8d1871f5e76d8b",
+ "inputs":{"EV01":"ES-M02-EV01_landscape_profiles_v0.1","EV02":"ES-M02-EV02_within_class_contrasts_v0.1","EV03":"ES-M02-EV03_tradeoffs_v0.1","EV03A":"ES-M02-EV03A_agriculture_v0.1"},
+ "purpose":"user-approved closeout of diagnostic validation; preserve methods, results, figures, findings, human decisions and HOLD; no EV04 execution",
+ "source_policy":"existing stage manifest SHA and exact archive members only; archival reports retain original wording but human interpretation register supersedes",
+ "protection":"private original values, maps, and charts stay in Library; GitHub public methodological index, decisions and non-sensitive qualitative knowledge only",
+ "no_upstream_recalculation":true,"no_viewer_implementation":true,"no_scientific_approval":true
+}

@@ -80,3 +80,8 @@ LIT-ES-M02-EV03-001-D04,LIT-ES-M02-EV03-001,18既存対照事例再参照・7知
 LIT-ES-M02-EV03A-001-D01,LIT-ES-M02-EV03A-001,農業別立地地価分布30行・相関66行,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,frozen_EV02_EV03_area_weighted_diagnostic
 LIT-ES-M02-EV03A-001-D02,LIT-ES-M02-EV03A-001,対象機能正ポリゴン8440役割・景観型96行,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,eligible_and_covered_separate
 LIT-ES-M02-EV03A-001-D03,LIT-ES-M02-EV03A-001,4知識候補・4グラフ＋概念図,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/KNOWLEDGE_CANDIDATES.csv,hypothesis_not_causal_or_profit_claim
+LIT-ES-M02-EV-DM01-001-D01,LIT-ES-M02-EV-DM01-001,4工程索引・元版コミット・成果SHA,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/STAGE_INDEX.csv,4_registered_stage_manifests_archives_matched
+LIT-ES-M02-EV-DM01-001-D02,LIT-ES-M02-EV-DM01-001,28既存知識候補と限界・独立確認,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/KNOWLEDGE_CANDIDATES.csv,28_unique_original_ids_diagnostic_not_approved
+LIT-ES-M02-EV-DM01-001-D03,LIT-ES-M02-EV-DM01-001,16人間判断・10改善課題,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/HUMAN_DECISIONS.csv,user_dialogue_synthesis_not_scientific_approval
+LIT-ES-M02-EV-DM01-001-D04,LIT-ES-M02-EV-DM01-001,Viewer併用方式方針・受入試験候補,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VIEWER_REQUIREMENTS.md,design_direction_approved_EV04_not_started
+LIT-ES-M02-EV-DM01-001-D05,LIT-ES-M02-EV-DM01-001,25原図版・4原報告・総括MDと図版HTML,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,original_byte_SHA_embedded_anchors_PASS_browser_unverified

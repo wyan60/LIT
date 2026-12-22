@@ -171,3 +171,6 @@ ES-M02-EV03-R-PACKAGE-0.1,ES-M02-EV03-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catal
 ES-M02-EV03A-R-ANALYZE,ES-M02-EV03A-S-ANALYZE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,47_checks
 ES-M02-EV03A-R-REPORT,ES-M02-EV03A-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,4_PNG_visual_1_SVG_XML_embed_exact
 ES-M02-EV03A-R-PACKAGE,ES-M02-EV03A-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,26_members_CRC_SHA_2_Library_byte_equal
+ES-M02-EV-DM01-R-COLLECT,ES-M02-EV-DM01-S-COLLECT,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,ES-M02-EV-DM01,0,67_source_checks_28_ids_25_exact_figures
+ES-M02-EV-DM01-R-REPORT,ES-M02-EV-DM01-S-REPORT,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,ES-M02-EV-DM01,0,25_private_figures_1_public_SVG_18_anchors
+ES-M02-EV-DM01-R-PACKAGE,ES-M02-EV-DM01-S-PACKAGE,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,ES-M02-EV-DM01,0,61_members_CRC_SHA_2_Library_byte_equal

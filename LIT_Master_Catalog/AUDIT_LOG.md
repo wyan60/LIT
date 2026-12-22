@@ -137,3 +137,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - EV03人間解釈：地価代理と炭素蓄積の負の関係は自然機能・商業機能の分化として理解可能、因果的対立・独立検証とは区別。
 - ユーザー要請で農業の地価×生産代理を追補。EV02/EV03固定ZIP・権限内member SHA照合、47機械チェック、4PNG目視と概念SVG静的埋込、実ブラウザ未検証。4知識候補、既存計算・係数・125m変更なし。旧畑作部分適用、一定原単位相関未定義。Private ZIP26 member CRC/SHA＋2Library回読完全一致。公開はコード・設定・知識候補と概念のみ。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json)。
 - 28ファイルコミット `c57cb139cc55d0dced3383e408b278564c8df3b3` 全件blob SHA・内容回読一致、main更新成功・選択6ファイルmain回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/GITHUB_READBACK.json)。
+
+## 2026-12-22 ES-M02-EV-DM01 v1.0
+- 人間決定：EV01–EV03Aの説明可能性検証を一区切り、総括を先行。重大な説明不能結果なしとの中間判断であって独立精度・科学採用ではない。原計算、係数、分類、価格面、125mは変更なし。Viewer事前シナリオ＋オンザフライの併用を承認、EV04未着手。
+- 基準 `5234f8c113870fac6e8c4735da8d1871f5e76d8b`。4登録済みPrivate ZIP/HTML SHA、元報告・図版25原本・28候補を67照合。既存617機械＋8GISは延べ数。16人間判断、10改善候補、元コミット・コード参照を版付き整理。総括MD＋図版入り自己完結HTML、25元図版、内部アンカー静的検証。61member CRC/SHA・2 Library回読一致。実ブラウザ・独立精度未確認。公開は方法と索引・判断・概念図、私的原本やROI数値は掲載なし。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json)。
