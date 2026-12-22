@@ -54,3 +54,5 @@ LIT-ES-M02-A06-D03,LIT-ES-M02-A06-001,20地点レビュー台帳（非公開）,
 LIT-ES-M02-A06-D04,LIT-ES-M02-A06-001,図版5点・図版入りHTML・MD（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,embedded_originals_byte_equal_render_pending
 LIT-DM01-ES-M02-002-D01,LIT-DM01-ES-M02-002,現行成果8 ZIP・9 HTML索引、工程別台帳集計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/ARCHIVE_INDEX.csv,17_metadata_and_prior_readback_SHA_match
 LIT-DM01-ES-M02-002-D02,LIT-DM01-ES-M02-002,中間棚卸し報告・選択した既存図版6点（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,embedded_originals_exact_and_private_archive_readback
+LIT-ES-M02-A07-001-D01,LIT-ES-M02-A07-001,4市町8原単位候補と公式統計出典,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/COEFFICIENT_CANDIDATES.csv,official_tables_match_candidate_only
+LIT-ES-M02-A07-001-D02,LIT-ES-M02-A07-001,10m PR05/06 GISと6系列CSV（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,12_series_and_4_bands_readback_PASS

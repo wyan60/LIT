@@ -96,3 +96,5 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 ES-M02 A01〜A06 中間棚卸し v1.0
 - 現行8 ZIP・9 HTML、17件80,688,188 bytes、ZIPメンバー延べ290を調査。既存のdelivery・従前Library回読コピーをGitHub現行manifest SHAと全件照合、現在Libraryファイル名・サイズ確認、8 ZIP CRC合格。既存ファイルの再ダウンロード・Mac/Drive実機調査・ブラウザ実描画なし。再計算0。既存6図版を原本と同一で抽出、MD・埋込み図版HTML・実コード・設定・ログ・manifest・索引を新規保存、Library新規2件の回読一致。既存課題IDは変更せず、次工程は独立参照検証。 [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json)。
+## 2026-12-22 ES-M02-A07 v0.1
+- A03既存分母と市町コードでPR05/06補完。8候補の分子・分母は公式統計から抽出、初回工業表空白解析失敗を修正・記録。12系列の全分母・保存則、4バンド回読、入力SHA不変、非公開Library2点回読一致。図版HTML静的合格、実ブラウザHOLD、科学的採否HOLD。 [報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/TECHNICAL_REPORT_JA.md)。

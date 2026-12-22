@@ -30,3 +30,4 @@
 **A05 v0.1（2026-12-22）**：既存保留を維持。新規O21：独立参照に基づく層化無作為標本と指標別科学的検証、O22：比較Viewer実ブラウザ確認および既存Mac Viewer接続。 [検証計画](ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)。
 
 **A06 v0.1**：O21/O22継続。比較プロフィールは内部整合性の確認であり科学的採択ではない。HTML静的検証済み、実ブラウザ未確認。 [A06進捗](ES-M02-A06_stock_flow_profiles_v0.1/PROGRESS.md)。
+**A07 v0.1**：PR05/06候補計算の欠測補完完了、係数の対象差・正式採否HOLD。PR03他3市町の非施設産出額・EN03/EN04根拠確認を継続。 [進捗](ES-M02-A07_completion_preflight_v0.1/PROGRESS.md)。

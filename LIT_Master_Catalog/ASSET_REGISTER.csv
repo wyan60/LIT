@@ -17,3 +17,4 @@ LIT-ES-M02-A04-001,環境性診断：K14再利用・EN1/2空間配分・EN4用�
 LIT-ES-M02-A05-001,12指標統合評価・比較Viewer・検証候補,Phase3,0.1,diagnostic_integrated,105_checks_81_logic_combinations_private_readback
 LIT-ES-M02-A06-001,生態系ストック・フロー地域／景観プロフィール,Phase3,0.1,diagnostic_profiles,204_checks_private_byte_equal
 LIT-DM01-ES-M02-002,ES-M02 A01〜A06 中間棚卸し・現行版／再利用・科学検証保留,Phase3,1.0,checkpoint_inventory,17_existing_SHA_and_metadata_8_zip_CRC_new_artifacts_readback
+LIT-ES-M02-A07-001,商業・工業の2015市町別原単位候補による欠測補完,Phase3,0.1,diagnostic_candidate_not_approved,12_series_denominator_conservation_raster_and_Library_readback_PASS

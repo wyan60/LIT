@@ -1,0 +1,76 @@
+{
+  "config_sha256": "fc1758be97ab0e843585aced5f7917cea2e2284e44004ae3cfbbc568bba7eb21",
+  "code_sha256": "8585289f4f235d655116cfc8c19a00e050395ff31509c006a9782d5a67a3fad6",
+  "inputs": {
+    "denom": {
+      "sha256": "4e9fadae51584f54657c4ac28abcd67ceea1ff18bbd6d513abe43ed8d0eb22e9",
+      "bytes": 197512
+    },
+    "city": {
+      "sha256": "d5d6527341c6df678ab2d128c9b2d94fe96a4ff10be4ed7d34ca6a10120dab97",
+      "bytes": 6482
+    },
+    "fine": {
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+      "bytes": 75119
+    },
+    "zone": {
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+      "bytes": 6964
+    },
+    "pid": {
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb",
+      "bytes": 91786
+    },
+    "classes": {
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1",
+      "bytes": 52190
+    },
+    "coefficient": {
+      "sha256": "71ae3cdbb4d5d06b9625691d8691ffe15b333f57ef930625354425ee02ea373a",
+      "bytes": 2301
+    },
+    "previous_summary": {
+      "sha256": "9d655985aaeb2bcf0b0b17112352c4d0b313d0d17fe7cb840fb64736db3af8ea",
+      "bytes": 2074
+    },
+    "previous_Z03": {
+      "sha256": "3f42b1c1fdd8eed2f98088078192b71757e5e0d78f5f0d7e9386e53d6ac4268a",
+      "bytes": 15796
+    },
+    "previous_Z03_class16": {
+      "sha256": "e82e223ec5a7c835c674e0a08edb6612aeaab2d0b1a7a549659b7a6a8dc9243c",
+      "bytes": 110983
+    },
+    "previous_class16": {
+      "sha256": "a26d2933d994012513d30078e3ea837525438f419177febcbf82c16845b5d5b5",
+      "bytes": 10599
+    },
+    "previous_GH50_polygon": {
+      "sha256": "43df0816e5291944161822531bb0ba2297500bcc35fe45bbde1156f28c1ae13a",
+      "bytes": 1062004
+    },
+    "previous_GH75_polygon": {
+      "sha256": "bb984214db31678c9ff09e0d86771eea906c726c841705d6c3667211478da2a8",
+      "bytes": 1067948
+    },
+    "previous_municipality_H27": {
+      "sha256": "1ccddefca1c3491ebcad01c37959e3e165e0a6e65ac75eb2cbacb3fc76243a77",
+      "bytes": 4713
+    }
+  },
+  "official_source_snapshots": {
+    "commerce_202209.pdf": {
+      "sha256": "0772a874e70f3f5d382b3d7d5b95d746589b72b000ce43b2fb7449b7159af9b9",
+      "bytes": 291134
+    },
+    "industry_2019gaiyou.pdf": {
+      "sha256": "b32f6b632c82110c1a77f5dbec520dd7e6837811a2a1af5929a2ceeb3aa6ecbc",
+      "bytes": 1546319
+    },
+    "2_2_toshi_r4.pdf": {
+      "sha256": "eddc38fda2a6815969e9a492fa7e465d6745d46ef2659f77f1214b0401c2d516",
+      "bytes": 707199
+    }
+  }
+}

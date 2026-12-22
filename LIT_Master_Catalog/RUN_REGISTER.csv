@@ -144,3 +144,7 @@ ES-M02-A06-R04,ES-M02-A06-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenan
 ES-M02-DM01-CHECKPOINT-R01,ES-M02-DM01-CHECKPOINT-S01,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,17_SHA_match_8_CRC_no_recalculation
 ES-M02-DM01-CHECKPOINT-R02,ES-M02-DM01-CHECKPOINT-S02,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,7_private_figures_1_public_static_pass_browser_HOLD
 ES-M02-DM01-CHECKPOINT-R03,ES-M02-DM01-CHECKPOINT-S03,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,41_members_and_2_new_Library_byte_equal
+ES-M02-A07-R-COEF,ES-M02-A07-S-COEF,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,ES-M02-A07,0,extract_8_candidates_final_PASS
+ES-M02-A07-R-EVAL,ES-M02-A07-S-EVAL,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,ES-M02-A07,0,12_series_denominator_conservation_4_bands_PASS
+ES-M02-A07-R-REPORT,ES-M02-A07-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,ES-M02-A07,0,1_public_3_private_figures_static_PASS_browser_HOLD
+ES-M02-A07-R-PACKAGE,ES-M02-A07-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,ES-M02-A07,0,37_members_CRC_and_2_Library_readback_PASS

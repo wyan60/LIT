@@ -63,3 +63,6 @@ LIT-ES-M02-A06-001,Private Library,ES-M02-A06_PRIVATE_stock_flow_report_v0.1.htm
 LIT-DM01-ES-M02-002,GitHub,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,public_checkpoint_reports_and_index,commit_readback_exact_4f965baa9036
 LIT-DM01-ES-M02-002,Private Library,ES-M02_DM01_PRIVATE_checkpoint_v1.0.zip; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,private_inventory_sources_scripts_figures_MD_HTML,byte_equal_readback
 LIT-DM01-ES-M02-002,Private Library,ES-M02_DM01_PRIVATE_checkpoint_report_v1.0.html; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,illustrated_checkpoint_report,byte_equal_readback
+LIT-ES-M02-A07-001,GitHub,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,public_sources_candidate_code_report,commit_readback_pending
+LIT-ES-M02-A07-001,Private Library,ES-M02-A07_PRIVATE_PR0506_v0.1.zip; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,private_GIS_code_sources_figures_MD_HTML,byte_equal_readback
+LIT-ES-M02-A07-001,Private Library,ES-M02-A07_PRIVATE_PR0506_report_v0.1.html; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,private_illustrated_report,byte_equal_readback

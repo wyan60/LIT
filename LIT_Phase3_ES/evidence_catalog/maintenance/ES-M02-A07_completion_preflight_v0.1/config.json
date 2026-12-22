@@ -1,0 +1,22 @@
+{
+  "stage": "ES-M02-A07",
+  "version": "0.1",
+  "inputs": {
+    "denom": "private_pr_v01/PR_denominator_and_proxy_PRIVATE.tif",
+    "city": "private_pr_v01/H27_municipality_center_PRIVATE.tif",
+    "fine": "private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+    "zone": "private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+    "pid": "private_eval_base_v01/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+    "classes": "private_eval_base_v01/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+    "coefficient": "ES-M02-A07_completion_preflight_v0.1/COEFFICIENT_CANDIDATES.csv",
+    "previous_summary": "private_pr_v01/scenario_summary_PRIVATE.csv",
+    "previous_Z03": "private_pr_v01/Z03_PR_PRIVATE.csv",
+    "previous_Z03_class16": "private_pr_v01/Z03_class16_PR_PRIVATE.csv",
+    "previous_class16": "private_pr_v01/class16_PR_PRIVATE.csv",
+    "previous_GH50_polygon": "private_pr_v01/GH50_polygon_PR_PRIVATE.csv",
+    "previous_GH75_polygon": "private_pr_v01/GH75_polygon_PR_PRIVATE.csv",
+    "previous_municipality_H27": "private_pr_v01/municipality_H27_PR_PRIVATE.csv"
+  },
+  "output": "ES-M02-A07_completion_preflight_v0.1/results_PRIVATE",
+  "policy": "No upstream recomputation; candidate-only, old A03 preserved; missing not zero; no combined total"
+}

@@ -1,0 +1,166 @@
+{
+  "stage": "ES-M02-A07",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "80f750aba38abf3a37ce451840dbff38f13666a3",
+  "status": "PR05_PR06_executed_diagnostic_not_approved",
+  "previous_assets": [
+    "A03 v0.1",
+    "A03 PR03 v0.1.1",
+    "A02 existing IDs"
+  ],
+  "input_manifest": "INPUT_MANIFEST.json",
+  "config": "config.json",
+  "official_sources": "SOURCE_URLS.json",
+  "coefficients": "COEFFICIENT_CANDIDATES.csv",
+  "validation": {
+    "municipal_candidate_rows": 8,
+    "group_series_checks": 12,
+    "raster_exact_readback": true,
+    "input_hash_unchanged": true,
+    "upstream_recomputed": false,
+    "html_static_embed_and_links": true,
+    "actual_browser": "HOLD: launcher exists; executable missing",
+    "formal_approval": false
+  },
+  "private_artifacts": {
+    "ES-M02-A07_PRIVATE_PR0506_v0.1.zip": {
+      "bytes": 2841957,
+      "sha256": "073e2267a0c8798ca921bc1a28bd6919dbdf9482941d1a521763746274754fb8",
+      "readback": "byte_equal"
+    },
+    "ES-M02-A07_PRIVATE_PR0506_report_v0.1.html": {
+      "bytes": 262575,
+      "sha256": "7de5e26c7406f1dc7de80fac2371e2ea829af1ea1a6fc9535168f149ef480d74",
+      "readback": "byte_equal"
+    }
+  },
+  "workflow_files": {
+    "evaluate_run_PRIVATE.log": {
+      "bytes": 659,
+      "sha256": "a5e3e6c1b3b02f39a6912be7b00a6811dd116686766d9f3b0dd1dcb0183e58a9"
+    },
+    "make_reports.py": {
+      "bytes": 9527,
+      "sha256": "018ae43c6f67b08e1c36ac13050012427324d9b579ecdbe50b98483142a53103"
+    },
+    "SOURCE_URLS.json": {
+      "bytes": 287,
+      "sha256": "721bc1cc0fa3be63e8792b0134a1e188535c3fcba8c79e650783dcad5d544999"
+    },
+    "package_results.py": {
+      "bytes": 846,
+      "sha256": "2c69960153239e61a18c248752f0979bbbdf5dc43963627074bdc3ea1a950224"
+    },
+    "build_coefficients.py": {
+      "bytes": 2829,
+      "sha256": "d81354db0701bc5ec90a85b6dd03cb2bebc0bda4bd82a1e03e81e47e558c0ada"
+    },
+    "config.json": {
+      "bytes": 1278,
+      "sha256": "fc1758be97ab0e843585aced5f7917cea2e2284e44004ae3cfbbc568bba7eb21"
+    },
+    "make_report.log": {
+      "bytes": 117,
+      "sha256": "c6e3eab7bcd1a3565bd6caa5aaf5f660656511183917082131a9aa7336309ea4"
+    },
+    "coefficient_run.log": {
+      "bytes": 481,
+      "sha256": "5c883cda3dffe19b20cbc6c12f868426fb6c0332308b7b645c67492110cd7c1c"
+    },
+    "INPUT_MANIFEST.json": {
+      "bytes": 2536,
+      "sha256": "b9c59ba7ba25ce97a9159f32bfe3135726d225d63970320164edb23901a1423e"
+    },
+    "COEFFICIENT_CANDIDATES.csv": {
+      "bytes": 2301,
+      "sha256": "71ae3cdbb4d5d06b9625691d8691ffe15b333f57ef930625354425ee02ea373a"
+    },
+    "evaluate_increment.py": {
+      "bytes": 5021,
+      "sha256": "8585289f4f235d655116cfc8c19a00e050395ff31509c006a9782d5a67a3fad6"
+    },
+    "DECISIONS.md": {
+      "bytes": 1064,
+      "sha256": "c3b92d850dce6a0fd86332f55ce17d03dc0f04a9c4508a68e4bbd44f5b9a3589"
+    }
+  },
+  "public_report_files": {
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 2946,
+      "sha256": "79a01d9e9a945f169bf73a80b37a39c4d41ee925b9024781c86d94c5f33db76e"
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "bytes": 76432,
+      "sha256": "103d501f336e525d6ff5f4d785ee0ce60fcf826cdf24cfff7bc7c42e283c2823"
+    },
+    "municipal_coefficients.png": {
+      "bytes": 54240,
+      "sha256": "b66aabb0583e81b7e9879a30a4eba859d25c4b8c1cfdce08b9ab7a23af3eb24b"
+    }
+  },
+  "private_result_files": {
+    "GH50_polygon_PR0506_PRIVATE.csv": {
+      "bytes": 69814,
+      "sha256": "ab76181d81970f4d729ed586d73d5c5b88c70216bad06daac4012d5483cdcced"
+    },
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 3207,
+      "sha256": "f214a465e04e8c9407c2d7118376d72dac69ea57acfa3e4ddbbee1ba71274b3a"
+    },
+    "Z03_class16_PR0506_PRIVATE.csv": {
+      "bytes": 24167,
+      "sha256": "ed0f49cc580e345532d5c7e9abda31878c499fe895682f33bbbc388ba831310c"
+    },
+    "municipality_H27_PR0506_PRIVATE.csv": {
+      "bytes": 1091,
+      "sha256": "53075b2150dd4fb08c25886ef831f5867afed3a5ac7845690eb433e2fbbf884e"
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "bytes": 262575,
+      "sha256": "7de5e26c7406f1dc7de80fac2371e2ea829af1ea1a6fc9535168f149ef480d74"
+    },
+    "class16_PR0506_PRIVATE.csv": {
+      "bytes": 3249,
+      "sha256": "b6ee19174afaad08afd71c06262823e8dd6a0e93c9aa167e0d10cde8274391ce"
+    },
+    "validation.json": {
+      "bytes": 2072,
+      "sha256": "37509bc13134c71a195da4f744538106f371b51630c54ffa51b0b413ddf6c56a"
+    },
+    "PR0506_municipal2015_PRIVATE.tif": {
+      "bytes": 26892,
+      "sha256": "a2a325c542fa8091f2a9458f8592d61054d8ad82cd8489b861be421a8cb5e4cc"
+    },
+    "municipal_coefficients.png": {
+      "bytes": 54240,
+      "sha256": "b66aabb0583e81b7e9879a30a4eba859d25c4b8c1cfdce08b9ab7a23af3eb24b"
+    },
+    "PR0506_maps_PRIVATE.png": {
+      "bytes": 101330,
+      "sha256": "2c7b726870ebf716afc3ae4be3ae09f3e66b6c538e33a810355bbdb3653d4b6a"
+    },
+    "Z03_PR0506_PRIVATE.csv": {
+      "bytes": 4229,
+      "sha256": "768d384628db21f41d5b487a8f20e997ead1afad1e3957d8e58bb4de647b74b6"
+    },
+    "scenario_summary_PRIVATE.csv": {
+      "bytes": 394,
+      "sha256": "1042cb05b7632c54921ce81f8fb0ca460a00c199ddf856d1a56425a388991ff4"
+    },
+    "coverage_PRIVATE.png": {
+      "bytes": 37823,
+      "sha256": "2e3c11ac4633afe196264a69f1f4cb08fd98f3e12b9af40d42e7ba97f926ca2f"
+    },
+    "GH75_polygon_PR0506_PRIVATE.csv": {
+      "bytes": 69695,
+      "sha256": "15e43726cf3c9f991f459e6936001322482a15313840d15c92faee207c8b0a48"
+    }
+  },
+  "remaining": [
+    "PR03 municipal non-GH production evidence for remaining 3 municipalities",
+    "EN03/EN04 source and denominator completeness",
+    "integration once after gaps closed",
+    "scientific independent validation"
+  ]
+}
