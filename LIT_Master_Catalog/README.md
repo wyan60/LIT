@@ -155,3 +155,7 @@ LITの基本表現構成を①地図、②図表、③知識グラフ、④解�
 
 ## P6-01 v0.2 多主題・多尺度Data Core（2026-12-23）
 Data CoreをES専用でなく多主題・多尺度（景観、人口・世帯、経済、地価、地形、インフラ、評価結果）の基盤とする設計草案。Spatial Unit / Dataset / Crosswalk / Derived Datasetの4契約とDM02共通研究Context連携、P6-T08〜12を追加。2015/2020の125m人口・世帯国勢調査原資料は既に登録・CRC/SHA確認済み（LIT-SRC-ES-M02-EN03-MESH125-001、-D01/-D02）だが、共通GIS派生層は未作成・HOLD。既存EN03・EV01/A08は無変更。 [MD](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.2.md)・[図版HTML](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.2.html)。実装・科学的受入未実施。v0.1保持。
+
+
+## Phase3-6 P6-02 原単位DB管理設計 v0.1（2026-12-23）
+既存LIT-ES 12指標・既存DB登録45値・K18u研究候補249件・地域移転12プロファイルを正本として、登録／検証／用途別人間承認／移転／シナリオoverride／版履歴の6機能を設計。由来・検証・採否・公開権限を独立管理し、登録済みを科学的承認と混同しない。P6-C01〜C12受入試験は提案・未実施。既存SQLite/係数/EV成果変更なし。[設計MD](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.html)・[図版原本SVG](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/COEFFICIENT_GOVERNANCE_FLOW.svg)。
