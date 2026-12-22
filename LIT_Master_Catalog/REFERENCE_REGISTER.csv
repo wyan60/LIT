@@ -14,3 +14,5 @@ LIT-REF-A08-CENSUS-01,LIT-ES-M02-A08-001,国勢調査2015第8表,https://www.e-s
 LIT-REF-A08-CENSUS-02,LIT-ES-M02-A08-001,国勢調査2015小地域境界,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_URLS.json,official_download_SHA
 LIT-REF-A08-POWER-01,LIT-ES-M02-A08-001,環境省H27電気事業者係数,https://www.env.go.jp/press/files/jp/104452.pdf,official_download_SHA
 LIT-REF-A08-AGR-01,LIT-ES-M02-A08-001,H27農業産出額・2015農林業センサス作付面積,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_URLS.json,official_download_SHA
+LIT-SRC-ES-M02-EN03-MESH125-001-R01,LIT-SRC-ES-M02-EN03-MESH125-001,T001218 2015 参考表項目定義,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/EN03_125M_REVISION_CANDIDATE.json,user_supplied_PDF_metadata_SHA
+LIT-SRC-ES-M02-EN03-MESH125-001-R02,LIT-SRC-ES-M02-EN03-MESH125-001,T001225 2020 参考表項目定義,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/EN03_125M_REVISION_CANDIDATE.json,user_supplied_PDF_metadata_SHA

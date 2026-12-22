@@ -111,3 +111,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-EV01 v0.1
 - 基準 `5995e0ce5842a957776d645bc6ae7e65d60b2ee3`、既存成果4 ZIPのSHA・member・分類ID照合。1,152行・92技術チェック合格。上流再処理なし、独立受入なし。8知識候補、5私的図版、公開概念図、図版MD/HTML、原本、スクリプト、設定、ログと判断記録を保存。初回図版の文字警告を版付き描画修正で解決。実ブラウザ未確認。新規Library HTML/ZIP取得し直し完全一致。公開台帳は原本と実数値を転載しない。
 - 31ファイルをコミット `eaca6538d04930b3ba8bd0060236162c166b71d4` のblob SHAと内容で全件照合、main更新成功・選択6ファイル再回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/GITHUB_READBACK.json)。
+
+## 2026-12-22 EN03 125mメッシュ改善候補（ユーザー判断）
+- 2015/2020国勢調査125m参考表ZIPと項目PDFの計4原本を受領。PDF定義・ヘッダ・ZIP CRC・提供ファイルSHAのみ確認し、[受領メタデータ](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/EN03_125M_REVISION_CANDIDATE.json)と関連台帳に登録。Library既存原本を再入庫せず、公開原本転載なし。
+- 全検証後の見直し方針決定までHOLD。空間処理・統計集計・メッシュ変換・原単位採用・既存計算変更を一切行っていない。EN03現行A08/EV01は凍結。

@@ -1,0 +1,52 @@
+{
+  "status": "HOLD_UNTIL_ALL_VALIDATION_AND_HUMAN_REVISION_POLICY",
+  "decision_date_JST": "2026-12-22",
+  "issue_ref": [
+    "ES-M02-EV01-I01",
+    "ES-M02-A08-I02"
+  ],
+  "user_decision": "2015/2020 125m mesh census candidates; defer all calculation/replacement until validation is complete and revision policy agreed.",
+  "source_type": "user-supplied original files; only PDF definitions, ZIP header and CRC inspected; no data processing or redistribution",
+  "statistical_code": "00200511",
+  "census_mesh": "6th order nominal 125 m mesh reference tables",
+  "sources": [
+    {
+      "year": 2015,
+      "table": "T001218",
+      "data": "tblT001218E14.zip",
+      "data_bytes": 2615595,
+      "data_sha256": "b87349804733345dbe781fcf6150ba74bfe23ffd130b91e57373645d5cc965f6",
+      "definition": "T001218.pdf",
+      "definition_bytes": 157250,
+      "definition_sha256": "2dc417568c316d2b318042b688b7e8f03b9cb95ac0d40049bf167efa432888b8",
+      "total_households": "T001218025",
+      "general_households": "T001218026",
+      "datum": "世界測地系 (PDF title)"
+    },
+    {
+      "year": 2020,
+      "table": "T001225",
+      "data": "tblT001225E14.zip",
+      "data_bytes": 2998420,
+      "data_sha256": "de4d3666b635d1e64172f3e8da5fd6a799e2c18f0c51ca6638074f1f55a82a82",
+      "definition": "T001225.pdf",
+      "definition_bytes": 155927,
+      "definition_sha256": "51c9611ae298090d9174b2903dd81f7ca13c2b164c2393ad4164a5c89e6a70b2",
+      "total_households": "T001225034",
+      "general_households": "T001225035",
+      "datum": "JGD2000 (PDF title)"
+    }
+  ],
+  "verified": "PDF titles and codes, ZIP CRC PASS, CSV KEY_CODE / HTKSYORI / HTKSAKI / GASSAN and relevant column names exist, original SHA256 computed; not readback of newly saved files, attachments already held in Library",
+  "future_checks": [
+    "reference table usage precautions and data treatment (including HTKSYORI HTKSAKI GASSAN, suppression and aggregation), no inference of suppressed values",
+    "household scope: existing A08 main household vs general/total household definitions and emission factor scope",
+    "2015 and 2020 year alignment, 6th-order mesh geometry/datum, target ROI edge treatment, conservation and independent reference",
+    "compare current method and future candidate using existing 10m landscape and Z03 / GH IDs; mesh not equal to dwelling location; consider building use weighting if justified",
+    "only after full validation and approval: new version; do not replace A08 / EV01 frozen outputs"
+  ],
+  "no_calculation": true,
+  "no_GIS_conversion": true,
+  "no_replacement": true,
+  "source_location": "Existing uploaded Library items; exact filenames and hashes above, no public original copies"
+}
