@@ -1,0 +1,63 @@
+{
+  "date_jst": "2026-12-22",
+  "stage": "ES-M02-A03",
+  "version": "0.1-diagnostic",
+  "inputs": {
+    "landscape": {
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "zones": {
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    },
+    "landuse": {
+      "bytes": 71612,
+      "sha256": "7ce4d63f092bb2f14d0ac63013727444588ee016d0e504435d152727c45a73d8"
+    },
+    "landuse_vector": {
+      "bytes": 10252288,
+      "sha256": "23f0a1325cb6f3a94ffd4e22d4e01e692ccfaef646da85473cfb3d5799607eaa"
+    },
+    "landuse_audit": {
+      "bytes": 1454,
+      "sha256": "1d500745c9e74646f2e31026c2cbd4db4d6346411a3d1ed7185581e1c20a5826"
+    },
+    "gh": {
+      "bytes": 44872,
+      "sha256": "30c13a7fabb31171c2d05c51b1ce4b008eb54d01c84e34ca98c003e946e71630"
+    },
+    "polygon_ids": {
+      "bytes": 91786,
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb"
+    },
+    "class_candidates": {
+      "bytes": 52190,
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1"
+    },
+    "a02_archive": {
+      "bytes": 3470489,
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9"
+    },
+    "baseline": {
+      "bytes": 13996,
+      "sha256": "e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462"
+    },
+    "legend": {
+      "bytes": 3313,
+      "sha256": "695d97bacb902bf070e288bb45a04a8fb111b75df2234ef30512e36510090fab"
+    },
+    "class_legend": {
+      "bytes": 1092,
+      "sha256": "386899e165bf24b82a0878bd496fafced24fab83ad94b15c844a5aa66a1f68ea"
+    }
+  },
+  "config_sha256": "f17c0ed35ff483ed3cc70e6348b27c4daac52286fc452badd5307b3a64d4b081",
+  "code_sha256": "50e8bf16188b4fa1eeabdaaf0908cb6edc2d73e0a4bef108d894b5b99b72bd7e",
+  "environment": {
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "gdal": "3100300",
+    "numpy": "2.2.4"
+  },
+  "reuse": "A02 previously validated grid, GH fractional area, candidate polygon IDs, C11 previously validated H27 land use raster; NEW H27 municipality attribution only"
+}
