@@ -1,0 +1,19 @@
+{
+  "private": {
+    "embedded_originals_exact": 7,
+    "links": [],
+    "browser_render": "not performed; previously missing Chromium"
+  },
+  "public": {
+    "embedded_originals_exact": 1,
+    "links": [
+      "ARCHIVE_INDEX.csv",
+      "STAGE_REGISTER_COUNTS.csv",
+      "RUN_MANIFEST.json",
+      "../../README.md",
+      "../ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md",
+      "../ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.md"
+    ],
+    "browser_render": "not performed; previously missing Chromium"
+  }
+}

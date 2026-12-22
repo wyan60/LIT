@@ -1,0 +1,151 @@
+{
+  "checkpoint": "ES-M02-DM01-CHECKPOINT-001",
+  "version": "1.0",
+  "date_JST": "2026-12-22",
+  "base_commit": "c49101a0ee2b50d41177ccc8856aecd3c1eb0bf6",
+  "scope": "A01-A06 current outputs and A01 closeout; archive metadata and prior materialized copies only; no scientific recomputation",
+  "existing_artifact_inventory": {
+    "artifact_count": 17,
+    "zip_count": 8,
+    "html_count": 9,
+    "bytes": 80688188,
+    "zip_members": 290,
+    "stage_counts": [
+      {
+        "stage": "A01",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 22,
+        "script_register_rows": 147,
+        "run_register_rows": 113,
+        "workflow_register_rows": 21,
+        "computation_register_rows": 33,
+        "issue_register_rows": 9
+      },
+      {
+        "stage": "A02",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 4,
+        "script_register_rows": 6,
+        "run_register_rows": 6,
+        "workflow_register_rows": 1,
+        "computation_register_rows": 3,
+        "issue_register_rows": 3
+      },
+      {
+        "stage": "A03",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 4,
+        "script_register_rows": 5,
+        "run_register_rows": 5,
+        "workflow_register_rows": 2,
+        "computation_register_rows": 4,
+        "issue_register_rows": 3
+      },
+      {
+        "stage": "A04",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 3,
+        "script_register_rows": 5,
+        "run_register_rows": 5,
+        "workflow_register_rows": 1,
+        "computation_register_rows": 3,
+        "issue_register_rows": 3
+      },
+      {
+        "stage": "A05",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 3,
+        "script_register_rows": 8,
+        "run_register_rows": 8,
+        "workflow_register_rows": 1,
+        "computation_register_rows": 4,
+        "issue_register_rows": 3
+      },
+      {
+        "stage": "A06",
+        "asset_register_rows": 1,
+        "dataset_register_rows": 4,
+        "script_register_rows": 3,
+        "run_register_rows": 4,
+        "workflow_register_rows": 1,
+        "computation_register_rows": 4,
+        "issue_register_rows": 2
+      }
+    ],
+    "recalculation_count": 0
+  },
+  "source_snapshots_sha256": {
+    "WORKFLOW_REGISTER.csv": "21c9eb6b16b95233fe60a08c8b8aa7c25aef0bbc004cfadea5b9fafb9c725451",
+    "ES-M02-A03_productivity_v0.1.json": "c39f9e2fa1e46dfc4294acb3bb1fadf33222a10d28447142f9c9a3ac6da0afd1",
+    "ES-M02-A03_PR03_correction_v0.1.1.json": "04b16f212129596bccf81d34bd3cdebc181db358e6d56cb4fbbe1ee1fc538ff6",
+    "DATASET_REGISTER.csv": "46f6f47d2920eff5d01b7c5e4c9c08458b8d2c6ce2aa28759a06037f352f6394",
+    "RUN_REGISTER.csv": "3c3b739f95c4bf4bc1756812a9ea3c7b3ce82efe894af84c03434a950611c88e",
+    "ES-M02-A06_stock_flow_profiles_v0.1.json": "742c3fac1182da03f54098833e1a7845809cdd1327def921a7151c435f43e844",
+    "ES-M02-A04_environment_v0.1.json": "e5d04f716bf38bb2d0d3cdf7b1620203fcac79247f1587ceca60d5e26675697b",
+    "ES-M02-A01_DM01_closeout_v1.0.json": "e98135a2fd3a731cf5a0ab28d9bf60032db1424ea4282c7bf69e029c82641536",
+    "OPEN_ISSUES.csv": "8660f675e536520128a801f038d0df854faa8927dfac83a270b46c0cf04a92df",
+    "ES-M02-A05_integrated_validation_v0.1.json": "3bdaef8d6281bedf07fa081fff7aec7423c0d67e7584aaf5b5b0cd4eab479ddd",
+    "ES-M02-A01_surface_v0.8.0.json": "a60b8a7b9d3d7dfc0ec95520af301ea7606e8f29fb935fa955b1bc6ae9d4b853",
+    "ASSET_REGISTER.csv": "9d5c81b8ccd5152827c8ff2c439f8bc3120ae8bffd987b3e75dfe7bd1412694e",
+    "LOCATION_REGISTER.csv": "de29a8b374084ba5e870b0ed832f47e0b91f77d16d43f500dc283313bce01a56",
+    "COMPUTATIONAL_ASSET_REGISTER.csv": "e6e8f6ac28f9921662e938107965a7ada75ab565343f07253f4b875b26ab4e79",
+    "ES-M02-A02_eval_base_v0.1.json": "9ae5494665e3c5cb7469b6b2d1a1c0c0f4228b053c70ec1d6c73eb836c0ab2e1",
+    "SCRIPT_REGISTER.csv": "d4cadffc3cae5d5ba8de3b545570b40f05a5b589f163d82a971213ed039cb9b0"
+  },
+  "workflow": {
+    "config.json": {
+      "bytes": 761,
+      "sha256": "89b2c9900748066fff5a2d9b37a1cbd7710dd950b852f7956fb7f654055b2de2"
+    },
+    "inventory.py": {
+      "bytes": 6810,
+      "sha256": "d6ec45f23f8f8e873830322a8e7e3ed24319d81553e7e4057123d0969598734a"
+    },
+    "inventory.log": {
+      "bytes": 2204,
+      "sha256": "5564d78d12bf1cdd43c12a44c88a8f2adb52e834c8407f6091640c906b250e6a"
+    },
+    "build_inventory_report.py": {
+      "bytes": 13769,
+      "sha256": "c062068c9e4ba0cbfccecc5c5ca6b1684d7005032eeb5280b851d038279e0a3d"
+    },
+    "build_inventory_report.log": {
+      "bytes": 534,
+      "sha256": "3e7f0b326ce453371476a7579eb5b83bad762b0bfa9189d02fc47990071cc5f4"
+    },
+    "package_checkpoint.py": {
+      "bytes": 3361,
+      "sha256": "1b6c03dd834fe439bce770927e0f5744bd3f29b21bb5ae60de2deddd5885404d"
+    }
+  },
+  "private_artifacts": {
+    "ES-M02_DM01_PRIVATE_checkpoint_v1.0.zip": {
+      "bytes": 2503737,
+      "sha256": "4865602d160693bb41bb9ac773b2dc80c6941d9ca56be27481b4548f11df66c6"
+    },
+    "ES-M02_DM01_PRIVATE_checkpoint_report_v1.0.html": {
+      "bytes": 1708940,
+      "sha256": "2eb398d2d35f5ca489ff74af4c705e89f8e2f285dd91d9f934758725f8f13c02"
+    }
+  },
+  "results": {
+    "prior_local_readback_and_delivery_SHA_match": 17,
+    "current_library_metadata_name_and_size_match": 17,
+    "prior_zip_CRC_pass": 8,
+    "checkpoint_zip_CRC_and_member_hashes": 41,
+    "private_embedded_figures_exact": 7,
+    "public_embedded_figures_exact": 1,
+    "browser": "HOLD, previously missing executable; not rerun",
+    "mac_drive_direct": "not inspected this round",
+    "fresh_existing_library_byte_transfer": "not performed",
+    "scientific_approval": "not implied"
+  },
+  "decisions": [
+    "no upstream GIS or indicator calculation",
+    "no deletion overwrite or move",
+    "new report references previously verified existing archives, no full GIS data duplicated",
+    "existing issue IDs authoritative; consolidated inventory not a second issues register",
+    "Nexus and generic toolization deferred to their stages"
+  ],
+  "next": "independent review of 20 diagnostic candidates then stratified truth sample design, indicator validity and user approval; update only needed dependencies"
+}

@@ -52,3 +52,5 @@ LIT-ES-M02-A06-D01,LIT-ES-M02-A06-001,64プロフィール×27指標・シナリ
 LIT-ES-M02-A06-D02,LIT-ES-M02-A06-001,Z03×GH50/75景観面積・分類感度（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,1024_crosswalk_rows_conserved
 LIT-ES-M02-A06-D03,LIT-ES-M02-A06-001,20地点レビュー台帳（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,candidate_reference_truth_pending
 LIT-ES-M02-A06-D04,LIT-ES-M02-A06-001,図版5点・図版入りHTML・MD（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,embedded_originals_byte_equal_render_pending
+LIT-DM01-ES-M02-002-D01,LIT-DM01-ES-M02-002,現行成果8 ZIP・9 HTML索引、工程別台帳集計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/ARCHIVE_INDEX.csv,17_metadata_and_prior_readback_SHA_match
+LIT-DM01-ES-M02-002-D02,LIT-DM01-ES-M02-002,中間棚卸し報告・選択した既存図版6点（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,embedded_originals_exact_and_private_archive_readback

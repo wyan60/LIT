@@ -65,3 +65,6 @@ ES-K14既存Z03・K18r/u・A02格子と同質景観IDを再利用し、EN01/02�
 
 ## ES-M02-A06 v0.1（2026-12-22）地域内部プロフィール
 既存A05から64グループ×27指標、面積クロス表、GH分類感度、20レビュー候補を生成。204機械確認合格、独立検証・実ブラウザは保留。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/PROGRESS.md)。
+
+## ES-M02 A01〜A06 中間棚卸し v1.0（2026-12-22）
+現行17件（8 ZIP、9 HTML）の登録SHAと従前回読コピーの現時点照合・Library現在メタデータ・ZIP CRC合格。新規GIS処理なし。174 Script版行、141 Run行、27 Workflow行、51演算行（履歴含む）。診断実行と科学的受入を区別。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/TECHNICAL_REPORT_JA.html)・[索引](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/ARCHIVE_INDEX.csv)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json)。

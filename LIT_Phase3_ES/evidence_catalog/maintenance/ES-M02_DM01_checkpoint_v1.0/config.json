@@ -1,0 +1,14 @@
+{
+ "checkpoint":"ES-M02-DM01-CHECKPOINT-001","version":"1.0","date_JST":"2026-12-22","base_commit":"c49101a0ee2b50d41177ccc8856aecd3c1eb0bf6",
+ "scope":"A01-A06 current outputs and A01 closeout; archive metadata and prior materialized copies only; no scientific recomputation",
+ "stages":[
+ ["A01","ES-M02-A01_surface_v0.8.0","surface_v080"],
+ ["A01-DM01","ES-M02-A01_DM01_closeout_v1.0","DM01_closeout"],
+ ["A02","ES-M02-A02_eval_base_v0.1","eval_base_v01"],
+ ["A03","ES-M02-A03_productivity_v0.1","pr_v01"],
+ ["A03-correction","ES-M02-A03_PR03_correction_v0.1.1","PR03_correction_v011"],
+ ["A04","ES-M02-A04_environment_v0.1","en_v01"],
+ ["A05","ES-M02-A05_integrated_validation_v0.1","a05_v01"],
+ ["A06","ES-M02-A06_stock_flow_profiles_v0.1","a06_v01"]
+ ]
+}

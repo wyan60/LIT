@@ -93,3 +93,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 ES-M02-A06 v0.1
 - A05の6メンバー完全一致再利用、64×27プロフィール、1,024面積クロス表、204機械検証。GH50/75両候補保持、科学的採択なし。独立検証用20候補（真値未取得）。Private ZIP/HTMLをLibrary回読しSHA-256一致。図版5点、Markdown、図版入りHTML、実行コード、設定、manifest、実行ログ、前版図の保存。Chromium実行失敗127を記録、実ブラウザ表示保留、静的リンク検査合格。元データを改変せず、Nexus・域外勘定保留。 [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json)。
+
+## 2026-12-22 ES-M02 A01〜A06 中間棚卸し v1.0
+- 現行8 ZIP・9 HTML、17件80,688,188 bytes、ZIPメンバー延べ290を調査。既存のdelivery・従前Library回読コピーをGitHub現行manifest SHAと全件照合、現在Libraryファイル名・サイズ確認、8 ZIP CRC合格。既存ファイルの再ダウンロード・Mac/Drive実機調査・ブラウザ実描画なし。再計算0。既存6図版を原本と同一で抽出、MD・埋込み図版HTML・実コード・設定・ログ・manifest・索引を新規保存、Library新規2件の回読一致。既存課題IDは変更せず、次工程は独立参照検証。 [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json)。

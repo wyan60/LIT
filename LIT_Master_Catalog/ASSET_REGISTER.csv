@@ -16,3 +16,4 @@ LIT-ES-M02-A03-001,生産性診断：用途分母・PR6指標9シナリオ,Phase
 LIT-ES-M02-A04-001,環境性診断：K14再利用・EN1/2空間配分・EN4用途規模,Phase3,0.1,diagnostic_partial,six_paths_raster_readback_private_byte_equal
 LIT-ES-M02-A05-001,12指標統合評価・比較Viewer・検証候補,Phase3,0.1,diagnostic_integrated,105_checks_81_logic_combinations_private_readback
 LIT-ES-M02-A06-001,生態系ストック・フロー地域／景観プロフィール,Phase3,0.1,diagnostic_profiles,204_checks_private_byte_equal
+LIT-DM01-ES-M02-002,ES-M02 A01〜A06 中間棚卸し・現行版／再利用・科学検証保留,Phase3,1.0,checkpoint_inventory,17_existing_SHA_and_metadata_8_zip_CRC_new_artifacts_readback

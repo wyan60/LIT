@@ -1,0 +1,73 @@
+{
+  "scope": "A01-A06 current outputs and A01 closeout; archive metadata and prior materialized copies only; no scientific recomputation",
+  "base_commit": "c49101a0ee2b50d41177ccc8856aecd3c1eb0bf6",
+  "artifact_count": 17,
+  "zip_count": 8,
+  "html_count": 9,
+  "bytes": 80688188,
+  "zip_members": 290,
+  "stage_counts": [
+    {
+      "stage": "A01",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 22,
+      "script_register_rows": 147,
+      "run_register_rows": 113,
+      "workflow_register_rows": 21,
+      "computation_register_rows": 33,
+      "issue_register_rows": 9
+    },
+    {
+      "stage": "A02",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 4,
+      "script_register_rows": 6,
+      "run_register_rows": 6,
+      "workflow_register_rows": 1,
+      "computation_register_rows": 3,
+      "issue_register_rows": 3
+    },
+    {
+      "stage": "A03",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 4,
+      "script_register_rows": 5,
+      "run_register_rows": 5,
+      "workflow_register_rows": 2,
+      "computation_register_rows": 4,
+      "issue_register_rows": 3
+    },
+    {
+      "stage": "A04",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 3,
+      "script_register_rows": 5,
+      "run_register_rows": 5,
+      "workflow_register_rows": 1,
+      "computation_register_rows": 3,
+      "issue_register_rows": 3
+    },
+    {
+      "stage": "A05",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 3,
+      "script_register_rows": 8,
+      "run_register_rows": 8,
+      "workflow_register_rows": 1,
+      "computation_register_rows": 4,
+      "issue_register_rows": 3
+    },
+    {
+      "stage": "A06",
+      "asset_register_rows": 1,
+      "dataset_register_rows": 4,
+      "script_register_rows": 3,
+      "run_register_rows": 4,
+      "workflow_register_rows": 1,
+      "computation_register_rows": 4,
+      "issue_register_rows": 2
+    }
+  ],
+  "recalculation_count": 0,
+  "note": "Library current metadata and historical materialized bytes checked against GitHub manifest; no fresh Library byte transfer; no Mac/Drive inspection; zip CRC and report embedded data decoding only, not browser rendering"
+}

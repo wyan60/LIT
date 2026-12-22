@@ -141,3 +141,6 @@ ES-M02-A06-R01,ES-M02-A06-S-COMPARE,0.1,LIT_Phase3_ES/evidence_catalog/maintenan
 ES-M02-A06-R02,ES-M02-A06-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,superseded_figure_encoding_preserved
 ES-M02-A06-R03,ES-M02-A06-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,5_figure_visual_static_pass_browser_127
 ES-M02-A06-R04,ES-M02-A06-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,archive_crc_members_library_readback_pass
+ES-M02-DM01-CHECKPOINT-R01,ES-M02-DM01-CHECKPOINT-S01,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,17_SHA_match_8_CRC_no_recalculation
+ES-M02-DM01-CHECKPOINT-R02,ES-M02-DM01-CHECKPOINT-S02,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,7_private_figures_1_public_static_pass_browser_HOLD
+ES-M02-DM01-CHECKPOINT-R03,ES-M02-DM01-CHECKPOINT-S03,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,ES-M02-DM01-CHECKPOINT,0,41_members_and_2_new_Library_byte_equal

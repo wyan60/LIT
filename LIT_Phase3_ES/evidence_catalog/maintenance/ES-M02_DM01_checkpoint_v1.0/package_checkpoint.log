@@ -1,0 +1,22 @@
+{
+  "prior_local_readback_and_delivery_SHA_match": 17,
+  "current_library_metadata_name_and_size_match": 17,
+  "prior_zip_CRC_pass": 8,
+  "checkpoint_zip_CRC_and_member_hashes": 41,
+  "private_embedded_figures_exact": 7,
+  "public_embedded_figures_exact": 1,
+  "browser": "HOLD, previously missing executable; not rerun",
+  "mac_drive_direct": "not inspected this round",
+  "fresh_existing_library_byte_transfer": "not performed",
+  "scientific_approval": "not implied"
+}
+{
+  "ES-M02_DM01_PRIVATE_checkpoint_v1.0.zip": {
+    "bytes": 2503737,
+    "sha256": "4865602d160693bb41bb9ac773b2dc80c6941d9ca56be27481b4548f11df66c6"
+  },
+  "ES-M02_DM01_PRIVATE_checkpoint_report_v1.0.html": {
+    "bytes": 1708940,
+    "sha256": "2eb398d2d35f5ca489ff74af4c705e89f8e2f285dd91d9f934758725f8f13c02"
+  }
+}
