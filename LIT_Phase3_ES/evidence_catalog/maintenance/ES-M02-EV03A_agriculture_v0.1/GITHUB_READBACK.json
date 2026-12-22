@@ -1,0 +1,163 @@
+{
+  "stage": "ES-M02-EV03A",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "commit": "c57cb139cc55d0dced3383e408b278564c8df3b3",
+  "parent": "196cc39c620fceb24a7ec5fe91ed1fe4c28fee0b",
+  "files_verified": 28,
+  "all_blob_and_content_equal": true,
+  "main_update": true,
+  "main_checks": {
+    "LIT_Master_Catalog/ASSET_REGISTER.csv": true,
+    "LIT_Master_Catalog/LOCATION_REGISTER.csv": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/TECHNICAL_REPORT_JA.html": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/KNOWLEDGE_CANDIDATES.csv": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json": true,
+    "LIT_Master_Catalog/OPEN_ISSUES.csv": true
+  },
+  "files": {
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/agriculture_dimensions.svg": {
+      "sha": "707c4642ac2c21e0d69e5c6f1a1d8b1b45d4ff54",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/TECHNICAL_REPORT_JA.md": {
+      "sha": "84c2a64e4e58feaad2576c76cc8ac9101cc09821",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv": {
+      "sha": "08286521d77e3de7699798555a1ffda439008c54",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/VALIDATION.json": {
+      "sha": "c8bb6b4fd5f770550d50f4851cbb815205b262e2",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/INPUT_MANIFEST.json": {
+      "sha": "0de1b34702d82935009522da6d6378d320a4f1a4",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/PROGRESS.md": {
+      "sha": "713c750ae853ea99cc9fb1f3d2f673a3023ae406",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/DECISIONS.md": {
+      "sha": "06d34b911e32ef36efaec1775a3d16a5bbbac7fc",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/KNOWLEDGE_CANDIDATES.csv": {
+      "sha": "c9dcbe32a4f14a87d07eb55f355beb1a0a8c04c5",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/WORKFLOW_REGISTER.csv": {
+      "sha": "11bfdfc4249e3a12601a32d732b1b85a217c31b2",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/config.json": {
+      "sha": "a6553d0cd9c4c9e2b4abbb0e6dc5725ca6fe2613",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/TECHNICAL_REPORT_JA.html": {
+      "sha": "4f0dae83a88ba17aa2b1cb9fa3177506240e32de",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/OPEN_ISSUES.csv": {
+      "sha": "9bf84fb057fc7e19a91ec5de8f757d377d6c4335",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/package_results.log": {
+      "sha": "3e270534561ea7b71d2d0c13e6d771995e9f4a11",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/make_report.py": {
+      "sha": "f1e185dfdee1bd6e6536d056ab2db9a85cd42328",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md": {
+      "sha": "4c5ee7bbffba46e820aa4451855fdb9b6f760a3b",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/package_results.py": {
+      "sha": "398f44c5669954dd35a4f685086654c507952c4e",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/RUN_REGISTER.csv": {
+      "sha": "29b67c3110178fefb60e211ace228a71aaf32aa6",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json": {
+      "sha": "5124cd0260253f7b8e20cdae5a1bebc3566e6472",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/AUDIT_LOG.md": {
+      "sha": "6f8e467467d76c5aa71b693e33ca16211fc0e3fc",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/analyze_agriculture.py": {
+      "sha": "69119218fd9a25c80e8b63ca37083ff582a6fed9",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/DATASET_REGISTER.csv": {
+      "sha": "5a04860b0c95fa42862826cbe837b52ffa0c9996",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/README.md": {
+      "sha": "9003807c6068fb8d0c57b030a152cf16ecd86f5c",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/LOCATION_REGISTER.csv": {
+      "sha": "6be974de5611803a592f2388d4b7fc99bc3630c3",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/ASSET_REGISTER.csv": {
+      "sha": "4f94da90f61b3f2fde54b9fcda0996fc082d6bc7",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/make_report.log": {
+      "sha": "0fb8ee9c03a1ef12c609dc91f0d52e397334c825",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/README.md": {
+      "sha": "28ba6a9fc8a80a2e1edc82c6f8d4f0410720612b",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/analyze.log": {
+      "sha": "78a94f36ce6ac4573f44f82fde9aa1ce23308621",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/SCRIPT_REGISTER.csv": {
+      "sha": "b883cfd8c78c94f7c9538c0f91c7de5145b72e51",
+      "content_equal": true,
+      "blob_equal": true
+    }
+  },
+  "private_artifacts": "2 byte-equal Library; 26 archive members SHA verified",
+  "scientific_approval": false,
+  "browser": "NOT_VERIFIED"
+}

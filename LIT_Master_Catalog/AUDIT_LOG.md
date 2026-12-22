@@ -136,3 +136,4 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-EV03A
 - EV03人間解釈：地価代理と炭素蓄積の負の関係は自然機能・商業機能の分化として理解可能、因果的対立・独立検証とは区別。
 - ユーザー要請で農業の地価×生産代理を追補。EV02/EV03固定ZIP・権限内member SHA照合、47機械チェック、4PNG目視と概念SVG静的埋込、実ブラウザ未検証。4知識候補、既存計算・係数・125m変更なし。旧畑作部分適用、一定原単位相関未定義。Private ZIP26 member CRC/SHA＋2Library回読完全一致。公開はコード・設定・知識候補と概念のみ。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json)。
+- 28ファイルコミット `c57cb139cc55d0dced3383e408b278564c8df3b3` 全件blob SHA・内容回読一致、main更新成功・選択6ファイルmain回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/GITHUB_READBACK.json)。
