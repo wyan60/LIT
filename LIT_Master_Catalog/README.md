@@ -106,3 +106,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 
 ### DM02-3 共通Methodと実装の対応設計（2026-12-22）
 既存Script/Run/Workflow/Computation台帳のPhase1/2代表工程との重複を選択照合。Method候補4件とViewer Workflow候補1件、Implementation関連7行を整理。GEE版とローカル版の同種演算を方法IDで接続し、実装・Runは個別維持。科学的方法とViewer buildを分離。候補段階であり、正式4演算台帳の無断変更なし。[Method候補](DM02_Computational_Inventory_v0.1/METHOD_CANDIDATES_v0.1.csv)・[実装関係](DM02_Computational_Inventory_v0.1/METHOD_IMPLEMENTATION_LINKS_v0.1.csv)・[技術報告](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.md)・[図版HTML](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.html)・[SVG](DM02_Computational_Inventory_v0.1/DM02_3_METHOD_IMPLEMENTATION.svg)。
+
+
+### DM02-3 v0.2 Phase間の役割境界（2026-12-22）
+ユーザー判断：Phase3 ESの評価計算とPhase2の景観・空間基盤では研究目的が異なり、計算Methodの重複が少ないのは正常。Method統合を強制せず、資産・入力・出力・空間単位・根拠の接続を優先する。 [Phase境界表](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_MATRIX_v0.2.csv)・[技術報告MD](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.html)・[図原本](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_DIAGRAM_v0.2.svg)。正式既存計算台帳と凍結成果は不変。
