@@ -42,3 +42,6 @@ LIT-ES-M02-A03-D01,LIT-ES-M02-A03-001,H27市町所属格子と用途別面積・
 LIT-ES-M02-A03-D02,LIT-ES-M02-A03-001,PR9シナリオZ03・景観16・同質ポリゴン・市町集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,six_paths_conservation
 LIT-ES-M02-A03-D03,LIT-ES-M02-A03-001,H27×Fine15用途面積クロスウォーク（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,center_class_not_full_geometry_intersection
 LIT-ES-M02-A03-D04,LIT-ES-M02-A03-001,PR03訂正2バンドラスタと6系列差替表（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/RUN_MANIFEST.json,six_paths_conservation_raster_readback
+LIT-ES-M02-A04-D01,LIT-ES-M02-A04-001,K14既存Z03環境評価の回収（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,archive_exact_reuse
+LIT-ES-M02-A04-D02,LIT-ES-M02-A04-001,森林水田炭素・建物延床・部分エネルギー14バンドラスタ・6系列表（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,six_paths_raster_readback_pass
+LIT-ES-M02-A04-D03,LIT-ES-M02-A04-001,建物用途規模×Z03×GH50/75割当表と旧K14/K18r比較（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,conditional_GFA_difference_hold
