@@ -110,3 +110,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 
 ### DM02-3 v0.2 Phase間の役割境界（2026-12-22）
 ユーザー判断：Phase3 ESの評価計算とPhase2の景観・空間基盤では研究目的が異なり、計算Methodの重複が少ないのは正常。Method統合を強制せず、資産・入力・出力・空間単位・根拠の接続を優先する。 [Phase境界表](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_MATRIX_v0.2.csv)・[技術報告MD](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_REPORT_v0.2.html)・[図原本](DM02_Computational_Inventory_v0.1/PHASE_BOUNDARY_DIAGRAM_v0.2.svg)。正式既存計算台帳と凍結成果は不変。
+
+## DM02-4 共通インターフェース契約 v0.1（2026-12-22）
+3層（L1 Tool・L2 Core・L3 Application）間の13インターフェースと10検証ゲートを設計案として登録。Phase固有Methodを維持し共通ID・空間時間単位・原単位・Run系譜・検証状態で接続。GEE/路線価ToolからData Core、原単位DBからES専用Computation、Viewerの基準＋オンザフライシナリオを区別。API実装・科学承認は未実施。[Interface CSV](DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv)・[Gate CSV](DM02_Interface_Contracts_v0.1/GATE_REGISTER_v0.1.csv)・[MD](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_Interface_Contracts_v0.1/DM02_4_INTERFACE_ARCHITECTURE.svg)。
+
