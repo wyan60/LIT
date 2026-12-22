@@ -17,3 +17,6 @@ Catalog initialized 2026-12-21.
 - [Master Catalog](LIT_Master_Catalog/README.md)
 - [DM01 technical report](reports/DM01_Asset_Knowledge_Computation_Report_v1.0.md)
 - [Cross-phase specification v0.6 — supplement to Phase2 v0.5](specifications/LIT_Cross_Phase_Specification_v0.6.md)
+
+## Current cross-phase design
+[DM01 report v1.1](reports/DM01_Asset_Knowledge_Computation_Report_v1.1.md) · [Specification v0.7](specifications/LIT_Cross_Phase_Specification_v0.7.md). Earlier versions retained.
