@@ -43,3 +43,5 @@ LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.m
 
 ## DM01完了（2026-12-22）
 管理基盤初期整備を完了。上記初期整備予定の台帳は作成済み。F01–F03の結果と残課題は[最終報告v1.2](../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.md)を参照。知識・演算管理を今後のES開発で強化する。全資産監査・演算再現性は未完了。
+
+技術報告は図版入りHTML版を必須とする（管理規程参照）。[DM01 HTML版](../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.html)・[図版原本](../reports/DM01_figures/)。
