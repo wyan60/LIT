@@ -87,3 +87,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 A05 ストック・フロー図版補遺 v0.3
 - ユーザー提供の授業図を参照し、再生可能な供給力と需要、オーバーシュートを別の比較図として追加。原図のGitHub転載なし、出典表示のみ記録（原典未確認）。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.html)・[SVG](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_supply_demand_v0.3.svg)。既存計算・係数・採否無変更、正式EF/BC勘定未実施、実ブラウザ表示未検証。
+
+## 2026-12-22 A05/Nexus 範囲決定
+- ユーザー決定（2026-12-22）：現段階LIT-ESは地域内部の資産・自然資本・生産／環境サービス・負荷に関するストック・フロー構造の診断と評価の実用性検証に限定。地域外との資源・エネルギー・食料等の流出入、域外依存、負荷移転、相互依存の評価は将来のNexus工程へ移管。地域内供給不足を地域内資本劣化と同一視せず、外部収支を欠測ゼロとしない。正式EF/BC勘定・循環の持続性の実証は今回の受入条件に追加しない。既存指標・原単位・計算・図版は無変更。
