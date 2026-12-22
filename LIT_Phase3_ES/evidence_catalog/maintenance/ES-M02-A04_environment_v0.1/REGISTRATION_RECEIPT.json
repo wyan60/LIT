@@ -1,0 +1,133 @@
+{
+  "stage": "ES-M02-A04",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "verified_commit": "b7166a94f465570ec8367a9fee8985e26bce653b",
+  "files": [
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/evaluate_environment.py",
+      "exact": true,
+      "blob": "21a62c2ccbe1be04309ab83b04cddcfa69c583cd"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/config.json",
+      "exact": true,
+      "blob": "ca049d561bcf968a560d2ed71c8edec6fd2f7385"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/INPUT_MANIFEST.json",
+      "exact": true,
+      "blob": "a3d222ac8713fc489ac20eca5421dd6b975d3d98"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/package_results.py",
+      "exact": true,
+      "blob": "c6690a0c235890b3f679633b57b873554a2f413b"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.md",
+      "exact": true,
+      "blob": "55ca6f1adb302133f61fa91c42ea9aea2126a3d4"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.html",
+      "exact": true,
+      "blob": "edeb25c6a8317854bc70ca83ca5623a0aa0d256e"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/EN_workflow.svg",
+      "exact": true,
+      "blob": "64663d5b13f760e308b940ca5912ed70be85c152"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/PROGRESS.md",
+      "exact": true,
+      "blob": "c378a591dfad7fa4a0dd3b128ba9e0d00afe4893"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json",
+      "exact": true,
+      "blob": "41b30663e22fa4dd65e8f8063c23edc46c429435"
+    },
+    {
+      "path": "LIT_Master_Catalog/ASSET_REGISTER.csv",
+      "exact": true,
+      "blob": "8f63c754eedff658e71fba35b4842ecf2adcbfa7"
+    },
+    {
+      "path": "LIT_Master_Catalog/DATASET_REGISTER.csv",
+      "exact": true,
+      "blob": "c58dbe39f3d21c2f8cbf1052444aff9ec9901530"
+    },
+    {
+      "path": "LIT_Master_Catalog/LOCATION_REGISTER.csv",
+      "exact": true,
+      "blob": "c63cdd5290397b8abbe118f397d714aee12aee8d"
+    },
+    {
+      "path": "LIT_Master_Catalog/SCRIPT_REGISTER.csv",
+      "exact": true,
+      "blob": "4bfd2d89e40ff43cac2b820361fbd178b84ec2d5"
+    },
+    {
+      "path": "LIT_Master_Catalog/RUN_REGISTER.csv",
+      "exact": true,
+      "blob": "16d37e7e0fb8fe02a2283689290aa22697db5595"
+    },
+    {
+      "path": "LIT_Master_Catalog/WORKFLOW_REGISTER.csv",
+      "exact": true,
+      "blob": "1dda4855503adc7ad15c8c28407dbe3fc97a7a41"
+    },
+    {
+      "path": "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv",
+      "exact": true,
+      "blob": "d6b8c8b2d8b2f31657a7f628a0bc79db3b1f11a9"
+    },
+    {
+      "path": "LIT_Master_Catalog/AUDIT_LOG.md",
+      "exact": true,
+      "blob": "2be68f17e75509bc406da24036688bc47de4212c"
+    },
+    {
+      "path": "LIT_Master_Catalog/OPEN_ISSUES.csv",
+      "exact": true,
+      "blob": "07bdbc4efbc1f25eeacb079f97fc6c07f9ad9f77"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/DECISION_LOG.md",
+      "exact": true,
+      "blob": "db7d050e33a5f27cbbd223836d832bd988354c5b"
+    },
+    {
+      "path": "LIT_Master_Catalog/README.md",
+      "exact": true,
+      "blob": "4423f169c7282b51cfe97b6242baf9c9ea44089a"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/README.md",
+      "exact": true,
+      "blob": "b3d183d4e671f6339f4a4a727e292877fa3db1c6"
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md",
+      "exact": true,
+      "blob": "c7928fefcd9035ca1a81b717aabd4ab06e6881e7"
+    }
+  ],
+  "package_run_receipt": {
+    "members": 39,
+    "zip_crc": "PASS",
+    "member_bytes_equal": "PASS",
+    "embedded_images": 3,
+    "private_MD_links": "PASS",
+    "public_svg_XML_and_inline": "PASS",
+    "html_browser": "NOT_TESTED",
+    "files": {
+      "ES-M02-A04_PRIVATE_environment_report_v0.1.html": "eccf13661f2f7107bd84328dd6b9e51bfd15b278c2c460946a5466f480fae920",
+      "ES-M02-A04_PRIVATE_environment_v0.1.zip": "ba6e5dba33ed738dac4b3df0470d5c83e26aad32d71c021c04d3592aeca03e65"
+    }
+  },
+  "private_library_readback": "Both exact byte equal and ZIP CRC pass",
+  "browser_render": "not tested"
+}
