@@ -1,0 +1,56 @@
+{
+  "stage": "ES-M02-A03",
+  "version": "0.1.1",
+  "config": {
+    "sha256": "568e349c399990a7a53c76f8400f8140c75c3c7a39e9d6464f47e167cb894ce5",
+    "bytes": 1084
+  },
+  "code": {
+    "sha256": "fa9cf8cb965d8b33906b7c2580c604906f22f9385dabd9e72d4075561ecf7cd4",
+    "bytes": 8765
+  },
+  "inputs": {
+    "landscape": {
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+      "bytes": 75119
+    },
+    "zones": {
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+      "bytes": 6964
+    },
+    "landuse": {
+      "sha256": "7ce4d63f092bb2f14d0ac63013727444588ee016d0e504435d152727c45a73d8",
+      "bytes": 71612
+    },
+    "municipality": {
+      "sha256": "d5d6527341c6df678ab2d128c9b2d94fe96a4ff10be4ed7d34ca6a10120dab97",
+      "bytes": 6482
+    },
+    "gh": {
+      "sha256": "30c13a7fabb31171c2d05c51b1ce4b008eb54d01c84e34ca98c003e946e71630",
+      "bytes": 44872
+    },
+    "pids": {
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb",
+      "bytes": 91786
+    },
+    "classes": {
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1",
+      "bytes": 52190
+    },
+    "baseline": {
+      "sha256": "e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462",
+      "bytes": 13996
+    },
+    "original_summary": {
+      "sha256": "9d655985aaeb2bcf0b0b17112352c4d0b313d0d17fe7cb840fb64736db3af8ea",
+      "bytes": 2074
+    },
+    "previous_archive": {
+      "sha256": "9bd84d53cdfe3933786039c64d23716878029594df2106abfd9b98250aaf3f4f",
+      "bytes": 1293173
+    }
+  },
+  "scope": "PR03 delta only; no regeneration",
+  "source": "ES-K13-4 施設農業生産性 シナリオ試算, 2026-12-21, no GH re-deduction; user correction 2026-12-22"
+}
