@@ -74,3 +74,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## ES-M02-A04 v0.1（2026-12-22）環境性評価
 - K14既存Z03とK18r/u、A02格子/IDをREUSE。EN01/02のみ新規同質景観配分、EN04建物ITEM011用途・規模別部分診断。小さい炭素差とGFA差とを分け、K14を置換せず。EN03細分・K19保留と全燃料CO₂欠測を維持。6経路総量・ラスタ回読・入力SHA不変・Private ZIP/HTML回読一致。図版3点目視済、HTMLブラウザ未検証。報告初版の構文失敗・修正図版の版管理あり。A01/A02/A03再計算なし。
 - [Markdown](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json)。
+
+## 2026-12-22 ES-M02-A05 v0.1
+- A02/A03/PR03訂正版/A04の再利用。22入力メンバー完全一致、105機械チェック、系列別総量、不変SHA、12指標27組合せ392877行。20地点診断候補（真値なし）。Private ZIP/HTML 3件回読一致。Node VM 81組合せ・欠測/クロスウォーク合格、実ブラウザNG（実行環境欠落とfile URL制約）。図版再描画履歴を保存。正式係数・科学的受入・既存Viewerは未変更。
+- [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[計画](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)。

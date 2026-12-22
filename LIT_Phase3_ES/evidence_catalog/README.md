@@ -129,3 +129,6 @@ A02格子・GH被覆・既存同質ポリゴンID・C11 H27参照を再利用。
 
 ## ES-M02-A04 v0.1（2026-12-22）環境性診断
 既存K14/Z03とK18r/u、A02ポリゴンを再利用、森林・田の同質景観配分、EN04用途規模別延床・一次エネルギー・電力の部分感度を追加。K14旧結果を維持し、EN03再配分・K19・全燃料CO₂・正式原単位を保留。 [報告MD](maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json)・[進捗](maintenance/ES-M02-A04_environment_v0.1/PROGRESS.md)。
+
+## ES-M02-A05 v0.1（2026-12-22）統合評価・検証
+A02/A03/PR03訂版/A04統合、12指標27組合せ、3系列の総量保存。105技術チェック、20地点診断候補、独立Viewerロジック検証を完了。科学的採択・独立参照・実ブラウザ検証は保留。 [報告MD](maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[検証計画](maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)・[進捗](maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md)。

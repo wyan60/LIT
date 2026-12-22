@@ -14,3 +14,4 @@ LIT-DM01-ES-M02-001,ES-M02-A01 凍結・台帳追補・計算資産回収,Phase3
 LIT-ES-M02-A02-001,16景観区分・地価代理評価基盤（候補）,Phase3,0.1,diagnostic_candidate,area_and_proxy_conservation_geometry_valid_private_readback
 LIT-ES-M02-A03-001,生産性診断：用途分母・PR6指標9シナリオ,Phase3,0.1+PR03-v0.1.1,diagnostic_candidate,six_paths_conservation_private_byte_equal_PR03_corrected
 LIT-ES-M02-A04-001,環境性診断：K14再利用・EN1/2空間配分・EN4用途規模,Phase3,0.1,diagnostic_partial,six_paths_raster_readback_private_byte_equal
+LIT-ES-M02-A05-001,12指標統合評価・比較Viewer・検証候補,Phase3,0.1,diagnostic_integrated,105_checks_81_logic_combinations_private_readback

@@ -1,0 +1,70 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>LIT-ES｜統合評価・検証 Viewer</title>
+<style>
+:root{font-family:system-ui,"Hiragino Sans","Noto Sans CJK JP",sans-serif;color:#203233;background:#eef2f1;line-height:1.5}*{box-sizing:border-box}body{margin:0}header{background:#244744;color:white;padding:18px 28px;display:flex;justify-content:space-between;align-items:center;gap:16px}h1{font-size:23px;margin:0;font-weight:700}header small{font-size:12px;color:#e2eeea}main{max-width:1500px;margin:auto;padding:22px;display:grid;grid-template-columns:minmax(420px,1.3fr) minmax(330px,1fr);gap:16px}section{background:#fff;border:1px solid #d8e2df;border-radius:12px;padding:18px;min-width:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:15px;margin:14px 0 8px}.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}.control{min-width:140px;flex:1}label{display:block;font-size:12px;font-weight:700;color:#50706a}select,input,button{font:inherit;padding:8px;border:1px solid #becdc9;border-radius:6px;background:white;color:inherit;max-width:100%}select{width:100%}button{cursor:pointer;background:#26685d;color:white;border-color:#26685d}button:hover{background:#1b4c45}.map-frame{position:relative;background:#e4eae7;padding:8px;border-radius:8px}canvas{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:crosshair;background:#f3f6f4;aspect-ratio:431/402}.north{position:absolute;right:14px;top:11px;color:#284742;font-size:16px;pointer-events:none;line-height:1.1;background:#ffffffc9;padding:4px 7px;border-radius:4px}.legend{display:flex;align-items:center;gap:8px;margin:12px 0;font-size:12px;flex-wrap:wrap}.ramp{height:12px;flex:1;min-width:60px;border-radius:2px;background:linear-gradient(to right,#e8f5ed,#167460)}.swatch{width:11px;height:11px;display:inline-block;margin-right:3px;vertical-align:middle;border:1px solid #8f9997}.muted{color:#637672;font-size:12px}.focus-title{display:flex;justify-content:space-between;align-items:start;gap:8px}.badge{font-size:12px;background:#f8e9ca;color:#7d5410;border-radius:5px;padding:3px 7px;white-space:nowrap}.big{font-size:28px;font-weight:700;color:#1c6053;margin:6px 0;overflow-wrap:anywhere}.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:6px 15px;margin-top:10px;font-size:13px}.subgrid b{font-variant-numeric:tabular-nums}.callout{background:#f8f2e5;border-left:4px solid #c18a33;padding:10px;margin:12px 0;font-size:13px}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{padding:8px 5px;border-bottom:1px solid #e0e7e4;text-align:left;vertical-align:top}th{color:#5d726b;background:#f3f7f5}td:nth-child(2){font-variant-numeric:tabular-nums}tr[data-m]{cursor:pointer}tr[data-m]:hover{background:#e8f3ef}tr.active{background:#e3f0e9}.num{font-weight:650;white-space:nowrap}.null{color:#9a641a}.full{grid-column:1/-1}.status{font-size:11px;color:#8b641e}.unit-select{display:flex;gap:6px}.unit-select input{width:100%}.section-top{margin-top:12px}.map-footer{display:flex;justify-content:space-between;gap:8px;margin-top:8px}.loading{margin:30px}.sample{display:flex;gap:8px;align-items:end}.sample .control{min-width:0}.smalllabel{font-size:11px;color:#60716e}.srow{display:flex;justify-content:space-between;gap:8px}.table-wrap td:last-child{min-width:100px}.scale{border-bottom:2px solid #203233;border-left:2px solid #203233;border-right:2px solid #203233;width:23.2%;text-align:center;font-size:11px;line-height:15px}.report-link{font-size:13px;color:#fff}@media(max-width:900px){main{grid-template-columns:1fr;padding:12px}header{padding:12px;align-items:start}h1{font-size:19px}section{padding:13px}.full{grid-column:auto}} 
+</style></head><body><header><div><h1>LIT-ES｜統合評価・検証 Viewer</h1><small>12指標・二系列並列評価 / 10m固定格子 / v0.1 診断版</small></div><small>非公開・研究用<br>正式原単位未承認</small></header>
+<div class="loading" id="loading">評価データを読み込んでいます…</div>
+<main id="main" hidden>
+<section><h2>空間評価</h2><div class="controls"><div class="control"><label for="series">評価単位</label><select id="series"><option value="Z03">Z03 地域カルテ</option><option value="GH50_polygon">同質景観（GH50候補）</option><option value="GH75_polygon">同質景観（GH75候補）</option></select></div><div class="control"><label for="metric">指標・シナリオ</label><select id="metric"></select></div></div>
+<div class="map-frame"><canvas id="map" width="431" height="402" aria-label="診断値地図、クリックして評価単位を選択"></canvas><div class="north">↑<br>N</div></div><div class="map-footer"><div class="scale">1 km</div><span class="muted" id="grid-label"></span></div>
+<div class="legend"><span id="min"></span><span class="ramp"></span><span id="max"></span><span><i class="swatch" style="background:#cfdbd7"></i>非該当</span><span><i class="swatch" style="background:#e8c67d"></i>欠測・保留</span></div><div class="muted" id="map-note"></div>
+<div class="controls section-top"><div class="control"><label for="unit-id">評価単位ID</label><div class="unit-select"><input id="unit-id" type="number" min="1"><button id="go">選択</button></div></div><div class="control"><label for="sample">検証候補地点</label><div class="sample"><select id="sample"></select><button id="sample-go">表示</button></div></div></div>
+<div class="muted" id="cell-info"></div></section>
+<section><div class="focus-title"><h2 id="unit-name">地域カルテ</h2><span class="badge" id="metric-status">診断</span></div><div id="unit-detail"></div><h3 id="metric-title"></h3><div class="big" id="metric-value"></div><div class="muted" id="metric-unit"></div><div class="subgrid" id="quantity"></div><div class="callout" id="metric-note"></div><h3>12指標のカルテ（基準シナリオ）</h3><div class="table-wrap"><table><thead><tr><th>指標</th><th>評価値</th><th>適用率 / 状態</th></tr></thead><tbody id="card-rows"></tbody></table></div></section>
+<section class="full"><h2>技術検証と保留</h2><div class="subgrid" id="validation"></div><p class="muted">評価系列は並列で、足し合わせません。色は選択中の系列の数値範囲です。科学的な承認・独立した現地検証を意味しません。Z03の世帯指標は同質景観へ配分していません。</p><div id="sample-detail" class="callout" hidden></div></section></main>
+<script id="data" type="application/octet-stream">__PAYLOAD__</script>
+<script>
+(async()=>{
+const el=id=>document.getElementById(id);
+const compressed=Uint8Array.from(atob(el('data').textContent.trim()),x=>x.charCodeAt(0));
+const P=JSON.parse(await new Response(new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+const G=Object.fromEntries(P.series.map(k=>{const a=Uint8Array.from(atob(P.grid[k]),x=>x.charCodeAt(0));return [k,new Uint16Array(a.buffer)]}));
+const names={Z03:'Z03地域カルテ',GH50_polygon:'同質景観 GH50',GH75_polygon:'同質景観 GH75'};
+const status={DIAGNOSTIC:'診断値',PARTIAL_DIAGNOSTIC:'部分評価',HOLD_NUMERIC:'保留・参考値',HOLD_NUMERIC_PARTIAL:'保留・部分評価',HOLD_MISSING:'欠測・保留',NOT_APPLICABLE:'入力上非該当',NO_CELLS:'有効セルなし',HISTORICAL_DIAGNOSTIC:'既存参照値'};
+const fmt=n=>n==null?'—':Number(n).toLocaleString('ja-JP',{maximumFractionDigits:Math.abs(n)<1?4:2});
+const cov=(e,c)=>e>0&&c!=null?fmt(100*c/e)+'%':'—';
+const defaults=P.metrics.map((m,i)=>m.default?i:-1).filter(i=>i>=0);
+P.metrics.forEach((m,i)=>el('metric').add(new Option(m.indicator+' '+m.label,i)));P.samples.forEach((s,i)=>el('sample').add(new Option(s.reason+'｜'+names[s.series]+' '+s.unit_id,i)));
+let k='Z03',mi=0,i=13,cell=-1;
+function firstCell(id){return G[k].indexOf(Number(id))}
+function select(id,position=null){if(!P.data[k][String(id)]){el('cell-info').textContent='この系列に指定IDはありません。';return false;}i=Number(id);cell=position===null?firstCell(i):position;el('unit-id').value=i;render();return true;}
+function chooseSeries(s,keepCell=true){k=s;el('series').value=s;const target=keepCell&&cell>=0?G[k][cell]:0;i=target||Number(Object.keys(P.data[k])[0]);if(!target)cell=firstCell(i);el('unit-id').value=i;render();}
+function render(){
+ const m=P.metrics[mi], units=P.data[k], sel=units[i], [v,e,c,st]=sel.m[mi];
+ const vals=Object.values(units).map(x=>x.m[mi][0]).filter(v=>v!==null);let lo=vals.length?Math.min(...vals):0,hi=vals.length?Math.max(...vals):0;
+ el('min').textContent=vals.length?fmt(lo):'数値なし';el('max').textContent=vals.length?fmt(hi):'';el('grid-label').textContent=P.crs+' / 10m';
+ const canvas=el('map'),ctx=canvas.getContext('2d'),image=ctx.createImageData(P.w,P.h),grid=G[k];
+ for(let j=0;j<grid.length;j++){
+  let color=[245,247,246],id=grid[j];
+  if(id){let [val,, ,state]=units[id].m[mi];if(val===null)color=state==='NOT_APPLICABLE'?[207,219,215]:[232,198,125];
+   else{let a=hi===lo?.6:(val-lo)/(hi-lo);color=[Math.round(232+(22-232)*a),Math.round(245+(116-245)*a),Math.round(237+(96-237)*a)];}
+   if(id===i && ((j%P.w===0||grid[j-1]!==id)||(j%P.w===P.w-1||grid[j+1]!==id)||(j<P.w||grid[j-P.w]!==id)||(j>=grid.length-P.w||grid[j+P.w]!==id)))color=[173,58,44];
+  }
+  image.data.set([...color,255],j*4);
+ }
+ ctx.putImageData(image,0,0);
+ el('map-note').textContent=m.unit+'｜選択系列の最小値～最大値。選択境界は赤。非該当と欠測は色を区別。';
+ el('unit-name').textContent=names[k]+' '+i+(sel.u.class_code?'｜'+sel.u.label:'');
+ el('metric-status').textContent=status[st]||st;
+ el('unit-detail').textContent=fmt(sel.u.area_m2/10000)+' ha / '+fmt(sel.u.cells)+' セル';
+ el('metric-title').textContent=m.indicator+' '+m.label;el('metric-value').textContent=fmt(v);
+ el('metric-unit').textContent=m.unit+'｜'+m.source;
+ el('quantity').innerHTML='<div>対象量 <b>'+fmt(e)+'</b></div><div>係数適用量 <b>'+fmt(c)+'</b></div><div>適用率 <b>'+cov(e,c)+'</b></div><div>分母 <b>'+m.denominator+'</b></div><div>公式線由来面積比 <b>'+cov(sel.u.area_m2,sel.u.official_area_m2)+'</b></div><div>道路平均距離 <b>'+fmt(sel.u.distance_mean_m)+' m</b></div>';
+ el('metric-note').textContent=m.note;
+ el('card-rows').replaceChildren();
+ for(const ix of defaults){let mm=P.metrics[ix],r=sel.m[ix];let tr=document.createElement('tr');tr.dataset.m=ix;if(ix===mi)tr.className='active';
+  for(const txt of [mm.indicator+' '+mm.label,fmt(r[0])+' '+(r[0]===null?'':mm.unit),cov(r[1],r[2])+' / '+(status[r[3]]||r[3])]){let td=document.createElement('td');td.textContent=txt;tr.append(td)}
+  if(r[0]===null)tr.children[1].className='null';tr.onclick=()=>{mi=ix;el('metric').value=ix;render()};el('card-rows').append(tr);
+ }
+ const t=P.totals.find(x=>x.series===k&&x.metric_key===m.key);el('validation').innerHTML='<div>選択系列全域の値 <b>'+fmt(t?.value)+' '+m.unit+'</b></div><div>全域の適用率 <b>'+cov(t?.eligible_quantity,t?.covered_quantity)+'</b></div><div>数値を持つ単位 <b>'+fmt(t?.numeric_units)+'</b></div><div>数値なしの単位 <b>'+fmt(t?.null_units)+'</b></div>';
+ el('cell-info').textContent=cell>=0?'対応セル：列 '+(cell%P.w)+' / 行 '+Math.floor(cell/P.w)+'｜Z03 '+G.Z03[cell]+'・GH50 '+G.GH50_polygon[cell]+'・GH75 '+G.GH75_polygon[cell]:'この地域は有効セルなし。';
+ window.__state={series:k,id:i,metric:mi,key:m.key,value:v,status:st,cell};
+}
+el('series').onchange=()=>chooseSeries(el('series').value);
+el('metric').onchange=()=>{mi=Number(el('metric').value);render()};
+el('go').onclick=()=>select(Number(el('unit-id').value));
+el('unit-id').onkeydown=ev=>{if(ev.key==='Enter')el('go').click()};
+el('map').onclick=ev=>{let r=el('map').getBoundingClientRect(),x=Math.floor((ev.clientX-r.left)*P.w/r.width),y=Math.floor((ev.clientY-r.top)*P.h/r.height),j=y*P.w+x;if(x>=0&&x<P.w&&y>=0&&y<P.h&&G[k][j])select(G[k][j],j);};
+el('sample-go').onclick=()=>{let s=P.samples[Number(el('sample').value)];chooseSeries(s.series,false);select(s.unit_id,s.row*P.w+s.col);el('sample-detail').hidden=false;el('sample-detail').textContent=s.reason+'｜'+names[s.series]+' '+s.unit_id+'｜緯度 '+s.latitude.toFixed(6)+' 経度 '+s.longitude.toFixed(6)+'｜目視・現地確認候補（真値未取得）';};
+el('loading').hidden=true;el('main').hidden=false;select(13);window.__ready=true;
+})().catch(e=>{document.getElementById('loading').textContent='読込エラー：'+e.message;console.error(e)});
+</script></body></html>

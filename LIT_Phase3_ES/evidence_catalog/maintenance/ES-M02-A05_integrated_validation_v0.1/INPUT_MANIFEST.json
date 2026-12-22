@@ -1,0 +1,159 @@
+{
+  "stage": "ES-M02-A05",
+  "version": "0.1",
+  "config": {
+    "bytes": 1243,
+    "sha256": "e3805824a851de757cf600b7271afcaa981594059f3d3d2bd36bd18a713f859f"
+  },
+  "code": {
+    "bytes": 20198,
+    "sha256": "97d24d29ba065557ff5650ceb571000e05c311d9a533dedf9e5deaaa9de352ea"
+  },
+  "environment": {
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "GDAL": "3100300",
+    "numpy": "2.2.4"
+  },
+  "inputs": {
+    "private_readback_eval_base_v01/ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip": {
+      "bytes": 3470489,
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9"
+    },
+    "private_readback_pr_v01/ES-M02-A03_PRIVATE_productivity_v0.1.zip": {
+      "bytes": 1293173,
+      "sha256": "9bd84d53cdfe3933786039c64d23716878029594df2106abfd9b98250aaf3f4f"
+    },
+    "private_readback_PR03_correction_v011/ES-M02-A03_PRIVATE_PR03_correction_v0.1.1.zip": {
+      "bytes": 165254,
+      "sha256": "486097d4a9d51dda9602d255df95d906941ebc6d2a21c2e9297daef8589d23af"
+    },
+    "private_readback_en_v01/ES-M02-A04_PRIVATE_environment_v0.1.zip": {
+      "bytes": 5730880,
+      "sha256": "ba6e5dba33ed738dac4b3df0470d5c83e26aad32d71c021c04d3592aeca03e65"
+    },
+    "private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif": {
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif": {
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    },
+    "private_eval_base_v01/Z03_totals_PRIVATE.csv": {
+      "bytes": 7092,
+      "sha256": "c15f35da234a37486dccc8b4e38bfbfbfec3c2fecf542a2b58c8bf07464d55e4"
+    },
+    "private_eval_base_v01/candidate_landscape16_GH50_GH75_PRIVATE.tif": {
+      "bytes": 52190,
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1"
+    },
+    "private_eval_base_v01/candidate_polygon_ids_GH50_GH75_PRIVATE.tif": {
+      "bytes": 91786,
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb"
+    },
+    "private_eval_base_v01/homogeneous_polygons_candidates_PRIVATE.gpkg": {
+      "bytes": 6103040,
+      "sha256": "e8e0e5a18be38be0179da69bb1b6686815eb9376f3205d3b8818cd37585958cd"
+    },
+    "private_eval_base_v01/class_legend_DIAGNOSTIC.csv": {
+      "bytes": 1092,
+      "sha256": "386899e165bf24b82a0878bd496fafced24fab83ad94b15c844a5aa66a1f68ea"
+    },
+    "private_eval_base_v01/summary_PRIVATE.json": {
+      "bytes": 3346,
+      "sha256": "627494c3b66ce30e31771b7c06866aad5fd48023606e440327381539e1be8b40"
+    },
+    "private_pr_v01/Z03_PR_PRIVATE.csv": {
+      "bytes": 15796,
+      "sha256": "3f42b1c1fdd8eed2f98088078192b71757e5e0d78f5f0d7e9386e53d6ac4268a"
+    },
+    "private_pr_v01/GH50_polygon_PR_PRIVATE.csv": {
+      "bytes": 1062004,
+      "sha256": "43df0816e5291944161822531bb0ba2297500bcc35fe45bbde1156f28c1ae13a"
+    },
+    "private_pr_v01/GH75_polygon_PR_PRIVATE.csv": {
+      "bytes": 1067948,
+      "sha256": "bb984214db31678c9ff09e0d86771eea906c726c841705d6c3667211478da2a8"
+    },
+    "private_pr_v01/scenario_summary_PRIVATE.csv": {
+      "bytes": 2074,
+      "sha256": "9d655985aaeb2bcf0b0b17112352c4d0b313d0d17fe7cb840fb64736db3af8ea"
+    },
+    "private_pr03_correction_v011/Z03_PR03_REPLACEMENT_PRIVATE.csv": {
+      "bytes": 3434,
+      "sha256": "66ccdd01f96c4a551d6f6ef08e405a18f1c2cb86085e7d6d8fb7c2991a8e1ecf"
+    },
+    "private_pr03_correction_v011/GH50_polygon_PR03_REPLACEMENT_PRIVATE.csv": {
+      "bytes": 426937,
+      "sha256": "f973037b37e65d935ba5567f16e23fd7c0dba675cb9fa4dc18a016d739f84d6e"
+    },
+    "private_pr03_correction_v011/GH75_polygon_PR03_REPLACEMENT_PRIVATE.csv": {
+      "bytes": 423958,
+      "sha256": "0a92c5328997c62c38d15ac2cffdca579e5c070783d58c6300d16727675f5028"
+    },
+    "private_pr03_correction_v011/SUMMARY_PRIVATE.json": {
+      "bytes": 920,
+      "sha256": "b244411c5293e643e2eeb36383e55307f26698fc9af81078b6c189b4f0d6aac3"
+    },
+    "private_en_v01/Z03_EN_PRIVATE.csv": {
+      "bytes": 7170,
+      "sha256": "8225bb2e629dc9f8f9337fefe846d27148d2a61e8214fb59d2ea8bd8a4e5c206"
+    },
+    "private_en_v01/GH50_polygon_EN_PRIVATE.csv": {
+      "bytes": 679311,
+      "sha256": "6efd62f7d1ba1768e5289260afede5d0fcc40f59cb5e144e5d9e33de184a6e1e"
+    },
+    "private_en_v01/GH75_polygon_EN_PRIVATE.csv": {
+      "bytes": 678788,
+      "sha256": "df3e2095155aff999286042828c51240793d783778a2e2ea08cbcc2cc26bd691"
+    },
+    "private_en_v01/GFA_use_size_dual_series_PRIVATE.csv": {
+      "bytes": 902853,
+      "sha256": "c0d9b12841750f7a44554065cd8f7aae871ef1f22fc76f5c87f0012451786db3"
+    },
+    "private_en_v01/K14_Z03_ENVIRONMENT_REUSE_PRIVATE.csv": {
+      "bytes": 38580,
+      "sha256": "50fe24f834877843a213b7b18320a63864e964b73cea32e0c17a929e321a91bc"
+    },
+    "private_en_v01/K14_Z03_EN01_EN02_EN03_REUSE_PRIVATE.json": {
+      "bytes": 156002,
+      "sha256": "edc1ccb05cd68ec7ea8c5515e6f2d2aa024ee1b01bd5eb45fb6b8c675c0de58c"
+    },
+    "private_en_v01/SUMMARY_PRIVATE.json": {
+      "bytes": 2646,
+      "sha256": "0622b2438451c726f4c3069368cd9947f776a11469ecab93fa219bcce8bd7912"
+    }
+  },
+  "reuse": {
+    "A02": [
+      "Z03_totals_PRIVATE.csv",
+      "candidate_landscape16_GH50_GH75_PRIVATE.tif",
+      "candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+      "homogeneous_polygons_candidates_PRIVATE.gpkg",
+      "class_legend_DIAGNOSTIC.csv",
+      "summary_PRIVATE.json"
+    ],
+    "A03": [
+      "Z03_PR_PRIVATE.csv",
+      "GH50_polygon_PR_PRIVATE.csv",
+      "GH75_polygon_PR_PRIVATE.csv",
+      "scenario_summary_PRIVATE.csv"
+    ],
+    "PR03": [
+      "Z03_PR03_REPLACEMENT_PRIVATE.csv",
+      "GH50_polygon_PR03_REPLACEMENT_PRIVATE.csv",
+      "GH75_polygon_PR03_REPLACEMENT_PRIVATE.csv",
+      "SUMMARY_PRIVATE.json"
+    ],
+    "A04": [
+      "Z03_EN_PRIVATE.csv",
+      "GH50_polygon_EN_PRIVATE.csv",
+      "GH75_polygon_EN_PRIVATE.csv",
+      "GFA_use_size_dual_series_PRIVATE.csv",
+      "K14_Z03_ENVIRONMENT_REUSE_PRIVATE.csv",
+      "K14_Z03_EN01_EN02_EN03_REUSE_PRIVATE.json",
+      "SUMMARY_PRIVATE.json"
+    ]
+  },
+  "reference_commit": "7d038650c6f09576689da8da2c8f42720e65af7e"
+}

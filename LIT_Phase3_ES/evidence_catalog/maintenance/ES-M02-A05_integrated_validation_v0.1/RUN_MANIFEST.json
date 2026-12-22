@@ -1,0 +1,191 @@
+{
+  "stage": "ES-M02-A05",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "based_on_commit": "7d038650c6f09576689da8da2c8f42720e65af7e",
+  "inputs": "INPUT_MANIFEST.json",
+  "results": {
+    "valid_cells": 167245,
+    "unit_counts": {
+      "Z03": 32,
+      "GH50_polygon": 7255,
+      "GH75_polygon": 7264
+    },
+    "indicators": 12,
+    "variants": 27,
+    "rows": 392877,
+    "technical_checks_pass": 105,
+    "review_candidates": 20,
+    "review_truth": "not acquired"
+  },
+  "workflow_files": {
+    "make_report.py": {
+      "sha256": "17abbfb041b02ac3d220258fbf3405808c9245a98e36f44c0aa0cca05bd09a23",
+      "bytes": 13962
+    },
+    "test_viewer.cjs": {
+      "sha256": "76c51950407aad61009d9565b4aeace31044fafc89171df8cb588c33f2a4dc45",
+      "bytes": 3844
+    },
+    "make_report_v0.1.0.py": {
+      "sha256": "33391f4fedc8c60d05aa3d320dd4d90056e2d26ced6cdc3c2d69b2c58670d10d",
+      "bytes": 13484
+    },
+    "integrate.log": {
+      "sha256": "29b118407d8f65a7f9cc7ddbf4a47a182e2c2405814d93dcd98aea8f8f7020f6",
+      "bytes": 207
+    },
+    "make_report_v0.1.0.log": {
+      "sha256": "7cb775f87e180700a640d603e5e6a8454c1e87bcfb43473fb98f2729eb7ff00c",
+      "bytes": 75
+    },
+    "build_viewer.log": {
+      "sha256": "1eff1d6f5f3e03f88f2d968b1dd03887928ada2287349ee21c977f0622ada848",
+      "bytes": 46
+    },
+    "package_results.py": {
+      "sha256": "980d5171aa57fc2e20ffe6e13555464225c80030a635cf9c8f04f339954b42c9",
+      "bytes": 2177
+    },
+    "package_results.log": {
+      "sha256": "41024d0ca2affa06ef6ba848c9b5da3f83110aaea1e2395639a41ae1551a59e8",
+      "bytes": 298
+    },
+    "viewer_template.html": {
+      "sha256": "ef95b1ff5512a594f9cee4ff6acab0ad3edc16c8bee14052f9e2034ef48fc369",
+      "bytes": 12633
+    },
+    "config.json": {
+      "sha256": "e3805824a851de757cf600b7271afcaa981594059f3d3d2bd36bd18a713f859f",
+      "bytes": 1243
+    },
+    "make_report.log": {
+      "sha256": "7cb775f87e180700a640d603e5e6a8454c1e87bcfb43473fb98f2729eb7ff00c",
+      "bytes": 75
+    },
+    "make_report_v0.1.1.log": {
+      "sha256": "7cb775f87e180700a640d603e5e6a8454c1e87bcfb43473fb98f2729eb7ff00c",
+      "bytes": 75
+    },
+    "test_viewer_logic.log": {
+      "sha256": "4e5c7bee1a2fb91bf1c0692227b6f908c8621ec49a27624ae57f10578dec7bbe",
+      "bytes": 384
+    },
+    "build_viewer.py": {
+      "sha256": "139e23433885a13869aba2aecb3e7f2c4c8ecabb2ca6aec38946164d6b563d87",
+      "bytes": 567
+    },
+    "INPUT_MANIFEST.json": {
+      "sha256": "e9981189410725def3507b19367caf3f542e4353ee8fd1db275c0b84a98d4199",
+      "bytes": 6202
+    },
+    "test_viewer.log": {
+      "sha256": "aca9833d57b470f90b85a64f6891f4123a609ab515fe816c7e39f4de82304b53",
+      "bytes": 4303
+    },
+    "test_viewer_logic.cjs": {
+      "sha256": "54f7518277341d924c23d0a7adf7fb0a4ce018f6bdaab7423ec86ae98eab6c1d",
+      "bytes": 2923
+    },
+    "make_report_v0.1.1.py": {
+      "sha256": "978441ad2de1b5ef5e07c288746210f8e18cab1586ee24381875df65169aadc4",
+      "bytes": 13896
+    },
+    "integrate.py": {
+      "sha256": "97d24d29ba065557ff5650ceb571000e05c311d9a533dedf9e5deaaa9de352ea",
+      "bytes": 20198
+    }
+  },
+  "private_results": [
+    {
+      "name": "ES-M02-A05_PRIVATE_evaluation_viewer_v0.1.html",
+      "bytes": 2084330,
+      "sha256": "e2a985dc576e49be775b72e46bcaff310acf0bac75b0379b1999da593127f6e9",
+      "readback_exact": true,
+      "locator": "Private Library (exact filename)",
+      "version": 0
+    },
+    {
+      "name": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+      "bytes": 16727397,
+      "sha256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+      "readback_exact": true,
+      "locator": "Private Library (exact filename)",
+      "version": 0
+    },
+    {
+      "name": "ES-M02-A05_PRIVATE_validation_report_v0.1.html",
+      "bytes": 448328,
+      "sha256": "6bbaae5a0eeeb15d5c1160eba1e37144ce720768079e8cc0bcf5de49a0a93238",
+      "readback_exact": true,
+      "locator": "Private Library (exact filename)",
+      "version": 0
+    }
+  ],
+  "execution": {
+    "integrate": "exit 0; 105 checks",
+    "build_viewer": "exit 0",
+    "test_viewer_browser": "exit 1 Chromium binary missing; file URL rejected by cloud browser; no actual render",
+    "test_viewer_logic": "exit 0; 81 combinations, DOM/canvas stub not browser",
+    "make_report_v0.1.0": "executed; classification palette issue preserved",
+    "make_report_v0.1.1": "executed; layout overlap preserved",
+    "make_report": "0.1.2; figure visual inspection pass; HTML embedded image bytes verified; actual rendering unverified",
+    "package_results": "exit 0; 38 ZIP members CRC and SHA exact; sqlite integrity; embedded payload byte equality; Library byte equal"
+  },
+  "private_outputs": {
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 6514,
+      "sha256": "23e2fe3f80c68dd7b14ec5f559e36011e708635ee4520bdea90c86a47e2a43bd"
+    },
+    "evaluation_PRIVATE.sqlite": {
+      "bytes": 63029248,
+      "sha256": "d5064cdf555a15f7e74b31efb7d7e4520cd947d8135ff2c37807d55fcfd09231"
+    },
+    "viewer_payload_PRIVATE.json": {
+      "bytes": 18053463,
+      "sha256": "c9143aa2d9288e5dd58327ed900ec25e4fbc7a79fe61aed5bdd437924f62b75c"
+    },
+    "ES-M02-A05_PRIVATE_validation_report_v0.1.html": {
+      "bytes": 448328,
+      "sha256": "6bbaae5a0eeeb15d5c1160eba1e37144ce720768079e8cc0bcf5de49a0a93238"
+    },
+    "VALIDATION_PRIVATE.json": {
+      "bytes": 49271,
+      "sha256": "43bfe2a52a98dab87abc2e7cc0c0c631cc16ec8e2317d79aa7f7f476826b45a6"
+    },
+    "parallel_totals_PRIVATE.csv": {
+      "bytes": 8467,
+      "sha256": "1450539168e2389abc43145a7dad87a2549c18ec76ad65f3eab41531afd2550a"
+    },
+    "evaluation_units_PRIVATE.csv": {
+      "bytes": 1292689,
+      "sha256": "3be3c7f27b56e15dcee7759d0a19ca6eeaef138a27b4945e38c1e68a617101dd"
+    },
+    "evaluation_values_PRIVATE.csv": {
+      "bytes": 45598233,
+      "sha256": "e79034fa37ee3c48307bdd532525d3eb9c1b26d278de4bf42df17ffd038442f4"
+    },
+    "review_samples_PRIVATE.csv": {
+      "bytes": 4302,
+      "sha256": "6664a1dab8513dc1685518c4f1bbcbb4fb5d913223536c6e0c132edd57904b0f"
+    },
+    "ES-M02-A05_PRIVATE_evaluation_viewer_v0.1.html": {
+      "bytes": 2084330,
+      "sha256": "e2a985dc576e49be775b72e46bcaff310acf0bac75b0379b1999da593127f6e9"
+    },
+    "figures/validation_workflow.svg": {
+      "bytes": 1558,
+      "sha256": "af83fee7aa3f2781461bbedfa13d30aa9488b74e7d049e0cd978b6741c8a3bc0"
+    },
+    "figures/review_sites_PRIVATE.png": {
+      "bytes": 244033,
+      "sha256": "8fc3b53828fb759ab008df130fce6117817368e4071249629892192459ac91e9"
+    },
+    "figures/coverage_Z03_PRIVATE.png": {
+      "bytes": 84644,
+      "sha256": "081bfe3d3a2283dbcbaacc04269c3cc962880f5e5fd84c931b93fcb5757b70cc"
+    }
+  },
+  "scientific_acceptance": "not approved",
+  "next": "diagnostic sample reviews and independent probability sampling; retain unresolved source units, coefficients and coverage; original Viewer untouched"
+}

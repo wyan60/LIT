@@ -129,3 +129,11 @@ ES-M02-A04-R-REPORT-01,ES-M02-A04-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/ma
 ES-M02-A04-R-REPORT-011,ES-M02-A04-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,visual_issue_preserved
 ES-M02-A04-R-REPORT-012,ES-M02-A04-S-REPORT,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,three_figures_visual_and_static_check_pass
 ES-M02-A04-R-PACKAGE,ES-M02-A04-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,ES-M02-A04,0,private_byte_equal
+ES-M02-A05-R01,ES-M02-A05-S-INTEGRATE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,executed_105_pass
+ES-M02-A05-R02,ES-M02-A05-S-BUILD,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,executed_gzip_exact
+ES-M02-A05-R03,ES-M02-A05-S-BROWSER,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,1,failed_missing_binary_preserved
+ES-M02-A05-R04,ES-M02-A05-S-LOGIC,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,81_logic_combinations_pass
+ES-M02-A05-R05,ES-M02-A05-S-REPORT,0.1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,palette_issue_preserved
+ES-M02-A05-R06,ES-M02-A05-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,layout_issue_preserved
+ES-M02-A05-R07,ES-M02-A05-S-REPORT,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,figure_visual_static_pass
+ES-M02-A05-R08,ES-M02-A05-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,executed_archive_readback

@@ -1,0 +1,10 @@
+{
+ "stage":"ES-M02-A05","version":"0.1","output":"private_a05_v01",
+ "source_dirs":{"A02":"private_eval_base_v01","A03":"private_pr_v01","PR03":"private_pr03_correction_v011","A04":"private_en_v01"},
+ "archives":{"A02":"private_readback_eval_base_v01/ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip","A03":"private_readback_pr_v01/ES-M02-A03_PRIVATE_productivity_v0.1.zip","PR03":"private_readback_PR03_correction_v011/ES-M02-A03_PRIVATE_PR03_correction_v0.1.1.zip","A04":"private_readback_en_v01/ES-M02-A04_PRIVATE_environment_v0.1.zip"},
+ "landscape":"private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+ "zones":"private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+ "reference_commit":"7d038650c6f09576689da8da2c8f42720e65af7e",
+ "scenario_contract":"Z03 and GH50/GH75 separate. A04 shared diagnostic for EN01/02; K14 historical Z03 reference separate. PR03 replacement only. No combined scoring/summing across indicators or series. No formal adopted price or coefficient. 5% EC02 only hypothesis acknowledged; 3/7% sensitivity. EN03 polygons missing; EN04 non-electric CO2 missing.",
+ "numeric_validation":"Representation conservation only; abs tolerance max(1e-6, |reference|*1e-10); not scientific acceptance threshold."
+}

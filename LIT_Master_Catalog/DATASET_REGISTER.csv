@@ -45,3 +45,6 @@ LIT-ES-M02-A03-D04,LIT-ES-M02-A03-001,PR03訂正2バンドラスタと6系列差
 LIT-ES-M02-A04-D01,LIT-ES-M02-A04-001,K14既存Z03環境評価の回収（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,archive_exact_reuse
 LIT-ES-M02-A04-D02,LIT-ES-M02-A04-001,森林水田炭素・建物延床・部分エネルギー14バンドラスタ・6系列表（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,six_paths_raster_readback_pass
 LIT-ES-M02-A04-D03,LIT-ES-M02-A04-001,建物用途規模×Z03×GH50/75割当表と旧K14/K18r比較（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json,conditional_GFA_difference_hold
+LIT-ES-M02-A05-D01,LIT-ES-M02-A05-001,統合評価SQLite/CSV・単位属性・系列総量（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,105_checks
+LIT-ES-M02-A05-D02,LIT-ES-M02-A05-001,20地点候補と検証結果（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,candidate_not_reference_truth
+LIT-ES-M02-A05-D03,LIT-ES-M02-A05-001,比較Viewer HTML（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,logic_pass_render_pending

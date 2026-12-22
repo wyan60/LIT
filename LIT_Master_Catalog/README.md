@@ -59,3 +59,6 @@ A02格子・GH被覆・既存同質ポリゴンID・C11 H27参照を再利用。
 
 ## ES-M02-A04 v0.1（2026-12-22）環境性診断
 ES-K14既存Z03・K18r/u・A02格子と同質景観IDを再利用し、EN01/02の新規ポリゴン配分、EN04用途規模別延床・条件付き部分エネルギーを診断。EN03細分・K19不一致・全燃料CO₂と原単位正式承認は保留。6集計経路・GIS回読・Library回読一致。 [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json)。
+
+## ES-M02-A05 v0.1（2026-12-22）統合・検証
+12指標・27指標/シナリオ、Z03とGH50/75の並列評価を統合。105技術確認は合格、20地点を目視候補として選択、科学的検証はこれから。独立Viewerの実機確認は保留。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[計画](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md)。
