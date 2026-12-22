@@ -114,3 +114,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ## DM02-4 共通インターフェース契約 v0.1（2026-12-22）
 3層（L1 Tool・L2 Core・L3 Application）間の13インターフェースと10検証ゲートを設計案として登録。Phase固有Methodを維持し共通ID・空間時間単位・原単位・Run系譜・検証状態で接続。GEE/路線価ToolからData Core、原単位DBからES専用Computation、Viewerの基準＋オンザフライシナリオを区別。API実装・科学承認は未実施。[Interface CSV](DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv)・[Gate CSV](DM02_Interface_Contracts_v0.1/GATE_REGISTER_v0.1.csv)・[MD](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_Interface_Contracts_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_Interface_Contracts_v0.1/DM02_4_INTERFACE_ARCHITECTURE.svg)。
 
+
+## DM02 知識主導のAI対話設計原則（2026-12-22）
+ユーザー承認：LITは結果表示だけのViewerではなく、ボトムアップのGeoFM表現学習とトップダウンの地理的経験学習を相互媒介する、人間とAIの地理的知識形成・検証・更新プラットフォーム。Knowledge Coreは事後説明装置ではなく問題設定・方法探索・解読・知識更新の中心。AI Dialogue Engineと永続Knowledge Coreを区別する。 [設計原則MD](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.md)・[図版HTML](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.html)・[概念図](DM02_Knowledge_Dialogue_Principles_v0.1/DUAL_LEARNING_DIALOGUE.svg)。実装は今後。
+
