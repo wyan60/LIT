@@ -126,3 +126,4 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-EV02 v0.1
 - 基準 `399bdfe75f6f6e3a77bc32f3aaaa30ee31903b00`。既存成果5 ZIPと表示原本のSHA照合、14,519行・512分布・18診断対照組・32固有ポリゴン。85機械チェック＋8 GIS表示チェック、WKB・CRS一致。図版8点と公開SVG、MD/HTML、実コード・設定・manifest・ログを保存。図版埋込とリンク静的照合、実ブラウザ未検証。Private ZIP39ファイルCRC/SHA・Libraryの2ファイル回読一致。公開は手法・知識候補のみ、非公開原本・数値・地図なし。
 - 9知識候補は科学採用前、独立判読32件は未実施。H27は推定入力、2015/2017時点差を区別。比較選択は極端対照で無作為標本ではない。125m・元計算・係数・分類は凍結。[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json)。
+- 31ファイルのコミット `4b3355f97d3ab55af10fb5787d32ab7b454adae5` を全件blob SHA・内容回読一致、main更新成功・選択6ファイルmain回読一致。[回読証跡](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/GITHUB_READBACK.json)。
