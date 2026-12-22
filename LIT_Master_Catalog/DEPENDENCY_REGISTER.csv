@@ -14,3 +14,7 @@ LIT-ARC-C11-001,LIT-ES-M02-A02-001,existing C12 GH candidate geometry and C11 la
 LIT-P2-001,LIT-ES-M02-A02-001,frozen landscape grid and Z03,original_grid_hash_matches_frozen_manifest
 LIT-ES-M02-A01-001,LIT-ES-M02-A02-001,v0.8.0 frozen 10m proxy price,readback_hash_match_no_recomputation
 LIT-ES-M02-A02-001,LIT-P3-ES-001,two_series EC-01 and EC-02 diagnostic; PR EN area basis candidate,formal_approval_HOLD
+LIT-ARC-C11-001,LIT-ES-M02-A03-001,existing H27 10m land use and source municipality polygons,existing_H27_coverage_matches_C11_audit
+LIT-ES-M02-A02-001,LIT-ES-M02-A03-001,verified GH areas and candidate IDs,exact_A02_private_archive_member_hash_match
+LIT-P3-ES-001,LIT-ES-M02-A03-001,existing baseline coefficient snapshot and K19 gates,current_GitHub_baseline_SHA_match
+LIT-ES-M02-A03-001,LIT-P3-ES-001,PR diagnostic and EN functional quantity foundation,no_approved_production_values
