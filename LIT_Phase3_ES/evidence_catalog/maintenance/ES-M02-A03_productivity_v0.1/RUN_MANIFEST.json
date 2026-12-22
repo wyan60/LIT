@@ -1,0 +1,111 @@
+{
+  "stage": "ES-M02-A03",
+  "version": "0.1-diagnostic",
+  "date_jst": "2026-12-22",
+  "input_manifest": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/INPUT_MANIFEST.json",
+  "config": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/config.json",
+  "script_and_log_hashes": {
+    "make_report.py": {
+      "sha256": "632b11af893674c20093e56ddec9a61abc35b528dc0f884a6d090f2f22bc7f57",
+      "bytes": 16579
+    },
+    "package_results.py": {
+      "sha256": "8c77cf4dc540befac31de2a682d2574fb480de831f3d43d0a9fdc2dd6b9745ac",
+      "bytes": 1900
+    },
+    "package_results.log": {
+      "sha256": "b54da79d517d67e2ec0d2667ac8d03ffa870164c8d32394a379d7cfd9ea19459",
+      "bytes": 302
+    },
+    "prepare_manifest.log": {
+      "sha256": "de7e2826e8ffcabe951effcb5dea433f70231cea9d3c5b076f7b293b62b0f245",
+      "bytes": 49
+    },
+    "config.json": {
+      "sha256": "f17c0ed35ff483ed3cc70e6348b27c4daac52286fc452badd5307b3a64d4b081",
+      "bytes": 3541
+    },
+    "make_report.log": {
+      "sha256": "12d75c5e567ae5925dd57d38661c0a62ef6521afcd3c150f6d397777bc08168e",
+      "bytes": 246
+    },
+    "evaluate_productivity.py": {
+      "sha256": "50e8bf16188b4fa1eeabdaaf0908cb6edc2d73e0a4bef108d894b5b99b72bd7e",
+      "bytes": 10876
+    },
+    "INPUT_MANIFEST.json": {
+      "sha256": "6292ec8ae2d6e31982532b4d87257b52730712d2519e179d128c728922beac20",
+      "bytes": 2163
+    },
+    "evaluate_productivity.log": {
+      "sha256": "e742db1dfa073bff666121ece245f866545bd1d832529b757b3e212a7fee5a89",
+      "bytes": 1264
+    },
+    "prepare_manifest.py": {
+      "sha256": "19657aedfe4f2d158450242e82ca39f3f4d431365e196bc4113653c0fa4788ae",
+      "bytes": 904
+    }
+  },
+  "execution": [
+    {
+      "script": "prepare_manifest.py",
+      "exit": 0
+    },
+    {
+      "script": "evaluate_productivity.py",
+      "exit": 0
+    },
+    {
+      "script": "make_report.py",
+      "exit": 0
+    },
+    {
+      "script": "package_results.py",
+      "exit": 0
+    }
+  ],
+  "library_receipt": {
+    "archive": {
+      "bytes": 1293173,
+      "sha256": "9bd84d53cdfe3933786039c64d23716878029594df2106abfd9b98250aaf3f4f"
+    },
+    "html": {
+      "bytes": 619753,
+      "sha256": "fd5e3fffb8ddd287f5cb1db8161ce019263d326390c3470a5898bd9e14d93b88"
+    },
+    "members": 33,
+    "crc_member_bytes_match": true,
+    "note": "package log separately saved",
+    "private_readback_byte_equal": true
+  },
+  "validation": {
+    "input_hashes_unchanged": true,
+    "A02_member_sha_match": true,
+    "base_grid_match": true,
+    "H27_coverage_matches_prior_audit": true,
+    "series_conservation_all_9_scenarios": true,
+    "raster_readback_pass": true,
+    "formal_approval": false,
+    "reports": {
+      "private": {
+        "embedded_images": 4,
+        "source_links": 5,
+        "static": "PASS",
+        "browser": "HOLD Chromium executable unavailable"
+      },
+      "public": {
+        "embedded_images": 1,
+        "source_links": 5,
+        "static": "PASS",
+        "browser": "HOLD Chromium executable unavailable"
+      }
+    }
+  },
+  "prior_asset_reuse": "A02 archive and source inputs matched; H27 raster 167114 matches C11 audit; baseline current GitHub snapshot exact SHA; no EC or A02 reprocessing",
+  "scope": "No scientific approval; no private results or source files in public repo. Detailed run logs and outputs in private ZIP; packaging log separate. 4 private figures visually checked, browser unavailable.",
+  "source_legend": {
+    "repository": "wyan60/note",
+    "path": "C_series_geofm_japan/C08_fujisawa_landuse/research/C08_H27_Display_Legend.md",
+    "blob": "55730c3a0b87e1a517b479cbda83c0d9875f4ecf"
+  }
+}
