@@ -4,3 +4,8 @@ LIT-ARC-P1-001,LIT-P2-001,local implementation foundation,documented_lineage
 LIT-P2-001,LIT-P3-ES-001,data and viewer foundation,documented_lineage
 LIT-SRC-ES-M02-001,LIT-P3-ES-001,EC-01 land value input,source_register
 LIT-AGENT-001,LIT-P2-001,development and acceptance support,inventory_report
+LIT-SRC-ES-M02-001,LIT-ES-M02-A01-001,official Fujisawa R8 source,reused_diagnostic_unit_HOLD
+LIT-SRC-ES-M02-002,LIT-ES-M02-A01-001,Chigasaki parcel geometry source,archive_verified_CRShypothesis
+LIT-TOOL-ES-M02-001,LIT-ES-M02-A01-001,diagnostic computation chain,v0.8.0_frozen_no_reprocessing
+LIT-ES-M02-A01-001,LIT-P3-ES-001,EC-01 diagnostic only,HOLD_formal_price
+LIT-ES-M02-A01-001,LIT-DM01-ES-M02-001,frozen assets and retrospective evidence,23_output_hash_matches
