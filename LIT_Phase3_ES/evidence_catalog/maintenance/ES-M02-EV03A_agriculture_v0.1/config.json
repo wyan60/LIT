@@ -1,0 +1,10 @@
+{
+ "stage":"ES-M02-EV03A","version":"0.1","base_commit":"196cc39c620fceb24a7ec5fe91ed1fe4c28fee0b",
+ "source":"EV02 frozen polygon profiles; EV03 frozen classes, association & decomposition",
+ "series":["GH50_polygon","GH75_polygon"],"primary_series":"GH50_polygon",
+ "functions":{"paddy":"PR02_Paddy2015","field_legacy":"PR03_FieldLegacy","GH":"PR04_GH_standard"},
+ "analysis":["reuse EV03 class/polygon correlations for paddy and GH","separate legacy field covered contribution sensitivity (missing positive target not zero)","eligible area-weighted contextual polygon price distributions for each function","full-coverage positive-target polygon rank relationship with target area intensity, weighted by eligible area; official-source-only sensitivity"],
+ "tie_rule":"round effective rate to 8 decimal places solely to remove floating point roundoff in rank statistic; identical rate => undefined correlation",
+ "price":"polygon-wide average raw road-price proxy, not crop-specific parcel price or observed rent; 100% official-source polygon sensitivity separate",
+ "protection":"do not alter old field denominator, no facility residual subtraction, no units approval, no 125m/Nexus, no new upstream evaluation"
+}

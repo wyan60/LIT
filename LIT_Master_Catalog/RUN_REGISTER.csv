@@ -168,3 +168,6 @@ ES-M02-EV03-R-REPORT-0.1,ES-M02-EV03-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog
 ES-M02-EV03-R-REPORT-0.1.1,ES-M02-EV03-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,ES-M02-EV03,0,6_PNG_SVG_embed_PASS_layout_refined
 ES-M02-EV03-R-REPORT-0.1.2,ES-M02-EV03-S-REPORT,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,ES-M02-EV03,0,6_PNG_visual_and_SVG_XML_embed_PASS_browser_not_verified
 ES-M02-EV03-R-PACKAGE-0.1,ES-M02-EV03-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03_tradeoffs_v0.1/RUN_MANIFEST.json,ES-M02-EV03,0,51_members_CRC_SHA_2_Library_byte_equal
+ES-M02-EV03A-R-ANALYZE,ES-M02-EV03A-S-ANALYZE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,47_checks
+ES-M02-EV03A-R-REPORT,ES-M02-EV03A-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,4_PNG_visual_1_SVG_XML_embed_exact
+ES-M02-EV03A-R-PACKAGE,ES-M02-EV03A-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json,ES-M02-EV03A,0,26_members_CRC_SHA_2_Library_byte_equal

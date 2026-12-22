@@ -1,0 +1,117 @@
+{
+  "stage": "ES-M02-EV03A",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "196cc39c620fceb24a7ec5fe91ed1fe4c28fee0b",
+  "status": "agricultural_price_diagnostic_addendum_complete",
+  "configuration": "config.json",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "validation": {
+    "checks": [
+      "EV02 archive SHA",
+      "POLYGON_PROFILES_PRIVATE.csv member local exact",
+      "EV03 archive SHA",
+      "CLASS_COMPARISON_PRIVATE.csv member local exact",
+      "EV03 archive SHA",
+      "ASSOCIATIONS_PRIVATE.csv member local exact",
+      "EV03 archive SHA",
+      "FUNCTION_DECOMPOSITION_PRIVATE.csv member local exact",
+      "GH50_polygon polygon ids and count",
+      "GH50_polygon paddy eligible/covered valid",
+      "GH50_polygon paddy class basis EV03 match",
+      "GH50_polygon paddy class contribution EV03 match",
+      "GH50_polygon paddy archived associations reused",
+      "GH50_polygon paddy coverage scope",
+      "GH50_polygon field_legacy eligible/covered valid",
+      "GH50_polygon field_legacy class basis EV03 match",
+      "GH50_polygon field_legacy class contribution EV03 match",
+      "GH50_polygon field partial coverage preserved",
+      "GH50_polygon field_legacy coverage scope",
+      "GH50_polygon GH eligible/covered valid",
+      "GH50_polygon GH class basis EV03 match",
+      "GH50_polygon GH class contribution EV03 match",
+      "GH50_polygon GH archived associations reused",
+      "GH50_polygon GH coverage scope",
+      "GH75_polygon polygon ids and count",
+      "GH75_polygon paddy eligible/covered valid",
+      "GH75_polygon paddy class basis EV03 match",
+      "GH75_polygon paddy class contribution EV03 match",
+      "GH75_polygon paddy archived associations reused",
+      "GH75_polygon paddy coverage scope",
+      "GH75_polygon field_legacy eligible/covered valid",
+      "GH75_polygon field_legacy class basis EV03 match",
+      "GH75_polygon field_legacy class contribution EV03 match",
+      "GH75_polygon field partial coverage preserved",
+      "GH75_polygon field_legacy coverage scope",
+      "GH75_polygon GH eligible/covered valid",
+      "GH75_polygon GH class basis EV03 match",
+      "GH75_polygon GH class contribution EV03 match",
+      "GH75_polygon GH archived associations reused",
+      "GH75_polygon GH coverage scope",
+      "table dimensions",
+      "constant coefficients rank correlation undefined",
+      "rank correlation bounds",
+      "input unchanged private/POLYGON_PROFILES_PRIVATE.csv",
+      "input unchanged private/CLASS_COMPARISON_PRIVATE.csv",
+      "input unchanged private/ASSOCIATIONS_PRIVATE.csv",
+      "input unchanged private/FUNCTION_DECOMPOSITION_PRIVATE.csv"
+    ],
+    "check_count": 47,
+    "context_rows": 30,
+    "association_rows": 66,
+    "class_rows": 96,
+    "positive_target_rows": 8440,
+    "scientific_approval": false,
+    "no_upstream_recalc": true
+  },
+  "knowledge_candidates": 4,
+  "private_artifacts": {
+    "ES-M02-EV03A_PRIVATE_agriculture_v0.1.zip": {
+      "bytes": 934098,
+      "sha256": "5fb97e89a72a937403c64a22b8c1de064d2429985c029d4b190ea070442ef435",
+      "readback": "byte_equal"
+    },
+    "ES-M02-EV03A_PRIVATE_report_v0.1.html": {
+      "bytes": 516836,
+      "sha256": "4b436a5d0076fcc474583a98c4c562eea264f79f76a63a3ed14a8c18638de88b",
+      "readback": "byte_equal"
+    }
+  },
+  "zip_verified_members": 26,
+  "workflow_files": {
+    "config.json": {
+      "bytes": 1217,
+      "sha256": "a711cb38b17745c4a77fa394b082cf29d31db13c015cd231eff9795c1e585989"
+    },
+    "analyze_agriculture.py": {
+      "bytes": 7300,
+      "sha256": "c097c59c99bf0f9dc7fb3a6cf2d0a0aefcc8b8465094432ba98b46db3dd7c0e8"
+    },
+    "make_report.py": {
+      "bytes": 13030,
+      "sha256": "85e0c92e82293f9eb20a85d451a894b7f6a36a5644d236d8fd2deb34555a983f"
+    },
+    "package_results.py": {
+      "bytes": 1315,
+      "sha256": "be0f2bbabce64d237bb93c202899c46f660c96a4100d2e03840879e38f38a63f"
+    },
+    "analyze_PRIVATE.log": {
+      "bytes": 6327,
+      "sha256": "e32a156261f89571be5971bb531e33da5a528ec3994d6a0c392e3a5bb38464f7"
+    },
+    "public/analyze.log": {
+      "bytes": 137,
+      "sha256": "cf9a758d514cea6e93ccc72ee22d5ce9f97bb99784a8ff63c8c35250f145dfb6"
+    },
+    "make_report.log": {
+      "bytes": 35,
+      "sha256": "c3a93042dbed9b8fd19d83eb024b786703e4a8d6177abe478fbf69730407e00f"
+    },
+    "package_results.log": {
+      "bytes": 380,
+      "sha256": "a414a5f83ec7b7c3b09a14a00ee03a3f566a77b35021d782ae470d4d8fdd26b1"
+    }
+  },
+  "figure_QA": "4 PNG visually inspected, conceptual SVG XML, exact embedded source bytes, no external links; real browser NOT_VERIFIED",
+  "scientific_approval": false
+}

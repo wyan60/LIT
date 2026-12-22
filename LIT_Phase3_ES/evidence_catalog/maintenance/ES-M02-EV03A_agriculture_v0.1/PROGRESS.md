@@ -1,0 +1,1 @@
+EV03A completed: 30 context summaries, 66 relationship records, 96 class records, 8,440 function-positive roles (not unique polygons), 4 knowledge candidates. GH50 and GH75 separate. User requested agriculture follow-up; EV04 remains next. No changes to original results.
