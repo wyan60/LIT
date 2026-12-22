@@ -138,3 +138,7 @@ Pilot A/Bの選択ContextとKnowledge辞書に基づき、分類情報・出典�
 ### DM02-5 Pilot D｜縦断契約試験（2026-12-22）
 スマートフォン対話中のためMac正本・Viewer実機試験を保留。既存Mac Knowledge DB所在と過去SHAを照合、合成Context→一時SQLite Lookup→根拠保留Packetの結合試験スクリプトおよび報告を保存。 [runner](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/vertical_pilot.py)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/VERTICAL_FLOW.svg)。実DB読込・JS→Python接続・実AI対話はHOLD。既存データ上書きなし。
 
+
+## DM02-6 対話型研究Viewer UX v0.1（2026-12-22）
+既存MapLibre地図＋選択Inspector＋開閉式AI対話の3領域に具体化。見る・選ぶ→問う→調べる→判断するの4操作。スマートフォンでは地図を優先し対話を下部シート化。Pilot A-Dを再利用し、Agent群や新規DBを追加しない。[仕様MD](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md)・[図版HTML](DM02_Conversational_Viewer_UX_v0.1/UX_REPORT_JA.html)・[画面原図](DM02_Conversational_Viewer_UX_v0.1/VIEWER_DIALOGUE_WIREFRAME.svg)。画面概念設計のみ、実ブラウザ未試験。
+
