@@ -142,3 +142,5 @@ Pilot A/Bの選択ContextとKnowledge辞書に基づき、分類情報・出典�
 ## DM02-6 対話型研究Viewer UX v0.1（2026-12-22）
 既存MapLibre地図＋選択Inspector＋開閉式AI対話の3領域に具体化。見る・選ぶ→問う→調べる→判断するの4操作。スマートフォンでは地図を優先し対話を下部シート化。Pilot A-Dを再利用し、Agent群や新規DBを追加しない。[仕様MD](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md)・[図版HTML](DM02_Conversational_Viewer_UX_v0.1/UX_REPORT_JA.html)・[画面原図](DM02_Conversational_Viewer_UX_v0.1/VIEWER_DIALOGUE_WIREFRAME.svg)。画面概念設計のみ、実ブラウザ未試験。
 
+
+DM02-6 AI対話UX補足（2026-12-22）：AI対話は単一の機能群。A〜Dは選択可能な質問ヒントで、自由質問を常時認める。内部Pilot A〜DとUIヒントA〜Dは別概念。 [UX仕様](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md)。
