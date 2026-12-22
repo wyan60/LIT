@@ -1,0 +1,9 @@
+issue_id,asset_id,issue,status,next_action
+DM01-I01,LIT-SRC-ES-M02-001,藤沢原本のDrive正式保存未実施,open,利用条件確認と原本SHA256照合後に非公開保存
+DM01-I02,LIT-SRC-ES-M02-001,路線価単位と再配布条件未確認,open,公式資料で確認
+DM01-I03,LIT-P2-001,Mac note作業コピーに未追跡Report VI,open,GitHub同名資料と比較
+DM01-I04,LIT-ARC-C11-001,Drive統合アーカイブ全数ハッシュ未検証,open,既存台帳と実データ照合
+DM01-I05,LIT-P3-ES-001,MacとGitHub専門台帳の版対応未確定,open,専門台帳差分確認
+DM01-I06,LIT-ARC-P1-001,Drive同名HTMLの内容一致未確認,open,SHA256比較
+DM01-I07,LIT-P2-001,04_LIT開発のMacとDriveの関係未確定,open,所在と版を照合
+DM01-I08,LIT-P3-ES-001,別チャット検索試験未実施,open,統合索引から原資料取得まで検証
