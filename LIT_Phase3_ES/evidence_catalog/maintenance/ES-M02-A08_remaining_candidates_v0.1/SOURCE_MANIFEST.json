@@ -1,0 +1,66 @@
+{
+  "date_JST": "2026-12-22",
+  "source_files": {
+    "ag_census_list.html": {
+      "sha256": "a2e12634cae94deb0d8d760b0cc0f33045118097de105d6eb6651c4f0d07eb1c",
+      "bytes": 18761
+    },
+    "gis_download.js": {
+      "sha256": "40fdff4f32b0da3f73854c572e431f1925c9ded40a111f88403cd8fe29a94783",
+      "bytes": 41662
+    },
+    "ag_output2015.txt": {
+      "sha256": "89ead34cce49a6c0b99a490e2dc4de3e5156903e6fd8ca7458393f5b6913a63b",
+      "bytes": 543165
+    },
+    "census_boundary14.zip": {
+      "sha256": "532413939f5d6fcf10ec8bf15174ac3419215a7cbe0b495de5a1a2bd36e210c0",
+      "bytes": 4930353
+    },
+    "ag_census_estat_list.html": {
+      "sha256": "24da9ffe22f91920862b0a222d5a28c1665a0bd1a234f1250c130f1c0a22441f",
+      "bytes": 436570
+    },
+    "census_table8.csv": {
+      "sha256": "d9793f3c38c43560d2738de7092691e31b685ece9b8bdb7e41991f920121070c",
+      "bytes": 1357802
+    },
+    "ag_croparea2015.xls": {
+      "sha256": "fcec908bb85eee68671ee9bc462cf4db988d98e398895d653e69699523c483da",
+      "bytes": 256000
+    },
+    "boundary_detail_download.json": {
+      "sha256": "235e9ec11303d0abcddbeffd2020e957fa31b1cb7c8d3fc8c1eb30e1b1898365",
+      "bytes": 78875
+    },
+    "TEPCO2015_official.txt": {
+      "sha256": "5326abecba1d3fd9f5e3a54b8f18ef47537b2fafaa7c6bb329c0837257a02c18",
+      "bytes": 9584
+    },
+    "TEPCO2015_official.pdf": {
+      "sha256": "bc0719706be0c3cfbbfc4494492a40c1129c1f79d12a2c800a8a19814e147f84",
+      "bytes": 109114
+    },
+    "census_list.html": {
+      "sha256": "93e5b37a7644a1412ac6f36b27b300b26a682e646d977b256aed193cb324c834",
+      "bytes": 199283
+    },
+    "boundary_detail.json": {
+      "sha256": "42c410f0c7fe5fc50572eb2c6e101e24a650893baa29fdd7746b3a6a50c6ff6e",
+      "bytes": 26365
+    },
+    "boundary_list.html": {
+      "sha256": "70ddb1ce3137f39ae06930c95f1ecd4601bb06dd4cff04347e67de4f21815c99",
+      "bytes": 126397
+    },
+    "ag_output2015.pdf": {
+      "sha256": "e912ab58c1ecb9614678ea5a0c9038285c78836d1c6bd4df730d017003e165d6",
+      "bytes": 778080
+    },
+    "ag_output_list.html": {
+      "sha256": "a5ea9d2b5e616c0009887ad035389bab6aa06a53cb92bf7f62f153b8042e91ac",
+      "bytes": 289863
+    }
+  },
+  "download_and_conversion_receipt": "Official census CSV+ZIP, MOE PDF, agriculture PDF+XLS; curl and pdftotext -layout. Initial boundary AJAX lacks download flag, corrected; see DECISIONS.md. Snapshots private only."
+}

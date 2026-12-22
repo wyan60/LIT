@@ -1,0 +1,5 @@
+municipality,municipality_code,year,vegetables_total_JPY,flowers_total_JPY,open_veg_ha,facility_veg_ha,open_flowers_ha,facility_flowers_ha,H27_field_ha,veg_flower_gross_only_ceiling_JPY_m2_year,nonfacility_residual_JPY_m2_year,status
+藤沢市,14205,2015,3130000000,740000000,261.0,X,73.0,20.0,917.4,421.84434270765206,,HOLD_facility_veg_suppressed_not_additive
+茅ヶ崎市,14207,2015,1660000000,80000000,140.0,X,1.0,2.0,424.0,410.37735849056605,,HOLD_facility_veg_suppressed_not_additive
+海老名市,14215,2015,960000000,150000000,X,X,9.0,X,304.2,364.8915187376726,,HOLD_facility_veg_suppressed_not_additive
+寒川町,14321,2015,450000000,330000000,X,X,10.0,5.0,201.1,387.8667329686723,,HOLD_facility_veg_suppressed_not_additive

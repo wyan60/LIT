@@ -31,3 +31,4 @@
 
 **A06 v0.1**：O21/O22継続。比較プロフィールは内部整合性の確認であり科学的採択ではない。HTML静的検証済み、実ブラウザ未確認。 [A06進捗](ES-M02-A06_stock_flow_profiles_v0.1/PROGRESS.md)。
 **A07 v0.1**：PR05/06候補計算の欠測補完完了、係数の対象差・正式採否HOLD。PR03他3市町の非施設産出額・EN03/EN04根拠確認を継続。 [進捗](ES-M02-A07_completion_preflight_v0.1/PROGRESS.md)。
+**A08 v0.1**：EN03の細分配分はK14と一致し実行完了（O08/09の年次・対象・科学検証は継続）。EN04電力CO₂の条件付き計算追加（全燃料・契約・DECC分母未確定）。PR03は2015原資料の施設野菜面積が4市町X、野菜花きgross上限のみ参考・残差HOLD。 [進捗](ES-M02-A08_remaining_candidates_v0.1/PROGRESS.md)。

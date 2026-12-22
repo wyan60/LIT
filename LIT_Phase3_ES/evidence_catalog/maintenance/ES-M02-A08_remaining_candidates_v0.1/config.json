@@ -1,0 +1,19 @@
+{
+ "stage":"ES-M02-A08","version":"0.1","output":"ES-M02-A08_remaining_candidates_v0.1/results_PRIVATE",
+ "inputs":{
+  "census":"ES-M02-A08_remaining_candidates_v0.1/source/census_table8.csv",
+  "boundary":"ES-M02-A08_remaining_candidates_v0.1/source/census_boundary14.zip",
+  "landscape":"private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+  "zones":"private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+  "pid":"private_eval_base_v01/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+  "classes":"private_eval_base_v01/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+  "k14":"private_en_v01/K14_Z03_ENVIRONMENT_REUSE_PRIVATE.csv",
+  "a04":"private_en_v01/EN_cell_diagnostic_PRIVATE.tif",
+  "electric_factor_pdf":"ES-M02-A08_remaining_candidates_v0.1/source/TEPCO2015_official.pdf",
+  "electric_factor_txt":"ES-M02-A08_remaining_candidates_v0.1/source/TEPCO2015_official.txt"
+ },
+ "municipalities":{"14205":174443,"14207":95998,"14215":52169,"14321":18070},
+ "household_factor_tonne":2.38,
+ "electric_scenario_kg_per_kWh":0.500,
+ "notes":"Census Table 8 exact source and matching 2015 JGD2000 geometry. Use same K14 method; municipal full area denominator and privacy merge; K14 Z03 arithmetic mismatch lineage not resolved. Nonresidential electricity only scenario FY2015 TEPCO; no all-fuel value, no household sum."
+}

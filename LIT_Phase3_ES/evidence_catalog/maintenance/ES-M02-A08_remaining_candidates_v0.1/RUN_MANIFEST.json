@@ -1,0 +1,206 @@
+{
+  "stage": "ES-M02-A08",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "b3bc6b954bf561d1c06d5f046b4d38da89dc8f5f",
+  "status": "EN03_allocation_PASS_EN04_electric_only_PASS_PR03_residual_HOLD",
+  "reuse": [
+    "A02 grid and polygon IDs",
+    "K14 archived Z03",
+    "A04 electricity bands",
+    "A03 PR03 correction",
+    "A07 municipal area table"
+  ],
+  "new": [
+    "new census spatial allocation",
+    "conditional utility-factor electricity CO2 only",
+    "PR03 source audit no suppressed value inference"
+  ],
+  "validation": {
+    "census_municipal_totals_match": true,
+    "K14_31_zones_match": true,
+    "six_aggregate_series_conservation": true,
+    "six_band_raster_exact_readback": true,
+    "input_sha_unchanged": true,
+    "private_zip_47_members_CRC_PASS": true,
+    "HTML_static_embedded_source_links": true,
+    "actual_browser": "HOLD binary missing",
+    "formal_approval": false
+  },
+  "input_manifests": [
+    "INPUT_MANIFEST.json",
+    "PR03_INPUT_MANIFEST.json",
+    "SOURCE_MANIFEST.json"
+  ],
+  "source_urls": "SOURCE_URLS.json",
+  "config": "config.json",
+  "environment": "ENVIRONMENT.json",
+  "private_artifacts": {
+    "ES-M02-A08_PRIVATE_remaining_report_v0.1.html": {
+      "bytes": 310273,
+      "sha256": "9861e2ab78fcd79e661519050479b89288af2d4724447eda367606c295ad8553",
+      "readback": "byte_equal"
+    },
+    "ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip": {
+      "bytes": 7282445,
+      "sha256": "7cbc5f26895afd7b32a59861c7e23b0c3955c2ee5ba7738f3816a6941ba7043c",
+      "readback": "byte_equal"
+    }
+  },
+  "workflow_files": {
+    "evaluate_en_run_PRIVATE.log": {
+      "bytes": 1685,
+      "sha256": "9d9ed4474df7edbbe39485203c7e31f7315a45bee63d4c1daa63833896584c28"
+    },
+    "make_reports.py": {
+      "bytes": 11044,
+      "sha256": "be5b286e0a13960bfa2549c78e5539acdbaf3fced8cafede764a1b2d3df451cf"
+    },
+    "SOURCE_URLS.json": {
+      "bytes": 1046,
+      "sha256": "f9bd351aa690c772c77f97da33edd123ae803d2e0e9465a14fccd8fb158b288f"
+    },
+    "package_results.py": {
+      "bytes": 826,
+      "sha256": "e79f4994afce636a35b627c8fd4fd531259b191a89f83bdbfc69acfa89d1dcfb"
+    },
+    "package_results.log": {
+      "bytes": 48,
+      "sha256": "ad668aacfcad87645dbe3fd2829045a5522b02b807f27a5438380bdd0e5d9c8e"
+    },
+    "config.json": {
+      "bytes": 1333,
+      "sha256": "cac3862d7ce56bf1ad1406f30c36d70c37440b68335cec9ecb332d98117d7a81"
+    },
+    "evaluate_en_increment.py": {
+      "bytes": 9531,
+      "sha256": "ddbda7f9c4508eba16a293d0ab197d58a62cd888be1312fa0189001627b65431"
+    },
+    "PR03_INPUT_MANIFEST.json": {
+      "bytes": 867,
+      "sha256": "ceab9b180dcb89cb19fe0ea43b3e191f11e23b2f0542595fafdba223b10611ff"
+    },
+    "audit_pr03.log": {
+      "bytes": 1931,
+      "sha256": "2b0d53c1297ed7f34dd3a4834d1e7101c1b57e187610ac4b36228ce8c3c9b33e"
+    },
+    "audit_pr03.py": {
+      "bytes": 3072,
+      "sha256": "38fdd1dca6a1640afcc7615602adbcf0b8be1e3894040201ff81c557918c73bd"
+    },
+    "INPUT_MANIFEST.json": {
+      "bytes": 1500,
+      "sha256": "808f5c915f69850d22c39cf1ab5c30806851aaba94c9c3f601af2cec74a028ea"
+    },
+    "ENVIRONMENT.json": {
+      "bytes": 525,
+      "sha256": "f9ebe65ea4e05191edf9685f7699cde94b8c0a2194d13afb4f25db7257b7ea1c"
+    },
+    "DECISIONS.md": {
+      "bytes": 2443,
+      "sha256": "4bff09ddba275ea4722c81659fbf87f5df2d2e4f261b251f9f23b0bbd10d943c"
+    },
+    "SOURCE_MANIFEST.json": {
+      "bytes": 2411,
+      "sha256": "ff4bc2d916243883a2b21609a3c267bf89ccfe53c7233a4ac0886dc0932875ed"
+    },
+    "make_reports.log": {
+      "bytes": 107,
+      "sha256": "04d40029d4322ee4a30547c3531229d024a928787a5aedd4241196b81e38f0d2"
+    }
+  },
+  "public_report_files": {
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 4179,
+      "sha256": "f290ce93ffd020dbd1531b9920197e47599ebcfeed8192e917208b7f0b04c37b"
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "bytes": 70060,
+      "sha256": "5685a27714c24558882d9e945e287ba8f38d3285c7b1ea84c44bf3815cbb509a"
+    },
+    "PR03_SOURCE_AUDIT.csv": {
+      "bytes": 737,
+      "sha256": "f490d053ca0818ef404c445c8a4e43afbedb716d6f6bcc4fd6b1322e34677768"
+    },
+    "municipal_gross_crop_output.png": {
+      "bytes": 48377,
+      "sha256": "a7be70aac9c2906a8b1937cf649b1555a878dc42f17051789a842f086febd4b1"
+    }
+  },
+  "private_result_files": {
+    "Z03_Fine15_EN_increment_PRIVATE.csv": {
+      "bytes": 30020,
+      "sha256": "aff638c5d92c6e2a2ac0919aeab99feebf4c4f39c68eb0095f4f10412d41ff7f"
+    },
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 4787,
+      "sha256": "d6daf34ab252894b95c0057af281808e7ef8ebc3c1be6a982089e90cdc2865b0"
+    },
+    "Z03_GH50_class16_EN_increment_PRIVATE.csv": {
+      "bytes": 33094,
+      "sha256": "1fd69c283477039d0df97e5144f4f1684c25a60848f9f578525817742f153fb8"
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "bytes": 310273,
+      "sha256": "9861e2ab78fcd79e661519050479b89288af2d4724447eda367606c295ad8553"
+    },
+    "Z03_EN_increment_PRIVATE.csv": {
+      "bytes": 3582,
+      "sha256": "b89a07b628b1e4a3d3831d684bfd67e4670eadf3a331ff8dfb3afb49eafae1c6"
+    },
+    "Z03_GH75_class16_EN_increment_PRIVATE.csv": {
+      "bytes": 32961,
+      "sha256": "3f7b7ef671f06afdc14c4048304c744e5990d307a2023e737a3dca675987f257"
+    },
+    "PR03_SOURCE_AUDIT.csv": {
+      "bytes": 737,
+      "sha256": "f490d053ca0818ef404c445c8a4e43afbedb716d6f6bcc4fd6b1322e34677768"
+    },
+    "GH75_polygon_EN_increment_PRIVATE.csv": {
+      "bytes": 519427,
+      "sha256": "30cab68447b9136bc042f7ebdaef30107de0cdfd4410b9d4ad94c8e0e4d57131"
+    },
+    "K14_zone_readback_PRIVATE.csv": {
+      "bytes": 2008,
+      "sha256": "83c51d58eb21c81aa4b7b266376c3deeffd816e156821c183ab4b24223aeedc3"
+    },
+    "SUMMARY_PRIVATE.json": {
+      "bytes": 1505,
+      "sha256": "af408ae85998c2d9eb2dd0e24018c4348783e5a0bf5b86b8653102abfa2519f4"
+    },
+    "municipal_gross_crop_output.png": {
+      "bytes": 48377,
+      "sha256": "a7be70aac9c2906a8b1937cf649b1555a878dc42f17051789a842f086febd4b1"
+    },
+    "EN03_EN04_increment_PRIVATE.tif": {
+      "bytes": 235962,
+      "sha256": "203c73038cf770c4384992786408a142e75c608b5c03c08cf5278479ed519a20"
+    },
+    "census_group_overlap_PRIVATE.csv": {
+      "bytes": 2677,
+      "sha256": "5eef17eba3bf939ba21301ea0e71e4f062d289017030e04f243e6bb738c81232"
+    },
+    "EN03_EN04_maps_PRIVATE.png": {
+      "bytes": 118147,
+      "sha256": "32d1bc43f3f90a46ffab9becda71fa01addeca0072ac1db8200c43e010b29915"
+    },
+    "GH50_polygon_EN_increment_PRIVATE.csv": {
+      "bytes": 518894,
+      "sha256": "b18659454d8841c081b45182df430760e4a08585f5fb81c5f95ad8e12c669bd0"
+    },
+    "PR03_ROI_CEILING_PRIVATE.csv": {
+      "bytes": 438,
+      "sha256": "36f196226a1d52ba0249d5d629542abf6bea136508ea3219af879e49fdf0e8b4"
+    },
+    "K14_zone_conservation_PRIVATE.png": {
+      "bytes": 61223,
+      "sha256": "c111af69d06e744ec9c352e772d77756081bb371455f2de0409b0ebbf285c23e"
+    }
+  },
+  "remaining_HOLD": [
+    "PR03 vegetable/flower nonfacility residual unavailable from inspected 2015 tables; facility vegetable area suppressed; no adoption",
+    "EN04 all fuels and unsupported building uses; supplier/period/GFA validation",
+    "EN03 census uniform area assumption and K19 coefficient lineage",
+    "A05/A06 integration update and independent scientific validation"
+  ]
+}

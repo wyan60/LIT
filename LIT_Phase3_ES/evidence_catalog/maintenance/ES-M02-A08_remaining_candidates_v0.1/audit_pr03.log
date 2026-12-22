@@ -1,0 +1,62 @@
+[
+  {
+    "municipality": "藤沢市",
+    "municipality_code": "14205",
+    "year": 2015,
+    "vegetables_total_JPY": 3130000000,
+    "flowers_total_JPY": 740000000,
+    "open_veg_ha": 261.0,
+    "facility_veg_ha": "X",
+    "open_flowers_ha": 73.0,
+    "facility_flowers_ha": 20.0,
+    "H27_field_ha": 917.4,
+    "veg_flower_gross_only_ceiling_JPY_m2_year": 421.84434270765206,
+    "nonfacility_residual_JPY_m2_year": "",
+    "status": "HOLD_facility_veg_suppressed_not_additive"
+  },
+  {
+    "municipality": "茅ヶ崎市",
+    "municipality_code": "14207",
+    "year": 2015,
+    "vegetables_total_JPY": 1660000000,
+    "flowers_total_JPY": 80000000,
+    "open_veg_ha": 140.0,
+    "facility_veg_ha": "X",
+    "open_flowers_ha": 1.0,
+    "facility_flowers_ha": 2.0,
+    "H27_field_ha": 424.0,
+    "veg_flower_gross_only_ceiling_JPY_m2_year": 410.37735849056605,
+    "nonfacility_residual_JPY_m2_year": "",
+    "status": "HOLD_facility_veg_suppressed_not_additive"
+  },
+  {
+    "municipality": "海老名市",
+    "municipality_code": "14215",
+    "year": 2015,
+    "vegetables_total_JPY": 960000000,
+    "flowers_total_JPY": 150000000,
+    "open_veg_ha": "X",
+    "facility_veg_ha": "X",
+    "open_flowers_ha": 9.0,
+    "facility_flowers_ha": "X",
+    "H27_field_ha": 304.2,
+    "veg_flower_gross_only_ceiling_JPY_m2_year": 364.8915187376726,
+    "nonfacility_residual_JPY_m2_year": "",
+    "status": "HOLD_facility_veg_suppressed_not_additive"
+  },
+  {
+    "municipality": "寒川町",
+    "municipality_code": "14321",
+    "year": 2015,
+    "vegetables_total_JPY": 450000000,
+    "flowers_total_JPY": 330000000,
+    "open_veg_ha": "X",
+    "facility_veg_ha": "X",
+    "open_flowers_ha": 10.0,
+    "facility_flowers_ha": 5.0,
+    "H27_field_ha": 201.1,
+    "veg_flower_gross_only_ceiling_JPY_m2_year": 387.8667329686723,
+    "nonfacility_residual_JPY_m2_year": "",
+    "status": "HOLD_facility_veg_suppressed_not_additive"
+  }
+]

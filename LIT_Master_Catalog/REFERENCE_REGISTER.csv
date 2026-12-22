@@ -10,3 +10,7 @@ LIT-REF-DM01-002,LIT-P3-ES-001,DM01統合技術報告v1.1,../reports/DM01_Asset_
 LIT-REF-SPEC-007,LIT-P3-ES-001,LIT横断仕様v0.7,../specifications/LIT_Cross_Phase_Specification_v0.7.md,readback_verified
 LIT-REF-DM01-003,LIT-P3-ES-001,DM01統合技術報告v1.2,../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.md,readback_verified
 LIT-REF-DM01-004,LIT-P3-ES-001,DM01統合技術報告v1.2 HTML,../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.html,readback_verified
+LIT-REF-A08-CENSUS-01,LIT-ES-M02-A08-001,国勢調査2015第8表,https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031522052&fileKind=1,official_download_SHA
+LIT-REF-A08-CENSUS-02,LIT-ES-M02-A08-001,国勢調査2015小地域境界,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_URLS.json,official_download_SHA
+LIT-REF-A08-POWER-01,LIT-ES-M02-A08-001,環境省H27電気事業者係数,https://www.env.go.jp/press/files/jp/104452.pdf,official_download_SHA
+LIT-REF-A08-AGR-01,LIT-ES-M02-A08-001,H27農業産出額・2015農林業センサス作付面積,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_URLS.json,official_download_SHA

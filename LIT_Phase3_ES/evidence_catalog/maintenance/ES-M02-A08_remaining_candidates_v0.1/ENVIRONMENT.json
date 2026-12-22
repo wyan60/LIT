@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "gdal": "3100300",
+  "numpy": "2.2.4",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "CRS": "EPSG:32654",
+  "input_cell_m": 10,
+  "commands": [
+    "/usr/bin/python3 evaluate_en_increment.py ES-M02-A08_remaining_candidates_v0.1",
+    "python audit_pr03.py ES-M02-A08_remaining_candidates_v0.1",
+    "/usr/bin/python3 make_reports.py ES-M02-A08_remaining_candidates_v0.1",
+    "python package_results.py ES-M02-A08_remaining_candidates_v0.1"
+  ]
+}

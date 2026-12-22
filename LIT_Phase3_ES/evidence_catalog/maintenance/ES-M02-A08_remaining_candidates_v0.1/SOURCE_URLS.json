@@ -1,0 +1,12 @@
+{
+ "census_table8":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031522052&fileKind=1",
+ "census_catalog":"https://www.e-stat.go.jp/stat-search/files?cycle=0&layout=datalist&month=0&page=1&tclass1=000001094495&tclass2=000001094509&toukei=00200521&tstat=000001080615&year=20150",
+ "census_boundary":"https://www.e-stat.go.jp/gis/statmap-search/data?dlserveyId=A002005212015&code=14&coordSys=1&format=shape&downloadType=5",
+ "boundary_definition":"https://www.e-stat.go.jp/help/data-definition-information/download",
+ "electric_factor":"https://www.env.go.jp/press/files/jp/104452.pdf",
+ "electric_press":"https://www.env.go.jp/press/103407-print.html",
+ "household_factor":"https://www.env.go.jp/earth/ondanka/kateico2tokei/co2/detail/02/",
+ "ag_croparea":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031512195&fileKind=0",
+ "ag_output":"https://www.e-stat.go.jp/stat-search/file-download?statInfId=000031646251&fileKind=2",
+ "H27_land_area":"https://www.pref.kanagawa.jp/documents/98728/2_2_toshi_r4.pdf"
+}

@@ -1,0 +1,46 @@
+{
+  "code_sha256": "ddbda7f9c4508eba16a293d0ab197d58a62cd888be1312fa0189001627b65431",
+  "config_sha256": "cac3862d7ce56bf1ad1406f30c36d70c37440b68335cec9ecb332d98117d7a81",
+  "inputs": {
+    "census": {
+      "sha256": "d9793f3c38c43560d2738de7092691e31b685ece9b8bdb7e41991f920121070c",
+      "bytes": 1357802
+    },
+    "boundary": {
+      "sha256": "532413939f5d6fcf10ec8bf15174ac3419215a7cbe0b495de5a1a2bd36e210c0",
+      "bytes": 4930353
+    },
+    "landscape": {
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+      "bytes": 75119
+    },
+    "zones": {
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+      "bytes": 6964
+    },
+    "pid": {
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb",
+      "bytes": 91786
+    },
+    "classes": {
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1",
+      "bytes": 52190
+    },
+    "k14": {
+      "sha256": "50fe24f834877843a213b7b18320a63864e964b73cea32e0c17a929e321a91bc",
+      "bytes": 38580
+    },
+    "a04": {
+      "sha256": "f06869cf3ec548f8325a321c36fd6d7241f6727abf11702474f9f30c5c886d1c",
+      "bytes": 1344383
+    },
+    "electric_factor_pdf": {
+      "sha256": "bc0719706be0c3cfbbfc4494492a40c1129c1f79d12a2c800a8a19814e147f84",
+      "bytes": 109114
+    },
+    "electric_factor_txt": {
+      "sha256": "5326abecba1d3fd9f5e3a54b8f18ef47537b2fafaa7c6bb329c0837257a02c18",
+      "bytes": 9584
+    }
+  }
+}

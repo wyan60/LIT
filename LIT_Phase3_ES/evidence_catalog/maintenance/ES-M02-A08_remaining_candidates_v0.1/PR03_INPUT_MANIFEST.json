@@ -1,0 +1,26 @@
+{
+  "code_sha256": "38fdd1dca6a1640afcc7615602adbcf0b8be1e3894040201ff81c557918c73bd",
+  "inputs": {
+    "croparea": {
+      "sha256": "fcec908bb85eee68671ee9bc462cf4db988d98e398895d653e69699523c483da",
+      "bytes": 256000
+    },
+    "output": {
+      "sha256": "89ead34cce49a6c0b99a490e2dc4de3e5156903e6fd8ca7458393f5b6913a63b",
+      "bytes": 543165
+    },
+    "h27area": {
+      "sha256": "71ae3cdbb4d5d06b9625691d8691ffe15b333f57ef930625354425ee02ea373a",
+      "bytes": 2301
+    },
+    "roi": {
+      "sha256": "d5a187809ffb36ad407c81ead85c97cd98f7d979cd5dc7655cf10b8fe3cbdbe0",
+      "bytes": 788
+    }
+  },
+  "original_PDF": {
+    "sha256": "e912ab58c1ecb9614678ea5a0c9038285c78836d1c6bd4df730d017003e165d6",
+    "bytes": 778080
+  },
+  "rule": "vegetable+flower gross upper envelope only; X preserved; no inference from suppressed cells; no PR03 adoption"
+}

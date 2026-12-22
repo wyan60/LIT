@@ -56,3 +56,6 @@ LIT-DM01-ES-M02-002-D01,LIT-DM01-ES-M02-002,現行成果8 ZIP・9 HTML索引、�
 LIT-DM01-ES-M02-002-D02,LIT-DM01-ES-M02-002,中間棚卸し報告・選択した既存図版6点（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json,embedded_originals_exact_and_private_archive_readback
 LIT-ES-M02-A07-001-D01,LIT-ES-M02-A07-001,4市町8原単位候補と公式統計出典,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/COEFFICIENT_CANDIDATES.csv,official_tables_match_candidate_only
 LIT-ES-M02-A07-001-D02,LIT-ES-M02-A07-001,10m PR05/06 GISと6系列CSV（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A07_completion_preflight_v0.1/RUN_MANIFEST.json,12_series_and_4_bands_readback_PASS
+LIT-ES-M02-A08-001-D01,LIT-ES-M02-A08-001,国勢調査2015第8表・同年神奈川県境界と合算照合,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/SOURCE_MANIFEST.json,official_source_hash_and_K14_31_zone_match
+LIT-ES-M02-A08-001-D02,LIT-ES-M02-A08-001,EN03・EN04電力10m GISと6系列集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/RUN_MANIFEST.json,six_series_6_bands_readback_PASS
+LIT-ES-M02-A08-001-D03,LIT-ES-M02-A08-001,2015市町別農業産出額と露地施設作付面積監査,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A08_remaining_candidates_v0.1/PR03_SOURCE_AUDIT.csv,official_source_vegetable_facility_suppressed
