@@ -151,3 +151,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - GitHubのPhase1 GEE Asset Catalog v01、Phase2仕様v0.5、Master Catalog 4演算台帳・専門ES係数台帳を選択的に参照。13行の初期Asset Matrixを作成し、技術報告MD+図版入りHTML+SVG原本を保存。上流再計算なし。GEE/Mac実体直接確認なし、科学的・実ブラウザ受入は未実施。
 - [CSV](DM02_Architecture_v0.1/ARCHITECTURE_ASSET_MATRIX.csv) [MD](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_Architecture_v0.1/LIT_3L_ARCHITECTURE.svg)。既存内容・既存台帳行の削除・上書きなし。DM02-2でGEE ScriptsとPhase2 operationsの選択的照合を行う。
 
+
+## 2026-12-22 DM02-2 計算コード所在棚卸し v0.1
+- GitHub noteのPhase1 6 scriptsディレクトリの64実ファイル、Phase2 scriptsの36実ファイル、合計100ファイルをContents APIから取得し、パスとGit blob SHAを記録。GEEとMacの実体実行・独立SHA256・Runログを検証したわけではない。
+- [登録CSV](DM02_Computational_Inventory_v0.1/CODE_LOCATOR_REGISTER.csv)、[報告MD](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.md)、[図版HTML](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.html)、[図原本](DM02_Computational_Inventory_v0.1/DM02_2_CODE_INVENTORY.svg)。既存資産・計算結果の再実行／変更なし。Phase1のGEE Code EditorとPhase2 Mac operationsの未登録全数は継続HOLD。
