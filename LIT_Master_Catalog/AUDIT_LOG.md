@@ -106,3 +106,4 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02 DM01 result catalog v2.0
 - 基準コミット `9821afb65150e60a8184344e0509d923d2f0dbb6`。A01〜A08既存21成果＋管理2成果の登録SHA/既回読コピー一致・ZIP CRC、418メンバーSHA、12指標36行・81旧系列行・参照35件、SQLite integrity/NULL2行PASS。上流再計算なし。旧Library今回の新規回読なし。
 - 新規Library ZIP/図版HTMLの実保存・回読双方byte_equal（SHAはmanifest）。公開MD/HTML・図版原本・コード・設定・ログ・入力manifestと横断台帳を登録。科学的正式承認なし、実ブラウザ未確認。
+- 成果・台帳33ファイルをコミット `025f9754e6c6064345d706587f1f6901a083d54b` のblob SHA・内容で全件一致、main更新成功、manifest・索引・所在・監査・README再回読一致。 [検証記録](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/GITHUB_READBACK.json)。
