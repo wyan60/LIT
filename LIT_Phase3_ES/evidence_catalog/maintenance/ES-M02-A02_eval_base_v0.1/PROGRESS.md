@@ -1,0 +1,2 @@
+# ES-M02-A02 v0.1 評価基盤・経済性診断開始
+2026-12-22 JST。A01 v0.8.0凍結面はSHA一致、再生成なし。C11 Fine15/Z03と既存GH315棟の局所面積按分のみ新規。ABC有効面積21.57496ha、GH50候補2,121セル/21.21ha、GH75候補1,502セル/15.02ha。16区分按分352 Z03×類型行、31有効ゾーン（Z03=3は有効0）、4近傍ポリゴン候補7,255/7,264件・回読全形状有効、面積と代理価格積和一致。5%旧原単位・3/7%感度のEC-01/02条件付き算定。非公開の価格数値・GISはLibrary ZIPのみ。50%分類＋連続面積按分・4近傍を第一候補とするが正式承認前。旧FacadeやM01正式DB不変更。次工程：利用者による分類規則と条件付き経済評価の確認、機能別面積・分母の整理、PR/ENへ。\n\n[報告 Markdown](TECHNICAL_REPORT_JA.md) ・ [図版HTML](TECHNICAL_REPORT_JA.html) ・ [実行manifest](RUN_MANIFEST.json) ・ [図版原本](GH_area_sensitivity.svg) ・ [集計](SUMMARY.json)。\n
