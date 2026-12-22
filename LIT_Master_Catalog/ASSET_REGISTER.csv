@@ -32,3 +32,4 @@ LIT-DM02-004,DM02-4 Cross-layer interface matrix and validation gates,Phase3-6,v
 LIT-DM02-KC-001,Knowledge-centered AI Dialogue design principle,Phase3-6,v0.1,design_principle_approved,GitHub_document_diagram_review_pending
 LIT-DM02-DIA-001,DM02-5 Minimum AI Dialogue Architecture,Phase3-6,v0.1,design_candidate,GitHub_artifact_readback_pending
 LIT-DM02-DIA-PILOT-001,DM02-5 map selection context adapter prototype,Phase3-6,v0.1,prototype_unintegrated_runtime_test_pending,GitHub_source_and_docs_only
+LIT-DM02-DIA-PILOT-002,DM02-5 read-only Knowledge Core lookup pilot,Phase3-6,v0.1,prototype_not_integrated_test_pending,GitHub_source_static_review_only
