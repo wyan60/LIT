@@ -119,3 +119,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 EV01-F03 解釈訂正
 - 人間判断により、水田の炭素ストックと年間吸収は現行原単位・対象設定上の結果と明示。計算・原単位・既存報告は変更なし。[解釈追記](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/INTERPRETATION_ADDENDUM_v0.1.1.md)。
+
+## 2026-12-22 EV01-F01/F08 解釈追記
+- 人間との検証対話：商工業原単位の常識的妥当性と地域用途面積構成、農住混合と住宅集積型の商業代理差の分母への依存、居住機能の別義を区別して[記録](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/INTERPRETATION_ADDENDUM_v0.1.2.md)。数値・原単位・上流処理不変、独立検証保留。
