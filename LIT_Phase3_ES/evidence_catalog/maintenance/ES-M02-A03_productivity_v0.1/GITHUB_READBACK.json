@@ -1,0 +1,125 @@
+{
+  "stage": "ES-M02-A03",
+  "checked_commit": "8b0aeb855a16645d8985575439fb9bcb8bb94a38",
+  "files": {
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.md": {
+      "exact": true,
+      "blob": "01ec1adffa49ad3f02069a404104d4646144b3b8"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.html": {
+      "exact": true,
+      "blob": "1ce2435acca641593d1dd4d0f622154a894913a6"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/config.json": {
+      "exact": true,
+      "blob": "6c93a2b41dcf7459e8c4d2c6aaa5fb260fadefe0"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/SUMMARY.json": {
+      "exact": true,
+      "blob": "ddfa0402b01b7c21a7e61f2a11a2fb2a66ab891a"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/PR_workflow.svg": {
+      "exact": true,
+      "blob": "84615e1aee17a0203bb35b0d28f5ea07faaee254"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/prepare_manifest.py": {
+      "exact": true,
+      "blob": "3d15f2754c0a392a37fb19afc3646126d3d4699a"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/package_results.py": {
+      "exact": true,
+      "blob": "4606f6d24ca3700f30b6ab66a6662db4739e32c2"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/make_report.py": {
+      "exact": true,
+      "blob": "877e9f6bc7fbb926af6bdb55405587c1a5445fdd"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/INPUT_MANIFEST.json": {
+      "exact": true,
+      "blob": "8e3f1013f857990926e3b5824386d0ad139c741d"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/evaluate_productivity.py": {
+      "exact": true,
+      "blob": "5b1e5f56181490169fc93bdbbb62093f68fffcac"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/package_results.log": {
+      "exact": true,
+      "blob": "2885fb6f2ccfbefaf288b83b7db62ea5a02e9591"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json": {
+      "exact": true,
+      "blob": "0965b75599b7b6b0f01cd66e13c6cc310b2d5f7c"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/PROGRESS.md": {
+      "exact": true,
+      "blob": "0a94f0b888075cd3ca5e67abc4f5334bf66980d8"
+    },
+    "LIT_Master_Catalog/SCRIPT_REGISTER.csv": {
+      "exact": true,
+      "blob": "0516f47bc61229778d37a88df37546625d6c774f"
+    },
+    "LIT_Master_Catalog/RUN_REGISTER.csv": {
+      "exact": true,
+      "blob": "d0d02447d621338dff6a1aa8827673a7fab50479"
+    },
+    "LIT_Master_Catalog/ASSET_REGISTER.csv": {
+      "exact": true,
+      "blob": "09ea9b176a037ca8fc6b236542088e7204255f0b"
+    },
+    "LIT_Master_Catalog/LOCATION_REGISTER.csv": {
+      "exact": true,
+      "blob": "67e60a5c361fbb4f0a707ef5d098ea7a01008730"
+    },
+    "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv": {
+      "exact": true,
+      "blob": "24a46614d54531e420f9d37e6e564306d269044a"
+    },
+    "LIT_Master_Catalog/WORKFLOW_REGISTER.csv": {
+      "exact": true,
+      "blob": "69bca8fd23df11f908a46ad8762d5553d551d283"
+    },
+    "LIT_Master_Catalog/DATASET_REGISTER.csv": {
+      "exact": true,
+      "blob": "988711ea248160bde8cf2c3f9fa8865b46b41d92"
+    },
+    "LIT_Phase3_ES/evidence_catalog/README.md": {
+      "exact": true,
+      "blob": "062ca77d16e7933edecca07072eee670d4c03f31"
+    },
+    "LIT_Master_Catalog/README.md": {
+      "exact": true,
+      "blob": "1579b18134f7babf0b1f6f0425afa7bba2132347"
+    },
+    "LIT_Master_Catalog/DEPENDENCY_REGISTER.csv": {
+      "exact": true,
+      "blob": "b5d035a711806255e1597a6f21867ecd9c05dad8"
+    },
+    "LIT_Master_Catalog/OPEN_ISSUES.csv": {
+      "exact": true,
+      "blob": "7b7cd6b75c4bdb80a25d165540548b00ab1bde9d"
+    },
+    "LIT_Master_Catalog/AUDIT_LOG.md": {
+      "exact": true,
+      "blob": "11093428336b7edecee0d8770f7b47229bd6aeef"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/DECISION_LOG.md": {
+      "exact": true,
+      "blob": "c17f504eed60f9bf60f2a5d9feabbb390a148d9e"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/STAGE_REGISTER.md": {
+      "exact": true,
+      "blob": "4331da971cf06e5255029bc5ffb1eb7293b11fde"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/STAGE_REGISTER_AUDIT.csv": {
+      "exact": true,
+      "blob": "601998ce5de9cfa035bed89a9d9006ebf4f989aa"
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md": {
+      "exact": true,
+      "blob": "f492613bf4da2dfb7dbc3387e8dbb09bbf2bf86a"
+    }
+  },
+  "exact_count": 29,
+  "total": 29,
+  "scope": "content only; no formal scientific approval"
+}
