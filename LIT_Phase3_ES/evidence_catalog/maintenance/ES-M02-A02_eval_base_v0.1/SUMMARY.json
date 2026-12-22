@@ -1,0 +1,109 @@
+{
+  "stage": "ES-M02-A02",
+  "version": "0.1-diagnostic",
+  "frozen_source_preserved": true,
+  "cell_count": 167245,
+  "area_m2": 16724500.0,
+  "valid_zones": 31,
+  "empty_zones": [
+    3
+  ],
+  "candidate_counts": {
+    "GH-A": 218,
+    "GH-B": 68,
+    "GH-C_provisional": 29
+  },
+  "input_geometry_collections": 1,
+  "input_polygon_repairs": 0,
+  "GH_AB_union_total_m2": 198834.25579928322,
+  "GH_ABC_union_total_m2": 215759.6053006761,
+  "GH_AB_valid_m2": 198824.28131445945,
+  "GH_ABC_valid_m2": 215749.6308158405,
+  "GH_ABC_other_m2": 9.974484812464652,
+  "GH_ABC_nonzero_valid_cells": 3981,
+  "fractional_rows": 352,
+  "scenarios": [
+    {
+      "scenario": "gh50",
+      "threshold": 0.5,
+      "GH_hard_cells": 2121,
+      "GH_hard_area_m2": 212100,
+      "GH_fractional_area_m2": 215749.6308158405,
+      "GH_hard_minus_fractional_m2": -3649.630815840501,
+      "GH_AB_hard_cells": 1951,
+      "polygons_4neighbor": 7255,
+      "polygons_8neighbor_count_only": 5879,
+      "polygon_repairs": 0,
+      "max_polygon_area_error_m2": 0.0,
+      "total_cells": 167245,
+      "GH_polygons_4neighbor": 184,
+      "roi_conditional_raw_times_area_equal": true
+    },
+    {
+      "scenario": "gh75",
+      "threshold": 0.75,
+      "GH_hard_cells": 1502,
+      "GH_hard_area_m2": 150200,
+      "GH_fractional_area_m2": 215749.6308158405,
+      "GH_hard_minus_fractional_m2": -65549.6308158405,
+      "GH_AB_hard_cells": 1391,
+      "polygons_4neighbor": 7264,
+      "polygons_8neighbor_count_only": 5897,
+      "polygon_repairs": 0,
+      "max_polygon_area_error_m2": 0.0,
+      "total_cells": 167245,
+      "GH_polygons_4neighbor": 208,
+      "roi_conditional_raw_times_area_equal": true
+    }
+  ],
+  "currency_status": "CONDITIONAL_JPY_PER_M2_ONLY; display definition and 10 prior exact matches support; DBF field multiplier and final use not formally approved",
+  "classification_status": "fractional diagnostic and both hard alternatives only; do not rename code160 as approved official code",
+  "economic_status": "conditional fixed asset road proxy only; no market-price adjustment, property valuation, net rent, payment, or formal use; age difference 2015/2017/2026",
+  "unit_legacy_value_id": "VAL-LEGACY-EC-RENT-RATE",
+  "unit_scenarios": [
+    0.03,
+    0.05,
+    0.07
+  ],
+  "no_double_count": "fractional allocation plus totals conserve area and raw-times-area; polygon series separate not additive",
+  "validation": {
+    "saved_GPKG_readback": [
+      {
+        "scenario": "gh50",
+        "features": 7255,
+        "area_m2": 16724500.0,
+        "valid_geometries": 7255,
+        "pixel_area_error_max_m2": 0,
+        "price_proxy_total_equals_frozen": true,
+        "GH_area_m2": 212100.0
+      },
+      {
+        "scenario": "gh75",
+        "features": 7264,
+        "area_m2": 16724500.0,
+        "valid_geometries": 7264,
+        "pixel_area_error_max_m2": 0,
+        "price_proxy_total_equals_frozen": true,
+        "GH_area_m2": 150200.0
+      }
+    ],
+    "rasters_valid_grid_masks_match": true,
+    "frozen_hash_unchanged": true,
+    "report_checks": [
+      {
+        "private": true,
+        "embedded_images": 5,
+        "source_links": 4,
+        "static": "PASS",
+        "browser": "HOLD local executable previously unavailable"
+      },
+      {
+        "private": false,
+        "embedded_images": 1,
+        "source_links": 4,
+        "static": "PASS",
+        "browser": "HOLD local executable previously unavailable"
+      }
+    ]
+  }
+}
