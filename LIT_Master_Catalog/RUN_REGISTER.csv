@@ -119,3 +119,7 @@ ES-M02-A02-R-REPORT,ES-M02-A02-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maint
 ES-M02-A02-R-REPORT-R1,ES-M02-A02-S-REPORT-R1,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,1,failed_GDAL_dataset_lifetime_presentation_only
 ES-M02-A02-R-REPORT-R2,ES-M02-A02-S-REPORT-R2,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,corrected_figures_static_check_pass
 ES-M02-A02-R-PACKAGE,ES-M02-A02-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02,0,private_archive_readback_byte_equal
+ES-M02-A03-R-PREFLIGHT,ES-M02-A03-S-PREFLIGHT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,input_manifest_saved
+ES-M02-A03-R-EVAL,ES-M02-A03-S-EVAL,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,nine_scenarios_six_series_conservation
+ES-M02-A03-R-REPORT,ES-M02-A03-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,report_static_figure_check_pass
+ES-M02-A03-R-PACKAGE,ES-M02-A03-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,ES-M02-A03,0,private_byte_equal_readback
