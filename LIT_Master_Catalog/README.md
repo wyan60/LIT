@@ -118,3 +118,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ## DM02 知識主導のAI対話設計原則（2026-12-22）
 ユーザー承認：LITは結果表示だけのViewerではなく、ボトムアップのGeoFM表現学習とトップダウンの地理的経験学習を相互媒介する、人間とAIの地理的知識形成・検証・更新プラットフォーム。Knowledge Coreは事後説明装置ではなく問題設定・方法探索・解読・知識更新の中心。AI Dialogue Engineと永続Knowledge Coreを区別する。 [設計原則MD](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.md)・[図版HTML](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.html)・[概念図](DM02_Knowledge_Dialogue_Principles_v0.1/DUAL_LEARNING_DIALOGUE.svg)。実装は今後。
 
+
+## DM02-5 最小AI対話アーキテクチャ（2026-12-22）
+複雑なAgent基盤を導入せず、既存MapLibre ViewerとData/Knowledge/Computation/原単位DBを薄いDialogue Adapterで接続する設計案。地図選択と質問、既存資産の検索・根拠付き分析、研究者が選択した知識の保存という3機能に限定。6対話契約と7受入試験を登録。 [契約CSV](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_CONTRACT_v0.1.csv)・[受入計画](DM02_AI_Dialogue_Minimal_v0.1/ACCEPTANCE_PLAN_v0.1.csv)・[報告MD](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_ARCHITECTURE.svg)。実装・実機試験未実施。
+
