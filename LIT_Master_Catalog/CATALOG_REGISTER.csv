@@ -12,3 +12,4 @@ LIT-DM02-004,Cross Layer Interface Contracts,GitHub,https://github.com/wyan60/LI
 LIT-DM02-KC-001,Knowledge-centered AI Dialogue Principle,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Knowledge_Dialogue_Principles_v0.1,approved architecture principle; implementation pending
 LIT-DM02-DIA-001,Minimal AI Dialogue Architecture,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1,6 interface contracts 7 acceptance tests and illustrated report
 LIT-DM02-DIA-PILOT-001,Map Selection Context Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1,read-only ESM module test script and illustrated evidence
+LIT-DM02-DIA-PILOT-002,Read Only Knowledge Lookup Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1,read-only SQLite adapter and fixture tests
