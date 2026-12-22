@@ -49,3 +49,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 既存藤沢115,833セルを完全再利用。非藤沢535価格候補線・統合14,417線・10m全167,245セルを診断出力。追加OCR/画像処理なし。茅ヶ崎10,037筆・筆セル32,540・異なる値4,496セル。距離計算総当たり150点＋101筆一致。Z03=3の有効0を初回報告assertion失敗後に明示（r0保全・r1修正・r2/r3図版改善、データ再実行なし）。
 - ZIP/図版入りHTMLのLibrary回読一致。実コード・設定・入力/出力SHA・失敗run・図版3原本・Markdown/HTML保全。Chromium実行ファイル欠落のため実ブラウザ未検証。正式単位・価格・筆の絶対精度/接道・距離閾値・Viewer未承認。
 - [公開概要](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/PROGRESS.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json)。本版のみ増分登録、v0.5.1～v0.7.3の横断台帳過去分完全照合は別工程。
+
+## 2026-12-22 ES-M02-A01 DM01 台帳追補・成果凍結
+- 利用者の追加修正停止判断を記録。v0.8.0の23成果は旧manifest整合、GIS再処理0。ES-M02-A01自動実行のみ一時停止。
+- 8版のZIP/HTML各8件を回読コピーに照合、331アーカイブメンバー全数CRC/SHA確認。50実コード・37ログ全件一致、旧43コード・対応ログ30を追補。旧5失敗・1空ログ・13対応ログ欠落を区別。現在SHAと実行時SHAを混同しない。
+- 339対象ローカルファイル：312既存ZIP・12 GitHub同一・15未登録のみ補完。補完ZIP52メンバー検証、Library ZIP/HTML再回読完全一致。新棚卸し・整理・修正版・梱包コード4件とrunを追加。
+- [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/TECHNICAL_REPORT_JA.html)・[凍結判断](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md)・[演算索引](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/SCRIPT_MEMBER_REGISTER.csv)・[再利用工程](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json)・[補完保存照合](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json)。公開図版2原本、7 HTMLリンク静的検証、実ブラウザ未確認。価格・絶対真値・実接道・Viewer等のHOLD継承。
