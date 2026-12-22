@@ -32,3 +32,7 @@ ES-M02-A01-C27,0.7.2,Pending/native/priority OCR and template hold review,LIT_Ph
 ES-M02-A01-C28,0.7.3,Fixed-frame alignment and exact-copy TIFF,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json,ES-M02-A01-S-HIST-V073-ALIGN_FRAMES,ES-M02-A01-W01,relative_QGIS_user_pass_absolute_HOLD
 ES-M02-A01-C29,0.8-preflight,Parcel source audit and CRS hypothesis,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json,ES-M02-A01-S-HIST-V08P-PARCEL_AUDIT,ES-M02-A01-W01,archived_reuse_diagnostic
 ES-M02-A01-C30,1.0,Frozen inventory and agent asset recovery gate,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json,ES-M02-A01-S-DM01-CATALOG-R1,ES-M02-A01-W03,verified_no_GIS_recalculation
+
+ES-M02-A02-C01,0.1,Exact GH footprint area allocation by frozen 10m grid,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02-S-EVAL,ES-M02-A02-W01,verified_area_conservation_diagnostic
+ES-M02-A02-C02,0.1,GH50 GH75 connected homogeneous landscape candidate polygons,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02-S-EVAL,ES-M02-A02-W01,verified_geometry_area_4_neighbour_candidate
+ES-M02-A02-C03,0.1,Z03 and homogeneous landscape EC-01 EC-02 proxy aggregation,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,ES-M02-A02-S-EVAL,ES-M02-A02-W01,verified_conservation_conditional_price_only
