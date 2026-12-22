@@ -44,3 +44,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-A01 v0.4.1 利用者指摘補遺
 - 既存固定変位の2タイルのみ再表示、探索再実行0。05は局所ピーク一致、06は藤沢24.74%・茅ヶ崎75.26%、藤沢市内の骨格画素3m以内89.00%・中央値0.661m。参照資料対象外を位置誤差と区別。正式補正・道路ID・価格未承認。1失敗（空境界）原コード保存。
 - 非公開比較図2原本・公開集計図1・6リンク静的検証・Library HTML/ZIP回読一致・実機未検証。 [報告](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/TECHNICAL_REPORT_JA.html) · [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json)
+
+## 2026-12-22 ES-M02-A01 v0.8.0 地価代理面・筆比較
+- 既存藤沢115,833セルを完全再利用。非藤沢535価格候補線・統合14,417線・10m全167,245セルを診断出力。追加OCR/画像処理なし。茅ヶ崎10,037筆・筆セル32,540・異なる値4,496セル。距離計算総当たり150点＋101筆一致。Z03=3の有効0を初回報告assertion失敗後に明示（r0保全・r1修正・r2/r3図版改善、データ再実行なし）。
+- ZIP/図版入りHTMLのLibrary回読一致。実コード・設定・入力/出力SHA・失敗run・図版3原本・Markdown/HTML保全。Chromium実行ファイル欠落のため実ブラウザ未検証。正式単位・価格・筆の絶対精度/接道・距離閾値・Viewer未承認。
+- [公開概要](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/PROGRESS.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json)。本版のみ増分登録、v0.5.1～v0.7.3の横断台帳過去分完全照合は別工程。
