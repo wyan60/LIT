@@ -1,0 +1,227 @@
+{
+  "stage": "ES-M02-A02",
+  "version": "0.1-diagnostic",
+  "report_revision": "r2",
+  "date_jst": "2026-12-22",
+  "inputs_sha256": {
+    "landscape": {
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "zones": {
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    },
+    "frozen_surface": {
+      "bytes": 1567932,
+      "sha256": "fc2344d8203600514b6849c6b51d2f02ca8ef713cdaa3eca9d9eb3ed1f8cc4de"
+    },
+    "frozen_readback_zip": {
+      "bytes": 11051942,
+      "sha256": "2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd"
+    },
+    "gh_archive": {
+      "bytes": 1923307,
+      "sha256": "10f5e159ebbf5a008d9713d2dae43024bd9baf464e6338833301c2a3fed82e12"
+    },
+    "unit_evidence": {
+      "bytes": 1158,
+      "sha256": "bd4371789c08ee52d3d92c3bf73aa41b87b3fcdb731f8c8da843c2b2861ed1c6"
+    },
+    "crosswalk": {
+      "bytes": 4141,
+      "sha256": "b2d00ba555cad7085ca0c386998066c741bf64274db1f55a5990d50ec6ba0ac3"
+    },
+    "coefficient_register": {
+      "bytes": 13996,
+      "sha256": "e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462"
+    },
+    "indicators": {
+      "bytes": 2952,
+      "sha256": "3196e337c26ba41164025cadb1b062bf9009f9b6e63b2ac48d811feb47b8e29b"
+    },
+    "gh_member": {
+      "sha256": "dc9f004505706419092a22ae85035c08ef5a750800f8b4b4fd4b165d5fae92db",
+      "bytes": 176620
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "gdal": "3100300",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3"
+  },
+  "reuse_guards": "PASS original v0.8 manifest landscape and zones; frozen surface stored and hashed byte equal",
+  "config_sha256": "0c7b496e44eb7748c35073f8d4d0eb3ee9b685d2a44323601204a5c774ee20f8",
+  "config_contract": {
+    "gh_code_diagnostic": 160,
+    "class_threshold_scenarios": [
+      0.5,
+      0.75
+    ],
+    "distance_diagnostic_m": [
+      50,
+      100
+    ],
+    "rent_scenarios": [
+      0.03,
+      0.05,
+      0.07
+    ],
+    "unit_status": "CONDITIONAL_JPY_PER_M2_ONLY; display definition and 10 prior exact matches support; DBF field multiplier and final use not formally approved",
+    "membership": "ABC candidate 315; AB retained sensitivity; exact projected footprint overlap, independent allocation on frozen grid; do not recreate legacy GEE raster",
+    "connectivity": "4-neighbour diagnostic polygon; 8-neighbour count sensitivity only"
+  },
+  "source_evidence": {
+    "fujisawa_definition": "https://www.city.fujisawa.kanagawa.jp/sisanzei/kurashi/zekin/koteshisan/hyokagaku.html",
+    "recpas_guide": "https://www.recpas.or.jp/new/jigyo/report_web/shiori/R8shioriweb.pdf#page=17",
+    "fujisawa_data": "https://www.city.fujisawa.kanagawa.jp/sisanzei/kurashi/zekin/koteshisan/rosenka.html",
+    "prior_10_display_comparison": "ES-M02-A01_v0.1/source/price_unit_evidence_aggregate.json"
+  },
+  "scripts_and_logs": {
+    "make_report.py": {
+      "sha256": "43978419d8682a3a723081ff4642f7e4d2a71f29b8942018f380604b1487f9cf",
+      "bytes": 19299
+    },
+    "finalize_report_r2.log": {
+      "sha256": "c54051977ec3a87dc3aec8a5f06b021aa1586ef198a8aa7297a538240b62ff37",
+      "bytes": 117
+    },
+    "evaluate_base.py": {
+      "sha256": "177c1a5c1a191edee28457d233af20ccd5f9a83e0664401a5ef57bcac10671be",
+      "bytes": 14174
+    },
+    "prepare_manifest.log": {
+      "sha256": "b72443f6ca1dcdc4b614cd437bf812b5e6d92a47a7f8528853c1d250f6f52d33",
+      "bytes": 68
+    },
+    "make_report.log": {
+      "sha256": "8d055464bff3f522b2eb4f22421eee65da6d144f25bbc1aef447d1808d71b0ae",
+      "bytes": 442
+    },
+    "package_evaluation.log": {
+      "sha256": "8ba82892ccb95ca2674e2ad75524bc00c98f34cc0a1db05418be3f90102d285a",
+      "bytes": 256
+    },
+    "evaluate_base.log": {
+      "sha256": "8ed8119ff959e12ef562a99e7e2a8f8ac548616bcbc79cc8056605705ad96c4f",
+      "bytes": 482
+    },
+    "finalize_report_r1.py": {
+      "sha256": "b3a3e78462a0751a9bfd3adadded6e3f6fed80664a148346917766c5d6b6c1b8",
+      "bytes": 5172
+    },
+    "package_evaluation.py": {
+      "sha256": "f0dcf3f2753ae5b7343c2565c806d5d53f4303ba6e145762b308913588a01981",
+      "bytes": 3743
+    },
+    "finalize_report_r1.log": {
+      "sha256": "d64f4b765ad9823edbfaaeecc105dc8b57bd34eb68c325b7d8455844f7cb9a1e",
+      "bytes": 1221
+    },
+    "finalize_report_r2.py": {
+      "sha256": "674e5d40b5f43853c68bb2c7072f5b56366558bed1b7c9238ab341032be900ed",
+      "bytes": 5178
+    },
+    "prepare_manifest.py": {
+      "sha256": "19b9f535fb292bdbfe8ad9f52fe97ee8974a41cf08634b9b5f31ff58817f1d8d",
+      "bytes": 2239
+    }
+  },
+  "runs": [
+    {
+      "script": "prepare_manifest.py",
+      "log": "prepare_manifest.log",
+      "exit_status": 0,
+      "validation": "frozen input hash PASS"
+    },
+    {
+      "script": "evaluate_base.py",
+      "log": "evaluate_base.log",
+      "exit_status": 0,
+      "validation": "fractional area and proxy conservation; 2 candidate polygon outputs"
+    },
+    {
+      "script": "make_report.py",
+      "log": "make_report.log",
+      "exit_status": 0,
+      "validation": "readback 14519 valid polygons and report"
+    },
+    {
+      "script": "finalize_report_r1.py",
+      "log": "finalize_report_r1.log",
+      "exit_status": 1,
+      "validation": "temporary GDAL band invalid; failure preserved; no GIS rerun"
+    },
+    {
+      "script": "finalize_report_r2.py",
+      "log": "finalize_report_r2.log",
+      "exit_status": 0,
+      "validation": "presentation-only fix and static HTML/SVG verify"
+    },
+    {
+      "script": "package_evaluation.py",
+      "log": "package_evaluation.log",
+      "exit_status": 0,
+      "validation": "46 ZIP members CRC/SHA; Library byte equal readback"
+    }
+  ],
+  "artifact_receipts": [
+    {
+      "name": "ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip",
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9",
+      "bytes": 3470489,
+      "readback": "byte_equal"
+    },
+    {
+      "name": "ES-M02-A02_PRIVATE_evaluation_report_v0.1.html",
+      "sha256": "b128bc3a707f97b07a7612cc9aaf42791cbce4df8729c44dd7ecf7125729561b",
+      "bytes": 739442,
+      "readback": "byte_equal"
+    }
+  ],
+  "private_zip_members": 46,
+  "validation": {
+    "saved_GPKG_readback": [
+      {
+        "scenario": "gh50",
+        "features": 7255,
+        "area_m2": 16724500.0,
+        "valid_geometries": 7255,
+        "pixel_area_error_max_m2": 0,
+        "price_proxy_total_equals_frozen": true,
+        "GH_area_m2": 212100.0
+      },
+      {
+        "scenario": "gh75",
+        "features": 7264,
+        "area_m2": 16724500.0,
+        "valid_geometries": 7264,
+        "pixel_area_error_max_m2": 0,
+        "price_proxy_total_equals_frozen": true,
+        "GH_area_m2": 150200.0
+      }
+    ],
+    "rasters_valid_grid_masks_match": true,
+    "frozen_hash_unchanged": true,
+    "report_checks": [
+      {
+        "private": true,
+        "embedded_images": 5,
+        "source_links": 4,
+        "static": "PASS",
+        "browser": "HOLD local executable previously unavailable"
+      },
+      {
+        "private": false,
+        "embedded_images": 1,
+        "source_links": 4,
+        "static": "PASS",
+        "browser": "HOLD local executable previously unavailable"
+      }
+    ]
+  },
+  "approval": "diagnostic only: GH50 recommended not adopted; connectivity, price unit and conditional use not formally approved; legacy rent 5% only scenario; no price surface reprocess",
+  "report_display": "5 private figures and public 1 figure visually inspected; source links verified; no actual Chromium render because executable unavailable",
+  "next": "review 50% map plus exact area allocation; EC proxy and 5% scenario; proceed to PR denominators and EN once approved"
+}
