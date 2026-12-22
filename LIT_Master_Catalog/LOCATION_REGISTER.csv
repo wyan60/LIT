@@ -24,6 +24,6 @@ LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/
 LIT-ES-M02-A01-001,Private Library,owner-only archive names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/RUN_MANIFEST.json,private_native_vector_overlays_and_handoff,byte_equal_readback
 LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.4.1/tool/TOOL_CONTRACT.md,municipal_conditioned_overlay_tool_extension,actual_handoff_REUSE
 LIT-SRC-ES-M02-002,Private Library,existing source confirmed in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/PROGRESS.md,parcel_source,archive_sha_verified_CRShypothesis
-LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/,public_executed_code_and_aggregate_progress,readback_pending_current_write
+LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/,public_executed_code_and_aggregate_progress,public_code_manifest_and_catalog_readback_equal
 LIT-ES-M02-A01-001,Private Library,owner-only package names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/RUN_MANIFEST.json,private_GIS_reports_workflow,byte_equal_readback
 LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_surface_v0.8.0/PROGRESS.md,incremental_surface_parcel_tool_contract,executed_diagnostic
