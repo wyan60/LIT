@@ -38,3 +38,8 @@ LIT-ES-M02-A01-001,Private Library,ES-M02-A01_PRIVATE_DM01_recovered_intermediat
 LIT-DM01-ES-M02-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/,public_MD_HTML_figures_indexes_code,static_links_verified
 LIT-DM01-ES-M02-001,Private Library,ES-M02-A01_DM01_closeout_report_v1.0.html; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json,illustrated_report,new_byte_equal_readback
 LIT-TOOL-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/WORKFLOW_STAGE_MAP_v0.8.0.json,frozen_toolkit_reuse_stage_map,script_ID_and_member_link_verified
+
+LIT-ES-M02-A02-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/,public_report_figures_code_manifest,static_html_links_verified
+LIT-ES-M02-A02-001,Private Library,ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,private_GIS_tables_scripts_logs_report,byte_equal_readback
+LIT-ES-M02-A02-001,Private Library,ES-M02-A02_PRIVATE_evaluation_report_v0.1.html; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,illustrated_private_report,byte_equal_readback
+LIT-ARC-C11-001,Private Library,C12_GH_v03-v05_SourceEvidence_20261212.zip; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,reused_315_original_GH_shapes,source_archive_and_member_SHA256_recorded
