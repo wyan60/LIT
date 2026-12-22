@@ -144,3 +144,6 @@ Pilot A/Bの選択ContextとKnowledge辞書に基づき、分類情報・出典�
 
 
 DM02-6 AI対話UX補足（2026-12-22）：AI対話は単一の機能群。A〜Dは選択可能な質問ヒントで、自由質問を常時認める。内部Pilot A〜DとUIヒントA〜Dは別概念。 [UX仕様](DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md)。
+
+## DM02 5つの連動表現・共通研究Context（2026-12-22、ユーザー承認）
+LITの基本表現構成を①地図、②図表、③知識グラフ、④解釈、⑤根拠・履歴の相互連動とし、共通研究Contextにより同期。KGはKnowledge Coreの正本・意味関係の検索と、Viewerの部分グラフ描画を分離。自由質問・任意の質問ヒントは単一AI対話機能群から利用。 [設計決定MD](DM02_Linked_Representation_v0.1/DESIGN_DECISION_JA.md)・[図版HTML](DM02_Linked_Representation_v0.1/DESIGN_REPORT_JA.html)・[SVG](DM02_Linked_Representation_v0.1/FIVE_LINKED_REPRESENTATIONS.svg)。実画面の連動・科学的受入は未実施。
