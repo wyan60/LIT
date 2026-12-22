@@ -195,3 +195,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 自動的な知識承認・全会話保存・複数Agent・グラフDB移行・サーバー新設を初期対象外とする。既存Phase2/Phase3資産・コード・原単位・数値の変更なし。新AI実装・実ブラウザ試験なし。
 - [対話契約](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_CONTRACT_v0.1.csv) [受入試験](DM02_AI_Dialogue_Minimal_v0.1/ACCEPTANCE_PLAN_v0.1.csv) [MD](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.html) [図原本](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_ARCHITECTURE.svg)。
 
+
+## 2026-12-22 DM02-5 Pilot A 非破壊Context接続試作
+- Phase2 Viewer's `cellAt` がrow/col・attrsを返し、map clickでselectすること、および07c5の許可されたPROFILE_MEAN_V01照会・07c1の知識辞書を元コードで確認。独立ES ModuleとしてcontextFromCell / prepareResearchNoteと単体試験を保存。原Core/Viewerへの適用・再計算なし。
+- [ESM](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/dialogue_context.mjs) [test](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/test_dialogue_context.mjs) [MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/CONTEXT_FLOW.svg)。保存は常にdraft/persist:false。Node実行は未実施（作業環境からGitHub raw取得不可）、既存ブラウザ統合・AI API接続・知識DB書込みはHOLD。
+
