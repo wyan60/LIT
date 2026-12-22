@@ -1,0 +1,2 @@
+# ES-M02-EV02 v0.1
+Execution complete: read-only within-class distribution and contrast diagnostics. 14,519 frozen polygon rows (7,255 GH50, 7,264 GH75), 512 distributions, 18 paired contrasts, 32 distinct GIS cases. Full evidence in private Library package; public technical report includes the workflow figure. Next EV03: tradeoffs among economy/productivity/environment with denominator and coefficient separation; independent validation and final revision policy remain pending. Do not redo upstream or change original calculations.

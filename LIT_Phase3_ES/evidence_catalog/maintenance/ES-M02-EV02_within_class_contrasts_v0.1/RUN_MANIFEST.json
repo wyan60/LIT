@@ -1,0 +1,182 @@
+{
+  "stage": "ES-M02-EV02",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "399bdfe75f6f6e3a77bc32f3aaaa30ee31903b00",
+  "status": "within_class_diagnostic_complete_independent_validation_pending",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "configuration": "config.json",
+  "validation": {
+    "checks": [
+      "A02 archive SHA equal catalog",
+      "A04 archive SHA equal catalog",
+      "A05 archive SHA equal catalog",
+      "A07 archive SHA equal catalog",
+      "A08 archive SHA equal catalog",
+      "A02 exact GIS member GIS_and_report/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+      "A02 exact GIS member GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+      "H27 landuse registered SHA",
+      "H27 legend registered SHA",
+      "GH50_polygon unique unit count",
+      "GH50_polygon area conservation",
+      "GH50_polygon A05 unique metric join",
+      "GH50_polygon full EC01_mean join",
+      "GH50_polygon full EC01_stock join",
+      "GH50_polygon full EC02_5 join",
+      "GH50_polygon full PR01_Forest2024 join",
+      "GH50_polygon full PR02_Paddy2015 join",
+      "GH50_polygon full PR03_FieldLegacy join",
+      "GH50_polygon full PR04_GH_standard join",
+      "GH50_polygon full PR05_CommerceLegacy join",
+      "GH50_polygon full PR06_IndustryLegacy join",
+      "GH50_polygon full EN01 join",
+      "GH50_polygon full EN02_NID join",
+      "GH50_polygon full EN04_electric_median join",
+      "GH50_polygon full EN04_CO2 join",
+      "GH50_polygon A04 ID join",
+      "GH50_polygon A04 class key",
+      "GH50_polygon forest eligible basis",
+      "GH50_polygon forest/paddy carbon basis",
+      "GH50_polygon GFA supported basis",
+      "GH50_polygon A07 PR-05 ID subset",
+      "GH50_polygon A07 PR-05 class",
+      "GH50_polygon A07 PR-05 same eligible area; missing structural",
+      "GH50_polygon A07 PR-06 ID subset",
+      "GH50_polygon A07 PR-06 class",
+      "GH50_polygon A07 PR-06 same eligible area; missing structural",
+      "GH50_polygon A08 full ID",
+      "GH50_polygon A08 class",
+      "GH50_polygon A08 conditional GFA",
+      "GH50_polygon 16 classes",
+      "GH75_polygon unique unit count",
+      "GH75_polygon area conservation",
+      "GH75_polygon A05 unique metric join",
+      "GH75_polygon full EC01_mean join",
+      "GH75_polygon full EC01_stock join",
+      "GH75_polygon full EC02_5 join",
+      "GH75_polygon full PR01_Forest2024 join",
+      "GH75_polygon full PR02_Paddy2015 join",
+      "GH75_polygon full PR03_FieldLegacy join",
+      "GH75_polygon full PR04_GH_standard join",
+      "GH75_polygon full PR05_CommerceLegacy join",
+      "GH75_polygon full PR06_IndustryLegacy join",
+      "GH75_polygon full EN01 join",
+      "GH75_polygon full EN02_NID join",
+      "GH75_polygon full EN04_electric_median join",
+      "GH75_polygon full EN04_CO2 join",
+      "GH75_polygon A04 ID join",
+      "GH75_polygon A04 class key",
+      "GH75_polygon forest eligible basis",
+      "GH75_polygon forest/paddy carbon basis",
+      "GH75_polygon GFA supported basis",
+      "GH75_polygon A07 PR-05 ID subset",
+      "GH75_polygon A07 PR-05 class",
+      "GH75_polygon A07 PR-05 same eligible area; missing structural",
+      "GH75_polygon A07 PR-06 ID subset",
+      "GH75_polygon A07 PR-06 class",
+      "GH75_polygon A07 PR-06 same eligible area; missing structural",
+      "GH75_polygon A08 full ID",
+      "GH75_polygon A08 class",
+      "GH75_polygon A08 conditional GFA",
+      "GH75_polygon 16 classes",
+      "14519 existing polygon profiles both independent series",
+      "32 class series ×16 distribution measures",
+      "predeclared 18 case-pair slots",
+      "all selected diagnostic pairs matched area ratio <=2",
+      "all pair contrasts positive",
+      "A02 unchanged after read-only analysis",
+      "A04 unchanged after read-only analysis",
+      "A05 unchanged after read-only analysis",
+      "A07 unchanged after read-only analysis",
+      "A08 unchanged after read-only analysis",
+      "display source unchanged A02 ZIP member GIS_and_report/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+      "display source unchanged A02 ZIP member GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+      "display source unchanged A03 INPUT_MANIFEST landuse",
+      "display source unchanged A03 INPUT_MANIFEST legend"
+    ],
+    "check_count": 85,
+    "polygon_rows": 14519,
+    "distribution_rows": 512,
+    "pair_slots": 18,
+    "matched_diagnostic_pairs": 18,
+    "prior_review_units_reused_as_tags": true,
+    "no_existing_result_recomputed": true,
+    "scientific_approval": false,
+    "GIS_QA_checks": [
+      "display SHA A02 ZIP member GIS_and_report/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+      "display SHA A02 ZIP member GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+      "display SHA A03 INPUT_MANIFEST landuse",
+      "display SHA A03 INPUT_MANIFEST legend",
+      "fixed grid alignment EPSG:32654",
+      "32 selected PID masks exact cell count and class code",
+      "32 original A02 polygons exported, exact WKB geometry readback and EPSG:32654",
+      "18 pair map panels same paired scale; original H27 legend and 50m scale"
+    ],
+    "unique_case_polygons": 32,
+    "case_geometry_CRS": "EPSG:32654",
+    "private_figures": 8,
+    "case_pair_selection_not_probability_sample": true,
+    "independent_reference_review": "NOT_PERFORMED",
+    "rendered_map_label_source": "H27 land-use reused source"
+  },
+  "knowledge_candidates": 9,
+  "private_artifacts": {
+    "ES-M02-EV02_PRIVATE_within_class_contrasts_v0.1.zip": {
+      "bytes": 5437018,
+      "sha256": "93e3b52248f4899371427d070dbf5dcd0d70bede8e031f24e77fbe8e90c25e51",
+      "readback": "byte_equal"
+    },
+    "ES-M02-EV02_PRIVATE_report_v0.1.html": {
+      "bytes": 2809385,
+      "sha256": "29df93f118de0f721d35bde31441db8edf93bc155513a6811edc7d3e3f502971",
+      "readback": "byte_equal"
+    }
+  },
+  "zip_verified_members": 39,
+  "workflow_files": {
+    "config.json": {
+      "bytes": 1654,
+      "sha256": "705d910fa6b30c99885a9b186a94951786de07228de3c2351f42e5c62b478728"
+    },
+    "select_cases.py": {
+      "bytes": 12375,
+      "sha256": "c060f2ecc5de6f9a40599c9a6a0e5e5123ce5f129c7557f63ddf15f711c171aa"
+    },
+    "render_cases.py": {
+      "bytes": 10111,
+      "sha256": "a43f4a0831bab235eacfea83e8d4e1152982cd6b22a3bc9e1bc6128c6d7b5e31"
+    },
+    "make_report.py": {
+      "bytes": 19821,
+      "sha256": "1e8a80a6511825818c4120f0b6248b09129adc71e286f5692fbac0dbd4e96862"
+    },
+    "package_results.py": {
+      "bytes": 1465,
+      "sha256": "32314b9b1d3b3153edac625b8a888d3a424f2262dcac4261713ac810f896b203"
+    },
+    "select_cases_PRIVATE.log": {
+      "bytes": 7975,
+      "sha256": "84bec992ff136947e2ecdd554d348f2a1f52488e986ed3e6049e9938dd1312ed"
+    },
+    "public/select_cases.log": {
+      "bytes": 189,
+      "sha256": "4611d4033839462d0941373ee19357de758d3f3e0333e64dd5891e8b913689da"
+    },
+    "render_cases.log": {
+      "bytes": 304,
+      "sha256": "ae6f27541ecf52855485c43dd55385221aba7539e39af1aa0ae27ed28553ed59"
+    },
+    "make_report.log": {
+      "bytes": 132,
+      "sha256": "7d3dad6d6adc05a8d2b37ae087c82b4b743fc9ca7b44fd0428b41764011bc6c1"
+    },
+    "package_results.log": {
+      "bytes": 391,
+      "sha256": "f33a86910c41e2fee7d417af29e0f6090c2022f93b93cc07fdd464fb782c4bf7"
+    }
+  },
+  "figure_QA": "8 private PNG visually inspected; wording corrected to explicitly indicate zero evaluated target area, not actual absence; public SVG; embed/source byte equality and internal anchors checked. Real browser unverified.",
+  "decision": "no upstream recalculation, no 125m use; review queue NOT_PERFORMED; diagnostic contrasts only",
+  "actual_browser": "NOT_VERIFIED",
+  "formal_approval": false
+}

@@ -43,3 +43,6 @@ ES-M02-DM01-RESULT-CATALOG-I02,LIT-DM01-ES-M02-003,図版HTML実ブラウザ表�
 ES-M02-EV01-I01,LIT-ES-M02-EV01-001,EN03小地域面積配分の景観型内分布は実居住と異なりうる,open,2015/2020国勢調査125mメッシュ原資料4件受領・全検証後の見直し方針決定までHOLD（LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/EN03_125M_REVISION_CANDIDATE.json）
 ES-M02-EV01-I02,LIT-ES-M02-EV01-001,施設農業EN04原単位の適用範囲不足・全燃料欠測,open,専用分母と原単位根拠の検証; 計算凍結
 ES-M02-EV01-I03,LIT-ES-M02-EV01-001,独立検証・GH50/75閾値・HTML実ブラウザ未確定,open,EV02対照ケースと人間判読・Mac表示
+ES-M02-EV02-I01,LIT-ES-M02-EV02-001,同型内の用途差・時点差・分類尺度と立地差の独立判読（32候補）,open,独立資料照合；全検証後に見直し判断
+ES-M02-EV02-I02,LIT-ES-M02-EV02-001,EV03三軸の対応・トレードオフ（分母と原単位の区別）,open,既存値で検証、単一スコア化なし
+ES-M02-EV02-I03,LIT-ES-M02-EV02-001,図版HTMLの実ブラウザ表示・QGIS利用者確認,open,静的照合済み、実表示は未確認

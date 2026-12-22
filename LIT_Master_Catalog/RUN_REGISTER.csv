@@ -159,3 +159,7 @@ ES-M02-EV01-R-PROFILE,ES-M02-EV01-S-PROFILE,0.1,LIT_Phase3_ES/evidence_catalog/m
 ES-M02-EV01-R-REPORT,ES-M02-EV01-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,missing_glyph_warning_preserved
 ES-M02-EV01-R-REPORT-FIX,ES-M02-EV01-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,5_figures_visual_static_embed_PASS_browser_HOLD
 ES-M02-EV01-R-PACKAGE,ES-M02-EV01-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV01_landscape_profiles_v0.1/RUN_MANIFEST.json,ES-M02-EV01,0,36_members_CRC_SHA_2_Library_byte_equal
+ES-M02-EV02-R-SELECT,ES-M02-EV02-S-SELECT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,ES-M02-EV02,0,85_mechanical_checks
+ES-M02-EV02-R-MAP,ES-M02-EV02-S-MAP,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,ES-M02-EV02,0,8_GIS_display_checks
+ES-M02-EV02-R-REPORT,ES-M02-EV02-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,ES-M02-EV02,0,8_PNG_1_SVG_embedded_and_anchor_checks
+ES-M02-EV02-R-PACKAGE,ES-M02-EV02-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV02_within_class_contrasts_v0.1/RUN_MANIFEST.json,ES-M02-EV02,0,39_members_CRC_SHA_2_Library_byte_equal

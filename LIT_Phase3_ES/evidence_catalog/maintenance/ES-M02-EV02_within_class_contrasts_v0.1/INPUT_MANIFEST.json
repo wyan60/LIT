@@ -1,0 +1,118 @@
+{
+  "base_commit": "399bdfe75f6f6e3a77bc32f3aaaa30ee31903b00",
+  "archive_members": [
+    {
+      "stage": "A02",
+      "archive": "ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip",
+      "sha256": "702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9",
+      "members": [
+        {
+          "member": "GIS_and_report/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+          "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb",
+          "bytes": 91786
+        },
+        {
+          "member": "GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+          "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1",
+          "bytes": 52190
+        }
+      ]
+    },
+    {
+      "stage": "A04",
+      "archive": "ES-M02-A04_PRIVATE_environment_v0.1.zip",
+      "sha256": "ba6e5dba33ed738dac4b3df0470d5c83e26aad32d71c021c04d3592aeca03e65",
+      "members": [
+        {
+          "member": "GIS_and_report/GH50_polygon_EN_PRIVATE.csv",
+          "sha256": "6efd62f7d1ba1768e5289260afede5d0fcc40f59cb5e144e5d9e33de184a6e1e",
+          "bytes": 679311
+        },
+        {
+          "member": "GIS_and_report/GH75_polygon_EN_PRIVATE.csv",
+          "sha256": "df3e2095155aff999286042828c51240793d783778a2e2ea08cbcc2cc26bd691",
+          "bytes": 678788
+        }
+      ]
+    },
+    {
+      "stage": "A05",
+      "archive": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+      "sha256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+      "members": [
+        {
+          "member": "evaluation_units_PRIVATE.csv",
+          "sha256": "3be3c7f27b56e15dcee7759d0a19ca6eeaef138a27b4945e38c1e68a617101dd",
+          "bytes": 1292689
+        },
+        {
+          "member": "evaluation_values_PRIVATE.csv",
+          "sha256": "e79034fa37ee3c48307bdd532525d3eb9c1b26d278de4bf42df17ffd038442f4",
+          "bytes": 45598233
+        },
+        {
+          "member": "review_samples_PRIVATE.csv",
+          "sha256": "6664a1dab8513dc1685518c4f1bbcbb4fb5d913223536c6e0c132edd57904b0f",
+          "bytes": 4302
+        }
+      ]
+    },
+    {
+      "stage": "A07",
+      "archive": "ES-M02-A07_PRIVATE_PR0506_v0.1.zip",
+      "sha256": "073e2267a0c8798ca921bc1a28bd6919dbdf9482941d1a521763746274754fb8",
+      "members": [
+        {
+          "member": "GH50_polygon_PR0506_PRIVATE.csv",
+          "sha256": "ab76181d81970f4d729ed586d73d5c5b88c70216bad06daac4012d5483cdcced",
+          "bytes": 69814
+        },
+        {
+          "member": "GH75_polygon_PR0506_PRIVATE.csv",
+          "sha256": "15e43726cf3c9f991f459e6936001322482a15313840d15c92faee207c8b0a48",
+          "bytes": 69695
+        }
+      ]
+    },
+    {
+      "stage": "A08",
+      "archive": "ES-M02-A08_PRIVATE_remaining_candidates_v0.1.zip",
+      "sha256": "7cbc5f26895afd7b32a59861c7e23b0c3955c2ee5ba7738f3816a6941ba7043c",
+      "members": [
+        {
+          "member": "GH50_polygon_EN_increment_PRIVATE.csv",
+          "sha256": "b18659454d8841c081b45182df430760e4a08585f5fb81c5f95ad8e12c669bd0",
+          "bytes": 518894
+        },
+        {
+          "member": "GH75_polygon_EN_increment_PRIVATE.csv",
+          "sha256": "30cab68447b9136bc042f7ebdaef30107de0cdfd4410b9d4ad94c8e0e4d57131",
+          "bytes": 519427
+        }
+      ]
+    }
+  ],
+  "GIS_display_sources": [
+    {
+      "path": "private_eval_base_v01/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+      "sha256": "c6c0707ef9cdbe56cae4b50e2cd80e97bf5e6bfa8494d626cb2f949823457feb",
+      "source": "A02 ZIP member GIS_and_report/candidate_polygon_ids_GH50_GH75_PRIVATE.tif"
+    },
+    {
+      "path": "private_eval_base_v01/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+      "sha256": "f97259516c3185bbb303123245a589f7299afa68962f427e903ad2d31e4fabf1",
+      "source": "A02 ZIP member GIS_and_report/candidate_landscape16_GH50_GH75_PRIVATE.tif"
+    },
+    {
+      "path": "private_pr_inputs/GeoAI Platform/C11_H27_LandUse_Reference10m(1).tif",
+      "sha256": "7ce4d63f092bb2f14d0ac63013727444588ee016d0e504435d152727c45a73d8",
+      "source": "A03 INPUT_MANIFEST landuse"
+    },
+    {
+      "path": "ES-M02-A03_productivity_v0.1/inputs/H27_display_legend.md",
+      "sha256": "695d97bacb902bf070e288bb45a04a8fb111b75df2234ef30512e36510090fab",
+      "source": "A03 INPUT_MANIFEST legend"
+    }
+  ],
+  "no_125m_data_processing": true
+}

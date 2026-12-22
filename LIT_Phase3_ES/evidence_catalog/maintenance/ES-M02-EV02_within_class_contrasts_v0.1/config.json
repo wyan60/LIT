@@ -1,0 +1,12 @@
+{
+ "stage":"ES-M02-EV02","version":"0.1","base_commit":"399bdfe75f6f6e3a77bc32f3aaaa30ee31903b00",
+ "catalog":"ES-M02_DM01_result_catalog_v2.0/private/ARTIFACT_INDEX_PRIVATE.csv",
+ "series":["GH50_polygon","GH75_polygon"],
+ "case_series":"GH50_polygon",
+ "case_selection":{"candidate_pool":"within class polygons with area >= empirical 75th percentile of polygon area (unweighted); choose strong contrast on predeclared function share; area ratio high/low between 0.5 and 2, maximize absolute driver difference; ties prefer smaller area ratio, then stable IDs","price_pool":"same size pool; both 100% official-source area share; maximize raw proxy difference for classes 21 and 92; no scientific threshold or adopted classification","purpose":"diagnostic case-finding, not unbiased sample, not independent accuracy"},
+ "primary_driver_by_class":{"1":"forest_share","2":"forest_share","11":"industry_share","12":"industry_share","21":"field_legacy_share","22":"field_legacy_share","30":"forest_share","40":"paddy_share","50":"field_legacy_share","60":"industry_share","71":"forest_share","72":"forest_share","80":"field_legacy_share","91":"commerce_share","92":"commerce_share","160":"GH_AB_share"},
+ "distribution":"area-weighted P10/P50/P90 on polygon density/share; structural shares 0 only if eligible quantity explicitly 0; no imputation of value; price proxy support fraction explicit",
+ "no_upstream_recompute":true,
+ "hold_125m":"received candidate; not accessed/recomputed until complete validation and human-approved revision",
+ "protection":"Private numeric profiles / coordinates / case maps; GitHub methods and qualitative hypotheses only"
+}
