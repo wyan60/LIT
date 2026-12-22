@@ -1,0 +1,157 @@
+{
+  "stage": "ES-M02-A05",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "verified_commit": "36ce84627419000c691f1c27876a42cca1c1e7d6",
+  "files": [
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md",
+      "exact": true,
+      "blob": "f78f49412ab10b877180760af1fa672dcb50235c",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html",
+      "exact": true,
+      "blob": "82ca92ff78e871f8fd45fbc674eae41ad1129574",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/validation_workflow.svg",
+      "exact": true,
+      "blob": "2ce25686432482e9645da353b0ca8e232d670eed",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md",
+      "exact": true,
+      "blob": "c0078ac0b6d893386ff95f722a83541701b60385",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md",
+      "exact": true,
+      "blob": "b773febdca6063eb114cd552878e29b9890d81f5",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json",
+      "exact": true,
+      "blob": "6eecf183954ca7780324ee422b502b4ae8a0f8ca",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/config.json",
+      "exact": true,
+      "blob": "0995941a8887906d73544ae9bd362958f0dca5f6",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/INPUT_MANIFEST.json",
+      "exact": true,
+      "blob": "c37ca771635c222f247674bcad5d344c6905e185",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/integrate.py",
+      "exact": true,
+      "blob": "d54544bf1dd97f321607e95358d3a051fc21a288",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/viewer_template.html",
+      "exact": true,
+      "blob": "28137e9876d0af7eaebdd5258a8f4cd95e75297b",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/build_viewer.py",
+      "exact": true,
+      "blob": "c2ba91b0854ce64a2f3c4a13b560cbab8bae55bb",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/package_results.py",
+      "exact": true,
+      "blob": "3cd9e6d1aedaa19ec64b5deac5452b0184c4c0b6",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/ASSET_REGISTER.csv",
+      "exact": true,
+      "blob": "f40ae3c0332e74f3ea5471008520ebb089f4a5b6",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/DATASET_REGISTER.csv",
+      "exact": true,
+      "blob": "1aa99ce44fd6d72d87b52038269e55e80405758f",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/LOCATION_REGISTER.csv",
+      "exact": true,
+      "blob": "a1bdfc85d7c4f3c949d27d45515ec1f0980c0e2d",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/SCRIPT_REGISTER.csv",
+      "exact": true,
+      "blob": "ab97ffbb7b4abcb0923e67f5eced6b5c131a4efb",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/RUN_REGISTER.csv",
+      "exact": true,
+      "blob": "55d93dffdea4a077a57364fe2f40c199d8fcf045",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/WORKFLOW_REGISTER.csv",
+      "exact": true,
+      "blob": "0f9644025e270c6e07d241727b01f6d6aac878cb",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv",
+      "exact": true,
+      "blob": "19882dcf13b307ae07b61c36192634a1a78a2028",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/OPEN_ISSUES.csv",
+      "exact": true,
+      "blob": "ff3bdd96f2cd6a78eec092c8e86ac92d5acfac7b",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/AUDIT_LOG.md",
+      "exact": true,
+      "blob": "82b78a990fc3280108506bd1d57fccafc0c99198",
+      "error": false
+    },
+    {
+      "path": "LIT_Master_Catalog/README.md",
+      "exact": true,
+      "blob": "72838a6669b0b6fc955f4b9839851c6aa8ef75a4",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/README.md",
+      "exact": true,
+      "blob": "8be286d2f9aed27c90195eb19ce7223bef62cb24",
+      "error": false
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md",
+      "exact": true,
+      "blob": "3936f9bf22bbc7f09963f01faf5d206df8b02e7f",
+      "error": false
+    }
+  ],
+  "all_exact": true,
+  "private_Library_readback": "3 exact by local byte comparison",
+  "public_figure_link": "SVG original and embedded copy; static HTML inspected, actual browser rendering unverified",
+  "non_public_originals": "not published",
+  "scientific_approval": "pending"
+}
