@@ -1,0 +1,168 @@
+/usr/lib/python3/dist-packages/osgeo/gdal.py:311: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+PASS raster geometry and candidate-count consistency; independent georeferencing, OCR semantics and road matching remain pending.
+{
+  "mosaic_dimensions": [
+    5791,
+    6444
+  ],
+  "georef_internal_fit": {
+    "control_points": 9,
+    "rmse_m": 0.20353610486339002,
+    "max_m": 0.30585868241862585,
+    "status": "internal fit only; candidate masks include text and symbols",
+    "independent_control_check": false
+  },
+  "duplicate_file_pairs": [
+    [
+      "ES-M02_blue_candidate.tif",
+      "ES-M02_blue_candidate(1).tif"
+    ],
+    [
+      "ES-M02_red_candidate.tif",
+      "ES-M02_red_candidate(1).tif"
+    ],
+    [
+      "ES-M02_color_candidates.png",
+      "ES-M02_color_candidates(1).png"
+    ]
+  ],
+  "colors": {
+    "blue": {
+      "mask_grid_matches_base": true,
+      "skeleton_grid_matches_mask": true,
+      "mask_value_histogram": {
+        "0": 36608561,
+        "1": 708643
+      },
+      "mask_nonzero_pixels": 708643,
+      "skeleton_nonzero_pixels": 195335,
+      "skeleton_outside_original_mask_pixels": 9077,
+      "candidate_segments": 5498,
+      "candidate_total_length_m_recomputed": 140775.44,
+      "candidate_total_length_attr_m": 140776.24,
+      "max_attribute_length_abs_error_m": 0.004996,
+      "segment_length_quantile_m": {
+        "p10": 2.725,
+        "p50": 9.839,
+        "p90": 67.06
+      },
+      "vertices": 50110,
+      "vertices_outside_raster": 0,
+      "all_price_fields_null": true,
+      "unverified_status_counts": {
+        "unverified_candidate": 5498
+      },
+      "distinct_segment_ids": 5498,
+      "prior_audit": {
+        "input_pixels": 708643,
+        "skeleton_pixels": 195335,
+        "segments": 5498,
+        "length_m": 140775.4
+      }
+    },
+    "red": {
+      "mask_grid_matches_base": true,
+      "skeleton_grid_matches_mask": true,
+      "mask_value_histogram": {
+        "0": 37281018,
+        "1": 36186
+      },
+      "mask_nonzero_pixels": 36186,
+      "skeleton_nonzero_pixels": 12208,
+      "skeleton_outside_original_mask_pixels": 624,
+      "candidate_segments": 507,
+      "candidate_total_length_m_recomputed": 8554.05,
+      "candidate_total_length_attr_m": 8554.08,
+      "max_attribute_length_abs_error_m": 0.004996,
+      "segment_length_quantile_m": {
+        "p10": 2.531,
+        "p50": 4.788,
+        "p90": 46.34
+      },
+      "vertices": 3442,
+      "vertices_outside_raster": 0,
+      "all_price_fields_null": true,
+      "unverified_status_counts": {
+        "unverified_candidate": 507
+      },
+      "distinct_segment_ids": 507,
+      "prior_audit": {
+        "input_pixels": 36186,
+        "skeleton_pixels": 12208,
+        "segments": 507,
+        "length_m": 8554.1
+      }
+    }
+  },
+  "mask_overlap_pixels": 0,
+  "candidate_count_total": 6005,
+  "ocr_pilot": {
+    "config": {
+      "lang": "eng",
+      "psm": 11,
+      "scale": 2,
+      "digit_pattern": "^[0-9][0-9,]{2,}[0-9]$",
+      "status": "unvalidated candidates only"
+    },
+    "per_image": [
+      {
+        "image": "EBINA-01.webp",
+        "size": [
+          1185,
+          624
+        ],
+        "returncode": 0,
+        "numeric_token_candidates": 0,
+        "mean_confidence": null,
+        "stderr_attached_private": true
+      },
+      {
+        "image": "EBINA-02.webp",
+        "size": [
+          1185,
+          624
+        ],
+        "returncode": 0,
+        "numeric_token_candidates": 0,
+        "mean_confidence": null,
+        "stderr_attached_private": true
+      },
+      {
+        "image": "EBINA-03.webp",
+        "size": [
+          1185,
+          624
+        ],
+        "returncode": 0,
+        "numeric_token_candidates": 1,
+        "mean_confidence": 96.87,
+        "stderr_attached_private": true
+      },
+      {
+        "image": "EBINA-04.webp",
+        "size": [
+          1185,
+          624
+        ],
+        "returncode": 0,
+        "numeric_token_candidates": 2,
+        "mean_confidence": 61.75,
+        "stderr_attached_private": true
+      },
+      {
+        "image": "EBINA-05.webp",
+        "size": [
+          1185,
+          624
+        ],
+        "returncode": 0,
+        "numeric_token_candidates": 0,
+        "mean_confidence": null,
+        "stderr_attached_private": true
+      }
+    ],
+    "total_numeric_candidates": 3,
+    "validation": "not validated; tokens may be contour labels, annotations, road IDs, price digits or OCR errors. No association to roads or price units; no values released."
+  }
+}

@@ -7,3 +7,7 @@ DM01-I05,LIT-P3-ES-001,MacとGitHub専門台帳の版対応未確定,open,専門
 DM01-I06,LIT-ARC-P1-001,Drive同名HTMLの内容一致未確認,open,SHA256比較
 DM01-I07,LIT-P2-001,04_LIT開発のMacとDriveの関係未確定,open,所在と版を照合
 DM01-I08,LIT-P3-ES-001,別チャット検索試験未実施,open,統合索引から原資料取得まで検証
+ES-M02-A01-I01,LIT-ES-M02-A01-001,画像41原本と撮影実中心・格子ID未確認,open,Mac既存ファイル・位置合わせの独立検証
+ES-M02-A01-I02,LIT-ES-M02-A01-001,TKY高精度変換未実施・価格単位再配布条件未承認,open,TKY2JGD・公式確認・人間承認
+ES-M02-A01-I03,LIT-ES-M02-A01-001,OCR道路対応・距離採否閾値・最新行政界未確定,open,目視真値・距離感度・境界検証
+ES-M02-A01-I04,LIT-ES-M02-A01-001,最終16分類・正式Z03版・4/8近傍・LIT Viewer統合未完了,open,Mac版確認・分類確定・受入

@@ -22,3 +22,6 @@ F01起動参照PASS、F02代表検索PASS（演算PARTIAL）、F03親資産ID整
 
 ## DM01 HTML補完
 HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全リンク実動作検査は未実施。管理規程に図版入りHTML必須条件を追加。
+## 2026-12-22 ES-M02-A01
+- 手動inline実行、既存実原本のSHA確認、Viewer座標送出実コード試験、画像重複・候補線・OCR・価格表示照合、10m最近傍距離とZ03/Fine15並列診断を実行。v0.1失敗・v0.1.1修正再実行を保存。正式価格面未採用。
+- [技術報告 Markdown](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.html)・[実行マニフェスト](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json)。SVG4件を描画確認、内部リンク13件存在確認、フルブラウザ確認は不能。非公開成果3件はLibrary再取得SHA一致。既存資産は保持。

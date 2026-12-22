@@ -104,3 +104,5 @@ ES-K19基礎監査結果は[区切り報告](maintenance/ES-K19_BASELINE_AUDIT_C
 ## 管理方針
 
 原典と評価用DBの正式版はMacで維持する。GitHubのCSVは公開可能な数値スナップショットと研究経緯を追跡するための管理版で、SQLite DBの代替として即時実行することは想定しない。正式採用は用途・単位・年度・版・出典・再計算を審査して明示的に承認する。
+## ES-M02-A01 第1回診断実行（2026-12-22）
+[進捗・再開点](maintenance/ES-M02-A01_v0.1/PROGRESS.md) · [技術報告 Markdown](maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.md) · [図版入りHTML](maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.html) · [実行マニフェスト](maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json)。10m有効167,245セル、旧藤沢界内raw診断115,833セル、正式価格割当0。Z03/Fine15二系列の診断集計を実行、正式面・本体Viewerは保留。原本・私的派生データは非公開。

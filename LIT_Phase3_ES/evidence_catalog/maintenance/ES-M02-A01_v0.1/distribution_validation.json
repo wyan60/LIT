@@ -1,0 +1,23 @@
+{
+  "boundary_mask_no_raw_leak": true,
+  "fid_no_leak": true,
+  "positive_raw_count": 115833,
+  "valid_count": 167245,
+  "distance_reporting_bins_m": [
+    10,
+    20,
+    30,
+    50,
+    100,
+    200
+  ],
+  "diagnostic_counts_at_bins": [
+    36962,
+    64694,
+    83277,
+    102859,
+    113946,
+    115821
+  ],
+  "notes": "Exploratory summaries, not acceptance thresholds; 2015 boundary not modern."
+}

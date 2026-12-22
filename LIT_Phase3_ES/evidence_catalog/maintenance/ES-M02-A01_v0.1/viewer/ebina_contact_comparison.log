@@ -1,0 +1,61 @@
+{
+  "method": "maximum grayscale normalized cross-correlation over candidate resize widths 270..290 px and all first-column rows; contact sheet JPEG derivative, not original file equality",
+  "matches": [
+    {
+      "ebina_id": "EBINA-01.webp",
+      "manifest_match": [
+        "C01-R05"
+      ],
+      "highest_contact_sheet_row": "C01-R05",
+      "highest_ncc": 0.7679178509967526,
+      "runner_up_row": "C01-R06",
+      "runner_up_ncc": 0.10505012938058332,
+      "top_row_matches_manifest": true
+    },
+    {
+      "ebina_id": "EBINA-02.webp",
+      "manifest_match": [
+        "C01-R04"
+      ],
+      "highest_contact_sheet_row": "C01-R04",
+      "highest_ncc": 0.7556156134401917,
+      "runner_up_row": "C01-R06",
+      "runner_up_ncc": 0.09052438416115118,
+      "top_row_matches_manifest": true
+    },
+    {
+      "ebina_id": "EBINA-03.webp",
+      "manifest_match": [
+        "C01-R03"
+      ],
+      "highest_contact_sheet_row": "C01-R03",
+      "highest_ncc": 0.8122954936553888,
+      "runner_up_row": "C01-R01",
+      "runner_up_ncc": 0.1238744041039123,
+      "top_row_matches_manifest": true
+    },
+    {
+      "ebina_id": "EBINA-04.webp",
+      "manifest_match": [
+        "C01-R02"
+      ],
+      "highest_contact_sheet_row": "C01-R02",
+      "highest_ncc": 0.7643796113189142,
+      "runner_up_row": "C01-R01",
+      "runner_up_ncc": 0.10260717886863391,
+      "top_row_matches_manifest": true
+    },
+    {
+      "ebina_id": "EBINA-05.webp",
+      "manifest_match": [
+        "C01-R01"
+      ],
+      "highest_contact_sheet_row": "C01-R01",
+      "highest_ncc": 0.806639246955181,
+      "runner_up_row": "C01-R03",
+      "runner_up_ncc": 0.10237443864559426,
+      "top_row_matches_manifest": true
+    }
+  ],
+  "score_threshold": null
+}

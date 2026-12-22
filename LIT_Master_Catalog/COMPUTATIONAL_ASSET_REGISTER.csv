@@ -1,1 +1,5 @@
 computation_id,version,title,contract_locator,code_asset_id,origin_workflow_ref,status
+ES-M02-A01-C01,0.1.1,Exact nearest polyline distance,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-NEAREST,ES-M02-A01-W01,diagnostic_validated_40points
+ES-M02-A01-C02,0.1.1,Parallel Z03 and 4/8-neighbor component aggregation,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-NEAREST,ES-M02-A01-W01,diagnostic_cell_count_conserved
+ES-M02-A01-C03,1.0,Image duplicate candidate NCC,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-DUPNCC,ES-M02-A01-W01,exploratory
+ES-M02-A01-C04,0.1,Mask and distance distribution diagnostic,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-DISTRIBUTION,ES-M02-A01-W01,diagnostic_only

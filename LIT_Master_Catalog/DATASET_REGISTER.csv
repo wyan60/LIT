@@ -10,3 +10,4 @@ LIT-DATA-TER-002,LIT-ARC-C11-001,T4 ROIlimited 10m,https://drive.google.com/open
 LIT-DATA-TER-003,LIT-ARC-C11-001,T4b RecordOnly 10m,https://drive.google.com/open?id=1OOCUFkq6CS8RvD0xddEEmY8ArjotuKWJ,listing_confirmed
 LIT-DATA-TER-004,LIT-ARC-C11-001,T4b Conservative 10m,https://drive.google.com/open?id=1nk1KpRUB4SanQ2_j_KRNAWQSxNZI2Iig,listing_confirmed
 LIT-SRC-ES-M02-001,LIT-P3-ES-001,藤沢R8路線価,../LIT_Phase3_ES/evidence_catalog/catalog/ES_M02_FUJISAWA_ROSENKA_SOURCE_REGISTER_v01.csv,source_register
+LIT-ES-M02-A01-D01,LIT-ES-M02-A01-001,10m診断raw・距離・Z03／Fine15二系列,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,private_output_readback_no_approved_price

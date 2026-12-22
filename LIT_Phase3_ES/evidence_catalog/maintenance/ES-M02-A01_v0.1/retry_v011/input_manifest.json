@@ -1,0 +1,42 @@
+{
+  "raw_source": {
+    "name": "r8rosenka_2026_fujisawa_original.zip",
+    "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "bytes": 3997806
+  },
+  "landscape": {
+    "name": "C11_Landscape_5_10_15_2017_10m.tif",
+    "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+    "bytes": 75119
+  },
+  "z03": {
+    "name": "LIT-P1-02c_Z03_H27_10m.tif",
+    "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+    "bytes": 6964
+  },
+  "boundary": {
+    "name": "N03-150101_14_GML.zip",
+    "sha256": "489976b97e690f726076ca3d27900f27c50e9958d7bea8201eb9784989cba906",
+    "bytes": 3211152
+  },
+  "candidate": {
+    "name": "ES-M02-3bc_vectors.zip",
+    "sha256": "b57636e3148627e148a291a284aef262c6bebac77b795c6e58fadf8f5851fe9a",
+    "bytes": 1825940
+  },
+  "copy_r8rosenka(1).zip": {
+    "name": "r8rosenka(1).zip",
+    "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "same_as_master": true
+  },
+  "copy_r8rosenka(2).zip": {
+    "name": "r8rosenka(2).zip",
+    "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "same_as_master": true
+  },
+  "copy_r8rosenka.zip": {
+    "name": "r8rosenka.zip",
+    "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "same_as_master": true
+  }
+}

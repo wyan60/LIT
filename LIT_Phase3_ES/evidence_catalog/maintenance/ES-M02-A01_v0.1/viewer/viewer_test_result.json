@@ -1,0 +1,8 @@
+{
+  "v1_display_center_tests": 2,
+  "v2_click_offset_tests": 86,
+  "v2_stored_center_test": 1,
+  "grid_count": 43,
+  "pass": true,
+  "scope": "archived source; no Mac runtime or remote page check"
+}

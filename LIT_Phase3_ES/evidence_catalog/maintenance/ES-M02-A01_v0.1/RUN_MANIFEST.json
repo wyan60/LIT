@@ -1,0 +1,20 @@
+{
+ "stage": "ES-M02-A01", "run_date_jst": "2026-12-22", "mode": "manual inline automation execution", "execution": "cloud workspace, Mac unavailable",
+ "startup_catalog": {"README.md":"ecfe14b71b82b7f1d801f0881c5a88d50156e4c5","MANAGEMENT_POLICY.md":"a370d00f8df2c0991416821dc53d0665f57ea73b","ES_architecture":"c4f49dcd0c256bca112a1cb4605d318a7552c3b8","source_register":"2399863ad12732b0959d50a81dd3a5fdde6c98f8"},
+ "runs":[{"id":"ES-M02-A01-R01","code":"nearest_audit.py","config":"config.json","log":"nearest_run.log","exit":1,"reason":"NumPy int64 JSON serialization after spatial output; preserve partial","status":"failed"},
+ {"id":"ES-M02-A01-R02","code":"retry_v011/nearest_audit.py","config":"retry_v011/config.json","inputs":"retry_v011/input_manifest.json","log":"retry_v011/nearest_run.log","exit":0,"status":"diagnostic_PASS_not_production"},
+ {"id":"ES-M02-A01-R03","code":"viewer/test_roadprice_v01_v02.mjs","result":"viewer/viewer_test_result.json","exit":0,"status":"stub_PASS"},
+ {"id":"ES-M02-A01-R04","code":"viewer/audit_manifest_v1.py; viewer/compare_ebina_contact_v1.py","results":"viewer/manifest_audit_result.json; viewer/ebina_contact_comparison.json","exit":0,"status":"duplicate_diagnostic"},
+ {"id":"ES-M02-A01-R05","code":"raster/audit_v01.py","config":"raster/config_v01.json","result":"raster/audit_result.json","log":"raster/run.log","exit":0,"status":"candidate_audit"},
+ {"id":"ES-M02-A01-R06","code":"raster/ocr_experiment_v02.py","config":"raster/config_ocr_v02.json","result":"raster/ocr_experiment_v02.json","log":"raster/ocr_experiment_v02.log","exit":0,"status":"OCR_not_adopted"},
+ {"id":"ES-M02-A01-R07","code":"source/check_price_display_v01.py","result":"source/price_unit_evidence_aggregate.json","log":"source/price_unit_check.log","exit":0,"status":"supporting_evidence_not_approval"},
+ {"id":"ES-M02-A01-R08","code":"render_private_viewer_v012.py; test_private_viewer.mjs","result":"private_viewer_test.json","exit":0,"status":"stub_PASS_browser_unavailable"},
+ {"id":"ES-M02-A01-R09","code":"verify_report_static.py","result":"report_validation.json","exit":0,"status":"local_links_figures_PASS_browser_unavailable"},
+ {"id":"ES-M02-A01-R10","code":"distribution_audit.py","result":"distribution_validation.json","exit":0,"status":"boundary_raw_mask_PASS_exploratory_bins"}],
+ "private_archive_metadata_only": [
+ {"name":"ES-M02-A01_PRIVATE_diagnostic_v0.1.1.zip","sha256":"c740830c2e345d791a880de2f18d40ea644f93b1fa43a389c6edb9a663902be7","bytes":7675327,"storage":"private Library","readback":"byte_equal"},
+ {"name":"ES-M02-A01_PRIVATE_TECHNICAL_REPORT_JA_v0.1.1.html","sha256":"4c986f7af8dcaf74c56895a9a9a4c88973df72b521f36cf29ad53762fe9abb37","bytes":631458,"storage":"private Library","readback":"byte_equal"},
+ {"name":"ES-M02-A01_PRIVATE_supplement_v0.1.1.zip","sha256":"740f69679b2dbc15be24ec03b7e6aeba99ea4cfd127a29230606d5f4db4c36af","bytes":12642,"storage":"private Library","readback":"byte_equal"}],
+ "data_access": {"mac":"not connected; current placement unverified","drive":"ES-M02 keyword returned no files; absence not established","library":"original and listed inputs materialized; 41 PNG originals not available in this run"},
+ "formal_acceptance": "HOLD; 0 production price cells; no image-derived price adoption; no main Viewer deployment"
+}

@@ -1,1 +1,11 @@
 run_id,script_id,script_version,manifest_locator,stage_id,exit_status,validation_status
+ES-M02-A01-R01,ES-M02-A01-S-NEAREST,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,1,failed_preserved
+ES-M02-A01-R02,ES-M02-A01-S-NEAREST,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,diagnostic_pass_not_approved
+ES-M02-A01-R03,ES-M02-A01-S-VIEWERTEST,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,stub_pass
+ES-M02-A01-R04,ES-M02-A01-S-MANIFEST,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,duplicate_diagnostic
+ES-M02-A01-R05,ES-M02-A01-S-RASTER,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,candidate_audit
+ES-M02-A01-R06,ES-M02-A01-S-OCR,0.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,not_adopted
+ES-M02-A01-R07,ES-M02-A01-S-PRICECHECK,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,supporting_evidence
+ES-M02-A01-R08,ES-M02-A01-S-VIEWERBUILD,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,stub_pass
+ES-M02-A01-R09,ES-M02-A01-S-REPORTCHECK,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,static_pass
+ES-M02-A01-R10,ES-M02-A01-S-DISTRIBUTION,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,ES-M02-A01,0,mask_pass_exploratory

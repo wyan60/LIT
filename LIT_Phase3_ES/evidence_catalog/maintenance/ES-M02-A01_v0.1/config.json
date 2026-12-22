@@ -1,0 +1,14 @@
+{
+  "version": "0.1",
+  "raw_source": "private_inputs/LIT_ES_SOURCE_DATA/r8rosenka_2026_fujisawa_original.zip",
+  "raw_expected_sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+  "landscape": "private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+  "z03": "private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+  "boundary": "private_grid/GeoAI Platform/N03-150101_14_GML.zip",
+  "candidate": "private_inputs/ES-M02-3bc_vectors.zip",
+  "crs_input": 30169, "crs_grid": 32654, "boundary_code": "14205",
+  "boundary_year": 2015, "source_year": 2026,
+  "price_field": "ROSEN_K", "price_unit": null, "distance_limit_m": null,
+  "search_subsegment_max_m": 20, "diagnostic_only": true,
+  "notes": "No production price assignment. 20m only limits safe search index subsegment length, not assignment distance. Admin boundary is 2015 diagnostic mask. Raw nearest value is never price_per_m2."
+}

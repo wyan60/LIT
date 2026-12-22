@@ -1,0 +1,156 @@
+{
+  "version": "0.1.1",
+  "inputs": {
+    "raw_source": {
+      "name": "r8rosenka_2026_fujisawa_original.zip",
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "bytes": 3997806
+    },
+    "landscape": {
+      "name": "C11_Landscape_5_10_15_2017_10m.tif",
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+      "bytes": 75119
+    },
+    "z03": {
+      "name": "LIT-P1-02c_Z03_H27_10m.tif",
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+      "bytes": 6964
+    },
+    "boundary": {
+      "name": "N03-150101_14_GML.zip",
+      "sha256": "489976b97e690f726076ca3d27900f27c50e9958d7bea8201eb9784989cba906",
+      "bytes": 3211152
+    },
+    "candidate": {
+      "name": "ES-M02-3bc_vectors.zip",
+      "sha256": "b57636e3148627e148a291a284aef262c6bebac77b795c6e58fadf8f5851fe9a",
+      "bytes": 1825940
+    },
+    "copy_r8rosenka(1).zip": {
+      "name": "r8rosenka(1).zip",
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "same_as_master": true
+    },
+    "copy_r8rosenka(2).zip": {
+      "name": "r8rosenka(2).zip",
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "same_as_master": true
+    },
+    "copy_r8rosenka.zip": {
+      "name": "r8rosenka.zip",
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "same_as_master": true
+    }
+  },
+  "source": {
+    "feature_count": 13882,
+    "invalid_geometries": 0,
+    "raw_numeric": 13882,
+    "raw_positive": 13882,
+    "copy_hash_agreement": true,
+    "prj_count": 0,
+    "crs": 30169,
+    "transform": "axis order change (2D) + Inverse of Japan Plane Rectangular CS zone IX + Tokyo to WGS 84 (108) + UTM zone 54N",
+    "transform_definition": "proj=pipeline step inv proj=tmerc lat_0=36 lon_0=139.833333333333 k=0.9999 x_0=0 y_0=0 ellps=bessel step proj=push v_3 step proj=cart ellps=bessel step proj=helmert x=-146.414 y=507.337 z=680.507 step inv proj=cart ellps=WGS84 step proj=pop v_3 step proj=utm zone=54 ellps=WGS84",
+    "declared_accuracy_m": 9.0,
+    "best_available": true,
+    "price_unit": null
+  },
+  "grid": {
+    "shape": [
+      402,
+      431
+    ],
+    "valid": 167245,
+    "invalid": 6017,
+    "z03_count": 31,
+    "fine15_classes": 15,
+    "historic_boundary_inside": 115833,
+    "historic_boundary_outside": 51412,
+    "raw_diagnostic_count": 115833,
+    "production_price_count": 0
+  },
+  "official_distance_inside_boundary_m": {
+    "n": 115833,
+    "min": 0.001,
+    "p25": 7.607,
+    "median": 17.222,
+    "p75": 32.568,
+    "p90": 52.518,
+    "p95": 68.931,
+    "max": 212.143,
+    "mean": 23.953
+  },
+  "official_distance_all_roi_m": {
+    "n": 167245,
+    "min": 0.001,
+    "p25": 11.231,
+    "median": 28.752,
+    "p75": 127.857,
+    "p90": 506.358,
+    "p95": 706.813,
+    "max": 1156.085,
+    "mean": 137.845
+  },
+  "candidate_count_by_color": {
+    "blue": 5498,
+    "red": 507
+  },
+  "candidate_distance_all_roi_m": {
+    "n": 167245,
+    "min": 0.0,
+    "p25": 17.132,
+    "median": 84.106,
+    "p75": 648.92,
+    "p90": 1348.083,
+    "p95": 1699.156,
+    "max": 2388.656,
+    "mean": 414.832
+  },
+  "candidate_vertex_to_official_inside_boundary_m": {
+    "n": 16684,
+    "min": 0.001,
+    "p25": 7.188,
+    "median": 16.4,
+    "p75": 32.721,
+    "p90": 49.355,
+    "p95": 60.379,
+    "max": 107.473,
+    "mean": 22.041
+  },
+  "nearest_exact_check_official": {
+    "n": 40,
+    "max_abs_error_m": 0.0,
+    "pass": true
+  },
+  "nearest_exact_check_candidate": {
+    "n": 40,
+    "max_abs_error_m": 0.0,
+    "pass": true
+  },
+  "equal_distance_ties_official": 220,
+  "equal_distance_ties_candidate": 681,
+  "parallel_fine15_connectivity_sensitivity": {
+    "4": {
+      "components": 6971,
+      "cell_count": 167245,
+      "raw_diagnostic_cells": 115833,
+      "polygon_features": 6971
+    },
+    "8": {
+      "components": 5666,
+      "cell_count": 167245,
+      "raw_diagnostic_cells": 115833,
+      "polygon_features": 5666
+    }
+  },
+  "z03_count_check": 167245,
+  "z03_raw_count_check": 115833,
+  "versions": {
+    "gdal": "3100300",
+    "pyproj": "3.7.1",
+    "proj": "9.6.0",
+    "numpy": "2.2.4"
+  },
+  "decision": "diagnostic only; no approved unit/cutoff; no production price; raw and spatial outputs private"
+}

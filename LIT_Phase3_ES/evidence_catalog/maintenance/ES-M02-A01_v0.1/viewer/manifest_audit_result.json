@@ -1,0 +1,77 @@
+{
+  "grid_count": 43,
+  "grid_geojson_sha256": "82512c9c842f6009269eb226cb3373ada39cf885a929fa311838185ef8a64c51",
+  "two_manifests_hash_multiset_agrees": true,
+  "non_ebina_records": 41,
+  "non_ebina_distinct_manifest_hashes": 40,
+  "non_ebina_duplicate_groups": 1,
+  "non_ebina_image_bytes_not_available": true,
+  "collection_grid_status": {
+    "UNVERIFIED": 41
+  },
+  "ebina_records": 5,
+  "ebina_byte_hashes_verified": 5,
+  "ebina_image_sizes_verified": 5,
+  "ebina_unassigned": 5,
+  "ebina_distinct_hashes": 5,
+  "cross_manifest_exact_hash_overlap": 0,
+  "ebina_original_stem_overlap_with_non_ebina": 5,
+  "source_extension_difference_note": "same stem does not prove pixel equality; WebP-to-PNG conversion could account for changed file hashes; source bytes required",
+  "columns": [
+    {
+      "column": "1",
+      "total_grids": "13",
+      "pure_ebina": "2",
+      "non_pure_ebina_target": "11",
+      "zip_images": "16",
+      "difference": "5"
+    },
+    {
+      "column": "2",
+      "total_grids": "10",
+      "pure_ebina": "3",
+      "non_pure_ebina_target": "7",
+      "zip_images": "5",
+      "difference": "-2"
+    },
+    {
+      "column": "3",
+      "total_grids": "5",
+      "pure_ebina": "0",
+      "non_pure_ebina_target": "5",
+      "zip_images": "5",
+      "difference": "0"
+    },
+    {
+      "column": "4",
+      "total_grids": "5",
+      "pure_ebina": "0",
+      "non_pure_ebina_target": "5",
+      "zip_images": "5",
+      "difference": "0"
+    },
+    {
+      "column": "5",
+      "total_grids": "5",
+      "pure_ebina": "0",
+      "non_pure_ebina_target": "5",
+      "zip_images": "5",
+      "difference": "0"
+    },
+    {
+      "column": "6",
+      "total_grids": "5",
+      "pure_ebina": "0",
+      "non_pure_ebina_target": "5",
+      "zip_images": "5",
+      "difference": "0"
+    }
+  ],
+  "coverage_grid_ids_agree": true,
+  "coverage_existing_status_counts": {
+    "partial": 13,
+    "covered": 28,
+    "uncovered": 2
+  },
+  "coverage_table_not_independently_georeferenced": true
+}
