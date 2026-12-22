@@ -28,3 +28,4 @@ LIT-ES-M02-EV03A-001,農業機能別地価代理と生産性診断（EV03追補�
 LIT-ES-M02-EV-DM01-001,EV01–EV03A評価検証総括・知識再構造化・人間判断とViewer方針,Phase3,1.0,diagnostic_closeout_human_accepted_independent_validation_pending,67_source_checks_25_figures_61_archive_members_2_Library_byte_equal
 LIT-DM02-001,DM02-1 三層アーキテクチャ既存資産対応マトリクス,Phase3-6,v0.1,inventory_design_registered,GitHub_report_matrix_svg_readback_pending
 LIT-DM02-002,DM02-2 Phase1 GEE and Phase2 local code locator inventory,Phase3-6,v0.1,inventory_registered,100_GitHub_blob_locators_P1_64_P2_36_live_execution_HOLD
+LIT-DM02-004,DM02-4 Cross-layer interface matrix and validation gates,Phase3-6,v0.1,design_candidate,13_interface_rows_10_gates_GitHub_readback_pending
