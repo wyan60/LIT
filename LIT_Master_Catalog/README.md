@@ -62,3 +62,6 @@ ES-K14既存Z03・K18r/u・A02格子と同質景観IDを再利用し、EN01/02�
 
 ## ES-M02-A05 v0.1（2026-12-22）統合・検証
 12指標・27指標/シナリオ、Z03とGH50/75の並列評価を統合。105技術確認は合格、20地点を目視候補として選択、科学的検証はこれから。独立Viewerの実機確認は保留。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/TECHNICAL_REPORT_JA.html)・[計画](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/VALIDATION_PLAN.md)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/PROGRESS.md)。
+
+## ES-M02-A06 v0.1（2026-12-22）地域内部プロフィール
+既存A05から64グループ×27指標、面積クロス表、GH分類感度、20レビュー候補を生成。204機械確認合格、独立検証・実ブラウザは保留。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json)・[進捗](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/PROGRESS.md)。

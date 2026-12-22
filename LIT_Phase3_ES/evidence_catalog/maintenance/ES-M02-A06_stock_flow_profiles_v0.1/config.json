@@ -1,0 +1,11 @@
+{
+ "stage":"ES-M02-A06","version":"0.1","base_commit":"76bbbacaf94eb4b79b44139dba7309a08cf89cf2",
+ "archive":"private_readback_a05_v01/ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+ "archive_sha256":"79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+ "input_dir":"private_a05_v01","output_dir":"private_a06_v01",
+ "series":["Z03","GH50_polygon","GH75_polygon"],
+ "scope":"Within ROI stock/annual flow/pressure profiles only; no Nexus, no external balance, no sustainability score or causal claim",
+ "density":"Sum metric: covered diagnostic value divided by whole evaluation unit land area (ha), not extrapolation or true productivity. Missing remains null. Weighted price: eligible-area-weighted mean; original unit conditional.",
+ "aggregation_tolerance":"max(1e-6, abs(ref)*1e-10); arithmetic only",
+ "visualization":"GH50 reference candidate, GH75 diagnostic sensitivity; neither threshold adopted; EN02 negative uptake retained in data, plotted positive magnitude only in explicitly labelled panel."
+}

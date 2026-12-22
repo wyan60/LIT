@@ -1,0 +1,38 @@
+{
+  "private": {
+    "embedded_originals": 5,
+    "html_links": [],
+    "md_image_refs": [
+      "figures/class_stock_flow_PRIVATE.png",
+      "figures/class_production_PRIVATE.png",
+      "figures/class_coverage_PRIVATE.png",
+      "figures/Z03_composition_and_stock_PRIVATE.png",
+      "figures/GH_sensitivity_PRIVATE.png"
+    ]
+  },
+  "public": {
+    "embedded_originals": 1,
+    "html_links": [
+      "RUN_MANIFEST.json",
+      "PROGRESS.md"
+    ],
+    "md_image_refs": [
+      "profile_workflow.svg"
+    ]
+  },
+  "browser_render": "failed: Chromium launcher present but executable absent (127); static verification only",
+  "charts": "visual contact sheet checked; scatter unlabelled color encoding removed in final source; 5 originals retained",
+  "report_revision": "first figure-generation script, log and revised Z03 figure precursor preserved in attempt_01",
+  "nexus": "deferred"
+}
+ZIP CRC and all 26 members SHA256 PASS; all embedded figures and public links PASS
+{
+  "ES-M02-A06_PRIVATE_stock_flow_report_v0.1.html": {
+    "bytes": 643895,
+    "sha256": "a3b4e2f2b6e4c5632570a11a3dcd45b9c564490f9531980880316c5f8e3cbefe"
+  },
+  "ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip": {
+    "bytes": 1030242,
+    "sha256": "082a18cc1a9ddb7eaa46b506a9843628cdd6ed5f90e99f5f602f84dd27428d1d"
+  }
+}

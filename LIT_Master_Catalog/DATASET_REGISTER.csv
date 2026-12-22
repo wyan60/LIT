@@ -48,3 +48,7 @@ LIT-ES-M02-A04-D03,LIT-ES-M02-A04-001,建物用途規模×Z03×GH50/75割当表�
 LIT-ES-M02-A05-D01,LIT-ES-M02-A05-001,統合評価SQLite/CSV・単位属性・系列総量（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,105_checks
 LIT-ES-M02-A05-D02,LIT-ES-M02-A05-001,20地点候補と検証結果（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,candidate_not_reference_truth
 LIT-ES-M02-A05-D03,LIT-ES-M02-A05-001,比較Viewer HTML（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,logic_pass_render_pending
+LIT-ES-M02-A06-D01,LIT-ES-M02-A06-001,64プロフィール×27指標・シナリオ（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,1728_rows_204_checks
+LIT-ES-M02-A06-D02,LIT-ES-M02-A06-001,Z03×GH50/75景観面積・分類感度（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,1024_crosswalk_rows_conserved
+LIT-ES-M02-A06-D03,LIT-ES-M02-A06-001,20地点レビュー台帳（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,candidate_reference_truth_pending
+LIT-ES-M02-A06-D04,LIT-ES-M02-A06-001,図版5点・図版入りHTML・MD（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,embedded_originals_byte_equal_render_pending

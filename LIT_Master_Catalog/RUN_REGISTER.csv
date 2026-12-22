@@ -137,3 +137,7 @@ ES-M02-A05-R05,ES-M02-A05-S-REPORT,0.1.0,LIT_Phase3_ES/evidence_catalog/maintena
 ES-M02-A05-R06,ES-M02-A05-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,layout_issue_preserved
 ES-M02-A05-R07,ES-M02-A05-S-REPORT,0.1.2,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,figure_visual_static_pass
 ES-M02-A05-R08,ES-M02-A05-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json,ES-M02-A05,0,executed_archive_readback
+ES-M02-A06-R01,ES-M02-A06-S-COMPARE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,204_checks_pass_scientific_pending
+ES-M02-A06-R02,ES-M02-A06-S-REPORT,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,superseded_figure_encoding_preserved
+ES-M02-A06-R03,ES-M02-A06-S-REPORT,0.1.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,5_figure_visual_static_pass_browser_127
+ES-M02-A06-R04,ES-M02-A06-S-PACKAGE,0.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A06_stock_flow_profiles_v0.1/RUN_MANIFEST.json,ES-M02-A06,0,archive_crc_members_library_readback_pass

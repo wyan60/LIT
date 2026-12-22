@@ -1,0 +1,30 @@
+{
+  "archive": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+  "archive_sha256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+  "members": {
+    "viewer_payload_PRIVATE.json": {
+      "bytes": 18053463,
+      "sha256": "c9143aa2d9288e5dd58327ed900ec25e4fbc7a79fe61aed5bdd437924f62b75c"
+    },
+    "parallel_totals_PRIVATE.csv": {
+      "bytes": 8467,
+      "sha256": "1450539168e2389abc43145a7dad87a2549c18ec76ad65f3eab41531afd2550a"
+    },
+    "evaluation_units_PRIVATE.csv": {
+      "bytes": 1292689,
+      "sha256": "3be3c7f27b56e15dcee7759d0a19ca6eeaef138a27b4945e38c1e68a617101dd"
+    },
+    "evaluation_values_PRIVATE.csv": {
+      "bytes": 45598233,
+      "sha256": "e79034fa37ee3c48307bdd532525d3eb9c1b26d278de4bf42df17ffd038442f4"
+    },
+    "VALIDATION_PRIVATE.json": {
+      "bytes": 49271,
+      "sha256": "43bfe2a52a98dab87abc2e7cc0c0c631cc16ec8e2317d79aa7f7f476826b45a6"
+    },
+    "review_samples_PRIVATE.csv": {
+      "bytes": 4302,
+      "sha256": "6664a1dab8513dc1685518c4f1bbcbb4fb5d913223536c6e0c132edd57904b0f"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "stage": "ES-M02-A06",
+  "version": "0.1",
+  "date_JST": "2026-12-22",
+  "base_commit": "76bbbacaf94eb4b79b44139dba7309a08cf89cf2",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "config": "config.json",
+  "results": {
+    "profile_groups": {
+      "Z03": 32,
+      "GH50_polygon": 16,
+      "GH75_polygon": 16
+    },
+    "profile_rows": 1728,
+    "crosswalk_rows": 1024,
+    "review_candidates": 20
+  },
+  "validation": {
+    "arithmetic_checks": 204,
+    "passed": 204,
+    "scientific_acceptance": "pending"
+  },
+  "private_artifacts": {
+    "ES-M02-A06_PRIVATE_stock_flow_report_v0.1.html": {
+      "bytes": 643895,
+      "sha256": "a3b4e2f2b6e4c5632570a11a3dcd45b9c564490f9531980880316c5f8e3cbefe"
+    },
+    "ES-M02-A06_PRIVATE_stock_flow_profiles_v0.1.zip": {
+      "bytes": 1030242,
+      "sha256": "082a18cc1a9ddb7eaa46b506a9843628cdd6ed5f90e99f5f602f84dd27428d1d"
+    }
+  },
+  "workflow_files": {
+    "compare_profiles.py": {
+      "bytes": 8506,
+      "sha256": "7cc5ccc451374c12b6199e980af1ae5796bbbd5b45df370042e3ee7615af4687"
+    },
+    "make_report.py": {
+      "bytes": 18909,
+      "sha256": "16343ce6480858cb4aea16ec205196d621844bfae917c9f2f889b54a2b141d65"
+    },
+    "package_results.py": {
+      "bytes": 4416,
+      "sha256": "70fb78c2d0fbebe08a6190c5bed6982b3e187057110da2fcea4303d2d24be7e6"
+    },
+    "config.json": {
+      "bytes": 1030,
+      "sha256": "131efba79ea4c6978d189777aa1981c28609bdb78c7eb784c859c2e3be1fe4d9"
+    },
+    "INPUT_MANIFEST.json": {
+      "bytes": 1074,
+      "sha256": "38da6ef95ecf89a66b461310ee65acedabb9964ab30583256884b4eeda6ca59e"
+    },
+    "compare_profiles.log": {
+      "bytes": 346,
+      "sha256": "c1624646630fb0e417fce94bf787834e32856e1ac730df9cbd6d933f338ac510"
+    },
+    "make_report.log": {
+      "bytes": 74,
+      "sha256": "8f3652acd5cb3102478f70eebac2780bce433e1400fe75a98fea2372ae5b09f4"
+    },
+    "browser_check.log": {
+      "bytes": 125,
+      "sha256": "417393be7de6cbb8aee5189a6a827518ba08e7a3a8cab6180d7d431fc431548c"
+    }
+  },
+  "public_reports": {
+    "TECHNICAL_REPORT_JA.md": {
+      "bytes": 1426,
+      "sha256": "8de7544d17c359bdd47b7f1d4dddfe8c3f82d2e6018e30aca7fa57289216b7fe"
+    },
+    "profile_workflow.svg": {
+      "bytes": 1320,
+      "sha256": "6f44092d8192d790fe1f4ea46f757da287215f348e4ea3a50ee4861809292bc8"
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "bytes": 3959,
+      "sha256": "1717c447eacb3b1fa556e8075d6b342c41f7614e438b595508ae8f307acfe36f"
+    },
+    "PROGRESS.md": {
+      "bytes": 255,
+      "sha256": "7b3fa0b740a3d26a66c9fc714001b1baec0a866b6ac969d22a7e3b3970585f21"
+    }
+  },
+  "report_QA": {
+    "private": {
+      "embedded_originals": 5,
+      "html_links": [],
+      "md_image_refs": [
+        "figures/class_stock_flow_PRIVATE.png",
+        "figures/class_production_PRIVATE.png",
+        "figures/class_coverage_PRIVATE.png",
+        "figures/Z03_composition_and_stock_PRIVATE.png",
+        "figures/GH_sensitivity_PRIVATE.png"
+      ]
+    },
+    "public": {
+      "embedded_originals": 1,
+      "html_links": [
+        "RUN_MANIFEST.json",
+        "PROGRESS.md"
+      ],
+      "md_image_refs": [
+        "profile_workflow.svg"
+      ]
+    },
+    "browser_render": "failed: Chromium launcher present but executable absent (127); static verification only",
+    "charts": "visual contact sheet checked; scatter unlabelled color encoding removed in final source; 5 originals retained",
+    "report_revision": "first figure-generation script, log and revised Z03 figure precursor preserved in attempt_01",
+    "nexus": "deferred"
+  },
+  "decisions": [
+    "existing A05 only; no upstream rerun",
+    "internal stock/flow/pressure; no external balance or score",
+    "GH50 and GH75 retained as alternatives; no new threshold",
+    "no missing-value extrapolation; no coefficient or unit approval",
+    "private numerical figures and report retained in Library archive; public workflow figure only"
+  ],
+  "reusable_operations": [
+    "indicator-specific full-area diagnostic normalization without extrapolating missing",
+    "weighted-mean and sum conservation across series",
+    "exact-cell-ID categorical cross-tab",
+    "parallel classification sensitivity",
+    "existing review samples with blank reference truth"
+  ]
+}
