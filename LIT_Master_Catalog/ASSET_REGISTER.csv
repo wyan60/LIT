@@ -1,0 +1,8 @@
+asset_id,title,phase,version,status,verification
+LIT-ARC-C11-001,C11/C12景観研究,C11/C12,統合版,preserved,inventory_only
+LIT-ARC-P1-001,GEE Beta,Phase1,v13 provisional,preserved,inventory_only
+LIT-BAK-P1-001,藤沢バックアップ,Phase1,v01,preserved,location_confirmed
+LIT-P2-001,Local Research Edition,Phase2,v1.0,accepted,acceptance_record
+LIT-P3-ES-001,Ecosystem Services,Phase3,ongoing,active,inventory_only
+LIT-SRC-ES-M02-001,藤沢市R8固定資産税路線価,Phase3,R8,source_preserved,source_register
+LIT-AGENT-001,Agent Infrastructure,Phase2/3,v1.1,operational,inventory_only
