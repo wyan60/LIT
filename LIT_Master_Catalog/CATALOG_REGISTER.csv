@@ -10,3 +10,4 @@ LIT-DM02-001,Architecture Asset Matrix,GitHub,https://github.com/wyan60/LIT/blob
 LIT-DM02-002,Phase1 Phase2 Code Locator Register,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/DM02_Computational_Inventory_v0.1/CODE_LOCATOR_REGISTER.csv,100 file locators and Git blob identities
 LIT-DM02-004,Cross Layer Interface Contracts,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Interface_Contracts_v0.1,13 contracts and 10 validation gates
 LIT-DM02-KC-001,Knowledge-centered AI Dialogue Principle,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Knowledge_Dialogue_Principles_v0.1,approved architecture principle; implementation pending
+LIT-DM02-DIA-001,Minimal AI Dialogue Architecture,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1,6 interface contracts 7 acceptance tests and illustrated report
