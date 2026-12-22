@@ -34,3 +34,6 @@ LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.m
 
 ## 起動時の入口
 新規LITチャットでは本READMEと[管理規程](MANAGEMENT_POLICY.md)のみを初回参照し、必要な台帳へ選択的に進む。全件走査不要。[データセット台帳](DATASET_REGISTER.csv)・[研究原典台帳](REFERENCE_REGISTER.csv)。
+
+## 横断設計
+[DM01技術報告](../reports/DM01_Asset_Knowledge_Computation_Report_v1.0.md)・[横断仕様v0.6補遺](../specifications/LIT_Cross_Phase_Specification_v0.6.md)。
