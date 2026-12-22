@@ -33,3 +33,8 @@ LIT-ES-M02-A01-D19,LIT-ES-M02-A01-001,v0.7.2注記375・道路候補553（非公
 LIT-ES-M02-A01-D20,LIT-ES-M02-A01-001,v0.7.3相対整合TIFFとQGIS比較（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.7.3,REUSE_current_alignment_archive_sha_recorded
 LIT-ES-M02-A01-D21,LIT-ES-M02-A01-001,v0.8-preflight地番図原本のCRS監査（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/VERSION_LINEAGE.csv::0.8-preflight,REUSE_current_preflight_archive_sha_recorded
 LIT-ES-M02-A01-D22,LIT-ES-M02-A01-001,旧中間成果15件の補完保存（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECOVERY_RECEIPT.json,byte_equal_readback_all_15
+
+LIT-ES-M02-A02-D01,LIT-ES-M02-A02-001,GH被覆率面積格子（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::GH_fractional_area_m2_PRIVATE.tif,area_conservation_pass
+LIT-ES-M02-A02-D02,LIT-ES-M02-A02-001,16景観区分候補GH50/GH75およびポリゴンID（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::candidate rasters,threshold_not_approved
+LIT-ES-M02-A02-D03,LIT-ES-M02-A02-001,同質景観候補ポリゴン2案（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::homogeneous_polygons_candidates_PRIVATE.gpkg,14519_valid_total_across_two_alternatives
+LIT-ES-M02-A02-D04,LIT-ES-M02-A02-001,Z03×16区分と区分別・Z03別経済代理集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::fractional tables,conditional_unit_and_rate_hold
