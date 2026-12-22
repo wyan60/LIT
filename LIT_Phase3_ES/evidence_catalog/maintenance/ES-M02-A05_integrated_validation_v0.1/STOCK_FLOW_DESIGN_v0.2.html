@@ -1,0 +1,37 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>A05 ストック・フロー循環 v0.2</title><style>body{font:16px/1.8 system-ui,sans-serif;color:#283f35;background:#f9fbf8;max-width:1060px;margin:auto;padding:24px}h1,h2{color:#254738}h1{border-bottom:3px solid #527c66}table{width:100%;border-collapse:collapse}td{padding:10px;border-bottom:1px solid #ccdacf;vertical-align:top}tr:first-child{background:#e0eee3;font-weight:bold}figure{margin:30px 0}svg{width:100%;height:auto}@media(max-width:600px){body{padding:12px}td{font-size:13px;padding:5px}}</style><body><h1>A05 実用性評価の設計原則：ストック・フロー循環 v0.2</h1>
+<p>2026-12-22｜ユーザー確認：検証四段階の段取り承認。授業の根幹はストック（貯金）・フロー（利息）、持続可能性は両者の循環の持続可能性。</p>
+<p>v0.2変更理由（ユーザー指摘）：フローの一部をストックに還元すれば蓄積が増える一方、取りすぎるとストックを消費・劣化・破壊する。通常のフロー利用と過剰なストック取り崩しを別経路として描く。v0.1は履歴として保存。</p>
+<p>本補遺は設計原則の記録。既存A05報告・計算・原単位・検証状態を変更しない。以下の具体化は次工程の提案であり、新規係数・閾値・合成指標の承認ではない。</p>
+<h2>評価の目的</h2>
+<p>地域が何を蓄積し（自然資本・土地・建物等）、そのストックからどのようなサービス・生産・収益が生まれ、フローの生成がストックを維持・再生するのか、取り崩すのかを説明する。年間フローの多寡だけで持続可能性を評価しない。実際に循環が持続することを立証するには、時系列のストック変化・再投資・消費・外部流入出等の追加情報が必要。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 565" role="img" aria-label="ストック・フロー循環 v0.2。生成、還元、通常利用、過剰取り出しによるストック減少を区別"><defs><marker id="green" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#287249"/></marker><marker id="blue" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#416f91"/></marker><marker id="red" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#a84533"/></marker></defs><rect width="1000" height="565" fill="#fafbf9"/><g font-family="sans-serif" fill="#203d33">
+<rect x="55" y="170" width="300" height="140" rx="14" fill="#dceee3" stroke="#5d8e72"/><text x="205" y="210" text-anchor="middle" font-size="26" font-weight="bold">ストック（貯金）</text><text x="205" y="248" text-anchor="middle" font-size="17">自然資本・土地・建物等</text><text x="205" y="277" text-anchor="middle" font-size="16">価値生成の基盤</text>
+<rect x="645" y="170" width="300" height="140" rx="14" fill="#e1edf4" stroke="#547e90"/><text x="795" y="210" text-anchor="middle" font-size="26" font-weight="bold">フロー（利息）</text><text x="795" y="248" text-anchor="middle" font-size="17">生産・収益・サービス</text><text x="795" y="277" text-anchor="middle" font-size="16">年間の価値生成</text>
+<path d="M355 235 H625" stroke="#416f91" stroke-width="4" fill="none" marker-end="url(#blue)"/><text x="500" y="217" text-anchor="middle" font-size="19" fill="#315978">生成</text>
+<path d="M795 170 V76 H205 V150" stroke="#287249" stroke-width="4" fill="none" marker-end="url(#green)"/><text x="500" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#287249">フローの一部を還元</text><text x="500" y="104" text-anchor="middle" font-size="18" fill="#287249">維持・再生・再投資 → 蓄積の増加</text>
+<path d="M795 310 V394" stroke="#416f91" stroke-width="4" fill="none" marker-end="url(#blue)"/><rect x="645" y="413" width="300" height="82" rx="12" fill="#e8eff4" stroke="#829dad"/><text x="795" y="446" text-anchor="middle" font-size="21" fill="#315978" font-weight="bold">通常の利用・消費</text><text x="795" y="473" text-anchor="middle" font-size="16" fill="#315978">便益の享受</text>
+<path d="M205 310 V394" stroke="#a84533" stroke-width="4" fill="none" marker-end="url(#red)"/><text x="221" y="355" font-size="17" fill="#a84533">過剰な取り出し</text><rect x="55" y="413" width="300" height="82" rx="12" fill="#f5e1db" stroke="#b96754"/><text x="205" y="446" text-anchor="middle" font-size="21" fill="#9e4733" font-weight="bold">ストックの減少</text><text x="205" y="473" text-anchor="middle" font-size="16" fill="#9e4733">消費・劣化・破壊</text>
+<text x="500" y="535" text-anchor="middle" font-size="19" font-weight="bold">持続可能性＝循環と蓄積の収支</text><text x="500" y="557" text-anchor="middle" font-size="13" fill="#4d665a">概念図：蓄積への有効な補充と損失を同一単位で比較する必要がある</text></g></svg></figure>
+<p>• フローの一部を維持・再生・再投資に還元し、有効な蓄積への寄与が損失を超えればストックが増える。</p>
+<p>• 残りのフローは通常の利用・消費による便益となり、必ずしも元本を取り崩さない。</p>
+<p>• ストックの再生能力・維持可能な供給能力を超えた取り出しは、ストック自体を消費・劣化・破壊する。損失が有効な補充を超えるとストックは減少し、将来のフロー生成能力に影響する。</p>
+<p>• 同一ストック・同一単位について、期末ストック＝期首ストック＋有効な補充（自然再生・還元による増分等）−損失（通常の減耗・過剰取り崩し等）。収益額や利用量をそのまま異なる単位のストックへ足さない。循環の各項は未計測のものを含み、12指標だけで判定しない。</p>
+<h2>既存12指標の位置付け（実装値の解釈）</h2>
+<table>
+<tr><td>要素</td><td>指標</td><td>解釈と留意点</td></tr>
+<tr><td>経済ストック</td><td>EC-01</td><td>土地単価×面積による条件付き土地価値の代理。価格単位の正式承認が前提。地価上昇だけで自然資本増加とみなさない。</td></tr>
+<tr><td>経済フロー</td><td>EC-02</td><td>土地価値×期待地代率。5%の仮説（3/7%感度）。実測収益・実測地代でない。EC-01と同じ情報由来のため独立した裏付けに数えない。</td></tr>
+<tr><td>生産フロー</td><td>PR-01〜06</td><td>森林・水田・露地畑・施設農業・商業・工業の年間生産／販売／出荷等の代理。定義・時点が異なり、純利益、付加価値、地代と同義ではない。産業間を単純合算しない。</td></tr>
+<tr><td>自然ストック</td><td>EN-01</td><td>炭素蓄積量（t-C）。土壌、水、生物多様性、地力など自然資本全体は未測定。</td></tr>
+<tr><td>自然の再生・放出フロー</td><td>EN-02</td><td>CO₂吸収／放出の年間フロー（t-CO₂/年）：符号規約に従う。ストックと直接加算しない。</td></tr>
+<tr><td>人間活動の負荷フロー</td><td>EN-03/04</td><td>住宅CO₂、非住宅エネルギーの年間負荷。EN-03はK14のZ03参照のみ、EN-04は部分評価・全燃料CO₂欠測を保持。</td></tr>
+<tr><td>ストックの基盤量</td><td>A02/A03/A04既存面積・建物延床等</td><td>景観型別土地・森林・農地・施設面積、建物用途・延床等。物理的ストックの補助情報として再利用。資産額や耐用年数と同一視しない。</td></tr>
+</table>
+<h2>次工程の説明仮説・検証</h2>
+<p>• 16景観型のプロフィール：ストックの構成、年フローの強さ、機能の併存と負荷を示す。例：森林＝炭素蓄積・吸収、農地＝生産と地力、施設農業＝生産と投入、商工業＝産出と資源消費。これらは比較の仮説であり実測結果ではない。</p>
+<p>• Z03地域カルテ：景観型の組合せを示し、どのストックがどのフローを支えるか、地域間でどこが異なるかを説明する。総量と面積当たり等の強度、対象面積と適用率、欠測を分ける。</p>
+<p>• 循環の評価：ストックの維持・再生・更新／毀損・取り崩しとフローの関係を検証する。フローは地域外にも移動するため、ROI内生産と地域内消費を同一視しない。</p>
+<p>• 静的評価から動的評価へ：同一境界・定義・単位の複数時点、土地転換、ストック変化、収益の還元・管理投入等を追う。自然ストックに対するフローが大きいことのみを根拠に持続可能と判定しない。</p>
+<p>• 照合はA05検証四段階の順序を維持する。実用性の検証では、数値が妥当かだけでなく、現地知識・独立資料・時系列で地域の特徴と変化を説明できるかを確認する。</p>
+<h2>表示上の条件</h2>
+<p>ストック量・年間フロー・圧力の単位と時点を併記し、対応する同じ分母だけで比較する。ストックの概念図と診断結果を区別し、未知の循環・資源収支を補間しない。統合点数・重み・受入閾値・新規係数は未承認。今回の段階では実際の循環の成立や持続性の証明を主張しない。</p></body></html>
