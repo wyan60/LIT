@@ -1,0 +1,95 @@
+{
+  "status": "anchored OCR evaluation only; official price and candidate road assignment not adopted",
+  "input_sha256": {
+    "source": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "pilot": "9710a2f91345be7a9d95a5e79e5135cd635cf5cf4dbe038fc5a2e54c37a91891",
+    "manual": "e655b2ebd91c37af6864d657858d1a5dd7cf7f9008c99d1d38eb7a86da59d0fe"
+  },
+  "calibration": [
+    {
+      "profile": "raw_unrotated",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 0
+    },
+    {
+      "profile": "angle_gray_40x14",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 2
+    },
+    {
+      "profile": "angle_gray_48x18",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 3
+    },
+    {
+      "profile": "angle_gray_48x24",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 4
+    },
+    {
+      "profile": "angle_achroma_48x18",
+      "n": 5,
+      "exact": 1,
+      "nonempty": 2
+    },
+    {
+      "profile": "angle_achroma_40x14",
+      "n": 5,
+      "exact": 1,
+      "nonempty": 2
+    },
+    {
+      "profile": "angle_dark_48x18",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 4
+    },
+    {
+      "profile": "angle_dark_48x14",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 3
+    },
+    {
+      "profile": "angle_achroma_48x18_shift",
+      "n": 5,
+      "exact": 1,
+      "nonempty": 2
+    },
+    {
+      "profile": "angle_achroma_56x20_psm8",
+      "n": 5,
+      "exact": 1,
+      "nonempty": 3
+    }
+  ],
+  "profile_selected_calibration_only": "angle_achroma_48x18",
+  "holdout": [
+    {
+      "profile": "raw_unrotated",
+      "n": 5,
+      "exact": 0,
+      "nonempty": 1
+    },
+    {
+      "profile": "angle_achroma_48x18",
+      "n": 5,
+      "exact": 1,
+      "nonempty": 1
+    }
+  ],
+  "road_id_attribute_consistency": {
+    "n_labeled": 10,
+    "label_to_official_ANN_and_same_ROSEN_N_LIN_exact": 10
+  },
+  "limitations": [
+    "10 purposively clear manually read labels; 2 overlapping pilot captures; distinct annotation IDs, no geographic external validation",
+    "source annotations provide target point and rotation; not blind detection or independent road geometry assignment",
+    "exact match without selecting by expected price; no production values adopted",
+    "no license or unit approval implied"
+  ]
+}

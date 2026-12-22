@@ -12,3 +12,5 @@ LIT-SRC-ES-M02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/
 LIT-AGENT-001,Mac,~/LIT_Agent_Archive,accepted_records,inventory_report
 LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1,public_code_report_figures,local_static_validation
 LIT-ES-M02-A01-001,Private Library,owner-only archive names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json,private_spatial_outputs,byte_equal_readback
+LIT-ES-M02-A01-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/,public_code_report_figures_v0.2.1,local_static_validation
+LIT-ES-M02-A01-001,Private Library,owner-only archive names and SHA in LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,private_spatial_outputs_v0.2.1,byte_equal_readback

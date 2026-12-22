@@ -1,0 +1,11 @@
+{
+  "official_tky_download_page": "https://www.gsi.go.jp/sokuchikijun/tky2jgd_download.html",
+  "official_tky_kanto_zip": "https://www.gsi.go.jp/common/000185219.zip",
+  "official_n03_page": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html",
+  "n03_candidate_zip_url_from_standard_directory_pattern": "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_14_GML.zip",
+  "mirror_repo": "mugwort-rc/TKY2JGD",
+  "mirror_file": "data/TKY2JGD.par",
+  "mirror_blob_sha1": "cd131f6f2f91cb5bacb0356c56d9dfc772d8c092",
+  "mirror_version_header": "JGD2000-TokyoDatum Ver.2.1.1",
+  "adoption": "diagnostic only; official bytes equivalence not established"
+}

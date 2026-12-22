@@ -1,0 +1,13 @@
+{
+ "version": "0.2",
+ "source": "private_inputs/LIT_ES_SOURCE_DATA/r8rosenka_2026_fujisawa_original.zip",
+ "source_sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+ "baseline": "private_results_v011/diagnostic_10m.tif",
+ "landscape": "private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+ "z03": "private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+ "crs_source": 30169, "crs_grid": 32654,
+ "search_subsegment_max_m": 20, "neighbor_initial_k": 16,
+ "distance_scenarios_m": [10,20,30,50,75,100,150,200],
+ "hypothetical_shift_m": [0,2,5,9],
+ "status": "diagnostic_only; no production distance threshold or accepted error bound; source ROSEN_K unit unapproved"
+}

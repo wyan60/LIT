@@ -1,0 +1,39 @@
+{
+  "html_parsed": true,
+  "local_links_pass": 20,
+  "embedded_figure_count": 4,
+  "figures": [
+    {
+      "name": "report_figures/01_image_coverage.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 276,
+      "sha256": "82642cbbf7b62e87546ed6d52a2910630b39667f82657c3e5483dd19d8b15dda"
+    },
+    {
+      "name": "report_figures/02_transform_impact.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 276,
+      "sha256": "18ba1cee9f8f1baa8dc793be307461552fe137148cc9e89aaebe1c2aff37ee78"
+    },
+    {
+      "name": "report_figures/03_sensitivity.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 380,
+      "sha256": "7e1f903403bef3d69b349a2c08f3ff9446e8bdef53dfc9e6fc8f0031f1e9f830"
+    },
+    {
+      "name": "report_figures/04_ocr.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 380,
+      "sha256": "cea7403153b0dc65887eed1b5f23e861d28bb2a15cc5dd04a4929b632dce265a"
+    }
+  ],
+  "qt_layout_height": 5459.59375,
+  "live_browser": "not_available_chromium_binary_missing",
+  "external_links": "official primary sources checked selectively; no live exhaustive link test",
+  "private_viewer_node_test": "PASS (stub only)"
+}

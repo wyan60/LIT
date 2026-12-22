@@ -1,0 +1,24 @@
+{
+ "source":"private_inputs/LIT_ES_SOURCE_DATA/r8rosenka_2026_fujisawa_original.zip",
+ "pilot":"private_inputs/ES-M02-tool-v0.1.zip",
+ "manual":"source_verification/private_overlay/manual_screen_label_checks_PRIVATE.csv",
+ "private_dir":"private_v02/ocr",
+ "aggregate":"ES-M02-A01_v0.2/ocr/anchored_ocr_aggregate.json",
+ "crop_radius_px":40,
+ "profiles":[
+  {"id":"raw_unrotated","rot":false,"width":60,"height":32,"dy":0,"preprocess":"gray","scale":5,"psm":7},
+  {"id":"angle_gray_40x14","rot":true,"width":40,"height":14,"dy":0,"preprocess":"gray","scale":6,"psm":7},
+  {"id":"angle_gray_48x18","rot":true,"width":48,"height":18,"dy":0,"preprocess":"gray","scale":6,"psm":7},
+  {"id":"angle_gray_48x24","rot":true,"width":48,"height":24,"dy":0,"preprocess":"gray","scale":6,"psm":7},
+  {"id":"angle_achroma_48x18","rot":true,"width":48,"height":18,"dy":0,"preprocess":"achroma","scale":6,"psm":7},
+  {"id":"angle_achroma_40x14","rot":true,"width":40,"height":14,"dy":0,"preprocess":"achroma","scale":8,"psm":7},
+  {"id":"angle_dark_48x18","rot":true,"width":48,"height":18,"dy":0,"preprocess":"dark","scale":6,"psm":7},
+  {"id":"angle_dark_48x14","rot":true,"width":48,"height":14,"dy":-2,"preprocess":"dark","scale":8,"psm":7},
+  {"id":"angle_achroma_48x18_shift","rot":true,"width":48,"height":18,"dy":-3,"preprocess":"achroma","scale":8,"psm":7},
+  {"id":"angle_achroma_56x20_psm8","rot":true,"width":56,"height":20,"dy":0,"preprocess":"achroma","scale":6,"psm":8}
+ ],
+ "calibration_pilot":1,
+ "holdout_pilot":2,
+ "selection":"maximize exact whole-string agreement count on calibration only; deterministic tie order as listed",
+ "no_price_adoption":true
+}

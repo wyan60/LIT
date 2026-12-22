@@ -1,0 +1,63 @@
+{
+  "status": "diagnostic_complete_no_formal_adoption",
+  "input_manifest": {
+    "source_sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+    "subset_par_sha256": "946280980b12383a48c2137f7a7330258b371d09a273df3d49a9acbeb8ce4dfc",
+    "mesh_requirements_sha256": "d7c7f9f78c3034dbd71fbe31327ca4d0fa10e3f36b75ebcdbd32236dd3fb65aa",
+    "mirror_git_blob_sha1": "cd131f6f2f91cb5bacb0356c56d9dfc772d8c092"
+  },
+  "rows_required": 126,
+  "rows_found": 126,
+  "missing_rows": 0,
+  "line_feature_count": 13882,
+  "vertex_count": 75022,
+  "synthetic_bilinear_center_assertion": "PASS",
+  "comparison_magnitude_m": {
+    "n": 75022,
+    "min": 0.6687,
+    "p25": 0.7694,
+    "median": 0.8807,
+    "p75": 0.9203,
+    "p95": 0.9556,
+    "max": 0.9966,
+    "mean": 0.85
+  },
+  "axis_easting_change_m": {
+    "n": 75022,
+    "min": -0.4749,
+    "p25": -0.3061,
+    "median": -0.2231,
+    "p75": -0.1534,
+    "p95": -0.0667,
+    "max": -0.0139,
+    "mean": -0.2289
+  },
+  "axis_northing_change_m": {
+    "n": 75022,
+    "min": 0.5899,
+    "p25": 0.7589,
+    "median": 0.8451,
+    "p75": 0.8706,
+    "p95": 0.8824,
+    "max": 0.8984,
+    "mean": 0.8139
+  },
+  "line_length_change_m": {
+    "n": 13882,
+    "min": -0.034,
+    "p25": -0.0007,
+    "median": 0.0001,
+    "p75": 0.001,
+    "p95": 0.004,
+    "max": 0.0561,
+    "mean": 0.0002
+  },
+  "old_pipeline": "proj=pipeline step inv proj=tmerc lat_0=36 lon_0=139.833333333333 k=0.9999 x_0=0 y_0=0 ellps=bessel step proj=push v_3 step proj=cart ellps=bessel step proj=helmert x=-146.414 y=507.337 z=680.507 step inv proj=cart ellps=WGS84 step proj=pop v_3 step proj=utm zone=54 ellps=WGS84",
+  "grid_pipeline": "EPSG:30169 inverse projection to EPSG:4301; 30 arcsec lat × 45 arcsec lon bilinear TKY2JGD v2.1.1 shifts; EPSG:4612 projected WGS84 UTM54",
+  "jgd2000_to_utm_transform": "unavailable until proj_trans is called",
+  "jgd2000_to_utm_accuracy_m": -1.0,
+  "accuracy_caveat": "difference between transformations, NOT absolute accuracy; GSI original equivalence unproven; JGD2000→WGS84 approximation, no geodetic independent checkpoints; screenshot pilot registered in TKY so circular",
+  "private_gpkg_sha256": "72e0af3940888474c5aa43ce29421f82afd882c7a3b044b68ced90314e697e1c",
+  "price_unit": null,
+  "formal_accepted_count": 0
+}

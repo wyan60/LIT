@@ -1,0 +1,163 @@
+{
+  "status": "source parameter and numerical validation completed; field ground control, price unit and publication not approved",
+  "toolchain": {
+    "python": "3.13.5",
+    "gdal": "GDAL 3.10.3, released 2025/04/01",
+    "pyproj": "3.7.1",
+    "proj": "9.6.0"
+  },
+  "input_private_digests": [
+    {
+      "name": "r8rosenka_2026_fujisawa_original.zip",
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "bytes": 3997806
+    },
+    {
+      "name": "TKY2JGD_KANTO.zip",
+      "sha256": "1a1d3d47b4c9e2e25a366f35bfc28cbfb1ad4849743ed0187d56cde270753d40",
+      "bytes": 877108
+    },
+    {
+      "name": "N03-20260101_14_GML.zip",
+      "sha256": "27ab5aa2982fc6fe81e9c0b08ca75d18177e8228527b2e602ce803e681e7e561",
+      "bytes": 5370610
+    },
+    {
+      "name": "TKY2JGD_FUJISAWA_official_subset.par",
+      "sha256": "5fe30863ff22035b11daa057a3263924c8a32c1f1809e7ea80f5e9274feea4c3",
+      "bytes": 3712
+    },
+    {
+      "name": "official_lines_tkygrid_verified.gpkg",
+      "sha256": "7147bafd7ccf64ac58c84ed33a07348a66fe8b64ae329539eaa15d27546ae984",
+      "bytes": 3358720
+    },
+    {
+      "name": "gsi_api_check_responses.json",
+      "sha256": "18d56668faa5fffc4e3d4a4557d5756ceecd07f8ab2b3248b4da59aa1cb0950c",
+      "bytes": 949
+    }
+  ],
+  "public_record_hashes": [
+    {
+      "name": "EVIDENCE.md",
+      "sha256": "1a96ea268ffef51bad5439f26c85c0ddf65d1dc8393088433131c5b5584ca395",
+      "bytes": 7885
+    },
+    {
+      "name": "gsi_api_check.log",
+      "sha256": "c357e2084e7c7f91d251da5f1b12652227e2246cc6a71303fadec62cad31d94a",
+      "bytes": 661
+    },
+    {
+      "name": "gsi_api_check.py",
+      "sha256": "ffbd5f58875206a8eec7db844d2ec887af7db597648818a0f4c135f3498cabe0",
+      "bytes": 1765
+    },
+    {
+      "name": "gsi_api_check_config.json",
+      "sha256": "23c943718b5f000ace65061c1b9f30282c91fe9840d58023265c54841e63595a",
+      "bytes": 343
+    },
+    {
+      "name": "gsi_api_check_summary.json",
+      "sha256": "e1800d6222ce68fd3564246fe9ddaa206a2959ed3a7d7e6c77e89a024dfb6f25",
+      "bytes": 660
+    },
+    {
+      "name": "gsi_api_recheck_v02.log",
+      "sha256": "71adebdb6bd538cf3aa4799a62adfeb76094c2250995e2ebcf2dd6bcffc84c75",
+      "bytes": 759
+    },
+    {
+      "name": "gsi_api_recheck_v02.py",
+      "sha256": "1183135fa2caa3a3327d8a1b8dcf1ea0281dac2c8193644ef43b72b61275a278",
+      "bytes": 2125
+    },
+    {
+      "name": "gsi_api_recheck_v02_summary.json",
+      "sha256": "5eba0c4038c8135cba4f5e064296fdfcbd3d99a40aac754718cd7d44efc5f0e7",
+      "bytes": 758
+    },
+    {
+      "name": "mesh_requirements.py",
+      "sha256": "d94ad07448d26ae2782c6416da0bfb8551cca22e843eb8d642612cb546221e9c",
+      "bytes": 1290
+    },
+    {
+      "name": "mesh_retrieval_log.json",
+      "sha256": "675fdb112143849a8cfdc5e91f4229f3982557d7a753eee6ae6b217f82d33094",
+      "bytes": 1922
+    },
+    {
+      "name": "official_parameter_validate.log",
+      "sha256": "b69560c0af7ffbd24debdd40fc492e75d65c1f847991e136c729e51467c3d1d9",
+      "bytes": 1148
+    },
+    {
+      "name": "official_parameter_validate.py",
+      "sha256": "b8cc190b7680127f7b4eef0b0787188d4e30a486b3f1734b4ec11e5831c23bc3",
+      "bytes": 2242
+    },
+    {
+      "name": "official_parameter_validation.json",
+      "sha256": "621631cd52f35b196f6898550738fc5f5a34c525c1c5f68a8f5146f01a042e20",
+      "bytes": 1147
+    },
+    {
+      "name": "source_access.log",
+      "sha256": "3b67b991dbfef0086b609644b253f89895ebfb3a7480fddc723b77ac19e6f758",
+      "bytes": 2357
+    },
+    {
+      "name": "source_access_config.json",
+      "sha256": "5648c37eef48438a484b7ce9241a3e2f33899919e4c2524728ac7485e86af055",
+      "bytes": 675
+    },
+    {
+      "name": "tky_grid_diagnostic.log",
+      "sha256": "12cd27ae1e125a4efb518f6573afd160278fb006e5100079102a9cc32a81ae8b",
+      "bytes": 2305
+    },
+    {
+      "name": "tky_grid_diagnostic.py",
+      "sha256": "a40cdf06b64e28b2abb9798e7562e5daca78d27136d6e2611a94998ec706ead7",
+      "bytes": 5755
+    },
+    {
+      "name": "tky_grid_summary.json",
+      "sha256": "7aebc4ff763bef25a24ac1d7423e99aa51b43c7aa9c4ab1b4ca5fd0105aae2a1",
+      "bytes": 2304
+    },
+    {
+      "name": "try_sources.sh",
+      "sha256": "353306cb670abbc5b37121d778908eaf0b67908d4aee76c912b2b9bb4785ab76",
+      "bytes": 619
+    },
+    {
+      "name": "verified_official_roads.log",
+      "sha256": "36e271227ab1ecbbee0377e3a9e072ef00445f9867157748eaeac8fc839047d1",
+      "bytes": 799
+    },
+    {
+      "name": "verified_official_roads.py",
+      "sha256": "88e5d06631b6c408a57a3dc5d99b9ff1c5b210941b1f263c7284f0ef92652509",
+      "bytes": 2718
+    },
+    {
+      "name": "verified_roads_summary.json",
+      "sha256": "5ce272464425e3c321cbe5a51e55f1533a9f732cda04604e6cc7f75ff0e25ddd",
+      "bytes": 798
+    }
+  ],
+  "public_data_restriction": "No private originals, geometry, parcel or road values, mesh shift rows or raw API responses.",
+  "provenance_urls": {
+    "official_parameters": "https://www.gsi.go.jp/common/000185219.zip",
+    "official_n03": "https://nlftp.mlit.go.jp/ksj/gml/data/N03/N03-2026/N03-20260101_14_GML.zip",
+    "source_roads": "https://www.city.fujisawa.kanagawa.jp/sisanzei/kurashi/zekin/koteshisan/rosenka.html"
+  },
+  "n03_crc_verified": true,
+  "road_grid_wkb_exact": 13882,
+  "official_parameter_numeric_rows_verified": 126,
+  "parameter_originals_redistributed": false
+}

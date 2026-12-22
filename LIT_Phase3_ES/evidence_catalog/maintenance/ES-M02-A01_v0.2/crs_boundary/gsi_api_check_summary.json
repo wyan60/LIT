@@ -1,0 +1,26 @@
+{
+  "endpoint": "https://vldb.gsi.go.jp/sokuchi/surveycalc/tky2jgd/tky2jgd.pl",
+  "test_points_only_synthetic_not_road_vertices": true,
+  "tests_attempted": 3,
+  "tests_successful": 2,
+  "difference_max_m": 0.00017076509200102322,
+  "difference_mean_m": 0.00015097264917713325,
+  "results": [
+    {
+      "test": 1,
+      "delta_m": 0.00017076509200102322,
+      "status": "ok"
+    },
+    {
+      "test": 2,
+      "delta_m": 0.0001311802063532433,
+      "status": "ok"
+    },
+    {
+      "test": 3,
+      "status": "failed",
+      "error": "KeyError: '53391325'"
+    }
+  ],
+  "caveat": "Independent software agreement, not geodetic ground-control precision."
+}

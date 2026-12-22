@@ -1,0 +1,30 @@
+{
+  "version": "0.2.1",
+  "source": "private_v02/crs_boundary/official_lines_tkygrid_verified.gpkg",
+  "source_sha256": "7147bafd7ccf64ac58c84ed33a07348a66fe8b64ae329539eaa15d27546ae984",
+  "baseline": "private_v02/modern_grid/diagnostic_10m_v021.tif",
+  "landscape": "private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+  "z03": "private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+  "crs_source": 30169,
+  "crs_grid": 32654,
+  "search_subsegment_max_m": 20,
+  "neighbor_initial_k": 16,
+  "distance_scenarios_m": [
+    10,
+    20,
+    30,
+    50,
+    75,
+    100,
+    150,
+    200
+  ],
+  "hypothetical_shift_m": [
+    0,
+    1,
+    2,
+    5,
+    9
+  ],
+  "status": "GSI official parameter numeric transform, 2026 administrative mask; diagnostic only"
+}

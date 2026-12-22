@@ -1,0 +1,19 @@
+{
+ "source": "private_inputs/ES-M02_Ebina_05.zip",
+ "manual": "private_v02/ocr/ebina_manual_samples_PRIVATE.csv",
+ "private_dir": "private_v02/ocr/blind",
+ "aggregate": "ES-M02-A01_v0.2/ocr/blind_ocr_aggregate.json",
+ "previous_ocr_dir": "raster_vector_audit_private/ocr_v02",
+ "angles_degrees": [-90,-60,-30,0,30,60,90],
+ "scale": 3,
+ "achroma_max_channel_spread": 60,
+ "gray_cutoff": 160,
+ "psm": 11,
+ "digits_pattern": "^[0-9][0-9,]{3,7}[0-9]$",
+ "same_text_dedup_distance_px": 12,
+ "review_sample_match_distance_px": 22,
+ "blue_red_dominance_min": 40,
+ "color_max_channel_min": 80,
+ "geometric_proximity_bands_px": [5,10,20,30],
+ "diagnostic_only": true
+}

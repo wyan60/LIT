@@ -25,3 +25,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 ES-M02-A01
 - 手動inline実行、既存実原本のSHA確認、Viewer座標送出実コード試験、画像重複・候補線・OCR・価格表示照合、10m最近傍距離とZ03/Fine15並列診断を実行。v0.1失敗・v0.1.1修正再実行を保存。正式価格面未採用。
 - [技術報告 Markdown](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.html)・[実行マニフェスト](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/RUN_MANIFEST.json)。SVG4件を描画確認、内部リンク13件存在確認、フルブラウザ確認は不能。非公開成果3件はLibrary再取得SHA一致。既存資産は保持。
+ 
+## 2026-12-22 ES-M02-A01 第2回 v0.2.1
+- 起動2規程・ES関連進捗確認。Tag付き原画像41件回収、40ユニーク再モザイク、旧footprint被覆撤回。公式TKY2JGD 126網格・N03 2026照合、10m候補再計算、80点総当たり検証、40感度条件、OCR追加評価・Z03/Fine15二系列・診断Viewer生成。
+- 価格面・閾値・OCR道路付与は未採用。NCC初回invalid・API部分失敗と再試験を記録。本体Viewer未導入。公開4図SV​​G描画、内部20リンク、非公開8図、ZIP内584件SHA検証、Library二成果回読SHA一致。公開原本や原属性個票なし。
+- [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.md) ・ [図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.html) ・ [実行manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json) ・ [再開点](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/PROGRESS.md)。

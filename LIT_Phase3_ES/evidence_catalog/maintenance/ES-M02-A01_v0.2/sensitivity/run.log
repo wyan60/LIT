@@ -1,0 +1,105 @@
+processed 2000/115833
+processed 4000/115833
+processed 6000/115833
+processed 8000/115833
+processed 10000/115833
+processed 12000/115833
+processed 14000/115833
+processed 16000/115833
+processed 18000/115833
+processed 20000/115833
+processed 22000/115833
+processed 24000/115833
+processed 26000/115833
+processed 28000/115833
+processed 30000/115833
+processed 32000/115833
+processed 34000/115833
+processed 36000/115833
+processed 38000/115833
+processed 40000/115833
+processed 42000/115833
+processed 44000/115833
+processed 46000/115833
+processed 48000/115833
+processed 50000/115833
+processed 52000/115833
+processed 54000/115833
+processed 56000/115833
+processed 58000/115833
+processed 60000/115833
+processed 62000/115833
+processed 64000/115833
+processed 66000/115833
+processed 68000/115833
+processed 70000/115833
+processed 72000/115833
+processed 74000/115833
+processed 76000/115833
+processed 78000/115833
+processed 80000/115833
+processed 82000/115833
+processed 84000/115833
+processed 86000/115833
+processed 88000/115833
+processed 90000/115833
+processed 92000/115833
+processed 94000/115833
+processed 96000/115833
+processed 98000/115833
+processed 100000/115833
+processed 102000/115833
+processed 104000/115833
+processed 106000/115833
+processed 108000/115833
+processed 110000/115833
+processed 112000/115833
+processed 114000/115833
+processed 115833/115833
+{
+  "stage": "ES-M02-A01",
+  "version": "0.2",
+  "source_feature_count": 13882,
+  "distinct_nonempty_rosen_n": 11810,
+  "inconsistent_raw_within_group": 0,
+  "subsegments": 102223,
+  "crs_transform": "axis order change (2D) + Inverse of Japan Plane Rectangular CS zone IX + Tokyo to WGS 84 (108) + UTM zone 54N",
+  "declared_accuracy_m": 9.0,
+  "inside_cells": 115833,
+  "valid_total": 167245,
+  "baseline_nearest_distance_max_abs_error_m": 0.0,
+  "brute_force_check": {
+    "sample_n": 80,
+    "max_abs_error_m_nearest_group_value": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pass": true
+  },
+  "initial_k_expansions": 34558,
+  "road_group_gap_m": {
+    "min": 0.0001,
+    "p10": 2.6309,
+    "p25": 6.1561,
+    "p50": 15.4301,
+    "p75": 31.9651,
+    "p90": 53.2377,
+    "p95": 70.0137,
+    "max": 279.0533
+  },
+  "raw_value_gap_m": {
+    "min": 0.0001,
+    "p10": 3.1921,
+    "p25": 7.3119,
+    "p50": 19.287,
+    "p75": 41.3123,
+    "p90": 73.1558,
+    "p95": 101.4009,
+    "max": 377.3701
+  },
+  "road_group_zero_gap_cells": 0,
+  "raw_value_zero_gap_cells": 0,
+  "hypothetical_shift_assumption": "Fixed-line Euclidean distances are 1-Lipschitz; e is a hypothetical query displacement, not actual datum accuracy bound. Strict margin >2e, distance +e <= hypothetical t. No scenario adopted.",
+  "production_price_count": 0
+}

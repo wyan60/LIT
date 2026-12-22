@@ -3,3 +3,10 @@ ES-M02-A01-C01,0.1.1,Exact nearest polyline distance,LIT_Phase3_ES/evidence_cata
 ES-M02-A01-C02,0.1.1,Parallel Z03 and 4/8-neighbor component aggregation,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-NEAREST,ES-M02-A01-W01,diagnostic_cell_count_conserved
 ES-M02-A01-C03,1.0,Image duplicate candidate NCC,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-DUPNCC,ES-M02-A01-W01,exploratory
 ES-M02-A01-C04,0.1,Mask and distance distribution diagnostic,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,ES-M02-A01-S-DISTRIBUTION,ES-M02-A01-W01,diagnostic_only
+ES-M02-A01-C01,0.2.1,Exact nearest segment distance with verified TKY2JGD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,ES-M02-A01-S-V02-17,ES-M02-A01-W01,diagnostic_validated_80points
+ES-M02-A01-C02,0.2.1,Parallel Z03 and connected-component scenario aggregation,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,ES-M02-A01-S-V02-18,ES-M02-A01-W01,diagnostic_cell_counts
+ES-M02-A01-C03,0.2.1,Relative NCC positioning and corrected numeric guard,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,ES-M02-A01-S-V02-13,ES-M02-A01-W01,relative_diagnostic_only
+ES-M02-A01-C05,0.2.1,Native PNG remosaic and pixel support,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,ES-M02-A01-S-V02-14,ES-M02-A01-W01,relative_pixel_support_not_road_coverage
+ES-M02-A01-C06,0.2.1,Exact alternate raw and group distance plus fixed-line margin scenarios,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,ES-M02-A01-S-V02-18,ES-M02-A01-W01,method_validated_thresholds_not_adopted
+ES-M02-A01-C07,0.2.1,Multi-angle OCR candidate evaluation,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/ocr/WORKFLOW.md,ES-M02-A01-S-V02-21,ES-M02-A01-W01,candidate_generation_only
+ES-M02-A01-C08,0.2.1,Diagnostic overlays and scenario control,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/viewer_v021/INSTALL_LOCAL.md,ES-M02-A01-S-V02-31,ES-M02-A01-W01,stub_pass_live_viewer_HOLD

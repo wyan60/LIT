@@ -1,0 +1,142 @@
+/usr/lib/python3/dist-packages/osgeo/gdal.py:311: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+0 archive_png primary 7.454 margin 0.433 confirm 0 diagnostic False
+1 archive_png primary 6.642 margin 0.0 confirm 0 diagnostic False
+2 archive_png primary 6.972 margin 2.461 confirm 0 diagnostic False
+3 archive_png primary 3.765 margin 0.411 confirm 0 diagnostic False
+4 archive_png primary 9.272 margin 0.765 confirm 0 diagnostic False
+5 archive_png primary 7.812 margin 0.992 confirm 0 diagnostic False
+6 archive_png primary 9.506 margin 0.0 confirm 0 diagnostic False
+7 archive_png primary 6.369 margin 0.65 confirm 0 diagnostic False
+8 archive_png primary 4.683 margin 0.158 confirm 0 diagnostic False
+9 archive_png primary 7.263 margin 4.291 confirm 0 diagnostic False
+10 archive_png primary 2.645 margin 0.024 confirm 0 diagnostic False
+11 archive_png primary 2.461 margin 0.273 confirm 0 diagnostic False
+12 archive_png primary 3.37 margin 0.489 confirm 0 diagnostic False
+13 archive_png primary 2.914 margin 0.168 confirm 0 diagnostic False
+14 archive_png primary 2.531 margin 0.026 confirm 0 diagnostic False
+15 archive_png primary 6.369 margin 0.65 confirm 0 diagnostic False
+16 archive_png primary 5.257 margin 0.367 confirm 0 diagnostic False
+17 archive_png primary 2.601 margin 0.239 confirm 0 diagnostic False
+18 archive_png primary 2.67 margin 0.348 confirm 0 diagnostic False
+19 archive_png primary 3.791 margin 0.92 confirm 0 diagnostic False
+20 archive_png primary 2.696 margin 0.081 confirm 0 diagnostic False
+21 archive_png primary 2.921 margin 0.321 confirm 0 diagnostic False
+22 archive_png primary 3.068 margin 0.273 confirm 0 diagnostic False
+23 archive_png primary 2.335 margin 0.071 confirm 0 diagnostic False
+24 archive_png primary 2.504 margin 0.183 confirm 0 diagnostic False
+25 archive_png primary 2.818 margin 0.183 confirm 0 diagnostic False
+26 archive_png primary 4.062 margin 0.903 confirm 0 diagnostic False
+27 archive_png primary 2.368 margin 0.21 confirm 0 diagnostic False
+28 archive_png primary 3.621 margin 0.538 confirm 0 diagnostic False
+29 archive_png primary 3.425 margin 0.252 confirm 0 diagnostic False
+30 archive_png primary 2.37 margin 0.03 confirm 0 diagnostic False
+31 archive_png primary 3.34 margin 0.278 confirm 0 diagnostic False
+32 archive_png primary 3.043 margin 0.012 confirm 0 diagnostic False
+33 archive_png primary 3.012 margin 0.249 confirm 0 diagnostic False
+34 archive_png primary 2.708 margin 0.251 confirm 0 diagnostic False
+35 archive_png primary 2.402 margin 0.071 confirm 0 diagnostic False
+36 archive_png primary 3.044 margin 0.391 confirm 0 diagnostic False
+37 archive_png primary 2.313 margin 0.09 confirm 0 diagnostic False
+38 archive_png primary 2.91 margin 0.0 confirm 0 diagnostic False
+39 archive_png primary 3.34 margin 0.294 confirm 0 diagnostic False
+40 archive_png primary 2.64 margin 0.002 confirm 0 diagnostic False
+41 grid_named_webp primary 2.772 margin 0.052 confirm 0 diagnostic False
+42 grid_named_webp primary 2.978 margin 0.007 confirm 0 diagnostic False
+43 grid_named_webp primary 6.519 margin 0.595 confirm 0 diagnostic False
+44 grid_named_webp primary 9.843 margin 2.71 confirm 0 diagnostic False
+45 grid_named_webp primary 2.889 margin 0.257 confirm 0 diagnostic False
+46 grid_named_webp primary 2.647 margin 0.101 confirm 0 diagnostic False
+47 grid_named_webp primary 2.521 margin 0.118 confirm 0 diagnostic False
+48 grid_named_webp primary 2.594 margin 0.099 confirm 0 diagnostic False
+49 grid_named_webp primary 3.423 margin 0.56 confirm 0 diagnostic False
+{
+  "version": "0.2",
+  "archive_inputs": {
+    "archive_count": 2,
+    "archive_sha256": "1014d3b61ef4a6d166196cde30215f34852427187af3e856b693fb5406ae5589",
+    "archives_byte_equal": true,
+    "records": 41,
+    "png_byte_hash_matches": 41,
+    "unique_png_sha256": 40,
+    "exact_duplicate_extra": 1,
+    "dimensions": {
+      "[1185, 624]": 41
+    }
+  },
+  "same_stem_webp": {
+    "n": 16,
+    "ebina_byte_equal": 5,
+    "same_dimensions": 16,
+    "same_pixels": 0,
+    "same_dimensions_corr": {
+      "count": 16,
+      "min": 0.9778863470046077,
+      "median": 0.9809524594036869,
+      "max": 0.9828410952372797,
+      "p95": 0.9827167260916209
+    },
+    "same_dimensions_pixel_mae": {
+      "count": 16,
+      "min": 2.0227785110473633,
+      "median": 2.733641028404236,
+      "max": 3.639279842376709,
+      "p95": 3.494330942630768
+    },
+    "common_crop_corr": null
+  },
+  "relative_matching": {
+    "archive_png": {
+      "n": 41,
+      "diag_high_agreement_n": 0,
+      "primary_ncc": {
+        "count": 41,
+        "min": 2.313460064444912,
+        "median": 3.0436727042707528,
+        "max": 9.505941965373662,
+        "p95": 7.812051015906189
+      },
+      "agreement_distance_m": null,
+      "all_candidate_distance_m": {
+        "count": 41,
+        "min": 553.269810683904,
+        "median": 2261.0848956352506,
+        "max": 3720.8334514435255,
+        "p95": 3376.136234766387
+      },
+      "meaning": "relative to same existing mosaic; diagnostic-only thresholds; no output accepted as absolute true capture center"
+    },
+    "grid_named_webp": {
+      "n": 9,
+      "diag_high_agreement_n": 0,
+      "primary_ncc": {
+        "count": 9,
+        "min": 2.5206332138243766,
+        "median": 2.8893363112050365,
+        "max": 9.843023262406813,
+        "p95": 8.513575358048996
+      },
+      "agreement_distance_m": null,
+      "all_candidate_distance_m": {
+        "count": 9,
+        "min": 589.6556731544999,
+        "median": 3216.520009823025,
+        "max": 3997.1032575557897,
+        "p95": 3981.932836701181
+      },
+      "meaning": "relative to same existing mosaic; diagnostic-only thresholds; no output accepted as absolute true capture center"
+    }
+  },
+  "coverage_recalc_old_footprints_only": {
+    "n_grids": 43,
+    "max_abs_prior_difference_pp": 0.004925035966581781,
+    "median_abs_prior_difference_pp": 5.8122395785176195e-12,
+    "old_status_counts": {
+      "partial": 13,
+      "covered": 28,
+      "uncovered": 2
+    },
+    "note": "recalculation from already-existing approximate footprints; not independent capture georeference. No updated coverage adoption."
+  },
+  "limits": "Exploratory template matching thresholds only, not adoption. Relative image-to-existing mosaic verification is not independent absolute ground reference. Filename grid IDs are hypotheses (not verified actual capture coordinates)."
+}

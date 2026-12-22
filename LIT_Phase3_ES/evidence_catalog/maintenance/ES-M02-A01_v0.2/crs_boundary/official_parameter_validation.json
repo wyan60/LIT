@@ -1,0 +1,17 @@
+{
+  "official_kanto_zip_url": "https://www.gsi.go.jp/common/000185219.zip",
+  "official_zip_sha256": "1a1d3d47b4c9e2e25a366f35bfc28cbfb1ad4849743ed0187d56cde270753d40",
+  "official_par_content_sha256": "1fed46440645fbcac149521ba2c475fecc1b83a7f2237506e2fbd9c4dcb3b940",
+  "official_subset_sha256": "5fe30863ff22035b11daa057a3263924c8a32c1f1809e7ea80f5e9274feea4c3",
+  "mirror_subset_sha256": "946280980b12383a48c2137f7a7330258b371d09a273df3d49a9acbeb8ce4dfc",
+  "source_version": "JGD2000-TokyoDatum Ver.2.1.1",
+  "official_rows_found": 126,
+  "required_rows": 126,
+  "all_numeric_rows_identical": true,
+  "matching_rows": 126,
+  "byte_identical_subset": false,
+  "jgd2000_to_utm_pipeline": "proj=pipeline step proj=unitconvert xy_in=deg xy_out=rad step proj=utm zone=54 ellps=WGS84",
+  "jgd2000_to_utm_description": "axis order change (2D) + JGD2000 to WGS 84 (1) + UTM zone 54N",
+  "jgd2000_to_utm_declared_accuracy_m": 1.0,
+  "decision": "all interpolation values verified against GSI official ZIP; previous diagnostic geometry remains mathematically valid, no independent geodetic ground-control verification nor price production acceptance"
+}

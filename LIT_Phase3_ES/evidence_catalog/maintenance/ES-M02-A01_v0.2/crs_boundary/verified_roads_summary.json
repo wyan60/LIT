@@ -1,0 +1,20 @@
+{
+  "input_original_sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+  "official_subset_sha256": "5fe30863ff22035b11daa057a3263924c8a32c1f1809e7ea80f5e9274feea4c3",
+  "required_nodes": 126,
+  "features": 13882,
+  "vertices": 75022,
+  "prior_geometry_WKB_exact_matches": 13882,
+  "prior_gpkg_sha256": "72e0af3940888474c5aa43ce29421f82afd882c7a3b044b68ced90314e697e1c",
+  "output_gpkg_sha256": "7147bafd7ccf64ac58c84ed33a07348a66fe8b64ae329539eaa15d27546ae984",
+  "output_basename": "official_lines_tkygrid_verified.gpkg",
+  "layer": "official_lines_verified",
+  "crs": "EPSG:32654",
+  "original_preserved": [
+    "source_fid",
+    "ROSEN_N",
+    "ROSEN_K"
+  ],
+  "price_unit": null,
+  "status": "verified_grid_parameters_geometry_diagnostic_not_independently_validated"
+}

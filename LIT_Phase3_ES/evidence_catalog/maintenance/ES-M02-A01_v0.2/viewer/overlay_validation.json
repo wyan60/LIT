@@ -1,0 +1,14 @@
+{
+  "shape": [
+    402,
+    431
+  ],
+  "overlay_count": 32,
+  "scenario_count_agreement": true,
+  "quad_interpolation_error_webmercator_m": {
+    "max": 0.592306652285101,
+    "p95": 0.5212997752030661,
+    "median": 0.2688538304203901
+  },
+  "notes": "Web Mercator planar distance compared at cell centers, both triangulations. This is image-overlay reprojection approximation only, not source position accuracy. MapLibre live display untested."
+}

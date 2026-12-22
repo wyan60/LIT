@@ -1,0 +1,166 @@
+3000/167245
+6000/167245
+9000/167245
+12000/167245
+15000/167245
+18000/167245
+21000/167245
+24000/167245
+27000/167245
+30000/167245
+33000/167245
+36000/167245
+39000/167245
+42000/167245
+45000/167245
+48000/167245
+51000/167245
+54000/167245
+57000/167245
+60000/167245
+63000/167245
+66000/167245
+69000/167245
+72000/167245
+75000/167245
+78000/167245
+81000/167245
+84000/167245
+87000/167245
+90000/167245
+93000/167245
+96000/167245
+99000/167245
+102000/167245
+105000/167245
+108000/167245
+111000/167245
+114000/167245
+117000/167245
+120000/167245
+123000/167245
+126000/167245
+129000/167245
+132000/167245
+135000/167245
+138000/167245
+141000/167245
+144000/167245
+147000/167245
+150000/167245
+153000/167245
+156000/167245
+159000/167245
+162000/167245
+165000/167245
+167245/167245
+{
+  "version": "0.2.1",
+  "inputs": {
+    "source": {
+      "name": "official_lines_tkygrid_diagnostic.gpkg",
+      "sha256": "72e0af3940888474c5aa43ce29421f82afd882c7a3b044b68ced90314e697e1c",
+      "bytes": 3182592
+    },
+    "boundary": {
+      "name": "N03-20260101_14_GML.zip",
+      "sha256": "27ab5aa2982fc6fe81e9c0b08ca75d18177e8228527b2e602ce803e681e7e561",
+      "bytes": 5370610
+    },
+    "baseline": {
+      "name": "diagnostic_10m.tif",
+      "sha256": "d40025d511d8f80fdbfb10ae157ca3e2f7c4b96d40acdb0100df01617b36cb4d",
+      "bytes": 2811247
+    },
+    "landscape": {
+      "name": "C11_Landscape_5_10_15_2017_10m.tif",
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8",
+      "bytes": 75119
+    },
+    "z03": {
+      "name": "LIT-P1-02c_Z03_H27_10m.tif",
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45",
+      "bytes": 6964
+    }
+  },
+  "source_feature_count": 13882,
+  "boundary_parts": 193,
+  "valid_cells": 167245,
+  "old_2015_inside": 115833,
+  "new_2026_inside": 115833,
+  "inside_both": 115833,
+  "newly_inside": 0,
+  "newly_outside": 0,
+  "distance_abs_change_common_m": {
+    "min": 5e-05,
+    "p25": 0.3519,
+    "p50": 0.53029,
+    "p75": 0.65637,
+    "p90": 0.72262,
+    "p95": 0.75336,
+    "max": 0.87037
+  },
+  "nearest_fid_changed_common": 1329,
+  "nearest_raw_changed_common": 979,
+  "raw_same_common": 114854,
+  "modern_distance_m": {
+    "min": 0.00011,
+    "p25": 7.59325,
+    "p50": 17.22622,
+    "p75": 32.56558,
+    "p90": 52.49699,
+    "p95": 68.90885,
+    "max": 212.43899
+  },
+  "new_tie_cells_all_roi": 218,
+  "exact_check": {
+    "n": 80,
+    "max_abs_error_m": 0.0,
+    "pass": true
+  },
+  "proximity_counts": [
+    {
+      "scenario_m": 10,
+      "old_2015_count": 36962,
+      "new_2026_count": 36951
+    },
+    {
+      "scenario_m": 20,
+      "old_2015_count": 64694,
+      "new_2026_count": 64642
+    },
+    {
+      "scenario_m": 30,
+      "old_2015_count": 83277,
+      "new_2026_count": 83248
+    },
+    {
+      "scenario_m": 50,
+      "old_2015_count": 102859,
+      "new_2026_count": 102876
+    },
+    {
+      "scenario_m": 75,
+      "old_2015_count": 111232,
+      "new_2026_count": 111241
+    },
+    {
+      "scenario_m": 100,
+      "old_2015_count": 113946,
+      "new_2026_count": 113946
+    },
+    {
+      "scenario_m": 150,
+      "old_2015_count": 115461,
+      "new_2026_count": 115462
+    },
+    {
+      "scenario_m": 200,
+      "old_2015_count": 115821,
+      "new_2026_count": 115820
+    }
+  ],
+  "boundary_no_raw_leak": true,
+  "production_price_count": 0,
+  "decision": "GSI parameter grid diagnostic plus 2026 administrative mask; unit, position independent accuracy, and distance cutoff unapproved; production count zero"
+}

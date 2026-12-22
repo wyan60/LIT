@@ -1,0 +1,97 @@
+{
+  "version": "0.2.1",
+  "source_inputs": [
+    {
+      "name": "ES-M02_nonEbina_41image_audit.csv",
+      "sha256": "c2501aae324855cc46b90a8b8f23d8f2eaaaef02e8e2f6ab469a6b78c016b301",
+      "bytes": 8858
+    },
+    {
+      "name": "ES-M02_mosaic_00.jpg",
+      "sha256": "f54636af7191d02e2ba243a0186fce19a001712e96e763f88e73de32522cfb1c",
+      "bytes": 7827562
+    },
+    {
+      "name": "ES-M02_georeferenced.tif",
+      "sha256": "db349217f73b2eafa1f19b6a16fbea984360f12dfd3966d87edf5a4d0b811bcb",
+      "bytes": 3850672
+    },
+    {
+      "name": "all43_grid_coverage.geojson",
+      "sha256": "17875b80bc2438c81354c25583c89924d89a656d31f556753af7e082b73fc69b",
+      "bytes": 44618
+    },
+    {
+      "name": "ES-M02_Ebina_05.zip",
+      "sha256": "d5b37e29d28b364471ec9245f790999a3fb5a41832500be916d7333a7fc85402",
+      "bytes": 543183
+    },
+    {
+      "name": "image_footprints_41.geojson",
+      "sha256": "94ab3d5b67af0aa0f39fc3c3f2e665e9ac2967982a8a29bd73ad53af77134782",
+      "bytes": 24390
+    },
+    {
+      "name": "suggested_capture_centers.geojson",
+      "sha256": "e59c568ac37d75d53b112b8cbbb70c999af8d68268226f864c3a262b39c81f41",
+      "bytes": 5560
+    }
+  ],
+  "targeted_archive_count": 2,
+  "targeted_archive_sha256": "1014d3b61ef4a6d166196cde30215f34852427187af3e856b693fb5406ae5589",
+  "retrieved_webp_group_sha256": {
+    "named9": "995697d2c77ccb71341afd655279f5e54a6b65c85ba32af67b893e0bdc791baf",
+    "same_stem16": "a219ce23eace63da84e75a2bfa1e92bbbea523ff816b901208dbd26937bddd11"
+  },
+  "runtime": {
+    "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+    "numpy": "2.2.4",
+    "scipy": "1.15.3",
+    "Pillow": "11.1.0",
+    "pyproj": "3.7.1",
+    "matplotlib": "3.10.1+dfsg1"
+  },
+  "runs": [
+    {
+      "name": "reconcile",
+      "version": "0.2",
+      "result": "INVALID NCC_OUT_OF_RANGE, retained log and partial, no adoption"
+    },
+    {
+      "name": "reconcile_v021",
+      "version": "0.2.1",
+      "result": "PASS numerical checks, relative diagnostic only",
+      "exit": 0
+    },
+    {
+      "name": "recalc_matched_coverage",
+      "version": "0.2.1",
+      "result": "PASS diagnostic only",
+      "exit": 0
+    },
+    {
+      "name": "manifest_figures_v021",
+      "version": "0.2.1",
+      "result": "PASS figure output and private manifest",
+      "exit": 0
+    },
+    {
+      "name": "remosaic_v021",
+      "version": "0.2.1",
+      "result": "PASS; 40 unique originals, diagnostic mosaic and support only",
+      "exit": 0
+    }
+  ],
+  "code_and_config_sha256": {
+    "manifest_figures_v021.py": "48cbbbd8183ee56d4b93f1f9e3143fbe9f801d80324e770b854d18f71c04ba9c",
+    "recalc_matched_coverage.py": "4cd9a98f6c3727d733c160971626a113b848fbca78e794188dc276ab9f28a2c8",
+    "reconcile_v021.py": "290b54f2d2334891786acc7fffa6e60708b4ca3141ccd58e82971672c60bc876",
+    "config_v021.json": "b3a2b67cd919d1777b2b98fd26ff57f244458f3c0c50d030a55eb50429f24668",
+    "coverage_config_v021.json": "96395bbfee3b5a5def0b29168685292073bc10322180dac7df7a45aeccd1bcac",
+    "reconcile.py": "25025546324d50b0375eec01ae491a45b57c1f36ae3044971d76a7555d702032",
+    "config_v02.json": "694c32f63427d0935dcdedcf108c66dea2e8bc4299a619b0a9f53d46f4838eab",
+    "remosaic_config_v021.json": "4f720a3f81b7feeebf3e3bfe6b0eb190480676c5eb1937d4e12120ff965e84b8",
+    "remosaic_v021.py": "3f252cbb57b1346f1a39a2efca155efdd444e451ae4e59bfd6d2666d214a2e2b"
+  },
+  "protection": "Raw captures and per-grid geometry never published; public safe aggregates only."
+}

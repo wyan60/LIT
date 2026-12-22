@@ -1,0 +1,7 @@
+{
+  "endpoint":"https://vldb.gsi.go.jp/sokuchi/surveycalc/tky2jgd/tky2jgd.pl",
+  "source":"https://vldb.gsi.go.jp/sokuchi/surveycalc/api_help.html",
+  "synthetic_test_points_lonlat":[[139.45432,35.34567],[139.47321,35.39234],[139.44321,35.4321]],
+  "synthetic_not_source_geometry":true,
+  "official_rate_limit":"max 3 calls per ten seconds"
+}

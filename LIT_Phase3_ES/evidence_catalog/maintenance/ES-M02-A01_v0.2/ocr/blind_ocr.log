@@ -1,0 +1,57 @@
+{
+  "status": "exploratory image OCR with limited purposive visual review, not production road matching",
+  "input_sha256": {
+    "source": "d5b37e29d28b364471ec9245f790999a3fb5a41832500be916d7333a7fc85402",
+    "manual": "ac31b7ad49fa29aa3635ab4697876e57a06948ea5da64449fc77363604f9c288"
+  },
+  "runs": 35,
+  "raw_hits_total": 185,
+  "deduplicated_hits": 185,
+  "by_angle": {
+    "-90": 46,
+    "-60": 26,
+    "-30": 4,
+    "0": 70,
+    "30": 16,
+    "60": 2,
+    "90": 21
+  },
+  "baseline_same_review_samples": {
+    "number_whitelist_rgb": {
+      "token_count": 5,
+      "n_purposive_manual_labels": 25,
+      "near_any": 1,
+      "near_exact_any": 1,
+      "nearest_exact": 1
+    },
+    "number_whitelist_chroma": {
+      "token_count": 0,
+      "n_purposive_manual_labels": 25,
+      "near_any": 0,
+      "near_exact_any": 0,
+      "nearest_exact": 0
+    }
+  },
+  "orientation_sweep_review": {
+    "n_purposive_manual_labels": 25,
+    "near_any": 18,
+    "near_exact_any": 8,
+    "nearest_exact": 8
+  },
+  "image_candidate_proximity_only": {
+    "candidate_count": 185,
+    "colored_pixel_distance_bins": {
+      "5": 173,
+      "10": 184,
+      "20": 185,
+      "30": 185
+    }
+  },
+  "limitations": [
+    "manual labels independently recorded from screenshot before running sweep; selected clear labels, not comprehensive truth, some overlapping captured locations",
+    "5 images only, image pixel geometry only; no verified capture centers or road segments",
+    "candidate precision on entire screenshot not established; same-string pixel radius dedup and match radius are exploratory diagnostic choices only",
+    "near colored pixels not evidence of correct connected road assignment; labels and arrows/symbols both occur",
+    "raw values and crops private; no unit, price, thresholds, or road associations adopted"
+  ]
+}

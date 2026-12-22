@@ -1,0 +1,46 @@
+/usr/lib/python3/dist-packages/osgeo/gdal.py:311: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+{
+  "version": "0.2.1",
+  "grid_count": 43,
+  "coverage_potential_old": {
+    "status": {
+      "partial": 13,
+      "full": 28,
+      "none": 2
+    },
+    "area_weighted_coverage_percent": 77.34489303425111,
+    "unweighted_median_grid_percent": 100.0
+  },
+  "coverage_potential_matched_png": {
+    "status": {
+      "full": 43
+    },
+    "area_weighted_coverage_percent": 100.00000000000145,
+    "unweighted_median_grid_percent": 100.0
+  },
+  "coverage_potential_matched_png_plus_9_named": {
+    "status": {
+      "full": 43
+    },
+    "area_weighted_coverage_percent": 100.00000000000145,
+    "unweighted_median_grid_percent": 100.0
+  },
+  "offset_vector_median_dx_dy_m": [
+    295.11172856233316,
+    -335.91156720602885
+  ],
+  "offset_min_dx_dy_m": [
+    282.7566424701363,
+    -365.06983892666176
+  ],
+  "offset_max_dx_dy_m": [
+    330.45516108203446,
+    -328.25176727958024
+  ],
+  "named_nearest_grid_id_match_count": 9,
+  "unique_nearest_grid_count_original": 40,
+  "unique_nearest_grid_count_all": 40,
+  "nearest_grid_count_note": "nearest center is not acquisition grid ID; for diagnostics only",
+  "notes": "Mosaic-relative inferred footprint rectangles, not independent ground truth. Include full pixel rectangles as geometric potential only; image text, edge UI, overlapping candidate masks not removed. No adopted coverage status."
+}

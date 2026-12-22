@@ -1,0 +1,55 @@
+{
+  "status": "fixed-profile named-image review; exploratory image OCR only, not production road matching",
+  "input_sha256": {
+    "manual": "c1d22871ff1c8f9206bcccea861b1531fa94cf1fb2a87b96bf25eb38dd55c56a",
+    "sources_sorted": [
+      "7e69247002668ce1dc7383a15ca66e460047b131e6cfd588c8623a4a50a0c4b5",
+      "05ebace3e39ebcb678919692763348fcf396bdc7e2581d08cd97d60b11ba2bfc",
+      "4e3e58885d0a787d1d647755152ea911defc97c2cfbf959bf44f0606447d1694",
+      "dbc963c95643e652ac9869140182c65188acecf8b5c2cf25238fe69ec5ed076d",
+      "6eeff94b7a24aa70239765665f639ec025f5bf114339a6404ccb7d1c3f622379",
+      "13bf73b2e851756de7c5e7943cd787640b11aa3fdaf292c62d3a460d162b2a0e",
+      "d8eb7a9012ca3e333b568b8a71953f4bbac1aac007ae4a810d71ea96784e2461",
+      "8926b0c4f317e720ded24bfd8e92122ffc0882d0587258b2c4288ab9eeb1e770",
+      "707b1f694e756867056e1c5b9ac0049c47388c6374321bb0c84050dd1d7d0ce4"
+    ],
+    "fixed_profile_parent": "55d99c9a41d95170a4d65185799f4974a79bdb85ec7e89ec96efd2ebf19bec92"
+  },
+  "runs": 63,
+  "raw_hits_total": 186,
+  "deduplicated_hits": 186,
+  "by_angle": {
+    "-90": 27,
+    "-60": 25,
+    "-30": 18,
+    "0": 37,
+    "30": 43,
+    "60": 12,
+    "90": 24
+  },
+  "profile_unchanged": true,
+  "source_image_count": 9,
+  "manual_review_image_count": 3,
+  "orientation_sweep_review": {
+    "n_purposive_manual_labels": 15,
+    "near_any": 8,
+    "near_exact_any": 3,
+    "nearest_exact": 3
+  },
+  "image_candidate_proximity_only": {
+    "candidate_count": 186,
+    "colored_pixel_distance_bins": {
+      "5": 152,
+      "10": 180,
+      "20": 184,
+      "30": 184
+    }
+  },
+  "limitations": [
+    "manual labels independently recorded from screenshot before running sweep; selected clear labels, not comprehensive truth, some overlapping captured locations",
+    "9 named image candidates; 15 pre-recorded purposive labels from first 3; independence of locations has not been established; image pixel geometry only, no certified capture centers or road segments",
+    "candidate precision on entire screenshot not established; same-string pixel radius dedup and match radius are exploratory diagnostic choices only",
+    "near colored pixels not evidence of correct connected road assignment; labels and arrows/symbols both occur",
+    "raw values and crops private; no unit, price, thresholds, or road associations adopted"
+  ]
+}

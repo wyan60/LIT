@@ -1,0 +1,16 @@
+{
+  "source_run": "gsi_api_check_summary.json",
+  "recheck_method": "saved GSI API responses vs official full Kanto ZIP",
+  "gsi_zip_sha256": "1a1d3d47b4c9e2e25a366f35bfc28cbfb1ad4849743ed0187d56cde270753d40",
+  "cached_response_sha256": "18d56668faa5fffc4e3d4a4557d5756ceecd07f8ab2b3248b4da59aa1cb0950c",
+  "synthetic_cases": 3,
+  "matching_nodes": 12,
+  "result_differences_m": [
+    0.00017076509200102322,
+    0.0001311802063532433,
+    1.9769368119768067e-05
+  ],
+  "maximum_difference_m": 0.00017076509200102322,
+  "mean_difference_m": 0.00010723822215801154,
+  "caveat": "Numerical agreement at three synthetic locations, no independent field-ground-control accuracy; first run subset missing third test mesh, fixed by official full parameter file."
+}

@@ -1,0 +1,21 @@
+Python 3.12.16
+tesseract 5.5.0
+ leptonica-1.84.1
+  libgif 5.2.2 : libjpeg 6b (libjpeg-turbo 2.1.5) : libpng 1.6.48 : libtiff 4.7.0 : zlib 1.3.1 : libwebp 1.5.0 : libopenjp2 2.5.3
+ Found AVX512BW
+Pillow 13.0.0 scipy 1.17.0 numpy 2.3.5 matplotlib 3.10.8
+52161a001f4e986c25e266986a14df29c920c49789fe926275918ad9344a1ce7  ES-M02-A01_v0.2/ocr/anchored_ocr.py
+d6590515e4617e446670ff837674326d5279fde070bd167537a398c562dc1920  ES-M02-A01_v0.2/ocr/blind_ocr.py
+cd51ca274589ac7194aebd5422304c23998cdbf933341960c2c45a29de74c2f5  ES-M02-A01_v0.2/ocr/named_ocr.py
+d2692a66fc2c931ad98db88ccfcc54ca322590d9f981862659b0ce69dad68399  ES-M02-A01_v0.2/ocr/render_ocr_review.py
+3d8998a9c30e3aac23b735f07bd1bb54eb74c5f266ce3419ac664f8aea6c670f  ES-M02-A01_v0.2/ocr/anchored_ocr_aggregate.json
+55d99c9a41d95170a4d65185799f4974a79bdb85ec7e89ec96efd2ebf19bec92  ES-M02-A01_v0.2/ocr/blind_config.json
+5d1b776f99e72b06bf8d4b5ca8b009c4765c9f4112c954d8d0a4ce9e9be836fd  ES-M02-A01_v0.2/ocr/blind_ocr_aggregate.json
+675924a3e275a3deaf3de944254444294f17ebe89e75fff6c73c61b0457064ff  ES-M02-A01_v0.2/ocr/config.json
+6c9655f640320b013e3ffb524e195627baec58193878e9d9ea100124dd35f807  ES-M02-A01_v0.2/ocr/named_config.json
+9bf9c76b627e403d332641f23ad8d17653c3715f369787fb80d38fc1d430c515  ES-M02-A01_v0.2/ocr/named_ocr_aggregate.json
+8554870596e20f40249208e620f94c47215aae5ef97d1c8b4d33c481f34d9fbf  ES-M02-A01_v0.2/ocr/ocr_review.svg
+d8531100a551c2c60266a41f33d4a91743399d675658cc1af796e9b3d0801b9e  ES-M02-A01_v0.2/ocr/ocr_review.png
+Python 3.13.5
+anchor python GDAL 3100300 numpy 2.2.4 Pillow 11.1.0
+911c58b4866cd1720e78ccb2558559e2db61d357d1f1f96030254b4ea1d13624  ES-M02-A01_v0.2/ocr/WORKFLOW.md

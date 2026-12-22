@@ -1,0 +1,70 @@
+/usr/lib/python3/dist-packages/osgeo/gdal.py:311: FutureWarning: Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+  warnings.warn(
+remosaic 1 method median_native_patch_refinement dxdy 0 -1 valid patches 5
+remosaic 2 method median_native_patch_refinement dxdy 0 0 valid patches 5
+remosaic 3 method median_native_patch_refinement dxdy -2 -1 valid patches 5
+remosaic 4 method median_native_patch_refinement dxdy 1 0 valid patches 5
+remosaic 5 method median_native_patch_refinement dxdy -1 -2 valid patches 5
+remosaic 6 method median_native_patch_refinement dxdy 1 -1 valid patches 5
+remosaic 7 method median_native_patch_refinement dxdy -1 -1 valid patches 5
+remosaic 8 method median_native_patch_refinement dxdy 1 -1 valid patches 5
+remosaic 9 method median_native_patch_refinement dxdy -2 -1 valid patches 5
+remosaic 10 method median_native_patch_refinement dxdy 0 0 valid patches 5
+remosaic 11 method median_native_patch_refinement dxdy -2 -1 valid patches 5
+remosaic 12 method median_native_patch_refinement dxdy -1 0 valid patches 5
+remosaic 13 method median_native_patch_refinement dxdy 1 0 valid patches 5
+remosaic 14 method median_native_patch_refinement dxdy -1 0 valid patches 5
+remosaic 15 method median_native_patch_refinement dxdy 0 0 valid patches 5
+remosaic 16 method median_native_patch_refinement dxdy 2 1 valid patches 5
+remosaic 17 method median_native_patch_refinement dxdy -1 1 valid patches 5
+remosaic 18 method median_native_patch_refinement dxdy 1 1 valid patches 5
+remosaic 19 method median_native_patch_refinement dxdy 2 1 valid patches 5
+remosaic 20 method median_native_patch_refinement dxdy 0 2 valid patches 5
+remosaic 21 method median_native_patch_refinement dxdy 1 -2 valid patches 5
+remosaic 22 method median_native_patch_refinement dxdy 2 -2 valid patches 5
+remosaic 23 method median_native_patch_refinement dxdy 0 2 valid patches 5
+remosaic 24 method median_native_patch_refinement dxdy 2 -1 valid patches 5
+remosaic 25 method median_native_patch_refinement dxdy 0 -1 valid patches 5
+remosaic 26 method median_native_patch_refinement dxdy 0 -1 valid patches 5
+remosaic 27 method median_native_patch_refinement dxdy 2 0 valid patches 5
+remosaic 28 method median_native_patch_refinement dxdy 0 0 valid patches 5
+remosaic 29 method median_native_patch_refinement dxdy 1 0 valid patches 5
+remosaic 30 method median_native_patch_refinement dxdy 3 -1 valid patches 5
+remosaic 31 method median_native_patch_refinement dxdy 4 1 valid patches 5
+remosaic 32 method median_native_patch_refinement dxdy 2 1 valid patches 5
+remosaic 33 method median_native_patch_refinement dxdy 3 1 valid patches 5
+remosaic 34 method median_native_patch_refinement dxdy 1 1 valid patches 5
+remosaic 35 method median_native_patch_refinement dxdy 3 1 valid patches 5
+remosaic 36 method median_native_patch_refinement dxdy 3 -2 valid patches 5
+remosaic 37 method median_native_patch_refinement dxdy 1 2 valid patches 5
+remosaic 38 method median_native_patch_refinement dxdy 3 -2 valid patches 5
+remosaic 39 method median_native_patch_refinement dxdy 4 -2 valid patches 5
+remosaic 40 method median_native_patch_refinement dxdy 2 -2 valid patches 5
+{
+  "version": "0.2.1",
+  "unique_png": 40,
+  "relative_native_refined": 40,
+  "fallback_n": 0,
+  "refinement_shift_px_median": 2.0,
+  "refinement_shift_px_max": 4.47213595499958,
+  "mosaic_canvas_pixels": 37317204,
+  "supported_pixels": 20532762,
+  "overlap_pixels_two_or_more": 7388516,
+  "support_count_histogram": {
+    "0": 16784442,
+    "1": 13144246,
+    "2": 6398763,
+    "3": 323184,
+    "4": 666569
+  },
+  "max_support": 4,
+  "grid_union_raster_pixels_within_canvas": 12379828,
+  "grid_union_supported_pixels_within_canvas": 12379828,
+  "grid_pixel_support_percent_within_canvas": 100.0,
+  "overlap_source_vs_previous_blend_MAE_rgb_0_255": 6.5096867454842835,
+  "source_vs_existing_mosaic_MAE_rgb_0_255": 4.570966643676296,
+  "remosaic_meanblend_vs_existing_MAE_rgb_0_255": 3.763684836944976,
+  "remosaic_meanblend_vs_existing_RMSE_rgb_0_255": 10.797583533854333,
+  "source_images_clipped_to_fixed_canvas_count": 0,
+  "notes": "Original PNG unique by SHA only, no retakes. Match refined within 12 px using native-resolution high-pass patch NCC; median position of valid patch candidates. Full image rectangles, unmasked labels/icons; mean blend is diagnostic only. No source geometry, pixel data or raw images published. Grid pixel support raster check uses existing canvas and georef, not independent accuracy or valid road coverage."
+}

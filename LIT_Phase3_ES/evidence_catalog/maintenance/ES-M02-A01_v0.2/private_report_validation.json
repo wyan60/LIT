@@ -1,0 +1,39 @@
+{
+  "html_parsed": true,
+  "private_figures_decoded_and_equal": [
+    {
+      "path": "image_reconcile/output_v021/coverage_geometry_PRIVATE.png",
+      "size": [
+        1800,
+        1350
+      ],
+      "sha256": "69ccbc4a557016af45bafa43aa0c455827fa4cd359d331708a302dbab5e36585"
+    },
+    {
+      "path": "image_reconcile/remosaic_v021/remosaic_preview_PRIVATE.jpg",
+      "size": [
+        1168,
+        1300
+      ],
+      "sha256": "6fc3d5109591ddc5a9be44a847d2a945600045e5c359ae10db5526f45e058ea9"
+    },
+    {
+      "path": "image_reconcile/remosaic_v021/remosaic_support_preview_PRIVATE.png",
+      "size": [
+        1168,
+        1300
+      ],
+      "sha256": "1d0d0add81f10cc512243088961111ca97ce2a22623191f1d32d669e8bdc35e7"
+    },
+    {
+      "path": "report_figures/diagnostic_maps_PRIVATE.png",
+      "size": [
+        1800,
+        750
+      ],
+      "sha256": "a9c583a9668f18f9554460afb019f3366d0adcf0da5057ffb06eab54c6a653f2"
+    }
+  ],
+  "public_embedded_figures": 4,
+  "browser_visual_test": false
+}

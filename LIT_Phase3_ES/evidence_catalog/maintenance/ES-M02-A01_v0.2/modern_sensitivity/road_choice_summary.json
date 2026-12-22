@@ -1,0 +1,419 @@
+{
+  "stage": "ES-M02-A01",
+  "version": "0.2",
+  "inputs": {
+    "source": {
+      "name": "official_lines_tkygrid_verified.gpkg",
+      "bytes": 3358720,
+      "sha256": "7147bafd7ccf64ac58c84ed33a07348a66fe8b64ae329539eaa15d27546ae984"
+    },
+    "baseline": {
+      "name": "diagnostic_10m_v021.tif",
+      "bytes": 2810942,
+      "sha256": "c8a54d8232e2a3367973e81a7aba3b0eb2de1d6509fba840059dbc1b2288be78"
+    },
+    "landscape": {
+      "name": "C11_Landscape_5_10_15_2017_10m.tif",
+      "bytes": 75119,
+      "sha256": "cb3862f6185029ca2c4c16852103bdcd3a2257d45beb416734462297489597f8"
+    },
+    "z03": {
+      "name": "LIT-P1-02c_Z03_H27_10m.tif",
+      "bytes": 6964,
+      "sha256": "95a9686b4389da4aaaa8c7c5e1b90ae326b694838486014003a254cc3b467f45"
+    }
+  },
+  "source_feature_count": 13882,
+  "distinct_nonempty_rosen_n": 11810,
+  "inconsistent_raw_within_group": 0,
+  "subsegments": 102223,
+  "crs_transform": "GSI TKY2JGD v2.1.1 verified official numeric mesh; JGD2000 to WGS84/UTM54N",
+  "declared_accuracy_m_jgd2000_wgs84_step_only": 1.0,
+  "inside_cells": 115833,
+  "valid_total": 167245,
+  "baseline_nearest_distance_max_abs_error_m": 0.0,
+  "brute_force_check": {
+    "sample_n": 80,
+    "max_abs_error_m_nearest_group_value": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "pass": true
+  },
+  "initial_k_expansions": 34589,
+  "road_group_gap_m": {
+    "min": 0.0001,
+    "p10": 2.6437,
+    "p25": 6.1339,
+    "p50": 15.4379,
+    "p75": 31.9952,
+    "p90": 53.2475,
+    "p95": 70.0315,
+    "max": 278.7588
+  },
+  "raw_value_gap_m": {
+    "min": 0.0001,
+    "p10": 3.1811,
+    "p25": 7.3255,
+    "p50": 19.2705,
+    "p75": 41.3011,
+    "p90": 73.1476,
+    "p95": 101.5809,
+    "max": 377.1904
+  },
+  "road_group_zero_gap_cells": 0,
+  "raw_value_zero_gap_cells": 0,
+  "hypothetical_shift_assumption": "Fixed-line Euclidean distances are 1-Lipschitz; e is a hypothetical query displacement, not actual datum accuracy bound. Strict margin >2e, distance +e <= hypothetical t. No scenario adopted.",
+  "parallel_component_scenarios": {
+    "4": {
+      "components": 6971,
+      "valid_cells": 167245,
+      "scenarios": [
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 2660,
+          "components_fully_guarded": 693,
+          "guarded_cells": 36951
+        },
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 2526,
+          "components_fully_guarded": 563,
+          "guarded_cells": 32275
+        },
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 839,
+          "components_fully_guarded": 23,
+          "guarded_cells": 2461
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3533,
+          "components_fully_guarded": 1687,
+          "guarded_cells": 64642
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3418,
+          "components_fully_guarded": 1355,
+          "guarded_cells": 59523
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2153,
+          "components_fully_guarded": 420,
+          "guarded_cells": 23861
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4004,
+          "components_fully_guarded": 2595,
+          "guarded_cells": 83248
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3904,
+          "components_fully_guarded": 2025,
+          "guarded_cells": 77669
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2693,
+          "components_fully_guarded": 808,
+          "guarded_cells": 38323
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4488,
+          "components_fully_guarded": 3840,
+          "guarded_cells": 102876
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 4388,
+          "components_fully_guarded": 2819,
+          "guarded_cells": 96593
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 3145,
+          "components_fully_guarded": 1288,
+          "guarded_cells": 52400
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4664,
+          "components_fully_guarded": 4367,
+          "guarded_cells": 111241
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 4573,
+          "components_fully_guarded": 3131,
+          "guarded_cells": 104567
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 3294,
+          "components_fully_guarded": 1459,
+          "guarded_cells": 57759
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4701,
+          "components_fully_guarded": 4518,
+          "guarded_cells": 113946
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 4613,
+          "components_fully_guarded": 3207,
+          "guarded_cells": 107100
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 3329,
+          "components_fully_guarded": 1498,
+          "guarded_cells": 59230
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4729,
+          "components_fully_guarded": 4591,
+          "guarded_cells": 115462
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 4641,
+          "components_fully_guarded": 3243,
+          "guarded_cells": 108547
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 3336,
+          "components_fully_guarded": 1508,
+          "guarded_cells": 60048
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 4734,
+          "components_fully_guarded": 4610,
+          "guarded_cells": 115820
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 4647,
+          "components_fully_guarded": 3252,
+          "guarded_cells": 108894
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 3343,
+          "components_fully_guarded": 1512,
+          "guarded_cells": 60299
+        }
+      ]
+    },
+    "8": {
+      "components": 5666,
+      "valid_cells": 167245,
+      "scenarios": [
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 2310,
+          "components_fully_guarded": 448,
+          "guarded_cells": 36951
+        },
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 2212,
+          "components_fully_guarded": 359,
+          "guarded_cells": 32275
+        },
+        {
+          "distance_m": 10,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 787,
+          "components_fully_guarded": 15,
+          "guarded_cells": 2461
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 2980,
+          "components_fully_guarded": 1223,
+          "guarded_cells": 64642
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 2905,
+          "components_fully_guarded": 952,
+          "guarded_cells": 59523
+        },
+        {
+          "distance_m": 20,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 1904,
+          "components_fully_guarded": 274,
+          "guarded_cells": 23861
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3339,
+          "components_fully_guarded": 1976,
+          "guarded_cells": 83248
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3271,
+          "components_fully_guarded": 1480,
+          "guarded_cells": 77669
+        },
+        {
+          "distance_m": 30,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2326,
+          "components_fully_guarded": 550,
+          "guarded_cells": 38323
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3688,
+          "components_fully_guarded": 3048,
+          "guarded_cells": 102876
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3622,
+          "components_fully_guarded": 2118,
+          "guarded_cells": 96593
+        },
+        {
+          "distance_m": 50,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2674,
+          "components_fully_guarded": 923,
+          "guarded_cells": 52400
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3819,
+          "components_fully_guarded": 3528,
+          "guarded_cells": 111241
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3761,
+          "components_fully_guarded": 2374,
+          "guarded_cells": 104567
+        },
+        {
+          "distance_m": 75,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2793,
+          "components_fully_guarded": 1046,
+          "guarded_cells": 57759
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3845,
+          "components_fully_guarded": 3664,
+          "guarded_cells": 113946
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3790,
+          "components_fully_guarded": 2437,
+          "guarded_cells": 107100
+        },
+        {
+          "distance_m": 100,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2820,
+          "components_fully_guarded": 1076,
+          "guarded_cells": 59230
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3865,
+          "components_fully_guarded": 3729,
+          "guarded_cells": 115462
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3809,
+          "components_fully_guarded": 2465,
+          "guarded_cells": 108547
+        },
+        {
+          "distance_m": 150,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2825,
+          "components_fully_guarded": 1081,
+          "guarded_cells": 60048
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 0,
+          "components_with_any_diagnostic": 3869,
+          "components_fully_guarded": 3747,
+          "guarded_cells": 115820
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 1,
+          "components_with_any_diagnostic": 3814,
+          "components_fully_guarded": 2473,
+          "guarded_cells": 108894
+        },
+        {
+          "distance_m": 200,
+          "hypothetical_shift_m": 9,
+          "components_with_any_diagnostic": 2830,
+          "components_fully_guarded": 1084,
+          "guarded_cells": 60299
+        }
+      ]
+    }
+  },
+  "production_price_count": 0
+}
