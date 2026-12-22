@@ -12,4 +12,4 @@ LIT-SRC-ES-M02-002,茅ヶ崎地番図原本（非公開）,Phase3,20260804,sourc
 LIT-DM01-ES-M02-001,ES-M02-A01 凍結・台帳追補・計算資産回収,Phase3,v1.0,inventory_closeout,private_recovery_byte_equal_public_indexes
 
 LIT-ES-M02-A02-001,16景観区分・地価代理評価基盤（候補）,Phase3,0.1,diagnostic_candidate,area_and_proxy_conservation_geometry_valid_private_readback
-LIT-ES-M02-A03-001,生産性診断：用途分母・PR6指標9シナリオ,Phase3,0.1,diagnostic_candidate,six_paths_conservation_private_byte_equal
+LIT-ES-M02-A03-001,生産性診断：用途分母・PR6指標9シナリオ,Phase3,0.1+PR03-v0.1.1,diagnostic_candidate,six_paths_conservation_private_byte_equal_PR03_corrected
