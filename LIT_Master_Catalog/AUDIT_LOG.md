@@ -70,3 +70,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## ES-M02-A03 PR03訂正 v0.1.1（2026-12-22）
 - ES-K13-4既決のGH再控除禁止を再確認。v0.1の誤ったPR03再控除だけ撤回。原入力と他指標の再実行なし。6集計経路・差替GIS回読・Private ZIP/HTMLバイト一致・CRC・埋込図版検証済み。ブラウザ未検証。旧係数は施設推計と合算せず、残差原単位未登録を保留。
 - [訂正MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/CORRECTION_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/CORRECTION_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/RUN_MANIFEST.json)。
+
+## ES-M02-A04 v0.1（2026-12-22）環境性評価
+- K14既存Z03とK18r/u、A02格子/IDをREUSE。EN01/02のみ新規同質景観配分、EN04建物ITEM011用途・規模別部分診断。小さい炭素差とGFA差とを分け、K14を置換せず。EN03細分・K19保留と全燃料CO₂欠測を維持。6経路総量・ラスタ回読・入力SHA不変・Private ZIP/HTML回読一致。図版3点目視済、HTMLブラウザ未検証。報告初版の構文失敗・修正図版の版管理あり。A01/A02/A03再計算なし。
+- [Markdown](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A04_environment_v0.1/RUN_MANIFEST.json)。
