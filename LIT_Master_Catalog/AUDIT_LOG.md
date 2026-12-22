@@ -231,3 +231,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-22 DM02 五つの連動表現の基本設計決定
 - ユーザー明示採用：地図／図表／知識グラフ／解釈／根拠・履歴を共通研究Contextで相互連動。単独の五画面並列としない。KGの正本はKnowledge Core、AIは利用者、Viewerは必要部分を表現。
 - [MD](DM02_Linked_Representation_v0.1/DESIGN_DECISION_JA.md) [HTML](DM02_Linked_Representation_v0.1/DESIGN_REPORT_JA.html) [SVG](DM02_Linked_Representation_v0.1/FIVE_LINKED_REPRESENTATIONS.svg)を新規記録。既存原単位・計算・Phase2 Viewer・DBの変更なし。実装・Mac・ブラウザ受入はHOLD。
+
+
+## 2026-12-23 Phase3-6 P6-02 設計草案
+- 既存ESのREADME/指標/45登録値/249研究候補/12移転プロファイル/既存SQLiteビルダーとMaster Catalogの規程を選択参照。新たな係数計算・原DB更新は実施していない。
+- 原単位管理の6機能、由来・検証・採否・公開の4独立状態、用途別human approval、地域移転、baselineに対するoverride、版付き影響解析、P6-C01〜C12試験案を作成。
+- 成果：../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.md、TECHNICAL_DESIGN_JA.html、COEFFICIENT_GOVERNANCE_FLOW.svg。既存LIT-ES v1.0-rc1、45件、249件、計算結果を保持。実ブラウザ・科学的受入試験は未実施。
