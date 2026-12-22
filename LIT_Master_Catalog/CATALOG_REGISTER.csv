@@ -15,3 +15,4 @@ LIT-DM02-DIA-PILOT-001,Map Selection Context Pilot,GitHub,https://github.com/wya
 LIT-DM02-DIA-PILOT-002,Read Only Knowledge Lookup Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1,read-only SQLite adapter and fixture tests
 LIT-DM02-DIA-PILOT-003,Evidence Bounded Explanation Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1,standalone explanation packet and 5 tests
 LIT-DM02-DIA-PILOT-004,Synthetic Vertical Dialogue Contract Pilot,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1,A/B/C synthetic contract integration and Mac handoff plan
+LIT-DM02-UX-001,Conversational Research Viewer UX,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/DM02_Conversational_Viewer_UX_v0.1,map inspector compact dialogue panel and acceptance outline
