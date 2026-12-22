@@ -1,0 +1,34 @@
+{
+ "stage":"ES-M02-A03","version":"0.1-diagnostic",
+ "output":"private_pr_v01",
+ "inputs":{
+  "landscape":"private_grid/GeoAI Platform/C11_Landscape_5_10_15_2017_10m.tif",
+  "zones":"private_grid/GeoAI Platform/LIT-P1-02c_Z03_H27_10m.tif",
+  "landuse":"private_pr_inputs/GeoAI Platform/C11_H27_LandUse_Reference10m(1).tif",
+  "landuse_vector":"private_pr_inputs/GeoAI Platform/C11_H27_LAND2015_4cities_ROI.gpkg",
+  "landuse_audit":"private_pr_inputs/GeoAI Platform/C11_H27_4cities_merge_audit(1).json",
+  "gh":"private_eval_base_v01/GH_fractional_area_m2_PRIVATE.tif",
+  "polygon_ids":"private_eval_base_v01/candidate_polygon_ids_GH50_GH75_PRIVATE.tif",
+  "class_candidates":"private_eval_base_v01/candidate_landscape16_GH50_GH75_PRIVATE.tif",
+  "a02_archive":"private_readback_eval_base_v01/ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip",
+  "baseline":"ES-M02-A02_eval_base_v0.1/inputs/baseline_snapshot.csv",
+  "legend":"ES-M02-A03_productivity_v0.1/inputs/H27_display_legend.md",
+  "class_legend":"private_eval_base_v01/class_legend_DIAGNOSTIC.csv"
+ },
+ "functional_codes":{"PR-01":[10300,10400],"PR-02":[10101,10102],"PR-03":[10201,10202],"PR-04":[],"PR-05":[20700],"PR-06":[21500,21600]},
+ "municipality":"unique source H27 polygon city_cd at cell center, 14000+city_cd; no fill if ambiguous",
+ "overlap":"H27 center-class 100m2 less ABC GH covered area for non-GH quantities; AB-only GH scenario; C incremental held; mixed vintages, not exact H27 polygon-GH intersection",
+ "scenarios":[
+ {"id":"PR01_Forest2024","indicator":"PR-01","ids":["VAL-11808141b5e4b03e3991803205efee8cf9da0b230a29bcdd652c4a4107ad1843"],"status":"regional_candidate","year":2024},
+ {"id":"PR02_Paddy2015","indicator":"PR-02","ids":["VAL-204e1cda60bb09873d7984d17d9f5607648905f582a53264f45c7bec3f5facd0","VAL-84235d879c052569e32b595491ce4e8a2fb3fae5960a46e83fd889265fa3c77e","VAL-3dc74a7306c02c0f1cd24e78f4798430ffbe2b722393a61e0aed49b2901b609c","VAL-565c8a4840fb378fe216a882b02e4a5a1a4050b053765822ec29aabd3d54d6b7"],"status":"municipal_candidate","year":2015},
+ {"id":"PR02_Paddy2024","indicator":"PR-02","ids":["VAL-PR-PADDY-2024-14205-V01","VAL-PR-PADDY-2024-14207-V01","VAL-PR-PADDY-2024-14215-V01","VAL-PR-PADDY-2024-14321-V01"],"status":"mixed_vintage_sensitivity","year":2024},
+ {"id":"PR03_FieldLegacy","indicator":"PR-03","ids":["VAL-LEGACY-PR-FIELD"],"status":"Fujisawa_only_legacy_overlap_HOLD","year":null},
+ {"id":"PR04_GH_low","indicator":"PR-04","ids":["VAL-ES-K15-GH-LOW-V01"],"status":"explicit_AB_hypothesis_K19_HOLD_formal","year":null},
+ {"id":"PR04_GH_standard","indicator":"PR-04","ids":["VAL-ES-K15-GH-STANDARD-V01"],"status":"explicit_AB_hypothesis_K19_HOLD_formal","year":null},
+ {"id":"PR04_GH_high","indicator":"PR-04","ids":["VAL-ES-K15-GH-HIGH-V01"],"status":"explicit_AB_hypothesis_K19_HOLD_formal","year":null},
+ {"id":"PR05_CommerceLegacy","indicator":"PR-05","ids":["VAL-LEGACY-PR-COMMERCE"],"status":"Fujisawa_only_legacy_denominator_HOLD","year":null},
+ {"id":"PR06_IndustryLegacy","indicator":"PR-06","ids":["VAL-LEGACY-PR-INDUSTRY"],"status":"Fujisawa_only_legacy_denominator_HOLD","year":null}
+ ],
+ "no_total":"No monetary total across metrics or scenarios: unlike definitions, mixed time, partial geography; all conditional.",
+ "source_notes":["C08 H27 display legend exact GitHub read; ambiguous farm facility subcodes not assigned GH","K19 baseline 41/45 linked arithmetic; 3 GH hypotheses not automatically applied","PR05/06 coefficients are land-area based, not floor area; only unambiguous pure H27 land use codes"]
+}
