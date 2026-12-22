@@ -206,3 +206,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - SQLiteはmode=ro、query_only、固定SQL＋バインド変数。既存正本への書込なし。Python fixtureテストはファイル保存済みだが実行結果未確認（実行環境でGitHub rawを取得できず）。本体ViewerやGEE/LLMへの接続は未実施。
 - [コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/knowledge_lookup.py) [試験](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/test_knowledge_lookup.py) [報告](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/KNOWLEDGE_LOOKUP_FLOW.svg)。
 
+
+## 2026-12-22 DM02-5 Pilot C：説明パケット
+- Pilot A ContextとPilot B Knowledge resultのsite/grid/classification version/Z03/分類コードを照合し、元辞書を科学的因果説明と混同せず、根拠ID・出典・候補状態・次の検証事項を扱う独立`explanation_packet.py`を追加。
+- 合成fixtureの単体試験5件は隔離ローカルPythonでPASS（根拠なしの保留、明示証拠保持、不一致拒否、候補不正承認拒否、出典欠落拒否）。実DB/Viewer/AIの統合や科学的正確性は未検証。知識DB書込・上流再計算なし。
+- [コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/explanation_packet.py) [テスト](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/test_explanation_packet.py) [MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.md) [図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/EXPLANATION_GATE.svg)。
+
