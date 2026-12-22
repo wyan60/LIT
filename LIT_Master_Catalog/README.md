@@ -126,3 +126,7 @@ Phase1 03e/04d1/04d2とPhase2 ENV-07e1/07e6/07f1のコード・既存監査報�
 ### DM02-5 Pilot A：地図選択から対話Contextへの非破壊試作（2026-12-22）
 既存Phase2 07f1 Viewerの`cellAt`・クリック処理、07c5 Knowledge照会制約、07c1分類・指標台帳を実コードで選択確認。セル選択を版付きContextに変換し、未承認の知識下書きだけ作る独立ESMを新設。既存Viewer・Data/Knowledge/ES・正式Runの変更なし。 [コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/dialogue_context.mjs)・[試験](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/test_dialogue_context.mjs)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_context_v0.1/CONTEXT_FLOW.svg)。現行Viewer統合/Node実行/実ブラウザ/AI接続は未検証。
 
+
+### DM02-5 Pilot B｜Knowledge Core読み取り専用検索（2026-12-22）
+既存07c1 SQLiteの分類辞書・指標定義・未検証関係候補を、Pilot Aの選択Contextから固定SQLで参照する独立Pythonアダプタを登録。元DB変更、AI自動推論、Claim承認は行わない。[コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/knowledge_lookup.py)・[一時DBテスト](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/test_knowledge_lookup.py)・[MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/KNOWLEDGE_LOOKUP_FLOW.svg)。実DB・Viewerへの統合、テスト実行は未完了。
+
