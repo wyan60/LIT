@@ -1,0 +1,17 @@
+version,artifact,kind,bytes,sha256,readback_byte_equal,member_count,embedded_zip_copy_byte_equal
+0.5.1,ES-M02-A01_PRIVATE_landprice_surface_v0.5.1.zip,zip,9148691,a18f2983470c870338f03b3c7d151c8483431ee310db3021d807b615999a8ada,True,54,
+0.5.1,ES-M02-A01_PRIVATE_landprice_surface_report_v0.5.1.html,html,1142282,4d784efa0c725169b49fda3aeccf820fe0a0f8ef923a36d41a090af708c14c51,True,0,True
+0.6.2,ES-M02-A01_PRIVATE_road_label_extraction_v0.6.2.zip,zip,7905856,e8efbd6d461ce059cc386a509daf0ac07a5466087439eeec5cb852a5abb0c288,True,61,
+0.6.2,ES-M02-A01_PRIVATE_extraction_report_v0.6.2.html,html,1814786,fc16b66bc4459f8e70405c2e25c5e6518d2381a9ea9c37b012e54a3b12d3e7ab,True,0,True
+0.7,ES-M02-A01_PRIVATE_oriented_text_register_v0.7.zip,zip,2391296,98b3ee48b65c1f9c0a3d8b1be48326de0a9a9a96b448e986d838b18273425c61,True,38,
+0.7,ES-M02-A01_PRIVATE_oriented_text_report_v0.7.html,html,814598,c12e52ce7186fa7ad409a007ba11abf3e5ff49d8c2d93a8a295f149f75b1ed48,True,0,True
+0.7.1,ES-M02-A01_PRIVATE_holding_register_v0.7.1.zip,zip,3803496,4674ec201c25ef96fb36deeb6212b7dddfe220f3b693c9af0f65751fc19c8f92,True,46,
+0.7.1,ES-M02-A01_PRIVATE_holding_report_v0.7.1.html,html,2181123,ad6236c586d193392280e2d6197008561fe2f2e122e491a5d481ae4ad79aa420,True,0,True
+0.7.2,ES-M02-A01_PRIVATE_final_extraction_register_v0.7.2.zip,zip,6089779,ecb40bb52181b7eeb4b89a573530dfce282978600104968eb23c0edecb4485ba,True,66,
+0.7.2,ES-M02-A01_PRIVATE_final_extraction_report_v0.7.2.html,html,3115623,36b7a865a4dc5aded7f60c467dfdb3412a52237c6118c5440026a50d880e204c,True,0,True
+0.7.3,ES-M02-A01_PRIVATE_alignment_QGIS_kit_v0.7.3.zip,zip,5306594,2e6453e642c954b415bb1c02f55ccb47ce90292ccde94632dc61a03d3ce742a6,True,18,
+0.7.3,ES-M02-A01_PRIVATE_alignment_report_v0.7.3.html,html,882780,459a3a5ef722b412b814c17bb2848dfcd10fd74262a83dc080933f6833f3122c,True,0,True
+0.8-preflight,ES-M02-A01_PRIVATE_parcel_preflight_v0.8.zip,zip,73201,88ddb22ff0b6e2568257dfd3ade9fe4bc51090be6f3973845aa1242f8c8bea18,True,9,
+0.8-preflight,ES-M02-A01_PRIVATE_parcel_preflight_v0.8.html,html,51753,5d2fc4a59f0544cffc4d61e6642013dfd42651f88fed2d86489d1486b176d52b,True,0,True
+0.8.0,ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip,zip,11051942,2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd,True,39,
+0.8.0,ES-M02-A01_PRIVATE_landprice_surface_report_v0.8.0.html,html,1921565,58988e7753819b76692291d2ec82043e9b7f8937115b9a0c2c7f250760f32659,True,0,True
