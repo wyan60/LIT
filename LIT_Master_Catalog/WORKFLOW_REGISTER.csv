@@ -22,3 +22,4 @@ ES-M02-A01-W01,0.8-preflight,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenan
 ES-M02-A01-W03,1.0,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/CLOSEOUT_RUN_MANIFEST.json,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/FREEZE_ACCEPTANCE.md,frozen_inventory_no_recalculation
 
 ES-M02-A02-W01,0.1,ES-M02-A02,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.md,diagnostic_REUSE_frozen_surface_no_formal_approval
+ES-M02-A03-W01,0.1,ES-M02-A03,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.md,diagnostic_REUSE_A02_H27_no_production_approval
