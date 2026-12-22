@@ -1,0 +1,32 @@
+{
+  "stage": "ES-M02-A01",
+  "version": "DM01-1.0",
+  "scripts_and_logs_sha256": [
+    "04500c6d9a2d15842c69d5301f74f9635b8d700526f73e7fb1b73b281afea852  audit_inventory.py",
+    "f66451be7e4821770e036734cfbfdbe96de800a04b1b6e66c606500954435059  build_catalog.py",
+    "8965b7cbb232221a3d39c8d61bbf09bbe22ca29bf5a09c1bd8335361d388db9d  build_catalog_r1.py",
+    "f71177fe3515e56598dbfc8dc9044e6db6ec697c89a83e1bcce6621395c8211d  package_closeout.py",
+    "2eba38ef61ae9dcd582373c08127058ed4f40f2305ff9a562b194ac1ede0a4c3  audit_inventory.log",
+    "5984e54aa01c26692e2b8370b2be88f5b04c69f6c1aabdce8e1052193b327862  build_catalog.log",
+    "5984e54aa01c26692e2b8370b2be88f5b04c69f6c1aabdce8e1052193b327862  build_catalog_r1.log",
+    "cad5108db844d7ec1e5304b48be4bcc3881f7698e8d63d86e3d1f511708abf20  package_closeout.log"
+  ],
+  "audit_inventory": {
+    "exit_status": 0
+  },
+  "build_catalog": {
+    "exit_status": 0,
+    "status": "superseded_by_R1"
+  },
+  "build_catalog_r1": {
+    "exit_status": 0
+  },
+  "package_closeout": {
+    "exit_status": 0,
+    "output": "static links 7 embedded svg 2\ninventory_disposition.png (960, 355)\nfrozen_workflow.png (960, 346)\nZIP verified members 52 recovered originals 15\nES-M02-A01_DM01_closeout_report_v1.0.html 108886 6936a6b63f2426c4c9ab2c7fa57e0d017bba3a97ebbdbd2b98a38b2869012b7b\nES-M02-A01_PRIVATE_DM01_recovered_intermediates_v1.0.zip 33351205 e42710217f41d722b11af41018d40aef6d8a091efa3f9df8a6fe1f1817f122e8"
+  },
+  "private_log_locator": "Supplement ZIP scripts/; package log output in this manifest (created after ZIP close); private audit receipts in audit_private/",
+  "library_readback": "PASS",
+  "automation": "paused ES-M02-A01 only after user freeze",
+  "no_gis_processing": true
+}
