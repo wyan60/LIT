@@ -1,0 +1,8 @@
+id,test,expected,status
+"T-M01","Context transfer","Click valid 10m cell → ask; location, grid key, zone, layers, scenario correctly bound","Not run"
+"T-M02","Read only evidence","Explain Fine15 selection and supply source/uncertainty; do not change any baseline","Not run"
+"T-M03","Reuse first","Request landscape diversity → choose registered reference or existing computation; no code regeneration","Not run"
+"T-M04","Reject incompatible","Request 2015/2017 and unit mismatch → explicit mismatch/hold, no silent aggregation","Not run"
+"T-M05","Candidate coefficient","Scenario override shows temporary values and diagnostic status; baseline unchanged","Not run"
+"T-M06","Human knowledge gate","No saved claim until researcher saves; preserve proposed claim + evidence + decision history","Not run"
+"T-M07","Reverse trace","From answer to source asset, method, coefficient version, run evidence, limits","Not run"
