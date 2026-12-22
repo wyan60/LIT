@@ -31,3 +31,6 @@ ASSET_REGISTER、LOCATION_REGISTER、CATALOG_REGISTER、DEPENDENCY_REGISTER、OP
 
 ## 必須入口
 LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.md) を必ず参照する。[データセット台帳](DATASET_REGISTER.csv) と [研究原典台帳](REFERENCE_REGISTER.csv) を用途に応じて検索する。
+
+## 起動時の入口
+新規LITチャットでは本READMEと[管理規程](MANAGEMENT_POLICY.md)のみを初回参照し、必要な台帳へ選択的に進む。全件走査不要。[データセット台帳](DATASET_REGISTER.csv)・[研究原典台帳](REFERENCE_REGISTER.csv)。
