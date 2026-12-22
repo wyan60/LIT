@@ -30,3 +30,4 @@ LIT-DM02-001,DM02-1 三層アーキテクチャ既存資産対応マトリクス
 LIT-DM02-002,DM02-2 Phase1 GEE and Phase2 local code locator inventory,Phase3-6,v0.1,inventory_registered,100_GitHub_blob_locators_P1_64_P2_36_live_execution_HOLD
 LIT-DM02-004,DM02-4 Cross-layer interface matrix and validation gates,Phase3-6,v0.1,design_candidate,13_interface_rows_10_gates_GitHub_readback_pending
 LIT-DM02-KC-001,Knowledge-centered AI Dialogue design principle,Phase3-6,v0.1,design_principle_approved,GitHub_document_diagram_review_pending
+LIT-DM02-DIA-001,DM02-5 Minimum AI Dialogue Architecture,Phase3-6,v0.1,design_candidate,GitHub_artifact_readback_pending
