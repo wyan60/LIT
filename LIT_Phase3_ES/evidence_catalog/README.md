@@ -157,3 +157,5 @@ A02/A03/PR03訂版/A04統合、12指標27組合せ、3系列の総量保存。10
 **EV03A v0.1（2026-12-22）**：ユーザー要請により地価代理×水田・旧畑作・施設農業を比較。30地価分布、66関連、96型別行、47チェック。農業機能対象面積加重の立地地価、公式由来限定、対象面積当たり原単位を分ける。原単位一定の場合は相関未定義、旧畑作部分適用保留。農地実取引や利益・因果を推定しない。 [MD](maintenance/ES-M02-EV03A_agriculture_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-EV03A_agriculture_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](maintenance/ES-M02-EV03A_agriculture_v0.1/RUN_MANIFEST.json)。
 
 **EV-DM01 v1.0（2026-12-22）**：EV01–EV03Aの検証方法・結果・解釈を総括。4工程の617機械＋8 GIS検証（延べ数）、28知識候補、16人間判断、10改善・次工程課題、原図版25点。今回67原本照合、Private ZIP61memberと2 Library回読一致。ユーザーは説明可能性検証を一区切りと判断、独立精度と科学採用は保留。基準シナリオ＋オンザフライのViewer方針のみ承認、EV04未着手、上流計算不変。 [MD](maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_JA.md)・[図版HTML](maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_JA.html)・[人間判断](maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/HUMAN_DECISIONS.csv)・[Viewer方針](maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VIEWER_REQUIREMENTS.md)。
+
+**PR-03 表示名 v1.0.1**：露地畑作（表示名のみ。暫定等の状態は原単位DBへ分離）。内部識別子・旧版・係数不変。[表示名ポリシー](maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/DISPLAY_LABEL_POLICY_v1.0.1.json)。

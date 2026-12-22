@@ -1,0 +1,2 @@
+decision_id,scope,user_interpretation_or_decision,status,handling
+HD17,PR03,表示名は露地畑作のみ 暫定等の状態は原単位DBで管理,APPROVED_DISPLAY_LABEL,計算識別子・既存成果は保存し今後のViewer・報告・図表に適用

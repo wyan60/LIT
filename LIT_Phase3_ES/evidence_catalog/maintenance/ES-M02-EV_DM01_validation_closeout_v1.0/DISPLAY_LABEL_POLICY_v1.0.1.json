@@ -1,0 +1,35 @@
+{
+  "version": "1.0.1",
+  "date_JST": "2026-12-22",
+  "decision_id": "HD17",
+  "indicator_id": "PR-03",
+  "existing_calculation_key": "PR03_FieldLegacy",
+  "display_label_ja": "露地畑作",
+  "deprecated_display_labels": [
+    "旧畑作",
+    "露地畑作（暫定推計）"
+  ],
+  "scope": [
+    "Viewer",
+    "future reports",
+    "future charts"
+  ],
+  "coefficient_metadata": {
+    "managed_in": "coefficient DB / evidence catalog",
+    "fields": [
+      "coefficient ID",
+      "version",
+      "approval status",
+      "coverage",
+      "source and year",
+      "limitations"
+    ],
+    "not_in_display_label": true,
+    "available_in_details": true
+  },
+  "preserve_existing_calculation_id": true,
+  "preserve_archival_reports": true,
+  "upstream_recalculation": false,
+  "viewer_implementation": false,
+  "scientific_approval": false
+}
