@@ -1,0 +1,11 @@
+gate_id,gate_name,acceptance_condition,on_failure,phase
+"G01","Identity and version","Every cross-layer asset reference resolves to registered ID and version","fail_closed","Required"
+"G02","Spatial congruence","CRS/grid/mask/spatial unit compatible or explicit versioned crosswalk","fail_closed","Required"
+"G03","Temporal congruence","Observation period/reference year and output year not implicitly merged","flag_or_block","Required"
+"G04","Units and denominator","Dimensional check and compatible numerator/denominator; raw vs approved unit","fail_closed","Required"
+"G05","Scientific/approval status","Candidate, diagnostic and approved results remain distinguishable","limit_to_diagnostic","Required"
+"G06","Access and license","Tool identity and output publishing comply with access, license and private asset policy","fail_closed","Required"
+"G07","Lineage and evidence","Run output links to input, code, config, environment, evidence and decision","HOLD_when_incomplete","Required"
+"G08","Reuse decision","Fingerprint match implies REUSE; dependent change UPDATE; missing NEW; unapproved HOLD","no_forced_recompute","Required"
+"G09","Scenario isolation","Viewer override cannot change baseline registry; baseline and override separately versioned","fail_closed","Required"
+"G10","Viewer explanation","Every shown metric returns validity, source, partial coverage and provenance","flag_or_block","Required"
