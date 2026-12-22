@@ -11,3 +11,9 @@ Research evidence and model development for the Landscape Intelligence Toolkit (
 **Data policy:** Restricted source microdata (including DECC individual records) must not be committed. Derived aggregate statistics and methods can be recorded after release and re-identification review. A recorded coefficient is not automatically a scientifically approved coefficient.
 
 Catalog initialized 2026-12-21.
+
+
+## Cross-phase architecture (2026-12-22)
+- [Master Catalog](LIT_Master_Catalog/README.md)
+- [DM01 technical report](reports/DM01_Asset_Knowledge_Computation_Report_v1.0.md)
+- [Cross-phase specification v0.6 — supplement to Phase2 v0.5](specifications/LIT_Cross_Phase_Specification_v0.6.md)
