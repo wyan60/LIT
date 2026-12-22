@@ -1,0 +1,102 @@
+{
+  "checkpoint": "ES-M02-DM01-CHECKPOINT-001",
+  "version": "1.0",
+  "content_commit": "4f965baa90368afec2e177e8bf3929ec8eb45a33",
+  "base_commit": "c49101a0ee2b50d41177ccc8856aecd3c1eb0bf6",
+  "git_path_readback": [
+    {
+      "path": "LIT_Master_Catalog/ASSET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/AUDIT_LOG.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/DATASET_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/LOCATION_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/README.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/RUN_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/SCRIPT_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Master_Catalog/WORKFLOW_REGISTER.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/README.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/ARCHIVE_INDEX.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/RUN_MANIFEST.json",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/STAGE_REGISTER_COUNTS.csv",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/TECHNICAL_REPORT_JA.html",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/TECHNICAL_REPORT_JA.md",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/build_inventory_report.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/config.json",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/development_checkpoint.svg",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/inventory.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/inventory.py",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/package_checkpoint.log",
+      "exact": true
+    },
+    {
+      "path": "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_checkpoint_v1.0/package_checkpoint.py",
+      "exact": true
+    }
+  ],
+  "new_library_artifact_readback": "2 files exact bytes and SHA",
+  "existing_inventory": "17 current metadata and prior readback copies SHA match, 8 ZIP CRC match",
+  "new_report": "7 private original embedded figures; public schematic; external targets checked against existing repo, local linked files included; actual browser rendering HOLD",
+  "no_upstream_recalculation": true,
+  "scientific_acceptance": "pending",
+  "notes": "No fresh download of the 17 existing files; no Mac/Drive direct inspection."
+}
