@@ -167,3 +167,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 既存Phase1 P1-03e/04e1監査JSON、Phase2 Technical Report III v1.1/IV、ENV-07e1実行ログ・summary・生成コード保存所在、ENV-07f1既存buildログと利用者ブラウザ合格記録を選択回読。6工程の過去証跡と未確認を分離して登録。P1-03eのExportタスク生成時点は登録保留だが後続Asset Catalogに登録記録あり（時系列として併記）。
 - 過去のPhase2 07e1–07e4比較96,624行・1,792,075属性・不一致0は歴史的成果であり今回再実行していない。Mac現在環境・GEEライブ・新規DM-T08/T09試験、科学的受入はHOLD。変更・再計算なし。
 - [証跡CSV](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_MATRIX_v0.3.csv)、[MD](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.md)、[図版HTML](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_REPORT_v0.3.html)、[図原本](DM02_Computational_Inventory_v0.1/REPRODUCIBILITY_EVIDENCE_DIAGRAM_v0.3.svg)。
+
+
+## 2026-12-22 DM02-3 Method–Implementation整理 v0.1
+- Script208・Run175・Workflow37・Computation76行の現行台帳を選択検索し、Phase1/2代表工程の既存ID該当なし（履歴行を含む、全面のID体系受入ではない）。共通Method4候補、Viewer packaging Workflow1候補、GEE/LocalのImplementation関連7行を保存。既存ES計算台帳は不変。
+- 多様性のGEE/Local、隣接4近傍のGEE/Localの対応を提案。GEEライブとMac実再実行は未確認、正式Methodへの昇格は保留。凍結データ・コードの再実行なし。
+- [Method CSV](DM02_Computational_Inventory_v0.1/METHOD_CANDIDATES_v0.1.csv)・[実装関係CSV](DM02_Computational_Inventory_v0.1/METHOD_IMPLEMENTATION_LINKS_v0.1.csv)・[MD](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.md)・[HTML](DM02_Computational_Inventory_v0.1/METHOD_ARCHITECTURE_REPORT_v0.1.html)・[SVG](DM02_Computational_Inventory_v0.1/DM02_3_METHOD_IMPLEMENTATION.svg)。
