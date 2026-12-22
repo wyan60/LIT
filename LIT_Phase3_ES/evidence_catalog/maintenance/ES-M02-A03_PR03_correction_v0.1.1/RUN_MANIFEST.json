@@ -1,0 +1,36 @@
+{
+  "stage": "ES-M02-A03",
+  "version": "0.1.1",
+  "date_JST": "2026-12-22",
+  "workflow": "ES-M02-A03-W01 correction",
+  "run_id": "ES-M02-A03-R-PR03-CORR",
+  "script": "correct_pr03.py",
+  "config": "config.json",
+  "input_manifest": "INPUT_MANIFEST.json",
+  "command": "python ES-M02-A03_PR03_correction_v0.1.1/correct_pr03.py ES-M02-A03_PR03_correction_v0.1.1",
+  "exit_status": 0,
+  "files": {
+    "correct_pr03.py": "fa9cf8cb965d8b33906b7c2580c604906f22f9385dabd9e72d4075561ecf7cd4",
+    "CORRECTION_JA.html": "b105e5a2fc5b96d5c7c24dd64263fd5e825433a4bd52c29ffc9833132314ba97",
+    "config.json": "568e349c399990a7a53c76f8400f8140c75c3c7a39e9d6464f47e167cb894ce5",
+    "CORRECTION_JA.md": "de6a7b62289d633a42728af4c519dc6457cdadc5cb0120ed01b27e044b2b34ae",
+    "INPUT_MANIFEST.json": "336ccc4cb9a845aa144614b43e4c70d856ebb81c6a48d535b564558d0cc88a2f",
+    "PR03_RULE.svg": "1da91f9f0c9568ba190cc07bc47376f24399c4b486d6db47d40d05077b326afe"
+  },
+  "private_log_sha256": "0c5ba659d5ae862a3150668ad4bd8829d5a37c776c9bc3959964ce71f5d4f1b5",
+  "private_artifacts": {
+    "ES-M02-A03_PRIVATE_PR03_correction_v0.1.1.html": "51bd8ec7eddec18f6d4c8f9e0449f17b8f951ded5983406e244b23b8ef8edf6d",
+    "ES-M02-A03_PRIVATE_PR03_correction_v0.1.1.zip": "486097d4a9d51dda9602d255df95d906941ebc6d2a21c2e9297daef8589d23af"
+  },
+  "private_readback": "byte_equal_zip_crc_html_png_checked",
+  "validation": {
+    "six_aggregation_paths": "pass",
+    "replacement_raster_readback": "pass",
+    "input_hashes_unchanged": "pass",
+    "html_static_and_embedded_image": "pass",
+    "browser_render": "not tested",
+    "scientific_coefficient_approval": false
+  },
+  "scope": "Only PR03 corrected; old PR03 denominator obsolete; remaining A03 outputs unchanged; no reruns A01/A02 or other PR. Old coefficient retained nonadditive pending registration.",
+  "previous_register_commit": "07a85d89db04101cf30f53b0dc9e751fbf6d99b3"
+}
