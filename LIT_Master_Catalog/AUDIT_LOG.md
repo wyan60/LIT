@@ -189,3 +189,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - ユーザー判断：GeoAIはボトムアップ表現学習とトップダウン経験学習を統合し、地理的目的・認知・経験が問題設定と方法選択を方向づける。LITは結果を表示するだけでなく、対話を通じて問い・分析・解読・反例検証・人間判断・知識更新を実現する。
 - [MD](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.md) [図版HTML](DM02_Knowledge_Dialogue_Principles_v0.1/DESIGN_PRINCIPLE.html) [SVG](DM02_Knowledge_Dialogue_Principles_v0.1/DUAL_LEARNING_DIALOGUE.svg)を新規保存。L1/L2/L3・既存DM02-4契約の拡張方針とし、Knowledge CoreとAI Dialogue Engineは分離。計算資産、原単位DB、既存Viewerは変更なし。AI対話の実装・ブラウザ受入は未実施。
 
+
+## 2026-12-22 DM02-5 最小AI Dialogue設計 v0.1
+- Phase2 Ontology READMEおよび技術報告II・Knowledge Coreの既存状態と、Knowledge-centered AI Dialogue原則、DM02-4契約を選択照合。薄いDialogue Adapterを介しViewerと既存Coreを再利用。6対話インターフェース・7最小受入試験を設計し、MD・図版HTML・独立SVGを保存。
+- 自動的な知識承認・全会話保存・複数Agent・グラフDB移行・サーバー新設を初期対象外とする。既存Phase2/Phase3資産・コード・原単位・数値の変更なし。新AI実装・実ブラウザ試験なし。
+- [対話契約](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_CONTRACT_v0.1.csv) [受入試験](DM02_AI_Dialogue_Minimal_v0.1/ACCEPTANCE_PLAN_v0.1.csv) [MD](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/TECHNICAL_REPORT_JA.html) [図原本](DM02_AI_Dialogue_Minimal_v0.1/MINIMAL_DIALOGUE_ARCHITECTURE.svg)。
+
