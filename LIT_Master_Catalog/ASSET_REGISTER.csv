@@ -36,3 +36,4 @@ LIT-DM02-DIA-PILOT-002,DM02-5 read-only Knowledge Core lookup pilot,Phase3-6,v0.
 LIT-DM02-DIA-PILOT-003,DM02-5 evidence-bounded explanation packet Pilot C,Phase3-6,v0.1,prototype_not_integrated,synthetic_fixture_5_tests_PASS_GitHub_readback_pending
 LIT-DM02-DIA-PILOT-004,DM02-5 Pilot D synthetic vertical contract integration,Phase3-6,v0.1,prototype_mobile_design_actual_mac_hold,GitHub_source_static_readback_only
 LIT-DM02-UX-001,DM02-6 Conversational Research Viewer UX,Phase3-6,v0.1,design_proposal_mobile_discussion,GitHub_MD_HTML_SVG
+LIT-DM02-RESULT-001,Five linked representations with shared research context,Phase3-6,v0.1,approved_design_not_implemented,GitHub_MD_HTML_SVG
