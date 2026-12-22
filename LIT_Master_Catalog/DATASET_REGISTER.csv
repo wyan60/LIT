@@ -38,3 +38,6 @@ LIT-ES-M02-A02-D01,LIT-ES-M02-A02-001,GH被覆率面積格子（非公開）,LIT
 LIT-ES-M02-A02-D02,LIT-ES-M02-A02-001,16景観区分候補GH50/GH75およびポリゴンID（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::candidate rasters,threshold_not_approved
 LIT-ES-M02-A02-D03,LIT-ES-M02-A02-001,同質景観候補ポリゴン2案（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::homogeneous_polygons_candidates_PRIVATE.gpkg,14519_valid_total_across_two_alternatives
 LIT-ES-M02-A02-D04,LIT-ES-M02-A02-001,Z03×16区分と区分別・Z03別経済代理集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json::fractional tables,conditional_unit_and_rate_hold
+LIT-ES-M02-A03-D01,LIT-ES-M02-A03-001,H27市町所属格子と用途別面積・条件付き金額ラスタ（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,raster_readback_pass_unique_municipality_12_overlap_hold
+LIT-ES-M02-A03-D02,LIT-ES-M02-A03-001,PR9シナリオZ03・景観16・同質ポリゴン・市町集計（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,six_paths_conservation
+LIT-ES-M02-A03-D03,LIT-ES-M02-A03-001,H27×Fine15用途面積クロスウォーク（非公開）,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json,center_class_not_full_geometry_intersection
