@@ -136,4 +136,6 @@ A02/A03/PR03訂版/A04統合、12指標27組合せ、3系列の総量保存。10
 ### A05実用性評価設計補遺（2026-12-22）
 ユーザー確認の授業原則：ストック（貯金）とフロー（利息）の循環の持続可能性を評価。実装解釈、次の説明仮説、時系列検証条件を [MD](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.1.html) に記録。既存計算・係数・採否は未変更。
 
-**A05実用性設計補遺 v0.2（現行）**：フローの一部をストックへ還元し蓄積を増やす循環と、通常のフロー利用、過剰取り出しによるストックの消費・劣化・破壊を区別。 [MD](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.html)・[図版原本](maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_cycle_v0.2.svg)。v0.1を履歴保存、計算・係数は無変更。
+**A05実用性設計補遺 v0.2（履歴）**：フローの一部をストックへ還元し蓄積を増やす循環と、通常のフロー利用、過剰取り出しによるストックの消費・劣化・破壊を区別。 [MD](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.html)・[図版原本](maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_cycle_v0.2.svg)。v0.1を履歴保存、計算・係数は無変更。
+
+**A05実用性設計補遺 v0.3（現行）**：ユーザー授業図を参考に再生可能な供給力・需要・オーバーシュートの比較を追加。既存循環図・収支を保持、正式EF/BC勘定は未実施、原図は非公開。 [MD](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.md)・[図版HTML](maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.html)・[新規模式図SVG](maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_supply_demand_v0.3.svg)。

@@ -84,3 +84,6 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 A05 ストック・フロー図版修正 v0.2
 - ユーザー指摘：フローの一部を戻せば蓄積を増やせる。取りすぎるとストック消費・劣化・破壊。通常のフロー利用からストック取り崩しを分離、収支により蓄積変化を説明。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.2.html)・[SVG](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_cycle_v0.2.svg)。旧版保存、実ブラウザ表示未検証、新規計算・係数採択なし。
+
+## 2026-12-22 A05 ストック・フロー図版補遺 v0.3
+- ユーザー提供の授業図を参照し、再生可能な供給力と需要、オーバーシュートを別の比較図として追加。原図のGitHub転載なし、出典表示のみ記録（原典未確認）。 [MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.md)・[HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/STOCK_FLOW_DESIGN_v0.3.html)・[SVG](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/stock_flow_supply_demand_v0.3.svg)。既存計算・係数・採否無変更、正式EF/BC勘定未実施、実ブラウザ表示未検証。
