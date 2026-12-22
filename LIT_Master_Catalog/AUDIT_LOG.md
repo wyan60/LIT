@@ -227,3 +227,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 DM02-6 AI対話UI の追認
 AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定モードでなく選択可能な質問ヒントとして扱う。自由質問を優先し、会話中の分析目的の転換を許す。内部Pilot A-Dとは区別。UX設計資料MD・HTMLへ追記。既存ViewerやCoreの実装変更なし。
+
+## 2026-12-22 DM02 五つの連動表現の基本設計決定
+- ユーザー明示採用：地図／図表／知識グラフ／解釈／根拠・履歴を共通研究Contextで相互連動。単独の五画面並列としない。KGの正本はKnowledge Core、AIは利用者、Viewerは必要部分を表現。
+- [MD](DM02_Linked_Representation_v0.1/DESIGN_DECISION_JA.md) [HTML](DM02_Linked_Representation_v0.1/DESIGN_REPORT_JA.html) [SVG](DM02_Linked_Representation_v0.1/FIVE_LINKED_REPRESENTATIONS.svg)を新規記録。既存原単位・計算・Phase2 Viewer・DBの変更なし。実装・Mac・ブラウザ受入はHOLD。
