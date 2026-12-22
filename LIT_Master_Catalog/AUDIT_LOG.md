@@ -212,3 +212,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 合成fixtureの単体試験5件は隔離ローカルPythonでPASS（根拠なしの保留、明示証拠保持、不一致拒否、候補不正承認拒否、出典欠落拒否）。実DB/Viewer/AIの統合や科学的正確性は未検証。知識DB書込・上流再計算なし。
 - [コード](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/explanation_packet.py) [テスト](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/test_explanation_packet.py) [MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.md) [図版HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_explanation_v0.1/EXPLANATION_GATE.svg)。
 
+
+## 2026-12-22 DM02-5 Pilot D：合成縦断契約とモバイル運用
+- Phase2 Knowledge正本の既存所在 ~/LIT_Environment_Backup/ENV-07c5_20261217_204548_8Dr0i2/lit_fujisawa_knowledge.sqlite、記録SHA6cb1ad4748c297e3138fe3c6a5ffda6acd9227c6bb01192781571aafa11404fd を既存Catalog/報告で照合。現在のMac実体へは接続不可。Driveで同名探索は該当なし。
+- Pilot Aの契約と同形式の合成Context、Pilot B辞書検索、Pilot C説明制限を結ぶrunnerを新規保存。合成データ試験は実Mac/JS/AI縦断試験の代替ではない。ユーザーはスマートフォンから対話中のためMac操作・ブラウザ実機を要求せずHOLD。
+- [Runner](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/vertical_pilot.py) [MD](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_AI_Dialogue_Minimal_v0.1/pilot_vertical_v0.1/VERTICAL_FLOW.svg)。新規実データ演算なし。
+
