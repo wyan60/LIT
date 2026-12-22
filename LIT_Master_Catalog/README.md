@@ -147,3 +147,7 @@ DM02-6 AI対話UX補足（2026-12-22）：AI対話は単一の機能群。A〜D�
 
 ## DM02 5つの連動表現・共通研究Context（2026-12-22、ユーザー承認）
 LITの基本表現構成を①地図、②図表、③知識グラフ、④解釈、⑤根拠・履歴の相互連動とし、共通研究Contextにより同期。KGはKnowledge Coreの正本・意味関係の検索と、Viewerの部分グラフ描画を分離。自由質問・任意の質問ヒントは単一AI対話機能群から利用。 [設計決定MD](DM02_Linked_Representation_v0.1/DESIGN_DECISION_JA.md)・[図版HTML](DM02_Linked_Representation_v0.1/DESIGN_REPORT_JA.html)・[SVG](DM02_Linked_Representation_v0.1/FIVE_LINKED_REPRESENTATIONS.svg)。実画面の連動・科学的受入は未実施。
+
+
+## Phase3-6 P6-01 共通契約草案（2026-12-23）
+5領域（Viewer・LIT統合・知識グラフ・原単位DB・Tool Layer）の接続境界、既存ID維持、係数の非破壊シナリオ変更、Tool成果の受入gate、P6-T01〜07試験案を整理した設計草案。既存実装・係数・計算値は変更しない。DM02の5つの連動表現と共通研究Contextの決定に反しないよう、次版でContextインターフェースを明示する。[仕様MD](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.1.md)・[図版HTML](../specifications/LIT_Phase3_P6-01_Common_Contract_v0.1.html)。実装・受入試験は未実施。
