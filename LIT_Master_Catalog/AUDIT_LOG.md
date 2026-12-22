@@ -145,3 +145,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 
 ## 2026-12-22 EV-DM01 表示名判断 HD17
 - ユーザー決定：PR-03表示名を「露地畑作」のみに統一、暫定等は係数DBの状態メタデータで管理。既存ID・係数・原報告は凍結。EV04未実装。[追記](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/INTERPRETATION_ADDENDUM_v1.0.1.md)。
+
+## 2026-12-22 DM02-1 3層構成と既存資産対応
+- ユーザー承認: L1 Tool (GEE / local / Road Price Toolkit)、L2 Core (Data / Knowledge / Coefficient DB / Computation)、L3 Application (Viewer / ES / Nexus)。GEE実体の所在とL2論理管理を分離。
+- GitHubのPhase1 GEE Asset Catalog v01、Phase2仕様v0.5、Master Catalog 4演算台帳・専門ES係数台帳を選択的に参照。13行の初期Asset Matrixを作成し、技術報告MD+図版入りHTML+SVG原本を保存。上流再計算なし。GEE/Mac実体直接確認なし、科学的・実ブラウザ受入は未実施。
+- [CSV](DM02_Architecture_v0.1/ARCHITECTURE_ASSET_MATRIX.csv) [MD](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.md) [HTML](DM02_Architecture_v0.1/TECHNICAL_REPORT_JA.html) [SVG](DM02_Architecture_v0.1/LIT_3L_ARCHITECTURE.svg)。既存内容・既存台帳行の削除・上書きなし。DM02-2でGEE ScriptsとPhase2 operationsの選択的照合を行う。
+
