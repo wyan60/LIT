@@ -155,3 +155,9 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## 2026-12-22 DM02-2 計算コード所在棚卸し v0.1
 - GitHub noteのPhase1 6 scriptsディレクトリの64実ファイル、Phase2 scriptsの36実ファイル、合計100ファイルをContents APIから取得し、パスとGit blob SHAを記録。GEEとMacの実体実行・独立SHA256・Runログを検証したわけではない。
 - [登録CSV](DM02_Computational_Inventory_v0.1/CODE_LOCATOR_REGISTER.csv)、[報告MD](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.md)、[図版HTML](DM02_Computational_Inventory_v0.1/TECHNICAL_REPORT_JA.html)、[図原本](DM02_Computational_Inventory_v0.1/DM02_2_CODE_INVENTORY.svg)。既存資産・計算結果の再実行／変更なし。Phase1のGEE Code EditorとPhase2 Mac operationsの未登録全数は継続HOLD。
+
+
+## 2026-12-22 DM02-2 v0.2 代表計算6件のコード・証跡照合
+- GitHub原本からP1-03e景観分類監査、P1-04d1構成/多様性、P1-04d2隣接、P2-07e1ローカル多様性再現、P2-07e6任意領域、P2-07f1 MapLibre生成コードを確認。P1-03e監査PASSとP1-04e1統合監査PASSの歴史的報告を回読。GEE実体、Mac実行、当時Export実行完了の全履歴は独立確認していない。
+- 同一演算方法に複数実装があること、Phase2 Shellの内包Python/JSを単体Shellだけで管理しないことを設計課題として抽出。上流計算再実行なし、正式Computation台帳への未検証昇格なし。
+- [6工程CSV](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_GAPS.csv)・[MD](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.md)・[図版HTML](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_REPORT_v0.2.html)・[SVG](DM02_Computational_Inventory_v0.1/REPRESENTATIVE_LINEAGE_DIAGRAM_v0.2.svg)。
