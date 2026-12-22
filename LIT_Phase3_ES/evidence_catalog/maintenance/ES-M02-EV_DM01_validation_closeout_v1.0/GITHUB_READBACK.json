@@ -1,0 +1,197 @@
+{
+  "stage": "ES-M02-EV-DM01",
+  "version": "1.0",
+  "date_JST": "2026-12-22",
+  "commit": "5111c07b5ad0a2d8e295d20ffd7283a610058751",
+  "parent": "5234f8c113870fac6e8c4735da8d1871f5e76d8b",
+  "files_verified": 34,
+  "all_blob_and_content_equal": true,
+  "main_update": true,
+  "main_checks": {
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/HUMAN_DECISIONS.csv": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VIEWER_REQUIREMENTS.md": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_JA.html": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json": true,
+    "LIT_Master_Catalog/ASSET_REGISTER.csv": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/STAGE_INDEX.csv": true,
+    "LIT_Master_Catalog/LOCATION_REGISTER.csv": true,
+    "LIT_Master_Catalog/OPEN_ISSUES.csv": true,
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/IMPROVEMENT_QUEUE.csv": true
+  },
+  "files": {
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VIEWER_REQUIREMENTS.md": {
+      "sha": "b27594eb26c1869c5da04e5f4def08880108349f",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_JA.md": {
+      "sha": "64b83c2bb413c3964a6352102a2a7e12b00d819d",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/validation_flow.svg": {
+      "sha": "5e0f114481b1a1c9efc28755f142a3192cefcffe",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/STAGE_INDEX.csv": {
+      "sha": "06a02c99d5306f2ec733d06bab6a653cdb85cb65",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/KNOWLEDGE_CANDIDATES.csv": {
+      "sha": "a26ee20381d557f4ff0eee18a7bde847779bc598",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/IMPROVEMENT_QUEUE.csv": {
+      "sha": "027c2d06c4ab82992d9cdcbd31bb93e6f18376d9",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/REPORT_QA.json": {
+      "sha": "5b29be7e536371bfdde53b60d127f7899292558a",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/package_results.py": {
+      "sha": "9a7698d42187fb0a7d74c25eaf3c6cad4ec7ddc2",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/INPUT_MANIFEST.json": {
+      "sha": "28c4046f4cca8a7b5eef370303e998eb28946e74",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/DATASET_REGISTER.csv": {
+      "sha": "3c0a49ec4acbdbabc66032f26a9d86cf34edb695",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/config.json": {
+      "sha": "58b833e8c33e44a44d371daf135dadd8fa1245bf",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/make_report.log": {
+      "sha": "1f208e4d7f3a9084b20c3c0c2a9fa73a349f2e4b",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/collect_sources.log": {
+      "sha": "b70a97fb4629cd28167fdcb04f7fae24ddcda305",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/ASSET_REGISTER.csv": {
+      "sha": "4f3059b13de2a38c26fbf1f37c9c935a50d1f076",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/README.md": {
+      "sha": "7e21daba542c34224347953a821c2398a22f4cd5",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/make_report.py": {
+      "sha": "1b1ee2e299773ed002f57a1b4ad440c515388830",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/OPEN_ISSUES.csv": {
+      "sha": "b4d5924ac892de9ee1ea26b84593df1576556fc0",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_JA.html": {
+      "sha": "197fb9b9dd495f2e0528883a4de1d828b0110c2e",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VALIDATION.json": {
+      "sha": "b37f6d09bc8e91d90de456f86a818d9384689f81",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/TECHNICAL_REPORT_BODY_JA.md": {
+      "sha": "38e40891912650438f2b9665a2213d87a384d67a",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/COMPUTATIONAL_ASSET_REGISTER.csv": {
+      "sha": "d105bc022a4ea2990ee2c89ae6af50c71e8faca1",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/RUN_REGISTER.csv": {
+      "sha": "d0e93e251bbcf900a942ffb25536bfdd3b63434d",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/collect_sources.py": {
+      "sha": "67cbce4781fedbfcd984d85a025f8ff9e024dcde",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/WORKFLOW_REGISTER.csv": {
+      "sha": "ba35be57882a8935b86b0d5e8b2c9a34a992ddaf",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/OPEN_ISSUES.md": {
+      "sha": "ad1ecdd30b769da2483fcd96179f0f7daad547fa",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/AUDIT_LOG.md": {
+      "sha": "293af7f8ba954f0b1e6ca8d5ac49402d83d34edd",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/DECISIONS.md": {
+      "sha": "b98522c0b2934e97e297422b12f7801751ca8ac9",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json": {
+      "sha": "72b4ab56debf278fd645744e4906c3fa7a112e8b",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/LOCATION_REGISTER.csv": {
+      "sha": "567bf944db7d2cb8af4d58d03e15cb20a58eb126",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/README.md": {
+      "sha": "0055507dcfa74ff1f2096698fc1a219a09b3858f",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Master_Catalog/SCRIPT_REGISTER.csv": {
+      "sha": "4e02c627d80b13d3403ef23a60c4484bf8fa3304",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/package_results.log": {
+      "sha": "8e64a09774e36eb071076737c3ee3ec0bc1377d5",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/HUMAN_DECISIONS.csv": {
+      "sha": "6c1b198721c32e9e8ce6b3e9c95b8a953d6ef711",
+      "content_equal": true,
+      "blob_equal": true
+    },
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/PROGRESS.md": {
+      "sha": "2f123367895e047605c6cca53ebae6e6ba7fe8fb",
+      "content_equal": true,
+      "blob_equal": true
+    }
+  },
+  "private_artifacts": "2 byte-equal Library; 61 archive members SHA verified",
+  "scientific_approval": false,
+  "browser": "NOT_VERIFIED",
+  "EV04_started": false
+}
