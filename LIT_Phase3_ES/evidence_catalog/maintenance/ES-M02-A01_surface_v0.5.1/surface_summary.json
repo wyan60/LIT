@@ -1,0 +1,76 @@
+{
+  "version": "0.5.1-diagnostic",
+  "roi_valid_cells": 167245,
+  "official_features_reused": 13882,
+  "image_review_count": 82,
+  "image_segment_count": 82,
+  "integrated_segments": 13964,
+  "img_conflicts_excluded": 0,
+  "image_clips_dropped": 0,
+  "municipal": {
+    "14205": {
+      "roi_cells": 115833,
+      "provisional_value_cells": 115833,
+      "missing_cells": 0,
+      "source_segments": 13882,
+      "distance_median_m": 17.22621894111962,
+      "distance_p90_m": 52.49698913667883,
+      "within_m_diagnostic_counts": {
+        "25": 74903,
+        "50": 102876,
+        "100": 113946,
+        "200": 115820,
+        "500": 115833
+      }
+    },
+    "14207": {
+      "roi_cells": 33232,
+      "provisional_value_cells": 33232,
+      "missing_cells": 0,
+      "source_segments": 16,
+      "distance_median_m": 285.51766937130714,
+      "distance_p90_m": 553.8039884971622,
+      "within_m_diagnostic_counts": {
+        "25": 666,
+        "50": 1674,
+        "100": 4475,
+        "200": 10925,
+        "500": 28537
+      }
+    },
+    "14215": {
+      "roi_cells": 4413,
+      "provisional_value_cells": 4413,
+      "missing_cells": 0,
+      "source_segments": 35,
+      "distance_median_m": 122.982717934195,
+      "distance_p90_m": 220.82505136801717,
+      "within_m_diagnostic_counts": {
+        "25": 377,
+        "50": 756,
+        "100": 1691,
+        "200": 3696,
+        "500": 4413
+      }
+    },
+    "14321": {
+      "roi_cells": 13767,
+      "provisional_value_cells": 13767,
+      "missing_cells": 0,
+      "source_segments": 31,
+      "distance_median_m": 152.8075184305071,
+      "distance_p90_m": 322.4329977581549,
+      "within_m_diagnostic_counts": {
+        "25": 839,
+        "50": 1952,
+        "100": 4312,
+        "200": 8922,
+        "500": 13767
+      }
+    }
+  },
+  "notes": "Prototype, not a formal price layer. Same display numeric scale, no multiplier assumed; official grid values reused bit-for-bit; positional candidate and OCR review unapproved. No accepted distance cutoff. Diagnostic distance scenarios are not adopted.",
+  "valued_cells": 167245,
+  "missing_cells": 0,
+  "formal_approved_price_cells": 0
+}

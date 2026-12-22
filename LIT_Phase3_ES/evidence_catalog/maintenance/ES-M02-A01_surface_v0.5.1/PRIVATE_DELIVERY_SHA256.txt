@@ -1,0 +1,2 @@
+4d784efa0c725169b49fda3aeccf820fe0a0f8ef923a36d41a090af708c14c51  ES-M02-A01_PRIVATE_landprice_surface_report_v0.5.1.html
+a18f2983470c870338f03b3c7d151c8483431ee310db3021d807b615999a8ada  ES-M02-A01_PRIVATE_landprice_surface_v0.5.1.zip
