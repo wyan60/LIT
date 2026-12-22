@@ -1,0 +1,17 @@
+{
+ "version":"0.3.0",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "candidate_vectors":"private_v03/color_vector/road_candidates_PRIVATE.gpkg",
+ "reconciliation":"private_v02/image_reconcile/output_v021/capture_candidate_manifest_PRIVATE.json",
+ "remosaic_placement":"private_v02/image_reconcile/remosaic_v021/remosaic_placement_manifest_PRIVATE.json",
+ "webp_png_checks":"private_v02/image_reconcile/output_v021/webp_png_byte_pixel_checks_PRIVATE.json",
+ "named_ocr":"private_v02/ocr/named/sweep/named_details_PRIVATE.json",
+ "named_aggregate":"ES-M02-A01_v0.2/ocr/named_ocr_aggregate.json",
+ "ebina_ocr":"private_v02/ocr/blind/blind_details_PRIVATE.json",
+ "ebina_zip":"private_inputs/ES-M02_Ebina_05.zip",
+ "search_radius_m":15,
+ "proximity_bands_m":[1,2,3,5,10,15],
+ "private_out":"private_v03/ocr_link",
+ "public_out":"ES-M02-A01_v0.3",
+ "notes":"Relative points transfer; named WebP coarse placement (4px quantization); Ebina exact WebP comparison to same-stem PNG, refined PNG mosaic location. Candidate line distances only; no official roads assigned and no price is adopted."
+}

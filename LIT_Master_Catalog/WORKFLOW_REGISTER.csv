@@ -1,3 +1,5 @@
 workflow_id,version,stage_id,manifest_locator,acceptance_ref,status
 ES-M02-A01-W01,0.1.1,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/WORKFLOW.md,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.1/TECHNICAL_REPORT_JA.html,diagnostic_executed_not_production_adopted
 ES-M02-A01-W01,0.2.1,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/WORKFLOW.md,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.html,diagnostic_executed_not_production_adopted
+ES-M02-A01-W02,0.3.0,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/TOOL_CONTRACT.md,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html,toolkit_diagnostic_partial_orchestration_not_production
+ES-M02-A01-W01,0.3.0,ES-M02-A01,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/PROGRESS.md,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html,incremental_diagnostic_only

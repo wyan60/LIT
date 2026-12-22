@@ -14,3 +14,5 @@ LIT-ES-M02-A01-D01,LIT-ES-M02-A01-001,10m診断raw・距離・Z03／Fine15二系
 LIT-ES-M02-A01-D02,LIT-ES-M02-A01-001,40原PNG再モザイク・支持数 raster（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,relative_pixel_support_no_absolute_validation
 LIT-ES-M02-A01-D03,LIT-ES-M02-A01-001,2026境界10m診断raw・最近傍距離・別属性距離余裕（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,80point_exact_and_private_readback_no_approved_price
 LIT-ES-M02-A01-D04,LIT-ES-M02-A01-001,OCR候補・選択目読標本・40条件Viewer診断（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,candidate_not_adopted_stub_pass
+LIT-ES-M02-A01-D05,LIT-ES-M02-A01-001,"新モザイク色線候補・細線・5,708候補vector（非公開）",../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,raw_NULL_private_readback
+LIT-ES-M02-A01-D06,LIT-ES-M02-A01-001,空間holdout位置診断・既存OCR候補371件の相対線対応（非公開）,../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,global_shift_rejected_no_price_or_road_approval

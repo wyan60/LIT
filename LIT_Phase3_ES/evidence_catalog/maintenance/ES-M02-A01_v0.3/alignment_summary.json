@@ -1,0 +1,114 @@
+{
+  "version": "0.3.0",
+  "inputs": [
+    {
+      "name": "remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+      "sha256": "8484c2ba9edbc835e21269ae9d3483ab84550908f46429e49edc3305e01e538c",
+      "bytes": 16636477
+    },
+    {
+      "name": "remosaic_pixel_support_DIAGNOSTIC_PRIVATE.tif",
+      "sha256": "36487bdd35d04366f0f512ed6ecfcadc15aa0d048b6585bb6d03065d9265b25c",
+      "bytes": 145224
+    },
+    {
+      "name": "official_lines_tkygrid_verified.gpkg",
+      "sha256": "7147bafd7ccf64ac58c84ed33a07348a66fe8b64ae329539eaa15d27546ae984",
+      "bytes": 3358720
+    },
+    {
+      "name": "blue_skeleton_PRIVATE.tif",
+      "sha256": "6941bc2017a4b63e19c77697fbb2de03470ff876693ebde0e5ce10ddc9a096e6",
+      "bytes": 300224
+    },
+    {
+      "name": "red_skeleton_PRIVATE.tif",
+      "sha256": "4398ff8cb21be0cb6df0744de71c04237fcba6bcabe13cc48776806cc48aee93",
+      "bytes": 72949
+    }
+  ],
+  "official_raster_pixels": 236515,
+  "official_supported_pixels": 77170,
+  "official_safe_reference_pixels": 64171,
+  "sample_count": 16043,
+  "train_blocks": 71,
+  "holdout_blocks": 73,
+  "coarse_scenarios": 361,
+  "fine_scenarios": 121,
+  "pixel_m": 0.6610088394682305,
+  "search_radius_pixels": 45,
+  "fit_shift_row_col_pixels": [
+    -39,
+    -6
+  ],
+  "fit_candidate_displacement_east_north_m": [
+    -3.660815078282359,
+    25.82223104785997
+  ],
+  "fit_at_search_edge": false,
+  "training": {
+    "zero": {
+      "n": 8076,
+      "median_m": 15.203203201293945,
+      "p90_m": 46.03156280517578,
+      "p95_m": 57.575157165527344,
+      "mean_capped_m": 11.077933311462402,
+      "within_bands": {
+        "1": 307,
+        "2": 608,
+        "3": 895,
+        "5": 1440,
+        "10": 2835,
+        "15": 4003
+      }
+    },
+    "trained_shift": {
+      "n": 8076,
+      "median_m": 14.57968521118164,
+      "p90_m": 47.615577697753906,
+      "p95_m": 63.112457275390625,
+      "mean_capped_m": 10.732007026672363,
+      "within_bands": {
+        "1": 437,
+        "2": 773,
+        "3": 1088,
+        "5": 1657,
+        "10": 3072,
+        "15": 4102
+      }
+    }
+  },
+  "holdout": {
+    "zero": {
+      "n": 7967,
+      "median_m": 15.864212036132812,
+      "p90_m": 49.368106842041016,
+      "p95_m": 64.18255615234375,
+      "mean_capped_m": 11.036752700805664,
+      "within_bands": {
+        "1": 327,
+        "2": 658,
+        "3": 949,
+        "5": 1471,
+        "10": 2849,
+        "15": 3850
+      }
+    },
+    "trained_shift": {
+      "n": 7967,
+      "median_m": 17.148052215576172,
+      "p90_m": 48.91465377807617,
+      "p95_m": 64.81660461425781,
+      "mean_capped_m": 11.460368156433105,
+      "within_bands": {
+        "1": 288,
+        "2": 557,
+        "3": 787,
+        "5": 1276,
+        "10": 2530,
+        "15": 3563
+      }
+    }
+  },
+  "notes": "Fujisawa reference road raster compared to candidate skeleton, official-source spatial block holdout (not separate GCP truth, previous two-image pilot used same source). Different roads can pass near one another. Search square and distance cap diagnostic only; no shift applied."
+}

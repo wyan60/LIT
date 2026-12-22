@@ -109,3 +109,6 @@ ES-K19基礎監査結果は[区切り報告](maintenance/ES-K19_BASELINE_AUDIT_C
 
 ## ES-M02-A01 第2回診断実行（2026-12-22、v0.2.1）
 [進捗・再開点](maintenance/ES-M02-A01_v0.2/PROGRESS.md) · [技術報告 Markdown](maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.md) · [図版入りHTML](maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.html) · [実行マニフェスト](maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json)。40ユニークPNG再モザイク、公式座標変換・2026行政界、10m診断raw候補115,833、40感度条件、OCR追加評価とViewer診断。正式価格面0、旧footprint被覆採用停止。非公開原本・派生空間データはLibrary。
+
+## ES-M02-A01 第3回診断実行・Tool化（2026-12-22、v0.3.0）
+[Tool契約](maintenance/ES-M02-A01_v0.3/tool/TOOL_CONTRACT.md) · [Agent成果回収](maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md) · [進捗](maintenance/ES-M02-A01_v0.3/PROGRESS.md) · [報告MD](maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.md) · [図版HTML](maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html) · [manifest](maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json)。旧53 Script一致、未登録1件・原コード6件を登録。新5708候補線、公式線holdout移動不採用、既存OCR371候補を再利用。価格未採用。既存資産の再処理を省略。

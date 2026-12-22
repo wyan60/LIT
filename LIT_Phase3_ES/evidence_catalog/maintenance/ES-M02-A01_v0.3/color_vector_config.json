@@ -1,0 +1,18 @@
+{
+ "version":"0.3.0",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "support":"private_v02/image_reconcile/remosaic_v021/remosaic_pixel_support_DIAGNOSTIC_PRIVATE.tif",
+ "old_blue":"private_inputs/ES-M02_blue_candidate.tif",
+ "old_red":"private_inputs/ES-M02_red_candidate.tif",
+ "old_audit":"ES-M02-A01_v0.1/raster/audit_result.json",
+ "thresholds":{"blue_minus_red_gt":65,"blue_minus_green_gt":35,"red_minus_blue_gt":85,"red_minus_green_gt":65},
+ "color_threshold_provenance":"recovered/register_v0.1.py, diagnostic single-image registration thresholds; NOT confirmed original standalone mosaic mask extraction parameters",
+ "component_min_pixels":12,
+ "closing_size":3,
+ "line_simplify_m":0.35,
+ "line_min_m":2,
+ "vector_provenance":"recovered/process_vectors_original.py, same component/closing/line parameters; GDAL/SciPy port and Zhang-Suen thinning differ from original skimage skeletonize, not exact replay",
+ "private_out":"private_v03/color_vector",
+ "public_out":"ES-M02-A01_v0.3",
+ "classification":"candidate only; thresholds not approved; includes labels/icons and symbols; raw values NULL"
+}

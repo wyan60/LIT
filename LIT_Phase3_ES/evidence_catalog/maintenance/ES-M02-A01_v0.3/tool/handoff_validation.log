@@ -1,0 +1,38 @@
+[
+  {
+    "run_id": "ES-M02-A01-R43",
+    "stage": "ES-M02-A01-COLOR-VECTOR",
+    "fingerprint": "88aec71d79f1bc1772bf476baca7881892fc199677a3245de918b5d163e543e2",
+    "verified_inputs": 5,
+    "verified_outputs": 5,
+    "code_config_pre_run_hash_match": true,
+    "same_request_disposition": "REUSE",
+    "decision": "new candidate only; mask method differs from historical standalone mask, no price",
+    "handoff_basename": "COLOR-VECTOR_HANDOFF_PRIVATE.json",
+    "handoff_sha256": "f843ed5b7e586fc9b6f447ac5dcfcb955c5380096aa83b73bb8ff268b0e1e52c"
+  },
+  {
+    "run_id": "ES-M02-A01-R44",
+    "stage": "ES-M02-A01-ALIGNMENT",
+    "fingerprint": "5b60b873f091cfa98193aa7fa95baaa1529c27a1330aeaa0ffc13bac839afd32",
+    "verified_inputs": 5,
+    "verified_outputs": 2,
+    "code_config_pre_run_hash_match": true,
+    "same_request_disposition": "REUSE",
+    "decision": "global displacement rejected: spatial holdout degraded; no shift applied",
+    "handoff_basename": "ALIGNMENT_HANDOFF_PRIVATE.json",
+    "handoff_sha256": "a67ad831d0b674bad27bdffd426610bf704ddaec1ec42f90a864ec355b76a647"
+  },
+  {
+    "run_id": "ES-M02-A01-R45",
+    "stage": "ES-M02-A01-OCR-LINK",
+    "fingerprint": "e9d49c86517e4f500778753bc2e3ecddc3699cd554903cfab0aed7e9647fb6e5",
+    "verified_inputs": 9,
+    "verified_outputs": 1,
+    "code_config_pre_run_hash_match": true,
+    "same_request_disposition": "REUSE",
+    "decision": "relative candidate closeness only; no OCR rerun, no road ID or price adopted",
+    "handoff_basename": "OCR-LINK_HANDOFF_PRIVATE.json",
+    "handoff_sha256": "143ff2a45b27fc8d843ddb6431c7f7016832f41c75753c08866fbd1158aaf42c"
+  }
+]

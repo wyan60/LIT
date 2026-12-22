@@ -40,3 +40,15 @@ ES-M02-A01-R38,ES-M02-A01-S-V02-01,0.2.1,LIT_Phase3_ES/evidence_catalog/maintena
 ES-M02-A01-R39,ES-M02-A01-S-V02-25,0.2.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,ES-M02-A01,0,private_4_images_original_bytes_equal
 ES-M02-A01-R40,ES-M02-A01-S-V02-16,0.2.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,ES-M02-A01,0,diagnostic_maps_generated
 ES-M02-A01-R41,ES-M02-A01-S-V02-23,0.2.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json,ES-M02-A01,0,584_sha_verified
+ES-M02-A01-R42,ES-M02-A01-S-V03-RECOVER,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,6_historic_original_code_files_no_replay
+ES-M02-A01-R43,ES-M02-A01-S-V03-COLOR,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,5708_candidates_raw_NULL
+ES-M02-A01-R44,ES-M02-A01-S-V03-ALIGN,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,global_shift_rejected_holdout
+ES-M02-A01-R45,ES-M02-A01-S-V03-OCRLINK,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,371_prior_OCR_reused_candidate_only
+ES-M02-A01-R46,ES-M02-A01-S-V03-GATETEST,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,10_synthetic_cases_pass
+ES-M02-A01-R47,ES-M02-A01-S-V03-HANDOFF,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,3_actual_handoffs_verified_and_REUSE
+ES-M02-A01-R48,ES-M02-A01-S-V03-PRIVFIG,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,2_private_figure_originals
+ES-M02-A01-R49,ES-M02-A01-S-V03-REPORT,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,4_public_figures_generated
+ES-M02-A01-R50,ES-M02-A01-S-V02-26,0.2.1,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,4_svg_15_local_links_pass
+ES-M02-A01-R51,ES-M02-A01-S-V03-PRIVREPORT,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,6_figures_including_private_maps
+ES-M02-A01-R52,ES-M02-A01-S-V03-PRIVCHECK,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,2_private_figure_bytes_equal
+ES-M02-A01-R53,ES-M02-A01-S-V03-PACKAGE,0.3.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json,ES-M02-A01,0,13_private_zip_entries_sha_equal

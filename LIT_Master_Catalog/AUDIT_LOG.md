@@ -30,3 +30,8 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 - 起動2規程・ES関連進捗確認。Tag付き原画像41件回収、40ユニーク再モザイク、旧footprint被覆撤回。公式TKY2JGD 126網格・N03 2026照合、10m候補再計算、80点総当たり検証、40感度条件、OCR追加評価・Z03/Fine15二系列・診断Viewer生成。
 - 価格面・閾値・OCR道路付与は未採用。NCC初回invalid・API部分失敗と再試験を記録。本体Viewer未導入。公開4図SV​​G描画、内部20リンク、非公開8図、ZIP内584件SHA検証、Library二成果回読SHA一致。公開原本や原属性個票なし。
 - [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.md) ・ [図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/TECHNICAL_REPORT_JA.html) ・ [実行manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/RUN_MANIFEST.json) ・ [再開点](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.2/PROGRESS.md)。
+ 
+## 2026-12-22 ES-M02-A01 第3回 v0.3.0 / Toolkit
+- 旧53 Script SHA一致・未登録1件特定・6原コード回収と登録。前回のモザイク・公式線・40感度・OCR再計算なし。新候補5708本raw全NULL、公式線16,043点空間holdoutで全体移動不採用、旧OCR371件相対近接照合（複数282）。正式価格0。
+- Tool ID LIT-TOOL-ES-M02-001、11工程のScript ID参照。REUSE/UPDATE/NEW/HOLD・Agent成果回収契約を管理規程へ追加。Gate合成10ケース、実3runの証跡検査PASS。旧欠落はHOLD、再構成は別版。
+- 公開HTML4図SVG描画・内部15リンク、非公開HTML6図・ZIP13件SHA一致、Library2成果回読一致。実ブラウザ/実機未試験。 [報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.md) ・ [図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/TECHNICAL_REPORT_JA.html) ・ [manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/RUN_MANIFEST.json)。

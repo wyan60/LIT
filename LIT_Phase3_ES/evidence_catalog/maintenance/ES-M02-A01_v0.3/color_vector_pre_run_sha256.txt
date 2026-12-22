@@ -1,0 +1,2 @@
+19fb29b5ffc4dc03f728c594cd82ade1b4647a7174013273ef745aa2b49ad4da  ES-M02-A01_v0.3/color_vector.py
+e1a4af017d643151642c3cb0f633630985fb04d94509a561ea2100ac2174aaba  ES-M02-A01_v0.3/color_vector_config.json

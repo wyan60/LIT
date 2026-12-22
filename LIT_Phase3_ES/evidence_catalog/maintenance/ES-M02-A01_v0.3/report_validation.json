@@ -1,0 +1,39 @@
+{
+  "html_parsed": true,
+  "local_links_pass": 15,
+  "embedded_figure_count": 4,
+  "figures": [
+    {
+      "name": "figures/01_tool_workflow.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 360,
+      "sha256": "9b8ef9b6626876ad10db644688bee22b297fb246b5212c92676c48c98fe036e5"
+    },
+    {
+      "name": "figures/02_color_vector.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 328,
+      "sha256": "ff5dc18c121ae1e0a4ca78ecaadb271d3851cd3b21659636cfcd5b5151c1defa"
+    },
+    {
+      "name": "figures/03_alignment.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 328,
+      "sha256": "866d6f7d8b4617922f303949352617e3f7fff2c89b447efd5352e4fe124f11dc"
+    },
+    {
+      "name": "figures/04_ocr_links.svg",
+      "rendered": true,
+      "width": 900,
+      "height": 432,
+      "sha256": "a95f0646538e74f418752845b86cbf4391b41e97d9e76dc1352ed0da5d6927f8"
+    }
+  ],
+  "qt_layout_height": 4970.78125,
+  "live_browser": "not_available_chromium_binary_missing",
+  "external_links": "no external links tested in new report; parent official sources unchanged",
+  "private_viewer_node_test": "REUSE v0.2.1 prior stub PASS; not rerun"
+}

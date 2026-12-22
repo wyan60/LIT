@@ -1,0 +1,85 @@
+{
+  "version": "0.3.0",
+  "input_manifest": [
+    {
+      "name": "remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+      "sha256": "8484c2ba9edbc835e21269ae9d3483ab84550908f46429e49edc3305e01e538c",
+      "bytes": 16636477
+    },
+    {
+      "name": "remosaic_pixel_support_DIAGNOSTIC_PRIVATE.tif",
+      "sha256": "36487bdd35d04366f0f512ed6ecfcadc15aa0d048b6585bb6d03065d9265b25c",
+      "bytes": 145224
+    },
+    {
+      "name": "ES-M02_blue_candidate.tif",
+      "sha256": "af5849e207bbf320a4e3a20d8442bff8e7bcd36a94459aa07d3f68d7521f1565",
+      "bytes": 374129
+    },
+    {
+      "name": "ES-M02_red_candidate.tif",
+      "sha256": "077097f7361ec64e1595796eccd661ee764185eecd9b12bc1ff7c54cafe41018",
+      "bytes": 77133
+    },
+    {
+      "name": "audit_result.json",
+      "sha256": "4eef28f3acf71263ca5417205ea2461cfe06154f10f76553ac9608f9f390be1c",
+      "bytes": 6847
+    }
+  ],
+  "supported_pixels": 20532762,
+  "colors": {
+    "blue": {
+      "new_mask_pixels": 918729,
+      "old_mask_total_pixels": 708643,
+      "old_mask_supported_pixels": 708628,
+      "intersection": 668119,
+      "union": 959238,
+      "mask_iou_within_new_support": 0.6965101465955269,
+      "old_reported_skeleton_pixels": 195335,
+      "old_reported_segments": 5498,
+      "components_before_filter": 43496,
+      "components_kept": 3040,
+      "filtered_pixels": 817883,
+      "closed_pixels": 876279,
+      "new_skeleton_pixels": 238474,
+      "thinning_passes": 24,
+      "graph_edges": 236604,
+      "graph_paths": 5551,
+      "isolated_skeleton_pixels": 44,
+      "short_paths_dropped": 505,
+      "new_candidate_segments": 5046,
+      "candidate_length_m": 161164.936,
+      "geom_status": "unverified",
+      "elapsed_s": 27.8
+    },
+    "red": {
+      "new_mask_pixels": 50921,
+      "old_mask_total_pixels": 36186,
+      "old_mask_supported_pixels": 36186,
+      "intersection": 34204,
+      "union": 52903,
+      "mask_iou_within_new_support": 0.6465417840198099,
+      "old_reported_skeleton_pixels": 12208,
+      "old_reported_segments": 507,
+      "components_before_filter": 3390,
+      "components_kept": 570,
+      "filtered_pixels": 44602,
+      "closed_pixels": 49756,
+      "new_skeleton_pixels": 16051,
+      "thinning_passes": 8,
+      "graph_edges": 15790,
+      "graph_paths": 868,
+      "isolated_skeleton_pixels": 31,
+      "short_paths_dropped": 206,
+      "new_candidate_segments": 662,
+      "candidate_length_m": 10681.973,
+      "geom_status": "unverified",
+      "elapsed_s": 9.17
+    }
+  },
+  "candidate_feature_count": 5708,
+  "raw_value_null_features": 5708,
+  "price_adopted": 0,
+  "notes": "new RGB candidate extraction with historic single-image diagnostic thresholds; original old mosaic mask extraction config not recovered. IoU confounds changed source and method. Morphology port uses Zhang-Suen; no road classification accuracy claim. All private geometry/rasters stored separately."
+}

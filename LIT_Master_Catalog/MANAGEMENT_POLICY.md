@@ -28,3 +28,8 @@ LIT関連の新規チャットでは最初に本カタログの存在とURLを�
 
 ## 技術報告の必須成果物（2026-12-22追加）
 すべてのLIT技術報告はMarkdown版と図版・図表を組み込んだHTML版を必ず生成する。研究過程の概念図、地図、グラフ、検証画像を保持し、図版元ファイルも保存する。正式保存・台帳登録・回読一致・HTML表示・画像とリンク切れ検査を完了条件とする。未検証項目があれば明記し、Markdownのみで完了扱いしない。新規チャットでも適用する。
+
+## 重複処理回避・Agent計算Asset回収（2026-12-22）
+DM01棚卸しの目的は成果の保全だけでなく再利用・再計算削減である。工程開始前に関連Script/Run/Workflow/Computational Assetを選択照合し、REUSE（検証済み同等成果を参照し再実行しない）、UPDATE（変更した依存のみ実行）、NEW（未実施）、HOLD（欠落・不合格・未承認）を記録する。入力/コード/設定/環境/承認条件のfingerprintと出力SHA・検証状態で判定する。全部再実行を既定にしない。
+Agentには実行前の実コード・設定・入力manifest・環境・工程ID、実行後のrunログ・出力実体/所在・SHA・検証・採否・失敗・残課題・再利用演算の提出を要求し、親Agentが回収・確認・登録・回読する。報告だけでは受入不可。既存資産を上書きしない。個別Agentの私的原典などは公開禁止。診断実行合格と科学的妥当性・本番価格承認は別。実体が回収できない場合はHOLD、再構成は別版。
+初の実装と契約：[Tool/Agent成果回収](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md)、[受入gate](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/asset_gate.py)、[Toolkit工程マップ](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/WORKFLOW_STAGE_MAP.json)。

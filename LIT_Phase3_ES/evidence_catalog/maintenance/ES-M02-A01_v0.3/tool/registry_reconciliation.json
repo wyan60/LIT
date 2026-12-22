@@ -1,0 +1,19 @@
+{
+  "registered_versions_checked": 53,
+  "sha_equal": 53,
+  "missing_registry_rows": [
+    "ES-M02-A01_v0.1/verify_html.py"
+  ],
+  "missing_script_sha256": "32e51b996b73080e2709b48794f7705c68647354e8f86fcdbbf5de96dcbac313",
+  "missing_script_git_blob": "4081f29f90bd9f5a0448dc2ef72585365709f11c",
+  "historic_originals_recovered": 6,
+  "historic_runs_reexecuted": 0,
+  "drive_target_search_result_count": 0,
+  "mac_access": "not_available_in_cloud_workspace",
+  "missing_originals": [
+    "first mosaic creation code",
+    "old standalone color mask extraction script/config",
+    "complete original nine-control-point georeference implementation"
+  ],
+  "note": "existing registered script rows not duplicated; hash checking of source code is metadata inventory, not historical computations"
+}

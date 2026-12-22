@@ -45,3 +45,6 @@ LIT開発開始・継続・資料探索前に [管理規程](MANAGEMENT_POLICY.m
 管理基盤初期整備を完了。上記初期整備予定の台帳は作成済み。F01–F03の結果と残課題は[最終報告v1.2](../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.md)を参照。知識・演算管理を今後のES開発で強化する。全資産監査・演算再現性は未完了。
 
 技術報告は図版入りHTML版を必須とする（管理規程参照）。[DM01 HTML版](../reports/DM01_Asset_Knowledge_Computation_Report_v1.2.html)・[図版原本](../reports/DM01_figures/)。
+
+## 再利用Tool・Agent計算Asset（2026-12-22）
+[LIT Road Price Map Toolkit v0.3.0](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/TOOL_CONTRACT.md)を開発版として登録。取得Viewerから評価までのScript IDを工程マップで連結し、既存実行はREUSE、新規・変更依存のみ処理する。[Agent成果回収契約](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md)を管理規程に追加。検証済み実体の回収・登録を完了条件とする。

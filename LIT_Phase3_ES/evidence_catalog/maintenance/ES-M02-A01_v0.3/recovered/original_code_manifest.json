@@ -1,0 +1,62 @@
+[
+  {
+    "archive_basename": "ES-M02-tool-v0.1.zip",
+    "archive_sha256": "9710a2f91345be7a9d95a5e79e5135cd635cf5cf4dbe038fc5a2e54c37a91891",
+    "member": "ES-M02-tool/roadprice.js",
+    "code": "recovered/viewer_center_v0.1.js",
+    "sha256": "efebea29b13475b6f04d5660329a02528d7e3545ea8d3cd4f9f2469bbb8b869a",
+    "bytes": 1322,
+    "role": "center capture link",
+    "status": "original_bytes_recovered_not_rerun"
+  },
+  {
+    "archive_basename": "ES-M02-tool-v0.1.zip",
+    "archive_sha256": "9710a2f91345be7a9d95a5e79e5135cd635cf5cf4dbe038fc5a2e54c37a91891",
+    "member": "ES-M02-tool/register.py",
+    "code": "recovered/register_v0.1.py",
+    "sha256": "2f4624e7675ba25b34349e3def0d45239d12cedc86619d5055a8e643684aa3c1",
+    "bytes": 3342,
+    "role": "single-image relative line alignment",
+    "status": "original_bytes_recovered_not_rerun"
+  },
+  {
+    "archive_basename": "ES-M02-grid-v0.2.zip",
+    "archive_sha256": "cd4b08f9d07bf6553fd3ca0abf118c2e3e632a69b2fb0c7ea2505426de3d5e01",
+    "member": "ES-M02-grid-v0.2/roadprice.js",
+    "code": "recovered/viewer_grid_v0.2.js",
+    "sha256": "cfde4466f01b20b67d2fe800f52352c06ac4add5693424aad1aeac52e4e5e5bc",
+    "bytes": 3237,
+    "role": "grid center capture and progress",
+    "status": "original_bytes_recovered_not_rerun"
+  },
+  {
+    "archive_basename": "ES-M02-grid-v0.2.zip",
+    "archive_sha256": "cd4b08f9d07bf6553fd3ca0abf118c2e3e632a69b2fb0c7ea2505426de3d5e01",
+    "member": "ES-M02-grid-v0.2/build_grid.py",
+    "code": "recovered/build_grid_v0.2.py",
+    "sha256": "08cf2127cf6c789d6370fd01ac33224b1f343c6c720ddca0a0e8e64f896ce487",
+    "bytes": 1795,
+    "role": "fixed capture grid generation",
+    "status": "original_bytes_recovered_not_rerun"
+  },
+  {
+    "archive_basename": "ES-M02-3bc_vectors.zip",
+    "archive_sha256": "b57636e3148627e148a291a284aef262c6bebac77b795c6e58fadf8f5851fe9a",
+    "member": "M02_vectors/process.py",
+    "code": "recovered/process_vectors_original.py",
+    "sha256": "feebba7e8d8ad3b6a6b1e49ff044e51871fb82bb9859fe36cd1437bd36d8d396",
+    "bytes": 2799,
+    "role": "candidate morphology skeleton and vector graph",
+    "status": "original_bytes_recovered_not_rerun"
+  },
+  {
+    "archive_basename": "ES-M02-1_viewer.html",
+    "archive_sha256": "ef2194439bffcf1579c546c59786b0540fa1a58c891d489056498671e02f8995",
+    "member": null,
+    "code": "recovered/capture_control_original.html",
+    "sha256": "ef2194439bffcf1579c546c59786b0540fa1a58c891d489056498671e02f8995",
+    "bytes": 5102,
+    "role": "original stand-alone correspondence viewer",
+    "status": "original_bytes_recovered_not_rerun"
+  }
+]

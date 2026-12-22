@@ -1,0 +1,19 @@
+{
+ "version":"0.3.0",
+ "mosaic":"private_v02/image_reconcile/remosaic_v021/remosaic_40_unique_DIAGNOSTIC_PRIVATE.tif",
+ "support":"private_v02/image_reconcile/remosaic_v021/remosaic_pixel_support_DIAGNOSTIC_PRIVATE.tif",
+ "official":"private_v02/crs_boundary/official_lines_tkygrid_verified.gpkg",
+ "blue":"private_v03/color_vector/blue_skeleton_PRIVATE.tif",
+ "red":"private_v03/color_vector/red_skeleton_PRIVATE.tif",
+ "search_radius_m":30,
+ "coarse_step_px":5,
+ "fine_search_radius_px":5,
+ "support_buffer_extra_m":5,
+ "spatial_block_px":256,
+ "sample_stride":4,
+ "cap_loss_m":15,
+ "distance_bands_m":[1,2,3,5,10,15],
+ "private_out":"private_v03/alignment",
+ "public_out":"ES-M02-A01_v0.3",
+ "notes":"Exploratory fixed-line alignment. Checkerboard blocks training/holdout; not surveyed GCPs; previous pilots also used official road lines. No automatic translation, no formal residual limit."
+}

@@ -1,0 +1,15 @@
+{
+  "tests": {
+    "valid": true,
+    "new": true,
+    "reuse": true,
+    "update_version": true,
+    "hold": true,
+    "update_policy": true,
+    "corrupt_output_hold": true,
+    "failed_hold": true,
+    "no_auto_approval": true,
+    "missing_evidence_rejected": true
+  },
+  "pass": 10
+}

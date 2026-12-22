@@ -1,0 +1,22 @@
+{
+  "private_images_equal": [
+    {
+      "name": "figures/candidates_and_ocr_PRIVATE.png",
+      "dimensions": [
+        1600,
+        960
+      ],
+      "sha256": "35977eb16ea15a7aa644057a230ccef8d576e9dcacfea9ac978712b24530d63d"
+    },
+    {
+      "name": "figures/alignment_holdout_PRIVATE.png",
+      "dimensions": [
+        1600,
+        960
+      ],
+      "sha256": "b9ea08898f1de34270d68bc155e3085b779369d5db2b4b1c18eb6bf791b0b911"
+    }
+  ],
+  "total_embedded_figures": 6,
+  "browser_test": false
+}
