@@ -66,3 +66,7 @@ HTML版とSVG図版2件を保存し回読一致確認。ブラウザ表示・全
 ## ES-M02-A03 v0.1（2026-12-22）生産性診断
 - A02格子・GH被覆・既存同質ポリゴンID・C11 H27参照を再利用。H27市町所属だけ新規付与。PR6指標9シナリオを条件付き実行し6経路の面積・金額代理総量一致。PR03/05/06藤沢旧係数限定、GH-A/B 3仮説は正式HOLD、GH-C未算入。異年度・売上・出荷額は合算せず、正式採用なし。A01/A02・原単位DB無変更。
 - 4実コード・4run・3再利用演算。Private Library ZIP/HTML回読バイト一致、図版4点目視、HTML静的検査。ブラウザ実行環境なし。[報告MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/TECHNICAL_REPORT_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/RUN_MANIFEST.json)。
+
+## ES-M02-A03 PR03訂正 v0.1.1（2026-12-22）
+- ES-K13-4既決のGH再控除禁止を再確認。v0.1の誤ったPR03再控除だけ撤回。原入力と他指標の再実行なし。6集計経路・差替GIS回読・Private ZIP/HTMLバイト一致・CRC・埋込図版検証済み。ブラウザ未検証。旧係数は施設推計と合算せず、残差原単位未登録を保留。
+- [訂正MD](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/CORRECTION_JA.md)・[図版HTML](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/CORRECTION_JA.html)・[manifest](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_PR03_correction_v0.1.1/RUN_MANIFEST.json)。
