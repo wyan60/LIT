@@ -52,4 +52,5 @@
 "F51","基盤","Data/Knowledge/Computation/Tool Layer共有","P6-01〜04横断設計と一部Mac接続PASS","UPDATE","最小Read-only契約から統合","P6-01-P6-04"
 "F52","基盤","ES分類の客観精度・係数科学承認","A02/A05科学承認未了","HOLD","診断表示と承認済成果を分離","A02-A05"
 "F53","基盤","公開配備・他ホスト・認証・共同編集","Phase2範囲外","HOLD","権限・許諾・独立受入後","Phase2-Closure"
-"F54","地図UI・レポート","Z03小地域レポート生成・CSV出力・PDF印刷用HTML","GEE Explorer β v13 に小地域レポート/CSV実装。PDF印刷用独立HTML v04あり、Explorer内PDF統合は延期。Phase2最終Release機能は要実体確認。","RECOVER","GEEレポート生成スキーマとUI/CSVを再利用。LIT1現行Viewerとのギャップを最終Releaseで確認後、LIT1へ回復。LIT-ESは16区分・ES12指標・評価Run用レポートへ適応。","P1-06b-v13/Print-v04/Phase2-release"
+"F54","レポート","Z03小地域レポート生成・CSV出力","GEE Explorer β v13で実装。CSV最終回帰確認未完。Phase2 Release内の実装有無は未直接確認。","RECOVER","GEEレポート生成・CSV機能をLIT1に回収し、ES16/12指標のレポートへ適応。PDF出力はF55で別管理。","P1-06b-v13/Phase2-release"
+"F55","レポート","PDF出力・印刷","GEE版ではPDFを作れず研究責任者判断で延期。独立印刷HTML v04は存在するが、GEE本体への統合・PDF成功の証拠なし。","NEW_HOLD","既存HTMLを参照しながら、LIT1・LIT-ES用のPDF出力を独立工程として実装・受入。","P1-06b-Print-v04/Acceptance-v13/user-confirmation"
