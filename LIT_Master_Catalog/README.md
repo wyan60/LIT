@@ -179,3 +179,7 @@ EN03原単位Missionと2015/2020 125m候補の柔軟な参照・警告・HOLDを
 
 ### P6-03 EN03 K1 v0.2 Python隔離実行追補（2026-12-23）
 本体ソースのGit blob SHA一致を確認した再配置コードに対し、合成fixtureを用いたPython11/11テストPASS。テストスクリプトは再構成した同等版でありGitHub原本とのバイト一致は未確認。Mac Knowledge SQLite、実CSV/JSON入力によるCLI、実Viewer/AIの接続はHOLD。[実行受領](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/PYTHON_EXECUTION_RECEIPT_v0.2.json)。旧CHECK_RESULT.jsonは実行前の履歴として維持。
+
+
+## P6-03 EN03 Pilot K1 v0.3（2026-12-23）
+DM02 Knowledge Coreの読み取り結果とP6-03 EN03 Mission Packetを共通研究Contextで結ぶ薄いAdapterを新規開発。景観型とEN03の未確定機能関係はnot_establishedとして保持し、Z03・site・格子・分類版、承認禁止、125m Crosswalk未検証を検査。隔離Python合成fixtureと注入スタブの11/11テストPASS、GitHubコード・テストのGit blob SHAを現物と一致確認。Mac実Knowledge SQLite、既存DM02 B/C関数実ロード、Viewer連動、AI・科学承認は未実施。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/k1_adapter.py)・[テスト](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/test_k1_adapter.py)・[報告MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/TECHNICAL_REPORT_JA.html)・[実行記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/RUN_RECEIPT.json)。
