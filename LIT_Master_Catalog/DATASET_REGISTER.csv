@@ -85,3 +85,6 @@ LIT-ES-M02-EV-DM01-001-D02,LIT-ES-M02-EV-DM01-001,28既存知識候補と限界�
 LIT-ES-M02-EV-DM01-001-D03,LIT-ES-M02-EV-DM01-001,16人間判断・10改善課題,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/HUMAN_DECISIONS.csv,user_dialogue_synthesis_not_scientific_approval
 LIT-ES-M02-EV-DM01-001-D04,LIT-ES-M02-EV-DM01-001,Viewer併用方式方針・受入試験候補,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/VIEWER_REQUIREMENTS.md,design_direction_approved_EV04_not_started
 LIT-ES-M02-EV-DM01-001-D05,LIT-ES-M02-EV-DM01-001,25原図版・4原報告・総括MDと図版HTML,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,original_byte_SHA_embedded_anchors_PASS_browser_unverified
+LIT-ES-R01-D01,LIT-P3-ES-R01-MAP-001,GH50-GH75土地利用景観16区分元10m uint16 bin,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::class16_*.bin,static_grid_pass_unapproved_16_class
+LIT-ES-R01-D02,LIT-P3-ES-R01-MAP-001,GH50-GH75 MapLibre用EPSG3857 RGBA PNG,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::landscape16_*.png,static_render_1073x1007_browser_hold
+LIT-ES-R01-D03,LIT-P3-ES-R01-MAP-001,Z03 10m属性・16型凡例・地図表示契約,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::map_contract.json,z03_valid_mask_and_16_legend_pass
