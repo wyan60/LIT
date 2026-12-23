@@ -291,3 +291,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-03 K1 v0.5 Mac実Knowledge Core検索
 - ユーザー実行結果：GitHubのknowledge_lookup.py Git blob SHA照合後、Mac上の実SQLiteへread-only lookup成功。AE大3、中2、細22、候補8件すべてunverified_candidate、原典文書4、DB前後SHA不変。実セル選択なしの診断Contextのため空間対応・ES16区分・EN03統合は未確認。
 - 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_LOOKUP_ACCEPTANCE_20261223.json。既存DB・原単位・GIS計算は不変。
+
+
+## 2026-12-23 P6-03 K1 v0.5 実Mac縦断接続受入
+- ユーザーMacターミナル出力：git sparse clone後、既存Mac Knowledge SQLite＋実ES係数台帳＋DM02 B/C・EN03 v0.2・K1 adapter v0.3・runner v0.5でPASS_READ_ONLY_CONTEXT。AE 3/2/22、候補8、EN03=2.38 t-CO₂/世帯/年、5警告、cross_model_relation=not_established、SQLite SHA不変、AI/書込み無し。
+- 本試験は診断Context（実Viewerセル/Z03なし）。AE景観15とES用土地利用景観16のCrosswalk、実Viewer、独立科学的検証はHOLD。ユーザー提示ログに基づく受領でありAIによるMac直接操作ではない。
+- 保存：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_INTEGRATION_ACCEPTANCE_20261223.json、MAC_INTEGRATION_ADDENDUM_20261223.md/.html、MAC_INTEGRATION_FLOW_20261223.svg。
