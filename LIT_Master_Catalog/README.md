@@ -291,3 +291,7 @@ R02 v0.1 のMapLibre 6.22.0の旧UMD URLが誤りと判明し、v6 ESM/worker/CS
 
 ### R02 v0.2.1 インストーラ不具合修正（2026-12-23）
 Macでv0.2の`Path + str`バグをユーザー実測、tarball一時SHAバグも発見。v0.2.1を独立版で保存：Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.2.1_BOOTSTRAP_PRIVATE.zip`、382311 bytes SHA 837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e。模擬npm pack実行・上書き拒否・既存分類テスト合格。本物のMapLibre npm導入と実ブラウザはHOLD、R03未着手。[報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.html)。
+
+
+### R02 v0.2.1 Mac Chrome実描画確認（2026-12-23）
+ユーザー提示スクリーンショットで「MapLibre GL JS 6.22.0・ローカル同梱・地図操作有効」、ES16地図、Z03境界、セルInspector（code21・row146/col222・Z03=7）を確認。前回の静的地図fallbackから復旧。ズーム/パン・GH75切替等の操作回帰は未確認、科学承認HOLD。R02工程状態は`V021_MAC_MAPLIBRE_RENDER_PASS__INTERACTION_REGRESSION_PENDING__DIRECTOR_GATE`。R02N/R03未着手。[検証報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.md)。
