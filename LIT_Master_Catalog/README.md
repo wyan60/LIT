@@ -251,3 +251,7 @@ LIT 1既存MapLibre/AE景観15を保全、LIT-ES独立MapLibre/土地利用景�
 
 ## P6-04 共通シェル正式採用と LIT-AE 名称（2026-12-23）
 研究責任者判断：第4案「LIT共通シェル＋独立Viewer」を採用。旧LIT 1の表示名称は**LIT-AE（AE景観15区分）**。LIT-ESは土地利用景観16区分の独立Viewer。初期ナビゲーションは通常URL遷移とし、地図Canvas・各シナリオ状態は独立。旧Phase1/2資産ID・パス・ファイルは改名しない。工程表にR02N（共通シェル・二Viewer切替）を追加し、13工程。実装未着手。[設計MD](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.html)・[SVG原図](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.svg)・[工程CSV](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/STAGE_REGISTER.csv)。
+
+
+## 横断システム開発仕様 v0.8（2026-12-23 正式構成反映）
+ユーザー採用方針を仕様化：共通LITシェル＋独立LIT-AE（旧LIT 1、AE景観15区分）/LIT-ES（土地利用景観16区分）Viewer、MapLibre機能継承・A05評価UI再利用、部分的Core共有、分類Crosswalkゲート、GEEレポート/CSV回収とPDF保留の分離。D76–D89・追加受入P6-T13–20をv0.7のD61–D75に追補。55機能/13工程の正式設計入口、実装未着手。既存Phase2・原DB・専門台帳の歴史版は無変更。[仕様v0.8 MD](../specifications/LIT_Cross_Phase_Specification_v0.8.md)・[図版入りHTML](../specifications/LIT_Cross_Phase_Specification_v0.8.html)・[SVG原図](../specifications/LIT_Cross_Phase_Specification_v0.8_architecture.svg)。今後の設計ではv0.8を優先参照。
