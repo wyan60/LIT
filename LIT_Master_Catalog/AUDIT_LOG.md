@@ -574,3 +574,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R04-A2から48元ファイルをbyte一致継承。Nodeで32 Z03×6系列・84320指標、CSV BOM/escape/NULL、モジュール構造・CSSスコープ・JS構文PASS。localhost HTTPは本環境から接続不能、実Chrome未試験。
 - Private ZIP `LIT-P3-R04-A3-001_v0.1_20261223_PRIVATE.zip` 3,446,166bytes SHA `d49611e145ecaf803eb2f00cac7157d9a79928446be2cb92d701cb2ae4851a0c`、58 ZIP entries・manifest57ファイル個別SHA/サイズ・CRC PASS。Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存後の再取得と元バイト一致PASS。ASSET/LOCATION/工程台帳、MD＋図版HTML＋SVGを登録・回読。
 - **R04-A3=STATIC_PASS__MAC_BROWSER_HOLD__DIRECTOR_GATE。R05未着手**。AE正式Releaseは不変。PDF・科学的承認は別ゲート。
+
+
+## 2026-12-23 R04-A3 v0.2 UI再設計：右側地域カルテ内レポート
+- ユーザー指示「地図・景観探索はメイン、ヘッダの別タブ不要。レポート・出力→レポートとして景観分析モジュールと同列に」従い既存R04-A3 v0.1ソースから独立派生版v0.2を作成。
+- Header二択を除き、右`#carteTabs`に「レポート」ボタンを1つ追加し、元のMapLibre地図を常時表示。レポート85指標/6CSV engineを右パネル内に置き、元カルテタブを維持。旧Phase2 JS bundleに変更なし。
+- HTML構造、JS構文、Z03/AE入力の渡し方・CSS scoping、既存32地区/84320指標・CSVテストPASS。**Mac実ブラウザ操作は未実施**。
+- private ZIP 3490801 bytes SHA `6f216f298f9f08ac9238290b570053ae2e8788fae4669458f5b18a2430b0a145`、ZIP内57ファイル＋manifest SHA/CRC PASS。Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存・再取得 byte一致、ASSET/LOCATION/工程台帳と報告MD/図版HTML/SVGを更新。R05未着手、研究責任者のR04-A3 v0.2検収待ち。
