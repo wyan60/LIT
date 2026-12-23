@@ -161,3 +161,6 @@ LIT 1 Viewer (既存・不変)        LIT-ES Viewer (別アプリ)
 
 ## 追補（2026-12-23）F54レポート機能
 本報告作成後、ユーザーの現行Viewer確認とGEE実コード調査によりZ03小地域レポート・CSV出力、独立PDF印刷HTMLの存在が判明。機能比較CSVは53件から**54件**へ増補した。本文中の「53機能」は初版棚卸し時点の数である。詳細は[機能F54追補](REPORT_FEATURE_F54_ADDENDUM_v0.1.md)を参照。最終Phase2 Releaseでの欠落確定は未確認、RECOVER扱い。
+
+## 追補（2026-12-23）F55 PDFの保留を独立管理
+研究責任者の確認：GEE版ではPDFを生成できず延期した。比較台帳は**55機能**へ改訂。F54はZ03レポート生成とCSV（RECOVER）、F55はPDF出力（NEW_HOLD）。独立印刷HTML v04は参考資産であり、PDF実装済みの根拠ではない。詳細：REPORT_FEATURE_F54_ADDENDUM_v0.1.md。
