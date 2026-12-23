@@ -203,3 +203,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ### P6-03 K1 v0.5 Mac実Knowledge Core検索（2026-12-23）
 ユーザーMac実機でGit blob照合済みDM02 Pilot B `knowledge_lookup.py` がKnowledge Core正本SQLiteをread-only検索。AE景観大3→中2→細22、候補8件すべてunverified_candidate、source_document=4、前後DB SHA不変、status=registry_lookup_only。診断Contextに実地点座標・Z03を含まないためViewer/ES16分類/EN03への接続は未受入。[照合記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_LOOKUP_ACCEPTANCE_20261223.json)。
+
+
+### P6-03 K1 v0.5 実Mac縦断接続合格（2026-12-23）
+ユーザーがMac実機でGitHubの既存実関数をsparse cloneし、実Knowledge SQLiteとES原単位台帳を診断Contextで接続。`PASS_READ_ONLY_CONTEXT`、AE大3→中2→細22、関係候補8件、EN03 2.38 t-CO₂/世帯/年、5種警告、cross_model_relation=not_established、SHA不変、knowledge_write=false、ai_called=false。実Viewer選択・AE15/ES16 Crosswalk・125m GIS・科学採用はHOLD。[受領JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_INTEGRATION_ACCEPTANCE_20261223.json)・[補遺MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_ADDENDUM_20261223.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_ADDENDUM_20261223.html)・[SVG原図](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_FLOW_20261223.svg)。
