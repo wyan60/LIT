@@ -69,3 +69,7 @@ Chromeで `http://127.0.0.1:8770/lit-es-viewer/`。左側「地図設定」直�
 
 ## 2026-12-23 LIT-AE v0.3実機成功版・原ファイル保存
 ユーザーMac端末で`UI_ARCHIVE_READBACK_PASS`を確認。実働派生版の**47ファイル**を`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`として保存（ZIP SHA256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`）。実行スクリプトは元フォルダ前後SHA不変とアーカイブ回読を検査。これは**Macローカル保存成功**であり、独立拠点Library/Driveへの実バイト複製は未実施。古い版やPhase2正式Releaseを削除・上書きしない。
+
+
+## 2026-12-23 LIT-AE成功版の独立拠点バックアップ PASS
+ユーザー提供の `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip` を取得し、47ファイルの manifest 個別SHA・サイズとZIP CRCを検証。ZIP 3,469,290 bytes、SHA-256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe` はMac実行記録と完全一致。非公開Library `/LIT_UI_Private/Accepted_MAC_Archives/`へ保存後、同一ファイルを再取得し、元ZIPと完全バイト一致を確認。**Mac/Library二拠点回読完了**。既存Phase2正式ReleaseおよびUI元版は変更していない。
