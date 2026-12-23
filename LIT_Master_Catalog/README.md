@@ -315,3 +315,7 @@ R03は研究責任者「go」による技術検収（GH75原本データ照合PA
 
 ## R03-UI-01 両Viewerの操作配置改善（2026-12-23）
 研究責任者の画面指示を反映。LIT-AEは左上表示名LIT→LIT-AE、全域に戻るを「景観地図」直下へ。LIT-ESも全域に戻るを「地図設定」直下へ移し、GH案/Z03/透明度を凡例より上に配置。**元AE正式Release/元R03 Viewerは変更せず別派生版**。新規ZIP `LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE.zip` 1,948,230bytes SHA `0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127` をLibrary `/LIT_UI_Private/`へ保存し、再取得バイト一致。Node座標11/格子1716、分類108、A05 27/12/81、34ファイルSHA・ZIP CRC PASS。ブラウザ受入HOLD、R04は独立継続。[図版HTML](../reports/R03_UI_Layout_Polish_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R03_UI_Layout_Polish_v0.1/TECHNICAL_REPORT_JA.md)・[SVG](../reports/R03_UI_Layout_Polish_v0.1/UI_LAYOUT_BEFORE_AFTER.svg)。
+
+
+## 今後のZIP・展開フォルダのコード命名（2026-12-23）
+研究責任者判断により**次に新しく作成する成果から**安定資産ID、版、作成日、公開区分を名前に含める。例：`LIT-P3-UI-001_v0.2_20261223_PRIVATE.zip`と同名展開ディレクトリ。旧R02/R03ファイルとSHA・正式Phase2 Releaseは改名しない。資産IDはASSET_REGISTERを参照、実名と所在はLOCATION/manifestへ。[ARTIFACT_NAMING_POLICY_v1.0.md](ARTIFACT_NAMING_POLICY_v1.0.md)。
