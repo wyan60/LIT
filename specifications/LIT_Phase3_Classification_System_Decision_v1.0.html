@@ -1,0 +1,36 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIT分類体系 設計決定v1.0</title><style>body{font:15px/1.7 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;max-width:1050px;margin:30px auto;padding:0 24px;color:#283747}h1{font-size:26px;color:#173f69}h2{border-bottom:1px solid #cbd5e1;margin-top:24px}figure{border:1px solid #cbd5e1;border-radius:10px;padding:12px;background:#f8fafc}svg{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:15px}figcaption{font-size:12px;color:#64748b}</style></head><body><h1>LIT分類体系の用途別区別 — 設計決定v1.0</h1><p><strong>2026-12-23｜LIT 1：AE景観15区分 ／ LIT-ES：土地利用景観16区分</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 290" width="920" height="290"><style>text{font-family:Arial,'Noto Sans JP',sans-serif;fill:#25364a}.h{font-weight:700;font-size:20px}.s{font-size:15px}</style><rect width="920" height="290" fill="#f8fafc" rx="15"/><rect x="22" y="20" width="376" height="117" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="210" y="55" text-anchor="middle" class="h">LIT 1</text><text x="210" y="84" text-anchor="middle" class="h">AE景観区分：15区分</text><text x="210" y="109" text-anchor="middle" class="s">景観の表現・認識・解釈</text><rect x="522" y="20" width="376" height="117" rx="12" fill="#dcfce7" stroke="#16a34a"/><text x="710" y="55" text-anchor="middle" class="h">LIT-ES</text><text x="710" y="84" text-anchor="middle" class="h">土地利用景観区分：16区分</text><text x="710" y="109" text-anchor="middle" class="s">土地利用・施設・ES機能評価</text><path d="M210 137V163H460V181 M710 137V163H460" stroke="#64748b" fill="none" stroke-width="2"/><rect x="260" y="181" width="400" height="73" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="460" y="208" text-anchor="middle" class="h">明示的なCrosswalkのみ</text><text x="460" y="234" text-anchor="middle" class="s">別体系・別ID・根拠・部分対応・未検証</text><text x="460" y="279" text-anchor="middle" class="s">旧版／新版ではない。番号の自動変換はしない。</text></svg><figcaption>二つの独立した分類体系。Crosswalkは別途検証する。</figcaption></figure><h2>仕様・運用の決定全文</h2><pre># LIT分類体系の用途別区別 — 設計決定 v1.0
+2026-12-23｜ユーザー明示判断｜P6-01・P6-03横断
+
+## 決定
+**AE景観区分15区分はLIT 1用。土地利用景観区分16区分はLIT-ES用。**
+二者は同じ分類体系の旧版・新版ではなく、**目的・定義・実装上の所属が異なる独立分類体系**である。
+- **LIT 1 / AE景観区分（15）**：AlphaEarth由来の景観表現を識別・解釈する体系。実Knowledge Coreの`class_dictionary`は大分類5・中分類10・細分類15で、`class_indicator_candidate`1275行は未承認候補。
+- **LIT-ES / 土地利用景観区分（16）**：ES評価の機能・対象面積・用途対応のため、景観区分と土地利用/施設情報を参照する別体系。施設農業の区別を含む。ESの分類番号とAEの細分類番号は自動互換とみなさない。
+- **共通Data Core**：二者の地物・データを独立した分類体系参照として保持。原資料の年月・空間単位・用途を混同しない。
+- **Knowledge Core**：概念と分類関係を別ID空間で保持。表示ラベルだけによる同一判定を禁止。
+- **Viewer / ResearchContext**：`classification_system_id`と`classification_version`を分離して扱い、必要に応じ双方を併記。15から16へ自動的に翻訳しない。
+- **Crosswalk**：対応が必要なときのみ、根拠、変換条件、空間単位、版、未対応・部分対応・一対多関係、人間の判断を付した独立資産として管理。未検証の写像は`candidate`または`not_established`。
+- **EN-03 K1**：2026-12-23 Mac実機検証はLIT 1 AE景観細分類22（大3/中2/細22）に関する辞書検索であり、LIT-ES 16区分へ結合できたことを意味しない。実DB検索PASS・原単位参照PASSを維持するが、分類対応の検証はHOLD。
+
+## 推奨の論理名前空間（新ID採番は実装前に既存登録確認）
+- 表示用名称：`LIT 1 — AE景観区分（15区分）`
+- 表示用名称：`LIT-ES — 土地利用景観区分（16区分）`
+- データ契約：`classification_system_id`、`classification_version`、`class_code`を必須の別属性とする。
+- 既存の`Fine15`、`Small10`、`Major5`、`PR03_FieldLegacy`、ESクラスID等を改名・上書きしない。ここでは新しい識別子の実値は確定しない。
+
+## 受入条件
+1. Viewer選択がLIT 1 AE15かLIT-ES LU-Landscape16のどちらかを明示する。
+2. 体系・版・class_codeの完全キーで検索し、コード数字・名称の一致だけでjoinしない。
+3. 未検証Crosswalkを承認済みと扱わない。
+4. Mac K1のAE15辞書検索とES16評価結果は、双方の正本を変えず並行利用できる。
+5. 既存P6-01 v0.2で「AE2017 10m・16景観型」と一体表記された箇所、およびP6-03 v0.1の「16景観型」は、本決定の体系別区分を優先して解釈する。過去版は改変せず訂正履歴として保存する。
+
+## 変更範囲
+本書は仕様上の区別の明文化のみ。GIS、SQLite、係数DB、AE15分類、ES16分類、既存計算・評価・Viewerコードを変更しない。分類間Crosswalkの新規実装・科学的検証は未着手。
+
+## 参照
+- `LIT_Master_Catalog/README.md`・`MANAGEMENT_POLICY.md`
+- `specifications/LIT_Phase3_P6-01_Common_Contract_v0.2.md`
+- `specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.md`
+- `specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_INTEGRATION_ACCEPTANCE_20261223.json`
+</pre></body></html>
