@@ -623,3 +623,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーによる8773?ではなく8783実HTTP配信の`report/z03-focus.mjs`とMacファイルSHAは両者`8980d698b1d9fa604558b59574f723bd13ec3d45683b4a45db358d3c6b54292b`で一致。サーバーの古いディレクトリ配信は除外。
 - Chromeレポート用`canvas.z03-landscape-focus`をgetImageData計測：canvas640x480、gray=0、color=96732、light=210468。グレー色域140..225かつR=G=Bの画素が0。元PNGの約78万画素の地域外有効画素やNode/Pythonの静的PASSから実ブラウザPASSへは昇格不可。
 - これらの証拠は「灰色が薄い」ではなく「Canvasに灰色がない」を示す。Chromeのmodule cache／ロードされた描画コードの版／オフスクリーンCanvas合成を段階的に切り分ける。原因未確定でv0.7を正式検収にしない。R05未着手。
+
+
+## 2026-12-23 R04-A3 幾何整合性の実測・カラーテーブル案撤回
+- ユーザー指示でカラーテーブル追加なし、現行AE分類の色と凡例を維持。投影に伴うROI/Z03線の傾きを元座標から判定する工程に着手。
+- 既存R04-A3 v0.7の10m元UTM格子（32654）、Web Mercator表示用PNG/mask（3857）、Z03境界GeoJSONを読取専用確認。元UTM矩形の上辺をWeb Mercatorへ投影すると水平から0.9204°の傾き。画像はWeb Mercator水平枠。自然な方向差のため、境界/画像の強制回転や新規セル補充は不要と判定。
+- Z03-6/7/9/15表示画素を各2万点、座標をEPSG3857で評価。マスク選択画素のうちポリゴン外にある割合0.335〜0.595%、その境界からの最大距離は6.805m。5m表示画素/10mUTMセル中心の離散化による境界差の範囲。全エリア完全一致を主張しない。
+- 公開可能な監査ZIP `LIT-P3-R04-GEOM-001_v0.1_20261223_PUBLIC.zip` 9879 bytes SHA `f787a1dfe73310583a91c4b28e6e5f7d5e167a42b135b8c0c0fb90d8ccca5015`、CSV/JSON・実四隅SVG・MD/HTMLと再現スクリプト、manifest。Private Library原バイト保存・再取得完全一致/ZIP CRC PASS。GitHub技術報告MD/図版HTML/SVGおよびASSET/LOCATION登録。元Viewer/正式Releaseの書込みなし、R05未着手。
