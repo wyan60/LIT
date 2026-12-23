@@ -215,3 +215,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ## P6-04 Viewer共通研究Context v0.1（2026-12-23）
 DM02既決の5連動表現を再利用。LIT 1のAE景観15区分とLIT-ESの土地利用景観16区分を独立classification_system_idで共通Contextへ保持し、実Viewerでの選択・クリック位置と格子中心・時点・根拠・原単位・シナリオを接続する設計草案。別分類間の変換は明示的Crosswalkに限り、未知関係はnot_established。実Viewer統合は未実施。[MD](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.html)・[原図SVG](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.svg)。
+
+
+## P6-04 Selection Context Adapter v0.1（2026-12-23）
+既存Phase2 MapLibre Viewer v1.1（note repository, ENV-07f1）のクリック→cellAt→select経路を照合し、10mセル選択から共通研究Contextを作るpure JS Moduleを新規作成。クリック点とセル中心を分離、AE15はLIT 1用と明記、ES16の無根拠な自動変換を禁止。Node.js合成15/15 PASS、GitHub source/test blob SHA照合。実Viewer組込み・ブラウザクリック・ES16 Crosswalk・5連動表現は未実施。[コード](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/selection_context.mjs)・[テスト](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/test_selection_context.mjs)・[MD](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/TECHNICAL_REPORT_JA.html)・[受入記録](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/RUN_RECEIPT.json)。
