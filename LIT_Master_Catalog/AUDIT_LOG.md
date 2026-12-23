@@ -694,3 +694,12 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーが「Knowledge基盤が反映されるように」と指示。EV02・EV03・EV03A原報告を回読。EV03の型間・型内相関、共有分母・ゼロ処理・空間依存・科学的非承認、EV03Aの水田/露地畑作/施設農業と地価代理の比較を既存成果として確認。
 - 6モジュールを維持し、地域比較は第4モジュール`ES相関・比較`の機能として継承する設計案をv0.3仕様MD/図版HTML/SVGに登録。ES地域特性は根拠付き説明カード、相関・比較は診断統計と地域対照、AIに聞くは同一ファクト/知見を対話検索する。実使用値IDや未承認関係の自動確定は禁止。
 - R07部分Knowledge Core + 地域特性/相関、R09 AI、R10証拠整合検収をロードマップに追補。現行R05-A2、K19登録原単位、A05/EV成果は不変更。仕様登録のみでモジュール実装未開始。
+
+
+## 2026-12-23 Phase3-6 Master Catalog実地棚卸し v0.1
+- README・MANAGEMENT_POLICYを開始時各一度参照し、ASSET/LOCATION/OPEN_ISSUES/STAGEとES専門A02/A05/EV02/EV03/EV03A及び表示辞書・ES設計v0.1〜v0.3を**実GitHubファイル**で選択的に照合。
+- 棚卸し開始時ASSET 62版別行相当→v0.2/v0.3追加後64版別行/54固有ID、LOCATION 141所在行、OPEN_ISSUES 56課題、13工程（R00〜R11 + R02N）。本監査報告自体を後からASSET/LOCATIONへ新資産登録したのでその後の総数は1件ずつ増加。
+- AssetのLIT-AE v0.3 Library保存済み・R04-A3 v0.7人間表示/幾何PASS・R05-A2 PR05 Mac PDF表示PASSを更新。R02N名称旧HOLDを修正、R10のdepends_onにR02N/R04を明示、R05-A2のGH75/リンク/全操作とA05実使用value_idの未確証はHOLDとして残す。
+- ES情報設計v0.2（AE方式Z03選択）とv0.3（Knowledge Core共有、ES相関・比較）を版別にASSETとLOCATIONへ登録、v0.1履歴保存。表示名39候補はproposal。Issue #4の範囲をv0.3の6モジュール案へ改訂。GH50はUI代表候補のみで科学的未承認。
+- DM02系の11資産IDがASSETに存在する一方、同じIDのLOCATION行はない。ファイル欠如ではなく**所在索引不足**としてOPEN_ISSUES `P6-CATALOG-I01`へ登録。古い登録の広範囲置換・原本削除・計算再実行は行わない。
+- 公開GitHubの監査報告 `reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.md`、図版HTMLとSVGを保存・回読し、資産ID `LIT-P6-CAT-AUDIT-001`をASSET/LOCATIONに追記。**Catalog整合：主要成果PASS／DM02所在11件HOLD／Mac・Drive全件再hashは対象外**。
