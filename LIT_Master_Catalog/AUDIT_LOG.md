@@ -595,3 +595,11 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 別タブのレポートを初期表示/地区変更時に自動生成。従来「レポートを作成」を「PDF印刷」に置換し、成功読込時だけ有効。クリックでwindow.print()。beforeprintで85指標6分野を展開、afterprintで開閉を復元。A4縦、sidebar非表示など印刷CSSを追加。6CSV元処理・保存済Z03 JSON・正式Release無変更。
 - v0.3から53ファイルbyte一致、Nodeテスト3件PASS、JS構文PASS。新ZIP 3,491,983 bytes SHA `331981cf8d4d5e5868a16d4efb3d95c4d412ac43948bab6b90cf41eafeac08e6`、内部58ファイルSHAとZIP CRC/Private Library保存後の元バイト再取得一致PASS。
 - 工程 R04=`A3_V04_PDF_PRINT_STATIC_PASS__LIBRARY_BYTE_EQUAL__MAC_BROWSER_PRINT_HOLD__DIRECTOR_GATE`。Mac Chromeで印刷ダイアログ、「PDFに保存」、全85指標のPDFページを確認後の検収待ち。R05は未着手。
+
+
+## 2026-12-23 R04-A3 v0.5 選択Z03領域の中央表示と周辺マスク
+- ユーザー採用A案：選択Z03地域だけ景観分類をカラーで中央に表示、外側薄灰＋Z03境界。OSMを追加しない。R04-A3 v0.4の独立コピーにのみ表示スクリプトを追加。
+- 既存10m分類属性からEPSG:3857表示マスクPNG（8,011 bytes）を生成。元の分類PNG3階層・属性bin・レポート元値は不変。選択地域の表示ピクセルbbox→4:3のCanvas中心、外側透明・周辺既存Z03輪郭。Z03-3の有効画素0は欠測として表示。
+- 400表示ピクセルの元UTM10m分類Z03逆投影検査PASS、Node選択色/境界/OSM依存なし、85指標84320行/CSV6系統/印刷準備回帰PASS。ZIP64 entries（63 files+manifest）CRCと内部63件SHA PASS。
+- 非公開ZIP 3,506,302 bytes SHA `ea97597c8f5cbd6b84a846e87caccdbaed914599150aa46e17bb73638bc6789e`をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へアップロード・再取得して完全byte一致（cmp exit 0）。図版MD/HTML/SVG報告、ASSET/LOCATION/工程台帳へ登録。
+- **Mac Chromeでの焦点図・他Z03・PDF印刷は未受入、研究責任者検収で停止**。旧Release原本・GH分類・係数の科学的承認は別ゲート。
