@@ -423,3 +423,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 
 ## 2026-12-23 R02 v0.2.1 ローカルMapLibre実ブラウザ復旧
 ユーザーのMac ChromeスクリーンショットでMapLibre GL JS 6.22.0のローカル同梱起動・ES16地図描画・Z03表示・セル選択Inspector（row146,col222,code21,Z03=7）を確認。「静的地図モード」は解消。ズーム・パン・シナリオ切替等の全操作の証拠は未取得。基盤実描画PASS、全操作回帰保留。工程台帳・図版HTML・MD更新、次工程はユーザー判断待ち。
+
+
+## 2026-12-23 R02N 共通シェル実装と回読
+- R02Nユーザー着手承認。LIT入口の新規HTML/CSS/JS・設定、R02 v0.2.1を別コピーしたES Viewerに入口リンクを追加。既存LIT-AE正式Release本体、ES A02/A05原本に書き込みなし。AEサーバーの暫定既定URLは127.0.0.1:8765、実起動は未確認。
+- NodeシェルURL/ルート、R02の11座標/1716格子・108地点検証、JS構文合格。ローカルHTTP 7 URLs 200、ZIP CRC・manifest 28ファイルSHA/サイズPASS。
+- 私用ZIP 390922 byte SHA 23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c、Library `/LIT_R02N_Private/` へ保存し原バイト比較・SHA一致で回読。公開GitHubにMD・図版HTML・SVG登録、ASSET/LOCATION_REGISTERと工程台帳更新。MapLibre本体vendorは未同梱、Mac browser history/AE direct起動未確認。R02N検収待ち、R03未開始。
