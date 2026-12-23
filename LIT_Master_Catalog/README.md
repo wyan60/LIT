@@ -319,3 +319,7 @@ R03は研究責任者「go」による技術検収（GH75原本データ照合PA
 
 ## 今後のZIP・展開フォルダのコード命名（2026-12-23）
 研究責任者判断により**次に新しく作成する成果から**安定資産ID、版、作成日、公開区分を名前に含める。例：`LIT-P3-UI-001_v0.2_20261223_PRIVATE.zip`と同名展開ディレクトリ。旧R02/R03ファイルとSHA・正式Phase2 Releaseは改名しない。資産IDはASSET_REGISTERを参照、実名と所在はLOCATION/manifestへ。[ARTIFACT_NAMING_POLICY_v1.0.md](ARTIFACT_NAMING_POLICY_v1.0.md)。
+
+
+### 2026-12-23 LIT-AE UI派生版 v0.3 Mac画面確認
+ユーザーのChrome実画面 `127.0.0.1:8774` により左上表示 **LIT-AE**、左パネル「景観地図」の直下「全域に戻る」、AE5分類地図・地域カルテ・Z03表示を確認。前回v0.1/v0.2は表示変更が反映されず、v0.3で派生コピーのindex.html書込み権限を修正して動作。ES UI配置のChrome表示も別途PASS。両Viewerの**UI配置の目視検収合格**。fitクリックの戻り動作は別途未検証。Phase2正式Releaseは別のまま保管、今回画面上では改変の証拠なし。報告は[UI検証記録](../reports/R03_UI_Layout_Polish_v0.1/TECHNICAL_REPORT_JA.md)。
