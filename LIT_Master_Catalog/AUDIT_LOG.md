@@ -281,3 +281,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-03 K1 v0.5 Mac実機確認 第一段階
 - ユーザーがMac上の既存`lit_fujisawa_knowledge.sqlite`の存在・208K・12/17 20:45・SHA256をターミナルで提示。既存DM02登録SHAとの文字列一致PASS。ユーザー報告を受けた照合であり、こちらが直接Mac現物を取得した意味ではない。
 - 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SHA_ATTESTATION_20261223.json。次は既存テーブル・行数・read-only照会の検証。既存DB不変。
+
+
+## 2026-12-23 K1 v0.5 Mac内部schema確認
+- ユーザー提示のMac read-only SQLite結果を受領。PRAGMA integrity_check=ok、class_dictionary=30、indicator_dictionary=85、class_indicator_candidate=1275、source_document=4、SHA before/after一致。実体DBの変更なし。
+- 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SQLITE_SCHEMA_ATTESTATION_20261223.json。科学的承認・実lookupは別判定。
