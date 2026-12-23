@@ -383,3 +383,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ENV-07f2/07f3 ZIP原バイトCRC合格（159/882）、A02 GIS ZIP SHAとCRC（46）、A05統合評価ZIP SHAとCRC（39）実検査合格。既存原本は無変更。
 - 07f2統合カルテUI source、07f3 drawing/UI/API、A02 16区分2案 raster、A05 SQLite/JSON実体をZIPから回収。PDF/CSV UIについて調査したソースには実装未確認。Mac正式Release本体・ブラウザ実動作は未実施。
 - reports/R00_Asset_Recovery_Readback_v0.2/にMarkdown/HTML/SVGを登録。STAGE_REGISTER.csvのR00はLIBRARY_ZIP_SHA_CRC_PASS__MAC_RELEASE_HOLD__REVIEW_GATE。R01を開始しない。
+
+
+## 2026-12-23 R00 Mac release監査コード作成
+- R00後続としてMac release/のSHA256SUMS（629）、ファイル630件、Viewer/API/Reportコードを読取専用で検査するPythonスクリプトとMac実行手順を登録。
+- 実Macの新規ハッシュ照合は未実施、R00検収未完、R01未着手。コードはGitHubへ保存、原Releaseには書込みなし。
