@@ -415,3 +415,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ### LIT-ES Z03地域選択はLIT-AE方式を継承（2026-12-23）
 LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z03）、地図fit・地域カルテ同期・全域復帰の操作と同じ仕組みを採用。R07冒頭で実コードのイベント契約を確認後、ES独立のZ03評価状態・6モジュールContextに接続する。GH感度・正式採否は別管理。仕様[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.html)、Issue #4。設計登録のみで元Viewerは不変更。
+
+
+### 2026-12-23 Knowledge Coreの横断利用とES相関・比較（設計v0.3）
+知識基盤を`AIに聞く`だけに限定せず、**ES地域特性・ES相関／比較・AIに聞く**へ同じevidence-backed Knowledge Coreとして接続する方針。EV03既存252関連/256分母分解/7知識候補、EV03Aの66関連と各種検証を再利用。相関は因果・科学承認を意味しない。地図Z03選択は両Viewer既存方式を踏襲。6モジュールの第4を「ES相関・比較」とする設計候補で、地域比較はその中に保持。R07で根拠付き構造化知見・相関、R09でAI対話、R10で同一根拠検収。仕様[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.html)。既存Viewer不変。
