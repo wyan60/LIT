@@ -167,3 +167,7 @@ Data CoreをES専用でなく多主題・多尺度（景観、人口・世帯、
 
 ## Phase3-6 P6-03 Mission-aware Knowledge Graph v0.1（2026-12-23）
 P6-02 Agentic Coefficient IntelligenceとDM02共通研究Contextを接続する意味関係・根拠・適用判定の最小KG設計草案。既存IDを維持し、意味的関係と正式利用可能性を分離。EN03、EN04、PR03/04をPilot候補とし、時空間不整合は説明・条件付き診断、権利・次元・秘匿はhard gate。既存Knowledge Core、class_indicator_candidate 1275候補は自動承認しない。[設計MD](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.html)・[SVG原図](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/KNOWLEDGE_GRAPH_ARCHITECTURE.svg)。設計のみ、実DB・Viewer試験未実施。
+
+
+## P6-03 Pilot K1：EN-03原単位・KG構造照合（2026-12-23）
+EN03 2.38 t-CO₂/世帯/年（2023関東甲信）と2015小地域・2015/2020 125m原資料の時空間・母集団不整合を既存登録から照合。読取専用構造確認10/10 PASS、正式適用・125m派生・AI/Viewer連動はHOLD。新規原単位計算なし。 [技術報告MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/EN03_KG_FLOW.svg)・[判定JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/CHECK_RESULT.json)。
