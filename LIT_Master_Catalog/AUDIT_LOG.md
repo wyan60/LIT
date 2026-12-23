@@ -528,3 +528,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 添付Mac成功版ZIPを実際に取得し SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`、3469290byteでユーザーMac記録と一致。zip CRC全件PASS、PACKAGE_MANIFESTの47件についてbytes/sha256全件PASS。
 - Private Library `/LIT_UI_Private/Accepted_MAC_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip` へアップロード成功、Libraryからraw-byte再取得して元ZIPとのバイト単位一致、SHA一致、CRC合格。LOCATION_REGISTERを更新。
 - **LIT-AEの復元可能な保存コピーはMacとLibraryで検証完了。** LIT-ES実稼働UIのMac状態は依然ローカル別途回収が必要。データは非公開、GitHubへZIPを置かない。
+
+
+## 2026-12-23 LIT-ES UI実働成功版Macアーカイブ検証PASS
+- Mac実行：`archive_working_lit_es_ui.py --source "$HOME/LIT/LIT-ES/LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE/lit-shell"` → `ES_ARCHIVE_READBACK_PASS`。ソースの37ファイルを`~/LIT/LIT_Archives/LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`に保存。元フォルダは前後SHA一致で不変。
+- ZIP SHA-256 `5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be`、別置き同名`.sha256` receipt。**ユーザーMac出力ログに基づくローカルアーカイブ検証PASS**。本チャットではZIP実バイト未取得、Private Libraryへのアップロードと再読照合は未実施。対応したASSET/LOCATION_REGISTERを更新。ZIPの存在をLibrary保存済みと誤記しない。
