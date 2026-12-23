@@ -657,3 +657,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - GitHub Master Catalog RUN/Script/Locationを該当レコードだけ確認。既存ES-K19監査にbaseline45/45の規則対応、lineage312/312、原典SHA23/23、算術41一致・1不一致（EN03）・3保留（GH）が記録されていることを確認。元DBの新規再照合はせず、既存Mac実測の回収として証拠参照。
 - A03 `config.json`の9シナリオに記載された15 value_idを、登録45原単位のvalue_idと直接照合し15/15一致。A05のconfig/manifestはPR03訂正アーカイブ適用を明示し、A04 EN04はK18u候補統計であり正式登録採用ではない。したがってA05実使用係数の27変種全件追跡はHOLD維持。
 - 公開可能な追補ZIP `LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip` SHA `d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd`をLibraryに保存・raw再取得一致。GitHub MD/HTML/SVG/CSVとASSET/LOCATION/工程台帳を登録。Agentの独立実行ではなく直接調査。R05-A2未開始、研究責任者の検収ゲートで停止。
+
+
+## 2026-12-23 R05-A1 v0.3 実コードによる27変種の上流来歴追跡
+- ユーザー継続承認を受け、A05実ZIPの`workflow/integrate.py`とconfigを直接read-onlyで解析。Private A05元ZIP SHA `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f`、ZIP CRC PASS。
+- 27変種の上流ソースはA02(5)/A03(8)/PR03訂正(1)/A04環境(3)/K14(3)/K18u候補(7)。コードでA05のA03旧PR03排除と訂正版上書き、EC02 3/5/7%数値仮説、EN04 Q1/median/Q3とCO2欠測、EN03 Z03のみを確認。A03 config15件ID存在とK19既存312系譜リンクを混同せず、A05最終結果行の`value_id`欠損＝行単位実使用値証明HOLD。
+- 公開可能な監査ZIP 19011bytes SHA `e001eea57b6c855a41514ed4cf3464f50f48db328ab18cc1feb91a703e4aa771`（メタCSV・実コード監査・MD/図版HTML/SVG・manifest）、Private Libraryに保存し同一原バイトを再取得、完全一致/CRC/SHA PASS。GitHub報告v0.3/27行台帳とASSET/LOCATION/STAGE更新・回読。
+- **R05-A1上流経路コード監査PASS、完結した個別原単位lineageは未達。R05-A2と科学承認は未着手。研究責任者判断で停止。**
