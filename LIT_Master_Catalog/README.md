@@ -287,3 +287,7 @@ R00検収後、既存ES-M02-A02 16区分GH50/75ラスタとA05 Z03を再利用�
 
 ## R02 v0.2 MapLibre ESM修正（2026-12-23）
 R02 v0.1 のMapLibre 6.22.0の旧UMD URLが誤りと判明し、v6 ESM/worker/CSSのローカル参照に変更したv0.2 BOOTSTRAPを作成。元Viewer・分類原本・Phase2正式Releaseは無変更。Node/分類/108地点等既存回帰PASS。非公開ZIP `LIT_ES_R02_Viewer_v0.2_BOOTSTRAP_PRIVATE.zip`（Library `/LIT_R02_Private/`、382168byte、SHA `d7217b4b817fd33788e1c7cc426c1fe54d972e7be52e0d3c8c55e9cca3c87f45`）の回読完全一致。npmアクセス不可のため配布ZIPにMapLibre本体は**未同梱**。Mac上でnpm packにより固定版を取得する別手順を同梱。Mac実ブラウザHOLD、R02検収待ち、R03未着手。[v0.2報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2/TECHNICAL_REPORT_JA.html)。
+
+
+### R02 v0.2.1 インストーラ不具合修正（2026-12-23）
+Macでv0.2の`Path + str`バグをユーザー実測、tarball一時SHAバグも発見。v0.2.1を独立版で保存：Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.2.1_BOOTSTRAP_PRIVATE.zip`、382311 bytes SHA 837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e。模擬npm pack実行・上書き拒否・既存分類テスト合格。本物のMapLibre npm導入と実ブラウザはHOLD、R03未着手。[報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.html)。
