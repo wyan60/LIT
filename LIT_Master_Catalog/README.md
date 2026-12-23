@@ -391,3 +391,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R05-A1原単位・評価来歴第一段階監査（2026-12-23）
 研究責任者のgoを受けR05-A1の源泉監査を実行。GitHub指標12、登録原単位45（candidate38/legacy7）、研究候補249（通常研究候補164/標本不足68/年次差5/定義未確認12）、移転プロファイル12を実ファイルから照合。元Private A05 payload ZIP SHA `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f`を実読みし、27変種/12基準/3系列/全域81を確認。EN-04に直接対応するbaseline値0件。**指標ID接続のみPASS、具体的な使用value_id/rule/source/runは未立証でHOLD**、R05-A2は未開始。監査ZIP `LIT-P3-R05-A1-001_v0.1_20261223_PUBLIC.zip`（SHA `31abe7f180d4034ff649ad4be2427b2a6ed9f77a66f21d736fdcc89bea64987f`）をPrivate Library `/LIT_R05_Private/`へ保存・再取得byte一致。GitHub [図版入り監査報告](../reports/R05_A1_Coefficient_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.html)。独立Agentの外部起動ではなく当チャットの読取専用調査として実行、研究責任者ゲートで停止。
+
+
+## R05-A1 v0.2：K19既存lineage再利用・A03明示ID照合（2026-12-23）
+既存[ES-K19基礎監査](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-K19_BASELINE_AUDIT_CLOSEOUT_20261221.md)に、baseline45/45規則対応、DB内来歴312/312、元資料23/23 SHA、算術MATCH41/MISMATCH1/BLOCKED3のMac検査結果が記録されていることを回収（今回元DBを再実行していない）。新たにA03の実設定に記載された9シナリオの15明示`value_id`を登録45台帳と照合し15/15存在PASS。ただしA05はPR03を訂正版へ置換しており、その他のA05各変種も実使用係数の個別Run/行単位継承は未証明。K18uをbaselineへ昇格しない。成果`LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip` 7784byte SHA `d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd`をPrivate Library`/LIT_R05_Private/`へ保存・回読、GitHub [技術報告](../reports/R05_A1_Coefficient_Provenance_Audit_v0.2/TECHNICAL_REPORT_JA.html)。R05-A2未着手。
