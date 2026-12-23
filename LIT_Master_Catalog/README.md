@@ -199,3 +199,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ### P6-03 K1 v0.5 Mac SQLite内部検証（2026-12-23）
 ユーザーMac実機結果：integrity_check=ok、class_dictionary 30、indicator_dictionary 85、class_indicator_candidate 1275、source_document 4、読取前後SHA不変。既存関係候補は承認済みとみなさない。実DM02 Pilot B関数による検索は次工程。[受領JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SQLITE_SCHEMA_ATTESTATION_20261223.json)。
+
+
+### P6-03 K1 v0.5 Mac実Knowledge Core検索（2026-12-23）
+ユーザーMac実機でGit blob照合済みDM02 Pilot B `knowledge_lookup.py` がKnowledge Core正本SQLiteをread-only検索。AE景観大3→中2→細22、候補8件すべてunverified_candidate、source_document=4、前後DB SHA不変、status=registry_lookup_only。診断Contextに実地点座標・Z03を含まないためViewer/ES16分類/EN03への接続は未受入。[照合記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_LOOKUP_ACCEPTANCE_20261223.json)。
