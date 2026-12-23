@@ -1,0 +1,30 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R03 GH75直接原本照合・検収</title><style>body{font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;max-width:1100px;margin:26px auto;padding:0 25px;color:#27384b}h1{color:#16436d}figure{padding:12px;border:1px solid #cbd5e1;border-radius:12px}figure svg{width:100%;height:auto}pre{background:#f1f5f9;padding:18px;white-space:pre-wrap;overflow-wrap:anywhere}</style></head><body><h1>R03 補足検収：GH75原本との照合</h1><p><strong>TECHNICAL_ACCEPTED / BROWSER_GH75_SWITCH_PENDING</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310"><rect width="1000" height="310" rx="14" fill="#f8fafc"/><g font-family="Arial,'Noto Sans JP',sans-serif" text-anchor="middle"><rect x="20" y="20" width="305" height="112" rx="12" stroke="#64748b" fill="#e2e8f0"/><text x="172" y="54" fill="#263648" font-weight="bold" font-size="21">10mセル</text><text x="172" y="81" fill="#263648" font-size="16">row199 / col246</text><text x="172" y="107" fill="#263648" font-size="13">A05元gridから直接デコード</text><rect x="350" y="20" width="305" height="112" rx="12" stroke="#16a34a" fill="#dcfce7"/><text x="502" y="54" fill="#166534" font-weight="bold" font-size="21">GH50 polygon</text><text x="502" y="81" fill="#166534" font-size="16">unit7199・45セル</text><text x="502" y="106" fill="#166534" font-size="14">0.45ha / EC02 11,475,000</text><rect x="680" y="20" width="300" height="112" rx="12" stroke="#2563eb" fill="#dbeafe"/><text x="830" y="54" fill="#1e40af" font-weight="bold" font-size="21">GH75 polygon</text><text x="830" y="81" fill="#1e40af" font-size="16">unit7203・41セル</text><text x="830" y="106" fill="#1e40af" font-size="14">0.41ha / EC02 10,455,000</text><path d="M325 76H350 M655 76H680" stroke="#64748b" stroke-width="2"/><rect x="140" y="178" width="720" height="93" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="500" y="212" fill="#92400e" font-weight="bold" font-size="20">A05原データの対応・値・状態はPASS</text><text x="500" y="241" fill="#92400e" font-size="16">GH75実ブラウザ切替だけ回帰検証へ引継ぎ</text><path d="M500 132V178" stroke="#64748b" stroke-width="2"/></g></svg></figure><pre># R03 補足検収：GH75元データの直接照合と次工程への移行
+2026-12-23｜研究責任者「go」に基づく段階的進行｜**R03 TECHNICAL_ACCEPTED_WITH_BROWSER_EXCEPTION**
+
+## 1. 試験の内容
+前回のMac実ブラウザ画面は**GH50**の同質景観候補であり、GH75のクリック切替を示すものではなかった。そこで元A05資産`ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip`を実バイトから読み込み、SHA `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f`を再照合したうえで、元JSONの`grid` base64列をlittle-endian UInt16としてデコードした。対象セルrow199,col246（index 86,015）でZ03/GH50/GH75を照会。旧値を変更・再計算せず、保存済み測定行とstatusを取得。
+
+## 2. 対応関係の照合
+| 項目 | Z03 | GH50 | GH75 |
+|---|---:|---:|---:|
+| unit_id | 7 | 7199 | 7203 |
+| cells | 23,561 | 45 | 41 |
+| area (m²) | 2,356,100 | 4,500 | 4,100 |
+| EC-01 mean (raw/m²仮定) | 51,640.32 | 51,000 | 51,000 |
+| EC-02 5%診断値 | 6,083,488,000 | 11,475,000 | 10,455,000 |
+| PR-03露地畑旧係数 | 255,898,341.84 | 1,440,688.78 | 1,312,627.55 |
+
+注：GH50/75のポリゴン面積差は400m²（4セル）。EC-01単価が同じでも、面積を使うEC-02およびPR-03の数値は異なる。いずれも**未承認診断**であり、評価方法の科学的採用を意味しない。GH75のPR-03 statusは`HOLD_NUMERIC`。GH75のPR-01/02は`NOT_APPLICABLE`、EN-03は`HOLD_MISSING`で、これらを0に換算しない。
+
+## 3. 実行結果と検証区分
+- 元A05 ZIPのSHA一致、27変種・12デフォルト・3系列の配列構造を実検査：**PASS**。
+- `node lit-es-viewer/tests/test_r03_eval.mjs`：A05 27/12/81、Z03 31、GH50 7,255、GH75 7,264、lookupテスト12：**PASS**。
+- `node .../test_grid.mjs`：11座標fixture、1,716格子：**PASS**。`test_r02_data.mjs`：108サンプル、分類・Z03：**PASS**。
+- Mac Chromeユーザー画像ではZ03値の表示、GH50 unit7199/分類160の評価値と非該当表示を確認済み：**BROWSER_PASS_IN_SCOPE**。
+- GH75への**実ブラウザ切替は画像未取得**。元データからの期待値照合は完了したが、操作動作の受入は**BROWSER_GH75_SWITCH_PENDING**。12指標の全状態・全地域の実画面回帰も未実施。
+
+## 4. 検収と引継ぎ
+ユーザーの`go`をR03から先への進行承認として扱い、**R03の地図→評価単位→A05読取技術は検収合格、未確認のGH75実ブラウザ切替だけを限定残課題**としてR10の受入回帰に引き継ぐ。これを「全操作PASS」や「科学的に正式承認」とは表現しない。原A05 ZIP、AE正式Release、GH50/75地図原本には書込みなし。
+
+次は**R04 LIT-AE GEE β v13 Z03レポート/CSV回収**へ進む。PDFは別のF55 HOLD。
+</pre></body></html>
