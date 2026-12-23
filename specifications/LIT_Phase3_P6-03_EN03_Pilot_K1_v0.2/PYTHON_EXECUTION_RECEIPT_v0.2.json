@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-23",
+  "phase": "P6-03 EN03 K1 v0.2",
+  "type": "isolated_python_execution",
+  "status": "PASS_WITH_PROVENANCE_LIMITATION",
+  "python_executable": "python",
+  "tests_passed": 11,
+  "tests_total": 11,
+  "source_git_blob_expected": "d5f40b6b9386b37a37f2b50b399f4d1ccd9269a1",
+  "source_git_blob_reconstructed": "d5f40b6b9386b37a37f2b50b399f4d1ccd9269a1",
+  "test_git_blob_expected": "c9f96229da9c4438eb2d53d339e660f667724be9",
+  "test_git_blob_reconstructed": "c550237fd9109aa2b858550d2f0e763830481cb3",
+  "explanation": "Main program code verified byte-identical to GitHub blob via Git SHA-1. The test file was manually transferred/reconstructed and executed; its byte identity with GitHub original is NOT verified.",
+  "tests": [
+    "mission_has_evidence",
+    "time_warning",
+    "region_and_household_warning",
+    "no_formal_adoption",
+    "125m_hold",
+    "no_write_ai_calculation",
+    "reference_mode",
+    "approval_request_rejected",
+    "bad_indicator_rejected",
+    "missing_year_rejected",
+    "bad_unit_rejected"
+  ],
+  "scope": "synthetic fixture only",
+  "not_tested": [
+    "live Mac Knowledge SQLite",
+    "real registry CSV/JSON file CLI run",
+    "125m original ZIP",
+    "AI model",
+    "browser/Viewer integration",
+    "scientific approval"
+  ],
+  "data_mutation": false
+}
