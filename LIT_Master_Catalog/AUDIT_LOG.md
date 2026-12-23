@@ -588,3 +588,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - v0.2から派生v0.3を作成。地図はメインのまま、ボタンの直接クリックで`report/?zone=<Z03>&level=<major|small|fine>&autoload=1`を開き元タブを保持。Z03以外の選択時はレポートで手動地域選択、noopener/noreferrer指定。standalone.mjsにURL引継ぎと自動作成を追加。
 - Nodeテスト：モジュール構造と新タブ/文脈連携、32地区×6系列/84320指標・CSVエスケープPASS。ESM構文PASS。ZIP内57ファイル＋manifestのSHA/CRC PASS。Private Libraryへ保存後の完全バイト一致、SHA `4036c58eace135c6e687984afc9b0cbde276f35deb11d58835d2e67da4adec90` を確認。
 - GitHub MD/図版HTML/SVG、ASSET/LOCATION、工程台帳を更新。**Mac実Chromeと実CSVの検収待ち、R05未着手**。
+
+
+## 2026-12-23 R04-A3 v0.4 PDF印刷UIの実装と受入留保
+- ユーザー添付の既存印刷PDF（Z03=7打戻・小分類10の3ページ）を参照。これ自体はv0.4機能の動作検収ではない。
+- 別タブのレポートを初期表示/地区変更時に自動生成。従来「レポートを作成」を「PDF印刷」に置換し、成功読込時だけ有効。クリックでwindow.print()。beforeprintで85指標6分野を展開、afterprintで開閉を復元。A4縦、sidebar非表示など印刷CSSを追加。6CSV元処理・保存済Z03 JSON・正式Release無変更。
+- v0.3から53ファイルbyte一致、Nodeテスト3件PASS、JS構文PASS。新ZIP 3,491,983 bytes SHA `331981cf8d4d5e5868a16d4efb3d95c4d412ac43948bab6b90cf41eafeac08e6`、内部58ファイルSHAとZIP CRC/Private Library保存後の元バイト再取得一致PASS。
+- 工程 R04=`A3_V04_PDF_PRINT_STATIC_PASS__LIBRARY_BYTE_EQUAL__MAC_BROWSER_PRINT_HOLD__DIRECTOR_GATE`。Mac Chromeで印刷ダイアログ、「PDFに保存」、全85指標のPDFページを確認後の検収待ち。R05は未着手。
