@@ -94,3 +94,12 @@ LIT-ESのメイン画面にZ03地域の選択欄を設け、**LIT-AE既存の固
 
 ### 2026-12-23 Knowledge Core・相関分析の反映（仕様v0.3）
 研究責任者が知識基盤のES分析への実装を採用。LIT-ESの6モジュールは`ES概要／ES構成／ES地域特性／ES相関・比較／レポート／AIに聞く`を提案名称として構成（従来のES地域比較は相関・比較へ拡張し地域対照機能は残す）。同一Knowledge Coreが**R07 ES地域特性の根拠付き定型知見**と**R07 ES相関・比較（EV03/EV03Aの診断関連）**、**R09 AIに聞くの質問探索**を支える。相関と因果、構造的ゼロとNULL、未承認の係数、型間と型内、GH50/75系列を区別する。R07冒頭のZ03選択移植と併せて部分Knowledge Coreのread-only ID/evidence接続を実装・検収。R10で3モジュールの根拠整合検査。既存A05/EV結果は無変更。[仕様v0.3](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.html)。
+
+
+### 2026-12-24 共通「地図レイヤ」管理（R07-L0/L1/L2）
+研究責任者がLIT-AE/ESのZ03境界単独チェックを、**折畳み「地図レイヤ」＋単一主題選択プルダウン＋複数重ね合わせチェックリスト＋主題不透明度**に置き換えるUI設計を採用。根拠はGEE Explorer β v13の12主題・Z03/景観修正/Z01-Z03差の3重ね合わせ・不透明度Slider。
+- **R07-L0**：GEEレイヤ台帳とLIT-AE v0.7／ES R05-A2 v0.1・Mac/Drive既存GISの実資産・利用条件・版・原座標を監査し`REUSE/UPDATE/NEW/HOLD`確定。
+- **R07-L1**：共通のレイヤ操作契約を独立派生UIでAE/ES双方に接続。現存する主題とZ03境界から実ブラウザ検収。Z03地域選択（AE既存方式）は別操作で、選択Context/評価値は不変。
+- **R07-L2**：2015土地利用、標高・傾斜等の参照レイヤを元データと利用権限が確かめられたものだけ追加。残るGEEレイヤはHOLD継続。ESのGH50/75は分類シナリオなので単なるoverlayとは区別。
+- R08でレポートのレイヤ表示条件と出典、R10で透過・重ね合わせ・数値不変・ブラウザ/異常系の総合検収。
+設計[Markdown](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)・[図版HTML](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.html)。**今回の登録は設計・工程の追加であり実装済みを意味しない。**
