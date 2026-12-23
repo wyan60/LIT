@@ -567,3 +567,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 保存済みZ03全32地区の6系列行数/列および84320指標データをNode純関数テストで検証。UTF-8 BOM、CSV quoting、NULL≠0の確認、JS構文PASS。9実ファイル存在PASS。ローカルHTTPへのアクセスは本実行環境では拒否されるためHTTP200やChromium動作をPASSとしない。
 - R04-A2 PRIVATE ZIP 3481474 bytes、SHA `975f465880eb9f4ed6c4664381168b12c9c646548b0008b2553cd54979cbdf79`、55 ZIP members / 内部54ファイルmanifest SHAとCRC一致。Library`/LIT_R04_Private/Accepted_Prototypes/`へ保存し原バイト再取得、完全一致・SHA PASS。ASSET/LOCATION_REGISTERと工程台帳更新、図版HTML/Markdown/SVG報告保存。
 - 今後のユーザーMac検収：8775/report/で実画面、Z03=7/3、AE5/10/15、6CSVの実保存、地区切抜き地図との差分・未承認情報確認。R04完了やPDF成功を主張せず、R04-A3/R05は未着手。
+
+
+## 2026-12-23 R04-A3 LIT-AEレポートモジュール統合・静的検収
+- ユーザーがR04-A2検収後「レポート・出力をLIT-AEモジュール内に統合」を採用、goでA3を承認。元A2の別レポートページを独立閲覧用に保存しつつ、同一HTMLヘッダーに地図/レポートの2モジュール、Z03・AE分類選択引継ぎ、URL hashとCSSスコープを新規追加。
+- R04-A2から48元ファイルをbyte一致継承。Nodeで32 Z03×6系列・84320指標、CSV BOM/escape/NULL、モジュール構造・CSSスコープ・JS構文PASS。localhost HTTPは本環境から接続不能、実Chrome未試験。
+- Private ZIP `LIT-P3-R04-A3-001_v0.1_20261223_PRIVATE.zip` 3,446,166bytes SHA `d49611e145ecaf803eb2f00cac7157d9a79928446be2cb92d701cb2ae4851a0c`、58 ZIP entries・manifest57ファイル個別SHA/サイズ・CRC PASS。Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存後の再取得と元バイト一致PASS。ASSET/LOCATION/工程台帳、MD＋図版HTML＋SVGを登録・回読。
+- **R04-A3=STATIC_PASS__MAC_BROWSER_HOLD__DIRECTOR_GATE。R05未着手**。AE正式Releaseは不変。PDF・科学的承認は別ゲート。
