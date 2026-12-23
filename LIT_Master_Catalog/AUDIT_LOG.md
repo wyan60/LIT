@@ -651,3 +651,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R00保存済Private A05元ZIP（SHA79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f）を解凍し、27変種・12default・Z03/GH50/GH75・81 totalsを実バイト確認。変種のsource_stage、単位、分母、noteを27行の公開可能なCSVに保存。個別value_id/Rule/Source/Runの実際の適用経路は**未立証、HOLD**、決してindicator_id一致だけでVERIFIEDにしない。
 - `LIT-P3-R05-A1-001_v0.1_20261223_PUBLIC.zip` SHA `31abe7f180d4034ff649ad4be2427b2a6ed9f77a66f21d736fdcc89bea64987f`、ZIP CRC/manifest SHA PASS、Private Library `/LIT_R05_Private/`へ保存後に同一原バイト再取得・cmp exit0・SHA一致。MD/図版HTML/SVG報告とASSET/LOCATION/STAGE登録。
 - R05状態は第一段階監査PASS・個別来歴HOLD・研究責任者検収待ち。独立Agent実行の主張はしない。R05-A2/R06/R07は未着手。
+
+
+## 2026-12-23 R05-A1 v0.2 既存監査の発見とHOLD限定
+- GitHub Master Catalog RUN/Script/Locationを該当レコードだけ確認。既存ES-K19監査にbaseline45/45の規則対応、lineage312/312、原典SHA23/23、算術41一致・1不一致（EN03）・3保留（GH）が記録されていることを確認。元DBの新規再照合はせず、既存Mac実測の回収として証拠参照。
+- A03 `config.json`の9シナリオに記載された15 value_idを、登録45原単位のvalue_idと直接照合し15/15一致。A05のconfig/manifestはPR03訂正アーカイブ適用を明示し、A04 EN04はK18u候補統計であり正式登録採用ではない。したがってA05実使用係数の27変種全件追跡はHOLD維持。
+- 公開可能な追補ZIP `LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip` SHA `d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd`をLibraryに保存・raw再取得一致。GitHub MD/HTML/SVG/CSVとASSET/LOCATION/工程台帳を登録。Agentの独立実行ではなく直接調査。R05-A2未開始、研究責任者の検収ゲートで停止。
