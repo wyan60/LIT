@@ -343,3 +343,7 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - GEE Explorer β v13 `buildReportWorkspace`にZ03小地域レポート・CSV、別HTML `LIT-P1-06b_Report_Print_v04.html`にA4印刷UIを実コードで確認。採用記録はPDF印刷統合延期、CSVダウンロード回帰試験未完を明記。
 - Phase2 07f1 MapLibreには該当UIを見いだせず、07f2/07f3・最終Release全実装は未回読。ユーザー目視所見を継承漏れ候補として記録、完全不在は未断定。
 - `FUNCTION_COMPARISON_REGISTER_v0.1.csv` 54件へF54 RECOVER追加、図版HTML・MD・SVG追補。既存コード・DB不変。
+
+
+## 2026-12-23 P6-04 レポートとPDF保留の独立管理
+- 研究責任者補足：GEE版ではPDF作成不可のため延期。F54レポート生成・CSV（RECOVER）、F55 PDF出力（NEW_HOLD）に分離、機能比較55件。既存印刷HTMLは正式PDF機能の受入済みとみなさない。既存実装は無変更。
