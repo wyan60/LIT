@@ -516,3 +516,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 LIT-AE v0.3成功版のMacアーカイブ作成PASS
 - ユーザーMac端末実行：`python3 ~/Downloads/archive_verified_ui.py` → `UI_ARCHIVE_READBACK_PASS`。対象LIT-AE、47 files。アーカイブ：`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`。SHA256=`cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`。Receipt同名`.sha256`。元フォルダbefore/after SHA一致。
 - **判定：Mac local archival and local readback PASS（研究責任者提供ログ）**。この会話ではZIP原バイトを直接取得していないため、ChatGPT Library/Driveへの遠隔複製および遠隔SHA回読はNOT_DONE。場所とハッシュをASSET/LOCATIONへ追加。過去の未保存HOLDは本項でMac保存に限って解消、別拠点保全HOLDは継続。
+
+
+## 2026-12-23 成功UIの独立拠点バックアップ準備
+- AE v0.3 Mac archive 47files/SHA cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe は研究責任者端末ログでPASS済。Library検索では当該zip実体未取得、未複製。
+- ES用`archive_working_lit_es_ui.py`を作り、保存済ソースfixture 32filesでZIP/内部ハッシュ/原ソース前後一致をテストPASS（fixture結果をMac実測とはしない）。ユーザーMac上の実働`lit-shell`を対象にした実行待ち。ASSET_REGISTERで `LIT-P3-UI-ES-001` をPENDINGとして登録。
+- ソースフォルダ、既存Release、旧ZIPは未変更。成功ZIPをLibraryに持ち込んだ後、元SHAとバイト一致を回読して別拠点保存PASSとする。
