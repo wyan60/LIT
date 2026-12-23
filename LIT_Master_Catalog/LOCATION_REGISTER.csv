@@ -99,3 +99,5 @@ LIT-P3-ES-R02-VIEWER-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/
 LIT-P3-ES-R02-VIEWER-002,Private Library,/LIT_R02_Private/LIT_ES_R02_Viewer_v0.2_BOOTSTRAP_PRIVATE.zip,offline_runtime_bootstrap_not_vendor,sha256_d7217b4b817fd33788e1c7cc426c1fe54d972e7be52e0d3c8c55e9cca3c87f45
 
 LIT-P3-ES-R02-VIEWER-003,Private Library,/LIT_R02_Private/LIT_ES_R02_Viewer_v0.2.1_BOOTSTRAP_PRIVATE.zip,corrected_maplibre_bootstrap_zip,sha256_837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e
+LIT-P3-R02N-SHELL-001,Private Library,/LIT_R02N_Private/LIT_R02N_Shared_Shell_v0.1_PRIVATE.zip,shared_shell_including_separate_ES_diagnostic_source,sha256_23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c_library_byte_equal
+LIT-P3-R02N-SHELL-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R02N_Shared_Shell_v0.1,public_technical_design_report_and_svg,MD_HTML_SVG_saved
