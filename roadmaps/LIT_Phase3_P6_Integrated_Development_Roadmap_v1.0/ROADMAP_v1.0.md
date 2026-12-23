@@ -86,3 +86,7 @@ ES16のGH50/GH75正式採用、初期画面で選ぶ候補表示の優先、正�
 - **GH50/GH75**：両案の分類・Runは保全し、通常画面ではGH50を代表表示候補、GH75は詳細設定・感度分析へ移すUIをR07で試験。GH50=2121セル/21.21ha、GH75=1502セル/15.02ha、差619セル=全体167245セルの約0.37%、GH50施設農業の約29.2%。**正式閾値や16区分の科学的採用は未承認**。
 - **LIT-ESモジュール設計案**：地図を主画面として維持し、右側に`ES概要／ES構成／ES地域特性／ES地域比較／レポート／AIに聞く`を配置。R03/R05の既存評価を概要へ、R07で構成・特性・比較を作成、R08でレポート、R09で根拠付きAI、R10で総合検収。未実装AIを動作するような装飾ボタンにしない。構成は存在量・寄与、地域特性は意味・特徴・来歴を中心に区別。[ES UI Issue #4](https://github.com/wyan60/LIT/issues/4)。
 - これらは**予定・情報設計**であり、`STAGE_REGISTER.csv`の現在の実装・検収ステータスを変更するものではない。既存LIT-AE/ES成功ZIPとPhase2 Releaseは不変更。[設計MD](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.md)・[図版HTML](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.html)。
+
+
+### 2026-12-23 Z03選択の追加決定（R07冒頭）
+LIT-ESのメイン画面にZ03地域の選択欄を設け、**LIT-AE既存の固定地域選択・Z00全域復帰・地図fit・地域カルテ更新方式を継承**する。新方式の重複実装を避ける。既存AEの実イベントを回収・照合したうえで、ESではZ03評価単位（同質ポリゴンとは別）へ接続する。R07最初の実装・Mac検収として、ES概要/構成/特性/比較への選択状態の受渡を先に固定する。設計[MD](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.md)・[HTML](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.html)。現在は設計登録のみ。
