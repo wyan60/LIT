@@ -1,0 +1,57 @@
+# LIT-AE / LIT-ES 左パネル配置・表示名称の軽微改訂 v0.1
+
+2026-12-23｜R03-UI-01｜**SOURCE_AND_REGRESSION_PASS / MAC_BROWSER_HOLD**
+
+## 1. ユーザー採用方針
+
+- **LIT-AE**：左上の `LIT` を `LIT-AE` と表示し、左側「景観地図」見出しの直下へ既存の「全域に戻る」ボタンを移動。その下に対象地域情報、景観分類、地域選択、表示設定、凡例を維持。
+- **LIT-ES**：左側「地図設定」見出しの直下へ既存の「全域に戻る」ボタンを移動。GH50/GH75の条件、未承認表示、Z03、不透明度を**凡例より上**に残す。評価パネル本体・12指標・27変種の数値、地域/同質景観単位の評価計算は変更しない。
+- 旧Phase2正式Release（630ファイル・ハッシュ照合PASS）と元R03 Viewerを**上書きしない**。ブランド表示の変更はユーザー向け表示に限定する。AE/ESの分類体系やGISデータIDは変更しない。
+
+## 2. 成果と方法
+
+非公開成果物：`LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE.zip`、**1,948,230 bytes**、SHA256 `0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127`。
+
+- Private Library：`/LIT_UI_Private/LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE.zip`。保存済ファイルを再取得し**元ZIPとのバイト一致とSHA一致**を確認。
+- ZIPには `lit-shell/`（R03の独立ES ViewerとA05診断評価UI）、`create_lit_ae_derived.py`（Mac正式AE Viewer `viewer_dist` を独立フォルダへコピーして表示変更を注入）、`README.md`、`UI_PACKAGE_MANIFEST.json`を収録。**34構成ファイルSHA・サイズ一致、ZIP CRC PASS**。
+- AE側は新しい `index.html` にだけ小さなスクリプトを挿入する方式。DOMContentLoaded後に**同じDOMの#fitボタンを移動**する。クリック処理を再実装・複製しないため、元のイベントリスナーが失われない。既存の地域カルテAPI・データ・元ソースの変更なし。
+- ES側は新しいR03作業コピー内の `index.html` で既存 `#fit` を一度だけ上へ移動。主機能とA05評価読込のソースは不変更。
+- 旧版からコピーした`R02_PACKAGE_MANIFEST`等を派生パッケージに誤って「現行検証済manifest」として残さず、今回の `UI_PACKAGE_MANIFEST.json` を新しい構成の正本とした。
+
+## 3. 静的検証
+
+| 検査 | 結果 |
+|---|---|
+| AEからコピーしたHTMLを元に、派生コピーのみへ変更スクリプトの注入 | PASS：元ファイル内容不変 |
+| AE注入スクリプト `node --check` | PASS |
+| ES `#fit` がちょうど1個、見出しの直下、GH案・Z03・透明度・凡例より上 | PASS |
+| ES A05評価セクション・27変種選択UIが同居 | PASS |
+| 地図座標11 fixture / 1,716格子 | PASS |
+| 景観分類108固定セル・GH50/75・Z03 | PASS |
+| A05評価27変種・12基準・81全域組合せ・lookup12 | PASS |
+| JS構文 / ZIP CRC / 内部34 SHA | PASS |
+| Library保存後の完全バイト照合 | PASS |
+| **Mac Chrome実ブラウザでのUI変更と#fitクリック** | **未実施（HOLD）** |
+
+これはR04レポート生成の実装ではなく**UI配置改善**。GEEレポート・CSVの回収はR04の別開発として継続する。
+
+## 4. Mac実ブラウザ受入手順
+
+ZIPを既存Releaseと別の新しい作業フォルダへ展開し、展開先のパッケージルートで次を実行。
+
+### LIT-AE 派生版
+```bash
+python3 create_lit_ae_derived.py --out "$HOME/LIT/LIT_AE_UI_v0.1"
+python3 -m http.server 8769 --bind 127.0.0.1 --directory "$HOME/LIT/LIT_AE_UI_v0.1"
+```
+Chromeで `http://127.0.0.1:8769/`。左上`LIT-AE`と左パネル「景観地図」直下の`全域に戻る`を確認。ズーム操作後に同ボタンが動くか確認。元のAE正式版`8765`は引き続き別アプリで無変更。地域カルテの動作には元APIの起動条件が必要な場合がある。
+
+### LIT-ES 派生版
+新しいターミナルで、パッケージ内の `lit-shell/lit-es-viewer` において `python3 install_local_maplibre.py`（または既に動作済みのvendorをコピー・署名検査）。その後、`lit-shell`で
+```bash
+python3 -m http.server 8770 --bind 127.0.0.1
+```
+Chromeで `http://127.0.0.1:8770/lit-es-viewer/`。左側「地図設定」直下の「全域に戻る」、GH案・Z03・透明度の配置とMapLibre起動、セル選択→A05評価の維持を確認。元の`8766`、`8767`、`8768`には影響しない。
+
+### 検収と未実施
+ブラウザで操作した画面・ログを残してから受入とする。**GH50/GH75の科学的採否、A05原単位、R04のレポート・CSV、PDF F55は今回一切承認しない**。本工程の最後で研究責任者検収を待つ。
