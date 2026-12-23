@@ -363,3 +363,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.3 レポート別タブ表示（2026-12-23）
 ユーザー実画面で右カルテの「レポート」タブ表示PASS。研究責任者判断により、**レポート詳細は右パネル内ではなく別ブラウザタブ/ウィンドウ**で開くよう修正。既存地図とInspectorは元タブで保持、現在Z03・AE5/10/15選択を`./report/?zone=..&level=..&autoload=1`経由で新タブに渡す。元の6CSVと85指標Adapterを再利用。R04-A3 v0.2、AE成功v0.3、Phase2正式Release不変。Node検査2件/CSV 32地区×6系列84320指標、ESM構文・ZIP CRC/内部57SHA PASS。成果`LIT-P3-R04-A3-001_v0.3_20261223_PRIVATE.zip` 3490093 bytes SHA `4036c58eace135c6e687984afc9b0cbde276f35deb11d58835d2e67da4adec90`をPrivate Libraryへ保存・再取得byte一致。**Mac実ブラウザの別タブ起動とCSV実保存は未検収、R05未着手**。[R04-A3 v0.3報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.3/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 v0.4 レポートのPDF印刷UI（2026-12-23）
+研究責任者の「レポートを作成」→「PDF印刷」要望を反映。LIT-AE右カルテの「レポート」を押すと別タブを開き、選択Z03/AE分類のレポートを自動生成。ボタンからChromeのwindow.print()を呼び、ユーザーが「PDFに保存」を選択する。印刷前に85指標の全6分野を展開し、A4縦CSSでサイドバーを非印刷。CSV6系列と原JSON不変。R04-A3 v0.3の非変更53ファイルbyte一致。Nodeテスト3種・JS構文・ZIP内部58ファイルSHA/CRC PASS。非公開ZIP `LIT-P3-R04-A3-001_v0.4_20261223_PRIVATE.zip` (3,491,983 bytes、SHA `331981cf8d4d5e5868a16d4efb3d95c4d412ac43948bab6b90cf41eafeac08e6`)をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存・再取得の完全バイト一致。**実Chrome印刷と生成PDFのページ検収は未了**。ブラウザ手動PDF保存は今回の対象、バックエンド自動PDF生成のF55全体は独立HOLD。[HTML技術報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.4/TECHNICAL_REPORT_JA.html)。
