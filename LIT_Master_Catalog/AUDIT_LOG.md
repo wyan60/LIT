@@ -367,3 +367,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 横断システム開発仕様 v0.8改訂
 - v0.7の原文条項を保持した新規版v0.8を作成。D76–D89のLITシェル・LIT-AE/ES・分類・MapLibre継承・レポート・部分共有・受入を追加、P6-T13–20受入ゲート、55機能/13工程への紐づけ。
 - 保存：specifications/LIT_Cross_Phase_Specification_v0.8.md/.html、LIT_Cross_Phase_Specification_v0.8_architecture.svg。実ブラウザ/ES16科学承認/再計算は未実施。Phase2原資料や現行Viewerを上書きしていない。
+
+
+## 2026-12-23 Agent段階実行・人間検収ゲート
+- 研究責任者決定：Agent委任は一括ではなく単一工程ずつ。成果・SHA・実行コード・ログ・HTML原図等の親検証後、人間の明示的ACCEPTまで後続を起動しない。R00の実行は未開始。
+- 運用記録：roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.md/.html/.svg。旧工程表・既存Releaseを変更せず、現行工程ごとに適用。
