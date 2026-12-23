@@ -243,3 +243,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - P6-02 v0.2、DM02連動表現、DM02 Pilot D、横断仕様v0.7を照合。既存Knowledge Coreを差替えず、Node/typed Edge/Evidence/Scope/Decisionの最小契約を設計。
 - EN03/EN04/PR03を段階的Pilot対象とし、P6-K01〜K10を受入試験案として記録。実際のDB読込・科学的受入・browser試験は未実施。既存資産・係数・結果に変更なし。
 - 成果: ../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.md、DESIGN_JA.html、KNOWLEDGE_GRAPH_ARCHITECTURE.svg。
+
+
+## 2026-12-23 P6-03 EN03 K1 構造照合
+- GitHubのINDICATOR_CATALOG、COEFFICIENT_VALUE_REGISTER_BASELINE、EN03_125M_REVISION_CANDIDATE、ES-M02-A08報告を参照し、10項目の読取専用構造整合確認PASS。これはMacのKnowledge SQLite・AI・実Viewer・元ZIP・科学的精度の試験ではない。
+- EN03原単位2.38 t-CO₂/世帯/年（2023）、世帯資料2015（小地域）・2015/2020（125m候補）、地域・母集団・年次差を説明。125m候補はHOLD、既存A08/EV01と原単位正本変更なし。
+- 保存: ../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/（MD/図版HTML/SVG/チェックJSON）。
