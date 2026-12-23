@@ -267,3 +267,7 @@ Agentへ全工程を一括委任しない。工程ごとに成果実体・コー
 
 ## R00第2次資産回収（2026-12-23）
 Library原バイトでPhase2 07f2/07f3技術報告ZIP（159/882 member CRC PASS）、ES-A02 GIS ZIP（SHA 702a79f3...、46 member CRC PASS）、A05評価ZIP（SHA 79c3ff76...、39 member CRC PASS）を検査。ES2件はRUN_MANIFESTと実SHA一致。07f2地域カルテViewerのmain.js、07f3の任意領域描画・FastAPI 4 endpointソースを回収。A02 ES16 431×402 EPSG:32654 10m 有効167245、GH50=2121セル、GH75=1502セルを実ラスタで確認。A05 JSON 27変種/default12/3 series実読。Mac正式Release実体は未照合、R00全体は検収保留・R01未着手。[第2次MD](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R00_Asset_Recovery_Readback_v0.2/R00_ARCHIVE_STATUS.svg)。
+
+
+### R00 Mac正式Release読取専用監査の準備（2026-12-23）
+R00を継続し、Mac正式Releaseを元ファイル改変なしで確認する監査コード/手順を保存。629 SHA台帳・630 release実ファイル・Viewer/API/GEEレポート実装を回収確認する。現環境からMac実行は不可のため実行結果はHOLD。R01未着手。[Python監査](../reports/R00_Asset_Recovery_Readback_v0.2/R00_MAC_RELEASE_READONLY_AUDIT.py)・[Mac手順](../reports/R00_Asset_Recovery_Readback_v0.2/R00_MAC_RELEASE_READONLY_RUNBOOK.md)。
