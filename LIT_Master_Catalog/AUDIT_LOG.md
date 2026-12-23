@@ -319,3 +319,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-04 二Viewer構成の設計変更
 - ユーザー明示判断：LIT 1＝AE景観15区分ベースの既存Viewer継承、LIT-ES＝土地利用景観16区分ベースの独立Viewerを追加。各Viewer独立、共通Coreは必要な部分のみ共有。単一画面統合を必須要件から除外。
 - 旧仕様v0.1は保全し、設計決定v0.2（MD/図版HTML/SVG）を新規登録。既存LIT 1 Viewer・ES診断・原単位DB・Knowledge DB・GISの実体は変更せず。実Viewer連動未検証。
+
+
+## 2026-12-23 P6-04 ES Viewer既存資産調査 v0.1
+- 選択照合：ASSET/DATASET/LOCATION_REGISTER、A02/A05 RUN_MANIFEST、A05 viewer_template.html/技術報告。A05はMapLibreではなくCanvas式独立HTMLで、Z03・GH50/75、12指標・27変種・単位選択・クリック・欠測状態を既に備える。
+- REUSE：A05 Viewerコード・評価結果/UI、A02〜A04診断、A06以後のプロフィール。NEW候補：原単位/ScenarioOverrideと統合Core参照。実ブラウザ、Private Library最新バイト、科学的承認は未確認/HOLD。LIT1は不変。
+- 成果：specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.md/.html/.svg。旧版上書きなし。
