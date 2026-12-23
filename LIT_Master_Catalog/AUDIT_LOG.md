@@ -709,3 +709,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーはLIT-AE/ES双方のZ03境界チェックを折畳み地図レイヤ管理へ発展させ、他のGIS参照レイヤも選択重ね合わせ可能にする方針を採用。GEE β v13実コードで主題12種・overlay 3種・透過調整が実装されていたことを確認（ローカル移植状況の確定ではない）。
 - 共通仕様`specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/`のMarkdown・図版HTML・SVGを保存。独立AE5/10/15・ES16、Z03地域選択、GH分類閾値、元A05評価と係数の意味を保全。R07-L0で実データ所在/ライセンス/CRS監査、L1で共通UI、L2で利用可能な参照レイヤ追加。R08報告・R10回帰検証。
 - ROADMAP_v1.0.mdへ追加、R07工程行のdeliverables/acceptanceを拡張（statusはNOT_STARTEDのまま）。ASSET/LOCATION/OPEN_ISSUESへLIT-P6-MAP-LAYERS-001/P6-MAP-LAYERS-I01を登録し、[Issue #5](https://github.com/wyan60/LIT/issues/5)作成。元Viewer、元データ、Phase2 Releaseは変更せず。科学・利用許諾が未確認のレイヤはHOLD。
+
+
+## 2026-12-24 R07-L0 GEE・AE/ESレイヤの選択的実資産照合
+- Master Catalog README/Policy開始時参照、DATASET/ASSET/LOCATION/SCRIPT/OPEN_ISSUESと共通Map仕様のみ選択取得。GEE P1-06b Explorer β v13実コードで12主題＋3 overlayを確認。
+- 元保管LIT-AE R04-A3 v0.7 private ZIP、ES R05-A2 v0.1 private ZIPを読取専用ZIP CRC検査。AE3 PNG + grid i32にOriginalFine15/GISFine15/Z01_Z03_mismatch/Z03、ES GH50/75 PNGとZ03境界・10mコードが存在。H27土地利用/DEM/LST/制度のGEE用アセットは現行Viewer ZIPには表示データ無しと判断し、Private原典/ライセンス回収はHOLD。
+- 監査成果`LIT-P6-MAP-LAYERS-001_v0.2_20261224_PUBLIC.zip` 10488bytes SHA `719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608`、16層台帳/静的9試験/入力アーカイブSHA、MD/図版HTML/SVG/manifest。ZIP CRCと内部ファイルSHA PASS、Private Library `/LIT_R07_Private/`に保存・再取得byte一致。公開GitHub図版報告+CSV、ASSET/LOCATION/STAGE更新。
+- R07 Status＝L0 source PASS、L1/L2 NOT_STARTED、科学的/ライセンスHOLD。元のAE/ES Viewerと正式Phase2 Releaseへの書込みなし。独立AgentやMacの今朝のChrome描画試験は実施していない。
