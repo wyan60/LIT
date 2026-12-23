@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-03-K1-v0.5",
+  "runner": "k1_mac_acceptance.py",
+  "isolated_tests_passed": 6,
+  "isolated_tests_total": 6,
+  "scope": "synthetic SQLite/CSV/JSON and local runner equivalent",
+  "github_runner_byte_identity_verified": false,
+  "mac_real_db_tested": false,
+  "viewer_real_context_tested": false,
+  "scientific_acceptance": false,
+  "status": "RUNNER_PREPARED_MAC_ACCEPTANCE_HOLD",
+  "historic_knowledge_db_sha256": "6cb1ad4748c297e3138fe3c6a5ffda6acd9227c6bb01192781571aafa11404fd"
+}
