@@ -351,3 +351,7 @@ R04-A1の工程限定調査を現チャットで実行。LIT-AE成功版47ファ
 
 ## R04-A2 LIT-AE Z03レポート・6CSV派生Viewer v0.1（2026-12-23）
 R04-A1（32地区×6系列・84,320行整合PASS）の既存JSONを再利用し、LIT-AE実働成功版v0.3から46ファイル完全byte同一保全、派生indexにレポート・出力リンクだけ追加。Z03選択・AE5/10/15切替・地域概要/構成/構造/85指標・Z03位置図と全域参考地図・6CSV（元GEE列順）を別報告UIに実装。Node32地区/6系列/84320metric・CSVエスケープ・JS構文、ZIP CRC55項目と内部54 SHA PASS。非公開ZIP `LIT-P3-R04-A2-001_v0.1_20261223_PRIVATE.zip`（3,481,474 bytes、SHA `975f465880eb9f4ed6c4664381168b12c9c646548b0008b2553cd54979cbdf79`）をLibrary `/LIT_R04_Private/Accepted_Prototypes/`に保存・再取得byte一致。**本環境HTTP/Chromium制限のため実ブラウザ表示とCSV実ダウンロードは未検証、Mac検収待ち**。選択地区の景観マスク詳細図とPDFは未実装・独立HOLD。Phase2正式Release不変。[R04-A2報告](../reports/R04_A2_AE_Z03_Report_Viewer_v0.1/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 LIT-AE内レポート・出力モジュール（2026-12-23）
+R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一HTMLでモジュール切替**に統合。地図のZ03とAE5/10/15選択をレポートへ引継ぎ、hash #map/#report・戻る/進む用コード、レポートCSSの独立スコープを追加。R04-A2から48ファイルbyte一致、Nodeモジュール/CSV 32地区84320指標PASS、JS構文・HTML ID検査、ZIP CRC/内部57 SHA PASS。非公開ZIP`LIT-P3-R04-A3-001_v0.1_20261223_PRIVATE.zip`（3,446,166 bytes SHA `d49611e145ecaf803eb2f00cac7157d9a79928446be2cb92d701cb2ae4851a0c`）をLibrary `/LIT_R04_Private/Accepted_Prototypes/`へ保存後に再取得・完全バイト一致。**Mac Chromeの画面切替・地図復帰・6CSV実保存は未受入**、PDFはF55 HOLD。正式Phase2 Release・AE成功v0.3・R04-A2原本を変更せず。[R04-A3報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.1/TECHNICAL_REPORT_JA.html)。
