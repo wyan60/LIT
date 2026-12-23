@@ -407,3 +407,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## 表示名称辞書 v0.1（2026-12-23、横断設計採用）
 研究責任者が、開発用の内部変数・研究管理名と利用者向け画面表示名を分離する方式を採用。正本`LIT_Master_Catalog/DISPLAY_NAME_REGISTER_v0.1.csv`へ**12指標と27変種＝39の表示名称案**を初期登録。全て`name_review_status=proposal`で名称自体は採否未決、LIT-AE/ESの内部IDや元計算成果は変更なし。規程`DISPLAY_NAMING_POLICY_v0.1.md`。今〜R06は辞書内容の収集・レビュー、R07部分PoC、**R08に全Viewer/レポート一括適用、R10統合検収**。AE5/10/15とES16は原分類を検証後に別登録、旧表現の無条件置換は禁ずる。進捗は[Issue #3](https://github.com/wyan60/LIT/issues/3)で管理。
+
+
+### 2026-12-23 LIT-ES 6モジュールとGH50/GH75の画面整理案
+ユーザーが表示名辞書の工程予定、GH50/GH75二択の主画面過密、将来の`ES概要／ES構成／ES地域特性／ES地域比較／レポート／AIに聞く`構成を議題とした。A02実測はGH50 2121セル(21.21ha)、GH75 1502セル(15.02ha)、差619セル(6.19ha)=全167245格子0.37%、ただしGH50施設農業格子約29.2%。形態ポリゴン7255/7264の差9。UIでGH50を代表表示候補としGH75を詳細設定・感度分析に移すが、分類閾値の科学的採用は保留、二系統のデータ・Run保存。R07にES構成・特性・比較を既存A06/EVから接続し、R08で辞書全面適用とESレポート、R09根拠付きAI、R10総合検収を計画。設計[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.html)、[Issue #4](https://github.com/wyan60/LIT/issues/4)。既存Viewerを変更していない。
