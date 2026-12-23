@@ -259,3 +259,7 @@ LIT 1既存MapLibre/AE景観15を保全、LIT-ES独立MapLibre/土地利用景�
 
 ## Agent工程別検収ゲート（2026-12-23 確定）
 Agentへ全工程を一括委任しない。工程ごとに成果実体・コード・ログ・SHA・図版HTMLを回収・検証し、**研究責任者の明示的ACCEPTまで次工程に移らない**。REVISE/HOLD/REJECTは停止し、原本不変。R00は未起動。[運用規程](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.md)・[図版HTML](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.html)。
+
+
+## R00 資産回収・読取専用第1次実査（2026-12-23）
+研究責任者承認でR00に着手。GitHub実装・RUN_MANIFESTを参照し、**ChatGPT LibraryのA05完成Viewer HTMLとA02評価レポートHTMLの現在の原バイトをmaterializeし、各既存RUN_MANIFESTのSHA-256と完全一致**を確認。実ブラウザは未受入。Mac上のPhase2正式Release/07f2・07f3/APIとPrivate Library A02 GIS/A05計算ZIPの実体照合は未了でHOLD。R00は部分PASS・検収ゲート待ち、R01未着手。外部Agentは起動していない。[R00図版HTML](../reports/R00_Asset_Recovery_Preflight_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R00_Asset_Recovery_Preflight_v0.1/TECHNICAL_REPORT_JA.md)・[原図](../reports/R00_Asset_Recovery_Preflight_v0.1/R00_REUSE_FLOW.svg)・[receipt](../reports/R00_Asset_Recovery_Preflight_v0.1/READBACK_RECEIPT.json)。工程台帳R00=PARTIAL_READBACK_PASS__REVIEW_GATE_HOLD。
