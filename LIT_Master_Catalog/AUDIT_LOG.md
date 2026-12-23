@@ -609,3 +609,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - v0.5派生Viewerを別版でコピー。z03-focus.mjsの表示合成のみ修正し、選択Z03は元AE分類RGBA維持、その他の有効分類画素は元輝度から低コントラスト灰色、元アルファ変更なし。Z03の輪郭・中央配置は維持、OSMや外部タイルなし。
 - Node既存テスト4件PASS、元PNG+maskを使った独立ピクセル検査：Z03-7内142205カラー画素すべて元色一致、周辺866909画素灰色化、1080511画素全アルファ一致。ブラウザlocalhostはERR_BLOCKED_BY_ADMINISTRATORで実レンダリング未試験。
 - private ZIP 3506344 byte SHA `caa9b7b59d4f7bc2d321221656fb8bf8c7ba9adf2a20b2888eb4edf402d3f133`、63ファイル+manifest、内部個別SHA/CRC PASS、Library保存・raw再取得byte一致。ASSET/LOCATION/工程台帳、MD/図版HTML/SVG保存・回読。**R04-A3 v0.6 Mac ChromeとPDF検収待ち、R05未着手**。
+
+
+## 2026-12-23 R04-A3 v0.7 グレー背景の視認性修正
+- v0.6の研究責任者Chrome画像で周辺の分類グレースケールがほぼ白。元実AE景観major.pngとZ03 maskを分析するとv0.6灰色RGB228〜244/σ6.1（周辺有効画素約780385）で階調設計が弱すぎると確認。
+- 元AE分類の色別に輝度順位を割当てRGB160〜224のカテゴリ灰色へ変換し、選択域の元RGBA・NoDataアルファを不変とするv0.7を別版作成。AE5/10/15×Z03-6/7/15の9組の画素試験とNode地図/CSV/PDFコード4試験PASS。表示用診断PNGで周辺景観の明暗パターンを確認、Mac実ブラウザ描画とは区別。
+- private ZIP 3541135 bytes SHA `b319c0e784456f6c62186f78d9f154abc74a2a94dab548436315e2dad2768448`（65 files+manifest）CRC/個別SHA/サイズPASS、Private Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存後のraw取得とbyte一致、SHA PASS。GitHub MD/図版HTML/SVGとASSET/LOCATION/工程台帳を更新。
+- v0.6以前・Phase2正式Releaseを変更せず、Mac Chromeでのv0.7画面とPDF印刷が検収されるまでR04 HOLD。R05未着手。
