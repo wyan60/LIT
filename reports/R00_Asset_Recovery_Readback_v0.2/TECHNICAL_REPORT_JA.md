@@ -47,3 +47,23 @@
 - `R00_MAC_RELEASE_READONLY_AUDIT.py`、`R00_MAC_RELEASE_READONLY_RUNBOOK.md`
 - 公式Releaseへの書込み・サービス起動・API実行をしない。新しい外部証拠フォルダへJSONとSHAを出力する。
 - 現在の判定：`SCRIPT_PREPARED / MAC_EXECUTION_NOT_PERFORMED / R00_REVIEW_PENDING`。Mac実行ログがない間はR00完了としない。R01は着手しない。
+
+
+## R00実Mac監査結果（2026-12-23 11:54 JST頃）：ユーザー提供端末ログ
+研究責任者が保存済み`R00_MAC_RELEASE_READONLY_AUDIT.py`をMacで実行し、以下を報告した。
+
+| 検査項目 | 報告された結果 |
+|---|---|
+| R00 verdict | **PASS** |
+| release_manifest.jsonの正式受入SHAとの一致 | True |
+| 物理ファイル数 | 630（記録上の630と一致） |
+| SHA256SUMS登録件数の成功照合 | 629（失敗0） |
+| Viewerソース候補 | 23 |
+| API関連ソース候補 | 14 |
+| レポート機能候補 | 0 |
+
+出力の所在：`~/LIT_R00_Audit_20261223_115417/R00_MAC_RELEASE_READONLY.json`。この記録は**ユーザー提供の標準出力を根拠とした検証結果**であり、保存されたJSON全文と同ファイルのSHAを本チャットでまだ直接回読していない。したがって`MAC_RELEASE_PASS_USER_TERMINAL`と記載し、`JSON_DIRECT_READBACK_PENDING`を残す。
+
+`report-function candidates: 0`は実装走査の特定文字列（`buildReportWorkspace`/`LIT_Z03_Report_v04`/「レポートを作成」/`window.print(`）が合致しなかったという意味であり、正式Release内の全レポート・出力処理が存在しないことの完全証明ではない。既存GEE Z03レポートの継承漏れ候補F54 RECOVERは維持する。
+
+本工程の現時点の状態：**R00技術確認の主要ゲート合格（ユーザー端末ログ）／R00研究責任者検収待ち／R01未着手**。JSON実体確認が可能になったら追加照合するが、すでにユーザーが提示した合格ログを無効とはしない。
