@@ -195,3 +195,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ### P6-03 K1 v0.5 Mac利用者実機SHA照合（2026-12-23）
 ユーザーのMacターミナル結果により既存Knowledge SQLite（208K、12/17 20:45）のSHA256が過去登録値`6cb1ad4748c297e3138fe3c6a5ffda6acd9227c6bb01192781571aafa11404fd`と完全一致。独立バイト取得ではなくユーザー出力に基づく所在・整合確認。内部スキーマ、Pilot B実照会、EN03縦断試験は未実施。[受領記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SHA_ATTESTATION_20261223.json)。
+
+
+### P6-03 K1 v0.5 Mac SQLite内部検証（2026-12-23）
+ユーザーMac実機結果：integrity_check=ok、class_dictionary 30、indicator_dictionary 85、class_indicator_candidate 1275、source_document 4、読取前後SHA不変。既存関係候補は承認済みとみなさない。実DM02 Pilot B関数による検索は次工程。[受領JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SQLITE_SCHEMA_ATTESTATION_20261223.json)。
