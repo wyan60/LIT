@@ -115,3 +115,5 @@ LIT-P3-R04-A2-001,Private Library,/LIT_R04_Private/Accepted_Prototypes/LIT-P3-R0
 LIT-P3-R04-A2-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A2_AE_Z03_Report_Viewer_v0.1,public_method_MD_HTML_SVG_no_private_data,GitHub_report_readback
 LIT-P3-R04-A3-001,Private Library,/LIT_R04_Private/Accepted_Prototypes/LIT-P3-R04-A3-001_v0.1_20261223_PRIVATE.zip,in_viewer_AE_report_module_and_source,sha256_d49611e145ecaf803eb2f00cac7157d9a79928446be2cb92d701cb2ae4851a0c_byte_equal_manifest_57_pass
 LIT-P3-R04-A3-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A3_AE_InViewer_Report_Module_v0.1,public_documentation_MD_HTML_SVG,readback_confirmed
+LIT-P3-R04-A3-001,Private Library,/LIT_R04_Private/Accepted_Prototypes/LIT-P3-R04-A3-001_v0.2_20261223_PRIVATE.zip,right_carte_report_module_derived_viewer,sha256_6f216f298f9f08ac9238290b570053ae2e8788fae4669458f5b18a2430b0a145_readback_byte_equal
+LIT-P3-R04-A3-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A3_AE_InViewer_Report_Module_v0.2,public_MD_HTML_SVG_documentation,GitHub_readback
