@@ -452,3 +452,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 R03 Mac評価パネル初期表示
 - 8768/lit-es-viewer/#evaluate のユーザーChrome画面でMapLibre地図・エコシステム評価A05・評価単位選択・27変種ドロップダウンの同時表示を確認。Inspector未選択・評価値未提示のためクリック連動と12指標数値は未検証。
 - R03評価データ連動は`MAC_INITIAL_EVALUATION_UI_PASS__CELL_VALUE_LINK_PENDING__DIRECTOR_GATE`。追加のセル選択画像で検収。元のスクリーンショットはGitHubへ転載しない。
+
+
+## 2026-12-23 R03 地図選択→評価単位のChrome実測
+- 8768のユーザー画面でrow361/col217からGH50同質景観unit4909、15セル0.15ha、PR-02水田生産2015基準、非該当・金額ダッシュ・対象量0/適用量0を表示。実ブラウザ連動PASS。
+- 15×100m²=1500m²=0.15ha整合。科学的採否、GH75/Z03切替、数値・NULL/HOLD、12基準カルテ全体は未検証。工程R03=`MAC_CELL_TO_A05_UNIT_STATUS_PASS__SWITCH_CARD_REGRESSION_PENDING__DIRECTOR_GATE`。
