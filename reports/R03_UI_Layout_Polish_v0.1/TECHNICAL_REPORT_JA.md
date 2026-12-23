@@ -73,3 +73,7 @@ Chromeで `http://127.0.0.1:8770/lit-es-viewer/`。左側「地図設定」直�
 
 ## 2026-12-23 LIT-AE成功版の独立拠点バックアップ PASS
 ユーザー提供の `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip` を取得し、47ファイルの manifest 個別SHA・サイズとZIP CRCを検証。ZIP 3,469,290 bytes、SHA-256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe` はMac実行記録と完全一致。非公開Library `/LIT_UI_Private/Accepted_MAC_Archives/`へ保存後、同一ファイルを再取得し、元ZIPと完全バイト一致を確認。**Mac/Library二拠点回読完了**。既存Phase2正式ReleaseおよびUI元版は変更していない。
+
+
+## 2026-12-23 LIT-ES実働版二拠点保全の完了
+Macの`LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`（37件＋manifest）と`.sha256`を回収し、2,421,958 bytes、SHA `5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be`、ZIP CRC・37件の内部hash/sizeが一致。Private Library`/LIT_UI_Private/Accepted_MAC_Archives/`へアップロードし、再取得・元ファイルの完全バイト一致、SHAとCRCを検証した。LIT-AE 47ファイル実働版も同様に二拠点回読済み。**UI成功版の資産保全は両Viewerで受入可。** ブラウザ上の「全域に戻る」実クリックとR03 GH75切替などの操作受入は別課題。
