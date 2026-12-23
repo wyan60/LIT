@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-03 K1 v0.5",
+  "test": "Real Mac Knowledge Core + real ES coefficient registries, diagnostic AE context",
+  "evidence_type": "user_supplied_terminal_execution_output",
+  "status": "PASS_READ_ONLY_CONTEXT",
+  "repository_source": "wyan60/LIT",
+  "input_mode": "git sparse clone into macOS temporary directory",
+  "mac_temp_workspace": "/var/folders/s3/s4wb3fs911n459mpr2rkp9hr0000gn/T/tmp.VgoUsaZOIp",
+  "classification_system": "AE景観区分15区分 (NOT ES土地利用景観区分16区分)",
+  "classifications": [
+    {
+      "level": "major",
+      "class_id": 3,
+      "label": "畑作系景観"
+    },
+    {
+      "level": "small",
+      "class_id": 2,
+      "label": "平坦畑作・道路混在"
+    },
+    {
+      "level": "fine",
+      "class_id": 22,
+      "label": "施設・道路混在型畑作"
+    }
+  ],
+  "candidate_links_returned": 8,
+  "en03_coefficient_value": 2.38,
+  "unit": "t-CO2/household/year",
+  "warnings": [
+    "TEMPORAL_MISMATCH",
+    "REGIONAL_PROXY",
+    "HOUSEHOLD_UNIVERSE",
+    "SPATIAL_SUPPORT",
+    "SCIENTIFIC_APPROVAL"
+  ],
+  "cross_model_relation": "not_established",
+  "knowledge_db_sha_unchanged": true,
+  "knowledge_write": false,
+  "ai_called": false,
+  "mode": "EXPLORATORY",
+  "scientific_approval": false,
+  "limitations": [
+    "diagnostic context with no real selected cell or Z03",
+    "no live Viewer JS event",
+    "no independent validation of CO2 estimate",
+    "no AI inference",
+    "no new 125m GIS computation",
+    "does not establish direct AE fine class to EN-03 functional relation"
+  ],
+  "provenance_note": "Results transcribed from user's Mac terminal output; assistant did not directly operate Mac."
+}
