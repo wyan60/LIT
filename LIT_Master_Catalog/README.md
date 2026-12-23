@@ -303,3 +303,7 @@ R02N v0.1を別版で構築：入口LIT→既存LIT-AE(旧LIT1 AE景観15、HTTP
 
 ### R02N Mac Chrome 3画面の検証（2026-12-23）
 共通LIT入口 `127.0.0.1:8767`、共通シェル同梱ES `127.0.0.1:8767/lit-es-viewer/`、元の独立ES `127.0.0.1:8766`がMac Chromeで表示された。MapLibreローカル起動・ES16地図・Z03・入口2カード・ES内LIT戻りリンクを視認。AE 8765実起動と戻る進む/再読込は未確認。R02N工程台帳を`MAC_SHELL_ES_RENDER_PASS__AE_LINK_AND_HISTORY_PENDING__DIRECTOR_GATE`に更新。R03未着手。[R02N報告](../reports/R02N_Shared_Shell_v0.1/TECHNICAL_REPORT_JA.md)。
+
+
+## R03 A05 12指標・27変種をLIT-ES地図選択へ接続（2026-12-23）
+R02Nを土台に、A05元`viewer_payload_PRIVATE.json`（27変種、default12、Z03/GH50/GH75 3系列）をgzipでローカル同梱した独立Viewer v0.1。地図上10mセル→Z03かGH候補polygonの評価単位ID→A05原数値/元状態/適用率/出典を表示。Z03の173262格子全件R02と一致、GH両案polygonの173262格子全件A02元TIFFと一致。Node A05 pure lookup、12/27/81、31/7255/7264、R02座標11/1716/108、HTTP 8 URL、ZIP CRC・内部34 SHA PASS。Private Library `/LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip` 1949846 bytes SHA `500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a`、再取得バイト一致。**Browser UI未検収、原単位・景観分類は未承認、R03検収待ち。** [R03 MD](../reports/R03_A05_Evaluation_Integration_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R03_A05_Evaluation_Integration_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R03_A05_Evaluation_Integration_v0.1/R03_MAP_TO_EVALUATION_FLOW.svg)。
