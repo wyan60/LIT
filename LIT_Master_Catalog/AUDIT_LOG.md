@@ -419,3 +419,7 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーMacでR02 v0.2 installerがPosixPath+str TypeErrorで停止、画面は静的モードのまま。実コード再確認でさらに一時tarball削除後SHA参照バグを発見・修正。
 - v0.2.1 private ZIP 382311bytes SHA 837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e、20構成fileのZIP CRC/hash照合PASS、Library保管。模擬npm packによるインストーラ完全実行と再実行上書き拒否PASS、Node格子テストPASS。
 - 実npm/Chrome未実行のためR02 HOLD、R03未着手。[R02 v0.2.1報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.html)。
+
+
+## 2026-12-23 R02 v0.2.1 ローカルMapLibre実ブラウザ復旧
+ユーザーのMac ChromeスクリーンショットでMapLibre GL JS 6.22.0のローカル同梱起動・ES16地図描画・Z03表示・セル選択Inspector（row146,col222,code21,Z03=7）を確認。「静的地図モード」は解消。ズーム・パン・シナリオ切替等の全操作の証拠は未取得。基盤実描画PASS、全操作回帰保留。工程台帳・図版HTML・MD更新、次工程はユーザー判断待ち。
