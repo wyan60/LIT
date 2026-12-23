@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-04 Selection Adapter v0.1",
+  "test_command": "node --test test_selection_context.mjs",
+  "node_version": "v22.16.0",
+  "tests": 15,
+  "passed": 15,
+  "failed": 0,
+  "scope": "isolated synthetic metadata and hit, no actual Viewer",
+  "source_repo": "wyan60/note",
+  "viewer_script": "LIT_Landscape_Intelligence_Toolkit/LIT-P2/scripts/LIT_ENV-07f1_MapLibre_Full_Grid_Viewer_v1.1.sh",
+  "viewer_git_blob": "0c12f3e418afb5d6c6d1ecc9ef042ae0ed289d69",
+  "adapter_git_blob": "5f84d5e27eea7aafff64e2d42e0b695439d5a8b5",
+  "test_git_blob": "d47e7cd3a8310346e2a7f3adc0d5c126cc9274f6",
+  "status": "ISOLATED_NODE_TEST_PASS_BROWSER_HOLD",
+  "not_tested": [
+    "actual MapLibre click",
+    "actual grid data",
+    "AE15 to ES16 crosswalk",
+    "live DM02 event",
+    "scientific validity"
+  ],
+  "no_original_asset_changes": true
+}
