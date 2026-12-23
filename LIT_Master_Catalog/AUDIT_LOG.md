@@ -394,3 +394,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザー実Mac端末ログ：R00 verdict PASS、manifest identity True、630物理ファイル、629 SHA照合、failures 0、Viewer候補23、API候補14、レポート候補0。
 - JSON保存先：~/LIT_R00_Audit_20261223_115417/R00_MAC_RELEASE_READONLY.json。今回JSON全文は未取得。レポート機能0は特定検索パターンの結果。
 - R00報告と工程台帳を更新。状態は技術確認主要ゲートPASS、最終検収待ち。R01未着手。
+
+
+## 2026-12-23 R01 ES16診断地図成果・非公開Library回読
+- R00の研究責任者承認後R01実施。A02 GH50/75 TIFF＋A05 Z03元格子から10m分類bin 2案とWebMercator MapLibre用PNG 2案、16型凡例、108サンプル、地図contract、再現コードを新規版として生成。入力ZIPはSHA一致、元データは無変更。
+- 出力PRIVATE ZIP 336994 byte SHA f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009、Library `/LIT_R01_Private/` へ保存しByte等価読み戻しPASS。ASSET_REGISTER/LOCATION_REGISTER/DATASET_REGISTERに資産ID LIT-P3-ES-R01-MAP-001と派生D01-D03を登録。GitHubにMD・図版HTML・SVG、私有GIS PNG本体は非公開。
+- R01=STATIC_DATA_PASS__LIBRARY_READBACK_PASS__DIRECTOR_GATE、GH50/75科学承認なし、R02 MapLibre実ブラウザ未実装・未受入。研究責任者検収待ち。
