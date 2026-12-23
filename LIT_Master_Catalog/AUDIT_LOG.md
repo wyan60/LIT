@@ -494,3 +494,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 Mac Chrome UI配置表示受入（LIT-ES）
 ユーザー提供Chromeスクリーンショット `http://127.0.0.1:8771/lit-es-viewer/` で、左パネル「地図設定」の**直下**に既存「全域に戻る」ボタンが置かれ、その後GH75条件・未承認注意・Z03地域境界・不透明度・暫定凡例の順で表示されることを確認。MapLibre GL JS 6.22.0ローカル起動、ES16地図、セルInspector（row202/col204、code160）、A05評価パネルへのリンクも画面上で確認。
 判定：**ES_UI_LAYOUT_BROWSER_VISIBLE_PASS**。全域に戻る実クリック後の地図フィット、GH切替動作、A05評価再表示はこの画像だけでは未検証。LIT-AE派生版8769での左上`LIT-AE`・ボタン移動も未確認。元Release・元R03は変更していない。
+
+
+## 2026-12-23 LIT-AE UI派生版 v0.2表示不一致・v0.3診断
+- ユーザーMac実読の `~/LIT/LIT_AE_UI_v0.2/index.html` には `LIT-AE` も `ae-reset-top` も存在しない（HTML4657文字）。これにより「ブラウザの古い表示」という推測より先に、**配信元HTMLが未パッチ**であることが確認された。配信8773の `GET /health` 404は静的http.serverにAPIヘルスエンドポイントがないためであり、ブランド修正とは無関係。
+- 既存v0.2を上書きしない `LIT-P3-UI-001_v0.3_20261223_PUBLIC.zip`（Pythonパッチスクリプト/README）を新規作成。07f3の保存済本物のViewer index.htmlをfixtureとして、派生index.htmlに `LIT-AE</strong>` および `#fit`が `#site` より前のHTMLで生成されることと原版index SHA不変をテストPASS。
+- 実Mac v0.3起動未実施。既存正式Release・v0.1/v0.2派生版は非改変。実画面検収まで全項目PASSとはしない。
