@@ -636,3 +636,11 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 研究責任者が「今回、このままpassとしましょう」と明示。対象：LIT-AE Z03レポートの選択区域カラー／周辺グレースケール表示、およびUTM54 10m格子(EPSG:32654)とWeb Mercator表示画像・Z03境界の投影方向差。幾何監査0.9204°・最大約6.8mの比較結果を受け入れ、見た目の角度補正、EPSG:2451への変更、分類再計算・格子追加は実施しない。
 - カラーテーブル追加は不要（研究責任者指示）で撤回済み。R04-A3 v0.7は表示・幾何についてDIRECTOR_ACCEPTED。元Phase2 Release・既存成功版の保全を継続。
 - 科学的な全データ承認やPDF/CSV全地区・全ブラウザ回帰を意味しない。既存未試験の印刷詳細・CSV実ダウンロード・異常系はR10総合受入に残す。R05の着手許可は今回の発言だけでは得ていない。
+
+
+## 2026-12-23 R05-A1のAgent委任準備（未実行）
+- 研究責任者がR04-A3 v0.7の表示・幾何をPASSとし、次工程R05をAgentへ委任すると決定。
+- Master Catalog管理規程・工程R05・ES evidence_catalog READMEと指標12件、baseline登録値45件、K18u研究候補249件の実ソースを選択回読。
+- R05全体を一括実行せず、A1「指標/係数/規則/出典/Runの実証済み来歴照合とread-only Adapter仕様」だけを委任。DB書込なし、研究候補の昇格なし、R05-A2/R06着手禁止。
+- 正式指示書 `agent_handoffs/R05_ES_Coefficient_Provenance/AGENT_TASK_v1.0.md` と GitHub Issue https://github.com/wyan60/LIT/issues/2 を作成。納品はCSV3種/JSON契約/fixture/Run manifest/MD・図版HTML・SVG・SHA、ユーザー検収でSTOP。
+- この会話で独立Agentの実行は開始していない。R05工程台帳のNOT_STARTEDはそのまま維持。外部Workなどで実行する際に指示書を利用する。
