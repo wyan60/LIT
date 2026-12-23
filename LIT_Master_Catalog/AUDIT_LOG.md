@@ -254,3 +254,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-03 EN03 Mission K1 v0.2
 - 元CSV/JSONの登録状態（2023 2.38t-CO₂/世帯/年、2015小地域/125m原資料2015・2020HOLD）を参照して、読取専用EN03説明パケットPythonソース、隔離テスト11件、技術報告MD/図版入りHTML/SVG/判定JSONを保存。
 - GitHubコード回読と静的11チェックPASS。実Pythonテストはraw GitHubのDNS解決失敗により未実行であり、コード稼働PASSとはしていない。既存DB、係数、GIS、K14/A08/EV01計算成果を変更しない。次は同一コードの隔離実行とDM02へのアダプタ接続。
+
+
+## 2026-12-23 P6-03 K1 v0.2 Python実行追補
+- ネットワーク制約を避け、GitHubの本体ソースとGit blob SHA一致の隔離配置コードをPython実行。合成fixtureによる11/11ユニットテストPASS。
+- テスト用スクリプトは再構成版であり、GitHub版のテストファイルとはblob SHA不一致。したがってGitHub上のテストスクリプトそのものの実行受入とは区別する。
+- 結果は仕様フォルダのPYTHON_EXECUTION_RECEIPT_v0.2.jsonに保存。Mac本体Knowledge/Viewer/AI/元125mには未接続。既存資産・正式データの変更なし。
