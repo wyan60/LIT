@@ -477,3 +477,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - wyan60/note GEE Explorer β v13（167412文字）にbuildReportWorkspace、Z03レポート、AE分類5/10/15、85指標、6系列CSV、LIT_Z03_Report_v04を確認。印刷HTML v04は別実体として確認、PDF成功未確認F55 HOLD。
 - R04はSOURCE_RECOVERY_SPEC_PASS__IMPLEMENTATION_PENDING、専用MD/図版HTML/SVGをGitHubで保存。旧Phase2 Release・既存Viewer未変更。
 - R03はユーザーgoで技術検収、GH75実ブラウザ切替の個別回帰はR10へ継承。添付画像は内容・値が確実に確認できたもののみ追加証拠とし、不確かな画像でGH75全項目PASSに変更しない。
+
+
+## 2026-12-23 R03-UI-01 AE/ES表示位置・ブランド変更
+- LIT-AE：正式Phase2 Viewer`viewer_dist`をMacで新規フォルダへコピーして既存#fitを見出し直下へDOM移動（同じボタンを使用しイベント保持）、左上表示のみLIT-AEに変更する補助プログラムを新規作成。旧630ファイル原本は変更しない。
+- LIT-ES：R03元試作の新コピーにて既存#fitを地図設定直下へ移し、GH条件/Z03/透明度は凡例より上に維持。A05データ不変更。旧版のmanifestは派生版から除き新UI manifestで管理。
+- 11座標/1716格子、108分類、12/27/81 A05評価のNode回帰、AE HTML派生生成fixture、JS構文、ZIP CRC/内部34SHAすべてPASS。Private ZIP 1948230 bytes SHA 0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127、Library再取得バイト一致。Mac Chrome実表示は未受入、R04レポート生成は別工程。
