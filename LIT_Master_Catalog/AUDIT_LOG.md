@@ -297,3 +297,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーMacターミナル出力：git sparse clone後、既存Mac Knowledge SQLite＋実ES係数台帳＋DM02 B/C・EN03 v0.2・K1 adapter v0.3・runner v0.5でPASS_READ_ONLY_CONTEXT。AE 3/2/22、候補8、EN03=2.38 t-CO₂/世帯/年、5警告、cross_model_relation=not_established、SQLite SHA不変、AI/書込み無し。
 - 本試験は診断Context（実Viewerセル/Z03なし）。AE景観15とES用土地利用景観16のCrosswalk、実Viewer、独立科学的検証はHOLD。ユーザー提示ログに基づく受領でありAIによるMac直接操作ではない。
 - 保存：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_INTEGRATION_ACCEPTANCE_20261223.json、MAC_INTEGRATION_ADDENDUM_20261223.md/.html、MAC_INTEGRATION_FLOW_20261223.svg。
+
+
+## 2026-12-23 LIT 1 AE15 と LIT-ES土地利用景観16の区別
+- ユーザー明示決定を反映。従前の「15/16が新旧版」という説明を撤回。異なるClassification Systemとして管理し、未承認Crosswalkの自動対応を禁止する。
+- 仕様・図版：specifications/LIT_Phase3_Classification_System_Decision_v1.0.md/.html/.svg。既存P6-01/P6-03文書の曖昧表記は追補で訂正、履歴保存。コード・DB・評価成果への変更はなし。
