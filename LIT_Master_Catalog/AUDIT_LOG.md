@@ -413,3 +413,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 旧R02 v0.1の`maplibre-gl@6.22.0/dist/maplibre-gl.js`（v6では廃止済UMD）を原因として特定。公式移行ガイドを確認し、ローカルESM `.mjs`＋worker＋CSS方式に変更。
 - v0.2 BOOTSTRAP ZIP 382168byte SHA d7217b4b817fd33788e1c7cc426c1fe54d972e7be52e0d3c8c55e9cca3c87f45、Library保存・再取得バイト一致、内部20ファイルSHA・CRC合格。Node静的回帰PASS。
 - npm registry到達不可により本体JS/Worker/CSSはパッケージ**未同梱**。Macで別途一度だけ公式固定npm版を取得して初めて完全オフラインViewerとなる。ブラウザ未受入。R02は検収HOLD、R03未着手。旧Release無変更。
+
+
+## 2026-12-23 R02 v0.2.1修正版
+- ユーザーMacでR02 v0.2 installerがPosixPath+str TypeErrorで停止、画面は静的モードのまま。実コード再確認でさらに一時tarball削除後SHA参照バグを発見・修正。
+- v0.2.1 private ZIP 382311bytes SHA 837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e、20構成fileのZIP CRC/hash照合PASS、Library保管。模擬npm packによるインストーラ完全実行と再実行上書き拒否PASS、Node格子テストPASS。
+- 実npm/Chrome未実行のためR02 HOLD、R03未着手。[R02 v0.2.1報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.html)。
