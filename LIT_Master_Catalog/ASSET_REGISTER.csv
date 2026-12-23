@@ -43,3 +43,4 @@ LIT-P3-ES-R02-VIEWER-002,LIT-ES R02 v0.2 MapLibre v6 ESM修正BOOTSTRAP,Phase3-P
 
 LIT-P3-ES-R02-VIEWER-003,LIT-ES R02 v0.2.1 MapLibreインストーラ修正,Phase3-P6,R02-v0.2.1,mock_install_pass_mac_browser_hold,Private_Library_ZIP_382311_SHA_837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e
 LIT-P3-R02N-SHELL-001,LIT共通シェルと独立LIT-AE/ES Viewer切替,Phase3-P6,R02N-v0.1,static_http_pass_browser_pending,Library_390922bytes_SHA_23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c
+LIT-P3-ES-R03-A05-001,LIT-ES R03 A05 12指標27変種の地図連動Viewer,Phase3-P6,R03-v0.1,static_data_regression_pass_mac_browser_pending,library_bytes_1949846_sha500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a
