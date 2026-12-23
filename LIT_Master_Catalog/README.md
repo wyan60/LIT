@@ -367,3 +367,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.4 レポートのPDF印刷UI（2026-12-23）
 研究責任者の「レポートを作成」→「PDF印刷」要望を反映。LIT-AE右カルテの「レポート」を押すと別タブを開き、選択Z03/AE分類のレポートを自動生成。ボタンからChromeのwindow.print()を呼び、ユーザーが「PDFに保存」を選択する。印刷前に85指標の全6分野を展開し、A4縦CSSでサイドバーを非印刷。CSV6系列と原JSON不変。R04-A3 v0.3の非変更53ファイルbyte一致。Nodeテスト3種・JS構文・ZIP内部58ファイルSHA/CRC PASS。非公開ZIP `LIT-P3-R04-A3-001_v0.4_20261223_PRIVATE.zip` (3,491,983 bytes、SHA `331981cf8d4d5e5868a16d4efb3d95c4d412ac43948bab6b90cf41eafeac08e6`)をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存・再取得の完全バイト一致。**実Chrome印刷と生成PDFのページ検収は未了**。ブラウザ手動PDF保存は今回の対象、バックエンド自動PDF生成のF55全体は独立HOLD。[HTML技術報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.4/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 v0.5 Z03焦点景観図・A案（2026-12-23）
+研究責任者採用：Z03小地域レポートの右景観区分図は選択地区を中央に置き、ROI内有効景観セルのみAE景観色で表示し、外側は薄灰＋既存Z03境界線。OSM/外部タイルは使用しない。既存AE分類PNGと10m格子のZ03からEPSG3857表示専用mask 8011 bytesを新規派生、全32地区/3分類で共用。元GIS・85指標・6CSV・正式Phase2 Release・R04-A3 v0.4は不変。マスク400ピクセルの元10m格子逆投影一致、Node既存回帰・ZIP63ファイルCRC/個別SHA PASS。非公開ZIP `LIT-P3-R04-A3-001_v0.5_20261223_PRIVATE.zip`（3506302byte SHA `ea97597c8f5cbd6b84a846e87caccdbaed914599150aa46e17bb73638bc6789e`）をLibrary `/LIT_R04_Private/Accepted_Prototypes/`に保存して再取得完全byte一致。**Mac実地図・PDF印刷検収待ち、R05未着手。** [図版報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.5/TECHNICAL_REPORT_JA.html)。
