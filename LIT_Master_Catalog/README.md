@@ -307,3 +307,7 @@ R02N v0.1を別版で構築：入口LIT→既存LIT-AE(旧LIT1 AE景観15、HTTP
 
 ## R03 A05 12指標・27変種をLIT-ES地図選択へ接続（2026-12-23）
 R02Nを土台に、A05元`viewer_payload_PRIVATE.json`（27変種、default12、Z03/GH50/GH75 3系列）をgzipでローカル同梱した独立Viewer v0.1。地図上10mセル→Z03かGH候補polygonの評価単位ID→A05原数値/元状態/適用率/出典を表示。Z03の173262格子全件R02と一致、GH両案polygonの173262格子全件A02元TIFFと一致。Node A05 pure lookup、12/27/81、31/7255/7264、R02座標11/1716/108、HTTP 8 URL、ZIP CRC・内部34 SHA PASS。Private Library `/LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip` 1949846 bytes SHA `500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a`、再取得バイト一致。**Browser UI未検収、原単位・景観分類は未承認、R03検収待ち。** [R03 MD](../reports/R03_A05_Evaluation_Integration_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R03_A05_Evaluation_Integration_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R03_A05_Evaluation_Integration_v0.1/R03_MAP_TO_EVALUATION_FLOW.svg)。
+
+
+## R04 GEE Z03レポート・CSV原典回収仕様（2026-12-23）
+R03は研究責任者「go」による技術検収（GH75原本データ照合PASS、GH75ブラウザ切替はR10回帰）で次工程へ進行。R04でGEE Explorer β v13の実コード`buildReportWorkspace()`と独立Print HTML v04を回読し、Z03/AE5・10・15景観、85指標、6 CSV系列の構造・旧検証条件を整理。**仕様回収のみPASS、LIT-AEへの新規実装は未着手、PDF F55はHOLD**。Phase2正式Release無変更。[R04 MD](../reports/R04_GEE_Z03_Report_Recovery_v0.1/R04_RECOVERY_SPEC.md)・[図版HTML](../reports/R04_GEE_Z03_Report_Recovery_v0.1/R04_RECOVERY_SPEC.html)・[図原本](../reports/R04_GEE_Z03_Report_Recovery_v0.1/R04_REPORT_FLOW.svg)。
