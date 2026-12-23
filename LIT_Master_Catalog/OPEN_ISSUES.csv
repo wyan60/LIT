@@ -56,3 +56,4 @@ P6-AE-UI-I01,LIT-P3-R04-A3-001,LIT-AEのZ03境界表示をLIT-ESと同様に格�
 P6-DISPLAY-I01,LIT-P6-DN-001,LIT-AE/ES内部IDと画面表示名の混在・旧名称の意味未照合,design_accepted_pending_names_review,辞書v0.1の39候補を確認後AE15とES16の原典表示名を登録しR07試験・R08一括適用・R10検収
 P6-ES-UI-I01,LIT-P3-ES-001,GH50/GH75の主画面配置と六モジュールの未実装課題,architecture_v03_approved_implementation_hold_science_HOLD,GH50代表表示案とGH75感度をR07でUI検証しES概要構成地域特性相関比較レポートAIに聞くをR07-R09に段階実装
 P6-CATALOG-I01,LIT_Master_Catalog,DM02系11資産のASSET_REGISTER登録に対してLOCATION_REGISTERの同一ID所在行が未整備,open_location_trace_only,既存GitHub各成果の正確なパスと版を個別確認してLocationを追加；資産の不存在とは判定しない
+P6-MAP-LAYERS-I01,LIT-P6-MAP-LAYERS-001,GEE版12主題と3重ね合わせのローカル所在・利用条件・表示移植未確定,design_approved_implementation_HOLD,R07-L0で実DATASET/LOCATION/ASSET・GEEアセットと既存AE/ES地図UIを照合し利用可能レイヤからL1/L2に実装する
