@@ -299,3 +299,7 @@ Macでv0.2の`Path + str`バグをユーザー実測、tarball一時SHAバグも
 
 ## R02N 共通LITシェル・独立Viewer切替（2026-12-23）
 R02N v0.1を別版で構築：入口LIT→既存LIT-AE(旧LIT1 AE景観15、HTTP別起動)／同梱LIT-ES(土地利用景観16診断)、ESから入口へ戻るリンク。通常URL/ブラウザ履歴、AE Release原本無変更、暗黙Crosswalk・状態同期なし。静的Node試験/7 URL HTTP200/28ファイルSHA/ZIP CRC PASS。Private Library `/LIT_R02N_Private/LIT_R02N_Shared_Shell_v0.1_PRIVATE.zip` 390922 bytes SHA `23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c`、再取得バイト一致。ES内のMapLibreローカルvendorは別途コピー/導入必要。AE入口は既定127.0.0.1:8765で実ポート要確認。**Mac ChromeでのAE/ES実切替・戻る/進む/再読込は未受入、R03未着手、研究責任者検収待ち。** [R02N MD](../reports/R02N_Shared_Shell_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R02N_Shared_Shell_v0.1/TECHNICAL_REPORT_JA.html)・[原図SVG](../reports/R02N_Shared_Shell_v0.1/R02N_NAVIGATION_ARCHITECTURE.svg)。
+
+
+### R02N Mac Chrome 3画面の検証（2026-12-23）
+共通LIT入口 `127.0.0.1:8767`、共通シェル同梱ES `127.0.0.1:8767/lit-es-viewer/`、元の独立ES `127.0.0.1:8766`がMac Chromeで表示された。MapLibreローカル起動・ES16地図・Z03・入口2カード・ES内LIT戻りリンクを視認。AE 8765実起動と戻る進む/再読込は未確認。R02N工程台帳を`MAC_SHELL_ES_RENDER_PASS__AE_LINK_AND_HISTORY_PENDING__DIRECTOR_GATE`に更新。R03未着手。[R02N報告](../reports/R02N_Shared_Shell_v0.1/TECHNICAL_REPORT_JA.md)。
