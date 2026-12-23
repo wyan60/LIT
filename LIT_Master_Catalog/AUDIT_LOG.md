@@ -447,3 +447,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 27変種、12基準項目、81合計、31Z03・7255 GH50・7264 GH75、A05 Z03 gridをR02と173262全件、両polygon gridをA02元TIFF各173262全件照合PASS。Node選択/座標/分類回帰・ローカルHTTP8URL・ZIP CRC/内部34SHA PASS。
 - Private Library `/LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip` 1,949,846bytes、SHA 500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a。Library再取得バイト一致。GitHub R03 MD/HTML/SVG登録、ASSET/LOCATION/DATASET/工程台帳更新。
 - R03：STATIC_PASS／MAC_Browser_UI_PENDING。科学承認GH50/75と原単位はHOLD、既存AE Release・R02N旧版は不変。研究責任者検収まで次の工程開始なし。
+
+
+## 2026-12-23 R03 Mac評価パネル初期表示
+- 8768/lit-es-viewer/#evaluate のユーザーChrome画面でMapLibre地図・エコシステム評価A05・評価単位選択・27変種ドロップダウンの同時表示を確認。Inspector未選択・評価値未提示のためクリック連動と12指標数値は未検証。
+- R03評価データ連動は`MAC_INITIAL_EVALUATION_UI_PASS__CELL_VALUE_LINK_PENDING__DIRECTOR_GATE`。追加のセル選択画像で検収。元のスクリーンショットはGitHubへ転載しない。
