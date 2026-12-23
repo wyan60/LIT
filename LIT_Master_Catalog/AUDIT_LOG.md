@@ -434,3 +434,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 R02N Mac Chrome共通入口・ES表示確認
 - ユーザー提示3画面：`8766/`独立ES(MapLibre/Inspector表示)、`8767/`共通シェル(AE15/ES16カード)、`8767/lit-es-viewer/`R02N同梱ES(MapLibre/16区分/Z03/戻りリンク表示)。ブラウザ実表示PASS。
 - 未検証：AEリンク先8765の実起動、LIT戻りリンク実クリック、ブラウザ戻る/進む/再読込。Screenshotから機能試験合格を推定しない。R03未着手。画面原本は公開GitHubに転載していない。
+
+
+## 2026-12-23 R02N AE接続PASSと表示名称の残課題
+- ユーザーMac Chromeの8765画面で正式Phase2 ViewerのAE景観5/10/15分類、地域カルテ、Z03が確認できた。ESは8766。AEクリックの誤接続はポート/リンク設定の是正で解消したとユーザー報告。
+- 要望：AE左上ブランド表示を`LIT`→`LIT-AE`。旧Release原本は上書きせず、シェル用派生版に適用する。戻る進むの個別動作ログと表示名の実ブラウザ回読が未了。
+- R02N=`MAC_AE_ES_ROUTING_PASS__HISTORY_AND_AE_BRANDING_PENDING__DIRECTOR_GATE`。R03未着手。
