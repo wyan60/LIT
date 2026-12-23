@@ -325,3 +325,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 選択照合：ASSET/DATASET/LOCATION_REGISTER、A02/A05 RUN_MANIFEST、A05 viewer_template.html/技術報告。A05はMapLibreではなくCanvas式独立HTMLで、Z03・GH50/75、12指標・27変種・単位選択・クリック・欠測状態を既に備える。
 - REUSE：A05 Viewerコード・評価結果/UI、A02〜A04診断、A06以後のプロフィール。NEW候補：原単位/ScenarioOverrideと統合Core参照。実ブラウザ、Private Library最新バイト、科学的承認は未確認/HOLD。LIT1は不変。
 - 成果：specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.md/.html/.svg。旧版上書きなし。
+
+
+## 2026-12-23 P6-04 ES Viewer地図基盤設計の修正 v0.3
+- LIT 1 MapLibreの既存地図操作・セル選択・Z03/InspectorをLIT-ESへほぼ継承し、ベース地図のみES土地利用景観16区分に置き換える。LIT1を変更しない独立アプリ方針は維持。
+- A05 Canvas ViewerをベースViewerとして使う先の提案を修正し、A05は12指標/比較/診断値状態UIの再利用に限定。A02のGH50/GH75正式採用は未承認。旧記録は履歴保存。
+- 仕様：specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.md/.html/.svg、設計のみ・実機未受入。
