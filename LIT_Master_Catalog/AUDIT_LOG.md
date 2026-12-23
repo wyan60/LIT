@@ -276,3 +276,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-03 EN03 K1 v0.5
 - Mac実DB受入用のread-onlyランナーを新規作成（既存DM02 B/C、EN03 v0.2、K1 v0.3をREUSE）。歴史的Knowledge SQLite所在とSHAを既存DM02 Pilot Dから確認、現物未確認をHOLDとして区別。
 - 隔離合成fixtureでランナー同等ローカル版6/6テストPASS。GitHub登録コードの実行同一性は未確定。実Mac SQLite、実Viewer Context、原単位完全系譜の受入未完。成果：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/。既存DB・EN03計算・125m候補不変。
+
+
+## 2026-12-23 P6-03 K1 v0.5 Mac実機確認 第一段階
+- ユーザーがMac上の既存`lit_fujisawa_knowledge.sqlite`の存在・208K・12/17 20:45・SHA256をターミナルで提示。既存DM02登録SHAとの文字列一致PASS。ユーザー報告を受けた照合であり、こちらが直接Mac現物を取得した意味ではない。
+- 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SHA_ATTESTATION_20261223.json。次は既存テーブル・行数・read-only照会の検証。既存DB不変。
