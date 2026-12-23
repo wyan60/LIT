@@ -207,3 +207,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ### P6-03 K1 v0.5 実Mac縦断接続合格（2026-12-23）
 ユーザーがMac実機でGitHubの既存実関数をsparse cloneし、実Knowledge SQLiteとES原単位台帳を診断Contextで接続。`PASS_READ_ONLY_CONTEXT`、AE大3→中2→細22、関係候補8件、EN03 2.38 t-CO₂/世帯/年、5種警告、cross_model_relation=not_established、SHA不変、knowledge_write=false、ai_called=false。実Viewer選択・AE15/ES16 Crosswalk・125m GIS・科学採用はHOLD。[受領JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_INTEGRATION_ACCEPTANCE_20261223.json)・[補遺MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_ADDENDUM_20261223.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_ADDENDUM_20261223.html)・[SVG原図](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_INTEGRATION_FLOW_20261223.svg)。
+
+
+## 分類体系の正式な区別（2026-12-23 ユーザー判断）
+**LIT 1：AE景観区分15区分** と **LIT-ES：土地利用景観区分16区分** は別目的・別定義の独立分類体系。旧版/新版の関係ではない。両者を固有のclassification_system_id・version・codeで管理し、必要な対応は根拠付きCrosswalkで示す。従前P6-01 v0.2・P6-03 v0.1にある「16景観型」等の曖昧表記は本決定を優先して解釈し、既存版は履歴保存する。Mac K1の15細分類はLIT 1用であり、ES16の接続承認を意味しない。[決定MD](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.md)・[図版入りHTML](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.html)・[SVG図版](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.svg)。
