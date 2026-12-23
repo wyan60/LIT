@@ -1,5 +1,5 @@
 "id","priority","track","stage","action","reuse_sources","deliverables","acceptance_gate","depends_on","status","function_ids"
-"R00","P0","共通","正式Release・55機能再照合","RECOVER","Phase2 release・07f2/07f3 UI・API・GEEレポート・ES A02/A05 private実体","R00資産回収リスト・機能台帳v0.2・SHA照合","元資産を読取専用照合し未回収をHOLD表示","","NOT_STARTED","F13 F17 F18 F30 F48 F54"
+"R00","P0","共通","正式Release・55機能再照合","RECOVER","Phase2 release・07f2/07f3 UI・API・GEEレポート・ES A02/A05 private実体","R00資産回収リスト・機能台帳v0.2・SHA照合","元資産を読取専用照合し未回収をHOLD表示","","PARTIAL_READBACK_PASS__REVIEW_GATE_HOLD","F13 F17 F18 F30 F48 F54"
 "R01","P0","ES","土地利用景観16区分地図入力の固定","RECOVER","A02 GH50/GH75ラスタ・辞書・mask・Z03・候補polygon","ES16地図データ契約・表示用エクスポート・入力manifest","10m座標/NoData/面積/分類版/候補区分の再照合、GH閾値未承認を明示","R00","NOT_STARTED","F16 F19 F32 F33"
 "R02","P1","ES","独立MapLibre Viewer基盤","REUSE_UPDATE","Phase2 07f1 MapLibre/Proj4/Grid・ES R01 export","LIT-ES Viewerα（ES16基底地図、凡例、Z03、セルInspector）","実ブラウザでクリック/座標/領域/分類とLIT1操作の回帰を受入、LIT1本体SHA不変","R01","NOT_STARTED","F01-F06 F08-F12 F14"
 "R03","P1","ES","A05評価の地図連動","RECOVER_UPDATE","A05 Viewer/payload・12指標27変種・A03/A04・Run","指標/評価単位/欠測・保留表示/比較パネル","既存評価値・ID・分母・NULL・ステータスがA05と完全一致、81組合せ回帰","R02","NOT_STARTED","F35-F39 F43"
