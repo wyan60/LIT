@@ -247,3 +247,7 @@ Phase2の正式Release承認、07f1 MapLibre実コード/ブラウザ受入、Re
 
 ## LIT Phase3-6 次期開発工程表 v1.0（2026-12-23）
 LIT 1既存MapLibre/AE景観15を保全、LIT-ES独立MapLibre/土地利用景観16を実装する二系統開発を55機能台帳で統括。工程R00〜R11（12工程）、優先順位P0→P3、依存・成果・受入ゲートを管理。最優先R00はPhase2正式Release 07f2/07f3/実APIとPrivate Library A02 GIS/A05 Viewerの回収・照合。ES初期実動作M1=R00→R01→R02→R03、LIT1 GEE Z03レポート/CSV回復R04は並行。A05 Canvasは評価部品、GEE PDFはF55として別ゲート、科学/分類/係数HOLD尊重。工程と工期は提案であり開始/完了していない。[詳細MD](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_v1.0.md)・[図版入りHTML](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_v1.0.html)・[工程CSV](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/STAGE_REGISTER.csv)・[依存図SVG](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_DEPENDENCIES.svg)。
+
+
+## P6-04 共通シェル正式採用と LIT-AE 名称（2026-12-23）
+研究責任者判断：第4案「LIT共通シェル＋独立Viewer」を採用。旧LIT 1の表示名称は**LIT-AE（AE景観15区分）**。LIT-ESは土地利用景観16区分の独立Viewer。初期ナビゲーションは通常URL遷移とし、地図Canvas・各シナリオ状態は独立。旧Phase1/2資産ID・パス・ファイルは改名しない。工程表にR02N（共通シェル・二Viewer切替）を追加し、13工程。実装未着手。[設計MD](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.html)・[SVG原図](../specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.svg)・[工程CSV](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/STAGE_REGISTER.csv)。
