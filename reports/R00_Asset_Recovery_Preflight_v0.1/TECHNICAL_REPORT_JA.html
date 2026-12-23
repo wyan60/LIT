@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIT R00 読取専用資産照合 v0.1</title><style>body{font:15px/1.7 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;color:#253648;max-width:1120px;margin:30px auto;padding:0 22px}h1{color:#163d70}figure{border:1px solid #cbd5e1;border-radius:12px;padding:12px}svg{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:16px}figcaption{font-size:12px;color:#64748b}</style></head><body><h1>R00：既存資産回収・照合 v0.1</h1><p><strong>Library 2件 SHA一致 / Mac正式Release未照合 / 人間検収待ち</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" width="1100" height="365" viewBox="0 0 1100 365"><rect width="1100" height="365" rx="14" fill="#f8fafc"/><g font-family="Arial,'Noto Sans JP',sans-serif" text-anchor="middle"><rect x="28" y="25" width="495" height="128" rx="12" fill="#dcfce7" stroke="#16a34a"/><text x="275" y="58" font-size="23" font-weight="bold" fill="#166534">PASS：Library原バイト回読</text><text x="275" y="92" font-size="17" fill="#166534">A05 評価Viewer HTML</text><text x="275" y="119" font-size="17" fill="#166534">A02 評価レポートHTML</text><rect x="578" y="25" width="495" height="128" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="826" y="58" font-size="23" font-weight="bold" fill="#92400e">HOLD：実体再確認</text><text x="826" y="92" font-size="17" fill="#92400e">Phase2正式Release / 07f2・07f3・API</text><text x="826" y="119" font-size="17" fill="#92400e">A02 GIS ZIP / A05 評価SQLite ZIP</text><rect x="240" y="232" width="620" height="91" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="550" y="266" font-size="24" font-weight="bold" fill="#1e40af">R00：研究責任者検収ゲート</text><text x="550" y="296" font-size="16" fill="#1e40af">この段階でSTOP。R01は未着手</text><path d="M275 153V185H550V232 M826 153V185H550" fill="none" stroke="#64748b" stroke-width="3"/></g></svg><figcaption>今回の確認済み・未確認の境界。地図や数値計算はしていない。</figcaption></figure><h2>実査報告</h2><pre># LIT R00：既存資産回収・照合（第1次実査）v0.1
+2026-12-23｜R00前半の実施記録｜**PARTIAL_READBACK_PASS / MAC_RELEASE_HOLD / 検収待ち**
+
+## 0. 作業境界
+研究責任者がR00の段階的着手を許可。GitHub上の既存台帳・実コード・RUN_MANIFESTを参照し、ChatGPT Libraryに保存されていた非公開HTMLの原バイトを読取専用で回収・SHA-256比較した。**外部Agentを起動したわけではない**。ユーザーMac上の正式Release、ES計算、GeoTIFF、Viewer実ブラウザテストは実施していない。元データ・旧Viewerは無変更。
+
+## 1. 今回の実際のSHA回読
+| 資産 | Bytes | 実読SHA-256 | 既存RUN_MANIFESTとの一致 |
+|---|---:|---|---|
+| ES-M02-A05_PRIVATE_evaluation_viewer_v0.1.html | 2,084,330 | `e2a985dc576e49be775b72e46bcaff310acf0bac75b0379b1999da593127f6e9` | **PASS** |
+| ES-M02-A02_PRIVATE_evaluation_report_v0.1.html | 739,442 | `b128bc3a707f97b07a7612cc9aaf42791cbce4df8729c44dd7ecf7125729561b` | **PASS** |
+
+A05は`viewer_template.html`のプレースホルダ版ではなく、gzip/base64の実データが埋め込まれた完成HTML。Z03・GH50/GH75選択、指標切替、地図Canvas・検証地点要素をソース内で確認した。**実ブラウザの描画成功は未確認**。
+
+## 2. 既存証拠から所在確認できたが実バイト未照合
+| 対象 | 登録所在・証拠 | R00判定 |
+|---|---|---|
+| Phase2正式Release | `~/LIT/LIT_Phase2_v1.0/release`、2019-12ではなく**2026-12-19**のLocal Research Edition正式受入 | HOLD：ユーザーMacへの直接アクセスなし |
+| ENV-07f2固定地域カルテUI | `wyan60/note/LIT-P2/evidence/20261218_ENV-07f2_Technical_Report_VI_v1.0.zip`、最終Release | RECOVER：実コード未回読 |
+| ENV-07f3任意領域UI | `wyan60/note/LIT-P2/evidence/20261218_ENV-07f3_Technical_Report_VII_v1.0.zip`、最終Release | RECOVER：実コード未回読 |
+| 正式API契約 | Phase2正式Release / operations記録 | RECOVER：最終実コードとルートの照合待ち |
+| A02 GH50/GH75 16区分ラスタ・同質ポリゴン | Private Library登録 `ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip` | RECOVER：実GIS ZIPの今回SHA未確認 |
+| A05評価SQLite/payload ZIP | Private Library登録 `ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip` | RECOVER：実ZIPの今回SHA未確認 |
+| GEE Z03レポート／CSV | `LIT-P1-06b_Explorer_Beta_v13.js`の`buildReportWorkspace` | CODE_CONFIRMED、LIT-AE最終UIへの移植状況HOLD |
+| PDF出力 | P1独立印刷HTML v04。GEE期にPDF化は延期 | **F55 NEW_HOLD** |
+
+## 3. 再利用と不足の評価
+- **REUSE**：LIT-AE既存MapLibre本体のソース、Data/Knowledge Core、保存済のES-A05評価HTML（今回SHA実一致）。
+- **RECOVER**：Phase2最終Release内部の07f2/07f3/正式API、ES-A02 GIS、A05統合SQLite/JSON。既存成果を探す前に再構成・再計算しない。
+- **UPDATE**：これらを回収してから独立LIT-ESのMapLibre・土地利用景観16区分の接続契約を作成。
+- **NEW**：原単位ScenarioOverrideと、必要なレポート/PDF機能（PDFは別ゲート）。
+- **HOLD**：GH50/GH75の正式採否、係数の科学的承認、Mac上の正本照合、他ホスト配備。
+
+## 4. R00後半に必要な検収
+Mac正式Releaseの`release_manifest.json`、`SHA256SUMS.txt`、実地図JS/API、および登録済A02/A05のPrivate ZIPを**読み取り専用で**点検し、受入記録との差異を報告する。Mac上の旧ReleaseのSHA再照合は実装済システムへの変更を伴わないが、実測ログを得て初めてPASSとする。検収済みR00全体を宣言せず、研究責任者判断まで**STOP**。R01へ自動進行しない。
+
+## 5. 根拠資料
+- `wyan60/note/LIT_Landscape_Intelligence_Toolkit/LIT-P2/README.md`、`03_design_records/20261219_ENV-07f4g_formal_acceptance.md`
+- `wyan60/note/LIT_Landscape_Intelligence_Toolkit/LIT-P2/scripts/LIT_ENV-07f1_MapLibre_Full_Grid_Viewer_v1.1.sh`
+- `wyan60/LIT/LIT_Master_Catalog/{README.md,MANAGEMENT_POLICY.md,ASSET_REGISTER.csv,DATASET_REGISTER.csv,LOCATION_REGISTER.csv}`
+- `wyan60/LIT/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json`
+- `wyan60/LIT/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/{RUN_MANIFEST.json,viewer_template.html}`
+- `wyan60/LIT/specifications/LIT_Cross_Phase_Specification_v0.8.md`、`roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/STAGE_REGISTER.csv`
+</pre></body></html>
