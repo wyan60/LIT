@@ -331,3 +331,7 @@ R03は研究責任者「go」による技術検収（GH75原本データ照合PA
 
 ### 実働UIの別拠点保全・第2段階（2026-12-23）
 AE v0.3 47ファイルMac ZIP SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe` はMacでPASS済み。ただしこのチャット/LibraryへZIP実バイトがまだ届いていないため、遠隔SHA/Library保存は保留。ES実働版のアーカイブ用読み取り専用スクリプト `archive_working_lit_es_ui.py` を準備し、保存済ソースfixtureでZIP/内部SHA/元フォルダ不変の模擬PASS。現Mac実行未了。新資産ID `LIT-P3-UI-ES-001` を割当、ES archiveの実名は `LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`。実体確認後にLOCATION登録。古い成功版削除禁止。
+
+
+### LIT-AE v0.3 成功版の非公開Library複製・原バイト再検証PASS（2026-12-23）
+Mac成功版ZIP `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`（47ファイル、ZIP内48エントリ、3,469,290 bytes）をユーザーから受領。Mac terminal SHA記録との一致、ZIP CRC、manifest 47ファイル個別size/SHA一致を確認。ChatGPT Private Library `/LIT_UI_Private/Accepted_MAC_Archives/` に保存し、再取得ZIPとの完全byte一致、SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe` を実検証した。**LIT-AE v0.3のMac＋Private Library二拠点保存はPASS**。元Phase2正式Releaseを変更しない。LIT-ES実稼働UIのMac ZIPは別途回収中。
