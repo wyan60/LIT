@@ -323,3 +323,7 @@ R03は研究責任者「go」による技術検収（GH75原本データ照合PA
 
 ### 2026-12-23 LIT-AE UI派生版 v0.3 Mac画面確認
 ユーザーのChrome実画面 `127.0.0.1:8774` により左上表示 **LIT-AE**、左パネル「景観地図」の直下「全域に戻る」、AE5分類地図・地域カルテ・Z03表示を確認。前回v0.1/v0.2は表示変更が反映されず、v0.3で派生コピーのindex.html書込み権限を修正して動作。ES UI配置のChrome表示も別途PASS。両Viewerの**UI配置の目視検収合格**。fitクリックの戻り動作は別途未検証。Phase2正式Releaseは別のまま保管、今回画面上では改変の証拠なし。報告は[UI検証記録](../reports/R03_UI_Layout_Polish_v0.1/TECHNICAL_REPORT_JA.md)。
+
+
+### LIT-AE v0.3成功版：Mac実体アーカイブ作成PASS（2026-12-23）
+研究責任者Macで`~/Downloads/archive_verified_ui.py`を実行し`UI_ARCHIVE_READBACK_PASS`を確認。**47ファイル**の成功版を`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`へ保存。ZIP SHA-256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`、別置き`.sha256`あり。元ソースフォルダは前後ハッシュ一致。ASSET/LOCATION台帳へユーザー実機検査として登録。**Library/Driveへの複製・回読は未完**。実体確認なしに別拠点保存済みとしない。LIT-ES成功版Macスナップショットの同等検証も別途必要。
