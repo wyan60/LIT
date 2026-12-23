@@ -375,3 +375,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.6：Z03周辺景観のグレースケール表示（2026-12-23）
 ユーザーの希望に従い、右Z03焦点図の対象内部はAE景観元色、外側は**同じ既存AE PNGを低コントラストのグレースケール**に変換し、周辺Z03境界線と対象地区輪郭を残した。別背景やOSMは増やさない。既存10m Z03マスク・景観PNG・85指標・6CSVとPDF印刷ロジックは不変。Node4種PASS。元PNGとZ03表示マスクを使った画像ピクセル実測ではZ03-7内部142205画素のRGBA完全保持、外側866909画素R=G=B、全アルファ一致。Chromiumは管理制限でlocalhost遮断、Mac実画面/PDFはHOLD。ZIP `LIT-P3-R04-A3-001_v0.6_20261223_PRIVATE.zip`（3506344 bytes、SHA `caa9b7b59d4f7bc2d321221656fb8bf8c7ba9adf2a20b2888eb4edf402d3f133`）はPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存・再取得原バイト一致/63件manifest SHA/CRC PASS。[図版入り報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.6/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 v0.7 修正：周辺景観グレーの階調が薄すぎる問題（2026-12-23）
+研究責任者Mac Chrome画像ではv0.6周辺がほぼ白に見える。実ピクセル解析で旧変換がRGB 228〜244（標準偏差6.1）に集中、周辺の景観有効ピクセルは十分存在しておりデータ欠落ではないと判定。v0.7を別版として作成、元AE分類色を輝度順にRGB160〜224のカテゴリ別グレー（AE5/10/15の5/10/15階調）へ表示変換。選択Z03内RGBA・透明度不変。9組の元PNG/マスクPythonピクセル検査、Node4件、ZIP65ファイルSHA/CRC PASS。非公開ZIP`LIT-P3-R04-A3-001_v0.7_20261223_PRIVATE.zip` 3,541,135bytes SHA `b319c0e784456f6c62186f78d9f154abc74a2a94dab548436315e2dad2768448`をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存して原バイト再取得一致。Z03-7診断PNGでは周辺景観の濃淡を視認。**Mac実ブラウザ・PDF印刷の検収待ち、R05未着手**。[図版報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.7/TECHNICAL_REPORT_JA.html)。
