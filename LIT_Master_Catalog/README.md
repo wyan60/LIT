@@ -403,3 +403,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R05-A2 v0.1：LIT-ES原単位・根拠read-only Viewer（2026-12-23）
 研究責任者によるR05-A1上流経路監査の技術検収を受け、成功版LIT-ES Viewerから**別派生版**として「原単位・根拠（読取専用）」をA05評価パネル内に実装。12指標/27変種のcoefficient_id、係数単位と評価量分母、出典・元規則リンク、上流source・個別value_id候補、scientific approvalを区別し、**A05で実使用したvalue_idは27変種全てUNVERIFIED**と表示。原単位登録45のうち7件のみ表示例、他はGitHubの登録台帳にリンク（全行の局所表示は未実装）。EN04 baseline0、K18u249研究候補、PR03訂正版を誤って正式採用しない。元評価gzip・基底地図データはbyte不変。Node新テスト/既存A05/地図/座標4種PASS、元構成32ファイルbyte一致、ZIP44実ファイル＋manifest CRC/SHA PASS。私有ZIP `LIT-P3-R05-A2-001_v0.1_20261223_PRIVATE.zip` 2438124bytes SHA `1da9f7f6194e0b7a69eb52b492a4968ab45000d7b2c20aede5944d8e284e3e53`をPrivate Library `/LIT_R05_Private/Accepted_Prototypes/`へ保存・再取得完全byte一致。**Macブラウザでの係数警告・GH切替・リンクの検収待ち**。正式Release不変更。R06開始なし。[図版報告](../reports/R05_A2_ReadOnly_Coefficient_Viewer_v0.1/TECHNICAL_REPORT_JA.html)。独立Agent起動ではなく現在チャットで作成した成果。
+
+
+## 表示名称辞書 v0.1（2026-12-23、横断設計採用）
+研究責任者が、開発用の内部変数・研究管理名と利用者向け画面表示名を分離する方式を採用。正本`LIT_Master_Catalog/DISPLAY_NAME_REGISTER_v0.1.csv`へ**12指標と27変種＝39の表示名称案**を初期登録。全て`name_review_status=proposal`で名称自体は採否未決、LIT-AE/ESの内部IDや元計算成果は変更なし。規程`DISPLAY_NAMING_POLICY_v0.1.md`。今〜R06は辞書内容の収集・レビュー、R07部分PoC、**R08に全Viewer/レポート一括適用、R10統合検収**。AE5/10/15とES16は原分類を検証後に別登録、旧表現の無条件置換は禁ずる。進捗は[Issue #3](https://github.com/wyan60/LIT/issues/3)で管理。
