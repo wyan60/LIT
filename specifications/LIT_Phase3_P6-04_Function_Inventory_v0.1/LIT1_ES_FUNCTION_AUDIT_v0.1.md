@@ -157,3 +157,7 @@ LIT 1 Viewer (既存・不変)        LIT-ES Viewer (別アプリ)
 ## 10. 本監査の状態
 **DOCUMENTED_INVENTORY_PASS / PRIVATE_RELEASE_IMPLEMENTATION_PENDING_REVIEW**。
 このレジストリは初期の全機能比較台帳であり、53機能を対象。利用者への実機受入をもって全面完了とするものではない。詳細CSV `FUNCTION_COMPARISON_REGISTER_v0.1.csv`が一行ごとの追跡正本。
+
+
+## 追補（2026-12-23）F54レポート機能
+本報告作成後、ユーザーの現行Viewer確認とGEE実コード調査によりZ03小地域レポート・CSV出力、独立PDF印刷HTMLの存在が判明。機能比較CSVは53件から**54件**へ増補した。本文中の「53機能」は初版棚卸し時点の数である。詳細は[機能F54追補](REPORT_FEATURE_F54_ADDENDUM_v0.1.md)を参照。最終Phase2 Releaseでの欠落確定は未確認、RECOVER扱い。
