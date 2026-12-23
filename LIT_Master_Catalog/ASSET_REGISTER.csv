@@ -67,3 +67,4 @@ LIT-P6-ES-UI-001,LIT-ES Z03地域選択のLIT-AE方式継承,Phase3-P6,v0.2,desi
 LIT-P6-ES-UI-001,LIT-ES Knowledge Core・ES相関比較・六モジュール設計,Phase3-P6,v0.3,architecture_accepted_implementation_not_started,EV02_EV03_EV03A_sources_R07_R09_R10_planned
 LIT-P6-CAT-AUDIT-001,Phase3-6 Master Catalog棚卸しと最新版・検収状態整合監査,Phase3-P6,v0.1,GitHub_readback_PASS_DM02_location_11_HOLD,asset64_version_rows_location141_pre_audit_report_registration_issues56_stages13
 LIT-P6-MAP-LAYERS-001,LIT-AE/ES共通地図レイヤ管理仕様・GEE v13レイヤ移植計画,Phase3-P6,v0.1,design_accepted_not_implemented,GEE_12_thematic_3_overlays_R07L0_L1_L2_source_review_pending
+LIT-P6-MAP-LAYERS-001,R07-L0 GEE主題とAE/ES現行ZIPレイヤ資産監査,Phase3-P6,v0.2,R07_L0_source_and_Library_PASS_L1_not_started,16_layers_9_static_checks_ZIP_SHA_719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608
