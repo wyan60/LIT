@@ -133,3 +133,5 @@ LIT-P3-R05-A1-001,ChatGPT Library,/LIT_R05_Private/LIT-P3-R05-A1-001_v0.1_202612
 LIT-P3-R05-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R05_A1_Coefficient_Provenance_Audit_v0.1,public_MD_HTML_SVG_evidence_report,git_readback_pending
 LIT-P3-R05-A1-001,ChatGPT Library,/LIT_R05_Private/LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip,public_delta_audit_A03_explicit_ids_K19_evidence,sha256_d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd_byte_equal
 LIT-P3-R05-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R05_A1_Coefficient_Provenance_Audit_v0.2,public_MD_HTML_SVG_CSV,readback_verified
+LIT-P3-R05-A1-001,ChatGPT Library,/LIT_R05_Private/LIT-P3-R05-A1-001_v0.3_20261223_PUBLIC.zip,public_27_variant_upstream_code_trace_no_private_values,sha256_e001eea57b6c855a41514ed4cf3464f50f48db328ab18cc1feb91a703e4aa771_Library_byte_equal
+LIT-P3-R05-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R05_A1_Coefficient_Provenance_Audit_v0.3,public_MD_HTML_SVG_27_variant_summary,readback_checked
