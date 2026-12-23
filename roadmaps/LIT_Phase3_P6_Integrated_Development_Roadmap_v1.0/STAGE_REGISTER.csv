@@ -11,4 +11,4 @@
 "R09","P3","共通","Knowledge Graph・AI対話の段階統合","REUSE_NEW","DM02 5表現/Dialogue Pilot・P6-03 K1・Knowledge Core","根拠付き説明/候補関係/部分KG/対話UI","ユーザー選択Contextと根拠リンク一致、AI未承認推論が公式値へ昇格しない","R05","NOT_STARTED","F45-F47 F50"
 "R10","P3","共通","独立Viewer・数値・資料の総合受入","VALIDATE","R00-R09保存資産・テスト・カタログ・run manifest","LIT-ES Local Research Edition候補・受入報告（MD+図版HTML）","実ブラウザ/数値回帰/異常入力/再起動/成果SHA/リンク・図版・権限を確認、未実装拡張は別記","R02 R03 R05 R06 R07 R08 R09","NOT_STARTED","F01-F55"
 "R11","LATER","共通","他地域・外部公開・長期運用","HOLD","サイト・認証・公開許諾・外部Backup","別ホスト・複数地域・公開版（将来）","科学/権限/移植性・復旧試験等の独立受入が必要","R10","HOLD","F15 F52 F53"
-"R02N","P1","共通シェル","LIT-AE / LIT-ES 切替ナビゲーション","NEW_REUSE","Phase2 LIT-AE Viewerルート・LIT-ES Viewerルート・P6-04正式名称判断","共通入口・ヘッダ・Viewer切替・直リンク・履歴戻る進む","二Viewer独立起動・戻る/再読込/無効URL・AE15とES16非混同・既存LIT-AE正本不変","R02","NOT_STARTED","F01 F02 F49 F51"
+"R02N","P1","共通シェル","LIT-AE / LIT-ES 切替ナビゲーション","NEW_REUSE","Phase2 LIT-AE Viewerルート・LIT-ES Viewerルート・P6-04正式名称判断","共通入口・ヘッダ・Viewer切替・直リンク・履歴戻る進む","二Viewer独立起動・戻る/再読込/無効URL・AE15とES16非混同・既存LIT-AE正本不変","R02","SOURCE_HTTP_PACKAGE_PASS__MAC_NAVIGATION_HOLD__DIRECTOR_GATE","F01 F02 F49 F51"
