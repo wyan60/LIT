@@ -511,3 +511,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 UI成功版の実体保全・未完了ゲート
 - LIT-AE 8774のv0.3成功画面、LIT-ES 8771のUI配置成功画面はGitHub技術報告に記録済み。LIT-AE Mac上で当日実際に修正された `~/LIT/LIT_AE_UI_v0.3/index.html` の原バイト・ディレクトリ全件のSHA・バックアップZIPは**未回収**。コード原本（作成スクリプト）と実機成功状態が同じとは仮定しない。
 - 成功版を読取専用で全件ZIP+SHA+manifestへ封入する監査スクリプトを会話添付として用意。模擬AEディレクトリでSHA/ZIP CRC/再読検査PASS。本物のMacディレクトリへの実行・Libraryへの正式回収は**HOLD**。既存版上書き・削除はしない。
+
+
+## 2026-12-23 LIT-AE v0.3成功版のMacアーカイブ作成PASS
+- ユーザーMac端末実行：`python3 ~/Downloads/archive_verified_ui.py` → `UI_ARCHIVE_READBACK_PASS`。対象LIT-AE、47 files。アーカイブ：`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`。SHA256=`cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`。Receipt同名`.sha256`。元フォルダbefore/after SHA一致。
+- **判定：Mac local archival and local readback PASS（研究責任者提供ログ）**。この会話ではZIP原バイトを直接取得していないため、ChatGPT Library/Driveへの遠隔複製および遠隔SHA回読はNOT_DONE。場所とハッシュをASSET/LOCATIONへ追加。過去の未保存HOLDは本項でMac保存に限って解消、別拠点保全HOLDは継続。
