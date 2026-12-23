@@ -553,3 +553,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - Phase3-6全13工程レビューの次工程として、GEE Explorer βv13 Z03レポート/6CSVの既存資産・差分だけを調査するAgent指示書を `agent_handoffs/R04_AE_Z03_REPORT/AGENT_TASK_v1.0.md` に保存・回読。
 - A1成果：GEE→Release差分表、CSV契約表、実在API/DB method map、技術報告MD+図版HTML/SVG、Run manifest、残課題。原本保全・検索選択・科学承認と実装試験の区別・研究責任者検収時停止を要求。
 - **Agent実行環境は当チャットで起動可能なものがなく、実際の委任実行は未開始**。指示書は `ASSIGNMENT_PREPARED`。Workで開始する場合、作業範囲はR04-A1のみ。R04のローカル実装・R05は未着手。
+
+
+## 2026-12-23 R04-A1 既存Z03レポートデータの実査結果
+- 事前のAgent指示書`agent_handoffs/R04_AE_Z03_REPORT/AGENT_TASK_v1.0.md`のA1範囲に限定し、独立Agentは起動できないため現チャットの直接ツール監査として実施。古いPhase2/GEE実コードとMac受入AE UI ZIPの資産を再利用、元Release/元入力不変。
+- `Z03_1..32.json`にGEE6出力相当の実テーブル6種が32地区すべて固定行数・期待列完全一致。85指標2635行×32地区=84320行の`N_valid+N_missing=N_class`を全件確認し不一致0。Z03=3は有効格子0でも表行数を維持。
+- 元GEE CSVのダウンロード/原サービスとの値等価性、API現稼働、PDF、研究上の科学認証は**未検証**。R04-A2は未開始。
+- `LIT-P3-R04-A1-001_v0.1_20261223_PUBLIC.zip` 19711 byte SHA `47e6867a34a51b7661daf5fd5e7861e6672964b42fbe974b7c9071bbe26ffdb3`（監査コード＋3CSV＋source map/報告＋図版＋run manifest）をLibrary `/LIT_R04_Private/`へ保存、再取得完全バイト一致/CRC/内部11 SHA PASS。ASSET・LOCATION・工程台帳更新、GitHub図版HTML/Markdown/SVG登録。R04は`A1_32ZONE_6SERIES_84320_PASS__A2_NOT_STARTED__DIRECTOR_GATE`で停止。
