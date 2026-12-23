@@ -483,3 +483,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - LIT-AE：正式Phase2 Viewer`viewer_dist`をMacで新規フォルダへコピーして既存#fitを見出し直下へDOM移動（同じボタンを使用しイベント保持）、左上表示のみLIT-AEに変更する補助プログラムを新規作成。旧630ファイル原本は変更しない。
 - LIT-ES：R03元試作の新コピーにて既存#fitを地図設定直下へ移し、GH条件/Z03/透明度は凡例より上に維持。A05データ不変更。旧版のmanifestは派生版から除き新UI manifestで管理。
 - 11座標/1716格子、108分類、12/27/81 A05評価のNode回帰、AE HTML派生生成fixture、JS構文、ZIP CRC/内部34SHAすべてPASS。Private ZIP 1948230 bytes SHA 0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127、Library再取得バイト一致。Mac Chrome実表示は未受入、R04レポート生成は別工程。
+
+
+## 2026-12-23 新規成果物名の規格化
+- ユーザー指示：今後のZIPと展開フォルダ名にコードを付け、版識別と誤上書き回避を徹底。
+- LIT_Master_Catalog/ARTIFACT_NAMING_POLICY_v1.0.mdを新設。`<ASSET_ID>_<VERSION>_<YYYYMMDD>_<PRIVATE|PUBLIC>`をZIP/展開フォルダで統一し、台帳・manifest・SHAで追跡。例 `LIT-P3-UI-001_v0.2_20261223_PRIVATE`。
+- 従来のR02/R03などのファイル名は改めず、次の新成果に適用。歴史原本・Phase2正式ReleaseのSHA不変。
