@@ -65,3 +65,4 @@ LIT-P6-DN-001,LIT表示名称辞書39候補と共通命名規約,Phase3-P6,v0.1,
 LIT-P6-ES-UI-001,LIT-ES六モジュール情報設計とGH候補表示感度計画,Phase3-P6,v0.1,design_proposal_not_implemented,GH50_2121_GH75_1502_diff619_cells_0.37pct_all_29.18pct_GH50
 LIT-P6-ES-UI-001,LIT-ES Z03地域選択のLIT-AE方式継承,Phase3-P6,v0.2,design_accepted_implementation_not_started,AE_fixed_region_context_UI_reuse_Z00_32Z03
 LIT-P6-ES-UI-001,LIT-ES Knowledge Core・ES相関比較・六モジュール設計,Phase3-P6,v0.3,architecture_accepted_implementation_not_started,EV02_EV03_EV03A_sources_R07_R09_R10_planned
+LIT-P6-CAT-AUDIT-001,Phase3-6 Master Catalog棚卸しと最新版・検収状態整合監査,Phase3-P6,v0.1,GitHub_readback_PASS_DM02_location_11_HOLD,asset64_version_rows_location141_pre_audit_report_registration_issues56_stages13
