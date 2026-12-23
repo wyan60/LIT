@@ -347,3 +347,7 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 
 ## 2026-12-23 P6-04 レポートとPDF保留の独立管理
 - 研究責任者補足：GEE版ではPDF作成不可のため延期。F54レポート生成・CSV（RECOVER）、F55 PDF出力（NEW_HOLD）に分離、機能比較55件。既存印刷HTMLは正式PDF機能の受入済みとみなさない。既存実装は無変更。
+
+
+## 2026-12-23 ES-M02-A01 凍結成果の読取専用再確認
+- 起動時規程・凍結判断・現行manifest・再利用工程を回読。Library原本ZIP、v0.8.0 ZIP、DM01 HTMLの現物SHA256を登録値と再照合し3/3一致。ZIP CRC 2/2、DBF 13,882行・ROSEN_K文字型10桁・PRJなし、HTML内PNG 3/3原本一致。藤沢市公開仕様・全国地価マップの利用留意事項を再確認。Viewer旧コードの送出はv0.1地図中心、v0.2選択格子属性。実Mac・実ブラウザ・撮影中心実測・正式単位・権利・距離閾値は未確認。A02の並列評価を再利用し新規GIS演算なし。凍結判断に従いA01単独の再実行を終了する方針。[回読再確認記録](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECHECK_RECEIPT_20261223.json)（登録コミット 76cb7b0ff26bb30f24eeba43dffab12a9adc26d8）。
