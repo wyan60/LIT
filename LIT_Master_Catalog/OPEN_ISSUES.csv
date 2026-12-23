@@ -53,3 +53,4 @@ ES-M02-EV03A-I01,LIT-ES-M02-EV03A-001,農業地価・生産性の実測相関と
 ES-M02-EV-DM01-I01,LIT-ES-M02-EV-DM01-001,独立精度検証・元係数等の見直し候補10件（既存課題を引継ぐ）,open_hold,IMPROVEMENT_QUEUE.csvを参照し全検証後に人間判断
 ES-M02-EV-DM01-I02,LIT-ES-M02-EV-DM01-001,EV04地域評価・Viewer併用シナリオ方式 実装と受入試験未着手,next,本総括確認後にEV04開始
 P6-AE-UI-I01,LIT-P3-R04-A3-001,LIT-AEのZ03境界表示をLIT-ESと同様に格子と自然に整合する描画へ将来改善,backlog_hold,R10以降の独立UI改善でAE/ESのZ03境界ソース・UTM10m格子・WebMercator画像の生成と重畳を比較し元データとv0.7を保全したまま派生試作検収
+P6-DISPLAY-I01,LIT-P6-DN-001,LIT-AE/ES内部IDと画面表示名の混在・旧名称の意味未照合,design_accepted_pending_names_review,辞書v0.1の39候補を確認後AE15とES16の原典表示名を登録しR07試験・R08一括適用・R10検収
