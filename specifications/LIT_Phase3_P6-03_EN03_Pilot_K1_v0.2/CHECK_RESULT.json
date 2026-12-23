@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "status": "STATIC_CHECK_PASS_RUNTIME_HOLD",
+  "static_check_passed": 11,
+  "static_check_total": 11,
+  "python_unit_tests_executed": false,
+  "reason": "Container cannot resolve raw.githubusercontent.com; exact GitHub Python byte stream not transferred for execution",
+  "no_mac_db": true,
+  "no_ai_call": true,
+  "no_viewer": true,
+  "no_125m_recalculation": true,
+  "source_sha": "d5f40b6b9386b37a37f2b50b399f4d1ccd9269a1",
+  "test_sha": "c9f96229da9c4438eb2d53d339e660f667724be9"
+}
