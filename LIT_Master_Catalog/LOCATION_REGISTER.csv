@@ -103,3 +103,5 @@ LIT-P3-R02N-SHELL-001,Private Library,/LIT_R02N_Private/LIT_R02N_Shared_Shell_v0
 LIT-P3-R02N-SHELL-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R02N_Shared_Shell_v0.1,public_technical_design_report_and_svg,MD_HTML_SVG_saved
 LIT-P3-ES-R03-A05-001,Private Library,/LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip,source_private_evaluation_payload_and_grid_linkage,sha256_500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a_byte_equal
 LIT-P3-ES-R03-A05-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R03_A05_Evaluation_Integration_v0.1,public_method_report_and_figure,MD_HTML_SVG_saved
+LIT-P3-UI-001,Private Library,/LIT_UI_Private/LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE.zip,UI_derivative_code_and_AE_copy_helper,sha256_0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127_byte_equal
+LIT-P3-UI-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R03_UI_Layout_Polish_v0.1,public_MD_HTML_SVG_UI_change_report,static_review_saved_browser_hold
