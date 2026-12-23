@@ -40,3 +40,11 @@ python3 -m http.server 8766 --bind 127.0.0.1
 
 ## 工程判定
 **R02: installer fix independently verified; runtime/browser still HOLD; R03 not started.** 本v0.2.1はv0.2を上書きせず別版保存。未承認分類・色はそのまま。
+
+## 2026-12-23 Mac実ブラウザ動作確認（ユーザー提示画面）
+
+修正済みローカルインストーラをユーザーMacで再実行後、Chromeのスクリーンショットが提示された。v0.2画面のヘッダが引き続き表示されているが、実体はv0.2.1相当の修正版ローカル導入である。左パネルに **「MapLibre GL JS 6.22.0・ローカル同梱・地図操作有効」** が明示表示され、静的地図の縮退警告が消失したことを確認。
+
+目視で確認した項目：ES16地図の描画、暫定凡例、Z03境界線、GH50選択UI、選択セルの属性Inspector（畑作集積型code21、row146/col222、Z03=7、選択地点と中心を別表示）、二案一致の情報表示。これはスクリーンショットとユーザー「ok」の報告に基づく**Mac実ブラウザ表示受入**である。画像だけで未実施操作（実際のズーム・パン、GH75切替、Z03切替、透明度、ネットワークを切った完全オフライン運用）まで試験合格と判定しない。
+
+判定：**MAPLIBRE_LOCAL_RUNTIME_BROWSER_RENDER_PASS / CELL_INSPECTOR_VISIBLE_PASS / FULL_INTERACTION_REGRESSION_PENDING / SCIENTIFIC_APPROVAL_HOLD**。R02の主障害であったMapLibreインポート・ローカル配布問題は解決、残る操作検証は限定的な確認事項として次の検収ゲートへ継承。R03・R02Nの開発は研究責任者の工程移行指示まで開始しない。画面はユーザーからの検収証拠であり、非公開の元画像を無断でGitHubへ転載しない。
