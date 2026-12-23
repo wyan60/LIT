@@ -231,3 +231,7 @@ ES-M02-A02〜A06、A05統合評価ViewerテンプレートとRUN_MANIFEST、Mast
 
 ## P6-04 LIT-ES Viewer 地図基盤設計 v0.3（2026-12-23）
 ユーザー判断：**LIT-ES ViewerはLIT 1の既存MapLibre Viewer機能（地図操作・クリック・Z03・Inspector等）をほぼ継承、基底地図はES土地利用景観16区分**。LIT 1のAE景観15区分はそのまま維持。A05 Canvas Viewerは主地図の土台ではなく12指標・比較・欠測など評価機能の参照実装に変更。先のA05第一Viewerベース提案を訂正（履歴保存）。A02のGH50/GH75は診断候補で未承認のまま、元GIS/係数/Viewerを不変。設計のみ、ブラウザ実装未実施。[MD](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.html)・[SVG](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.svg)。
+
+
+## P6-04 LIT 1全機能棚卸し × LIT-ES比較 v0.1（2026-12-23）
+Phase2の正式Release承認、07f1 MapLibre実コード/ブラウザ受入、Reports II–IVのデータ・知識・演算実測、A02/A05/A06のES実行マニフェストを選択照合。**53機能をコード・演算・Viewer実装・構想に区別して**REUSE / RECOVER / UPDATE / NEW / HOLDで比較。LIT-ESはMapLibreを継承して土地利用景観16区分を基底地図にし、A05 Canvas版は評価部品のみ回収。07f2/07f3最終UI・Phase2 release API・Private A02/A05実体は未直接回読＝RECOVER優先。実Viewer実装は未着手。[図版HTML比較](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/LIT1_ES_FUNCTION_AUDIT_v0.1.html)・[詳細MD](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/LIT1_ES_FUNCTION_AUDIT_v0.1.md)・[53機能CSV](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/FUNCTION_COMPARISON_REGISTER_v0.1.csv)・[SVG](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/FUNCTION_ARCHITECTURE.svg)。
