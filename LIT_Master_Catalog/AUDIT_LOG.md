@@ -331,3 +331,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - LIT 1 MapLibreの既存地図操作・セル選択・Z03/InspectorをLIT-ESへほぼ継承し、ベース地図のみES土地利用景観16区分に置き換える。LIT1を変更しない独立アプリ方針は維持。
 - A05 Canvas ViewerをベースViewerとして使う先の提案を修正し、A05は12指標/比較/診断値状態UIの再利用に限定。A02のGH50/GH75正式採用は未承認。旧記録は履歴保存。
 - 仕様：specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.md/.html/.svg、設計のみ・実機未受入。
+
+
+## 2026-12-23 P6-04 LIT1→ES機能53件の証拠別比較棚卸し
+- GitHubソース照合：07f1 MapLibre生成実コード、ブラウザ7項目受入、正式Phase2 v1.0限定受入、技術報告II–IVの数値演算、ES A02/A05/A06マニフェストとA05 Viewer実コード。設計仕様と実装/受入を峻別。
+- 53件CSV台帳でREUSE（ソース/方法/部品）、RECOVER（未回読のrelease/Private Library）、UPDATE（ES16へ変更）、NEW、HOLDに分類。A05 Canvasは地図ベースにせず評価UIを回収。07f2/07f3/正式APIは未直接照合でRECOVER優先。
+- 成果：specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/{FUNCTION_COMPARISON_REGISTER_v0.1.csv,LIT1_ES_FUNCTION_AUDIT_v0.1.md,LIT1_ES_FUNCTION_AUDIT_v0.1.html,FUNCTION_ARCHITECTURE.svg}。既存正本は無変更。
