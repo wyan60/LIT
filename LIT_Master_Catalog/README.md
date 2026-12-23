@@ -159,3 +159,7 @@ Data CoreをES専用でなく多主題・多尺度（景観、人口・世帯、
 
 ## Phase3-6 P6-02 原単位DB管理設計 v0.1（2026-12-23）
 既存LIT-ES 12指標・既存DB登録45値・K18u研究候補249件・地域移転12プロファイルを正本として、登録／検証／用途別人間承認／移転／シナリオoverride／版履歴の6機能を設計。由来・検証・採否・公開権限を独立管理し、登録済みを科学的承認と混同しない。P6-C01〜C12受入試験は提案・未実施。既存SQLite/係数/EV成果変更なし。[設計MD](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.html)・[図版原本SVG](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/COEFFICIENT_GOVERNANCE_FLOW.svg)。
+
+
+## P6-02 v0.2 Agentic Coefficient Intelligence（2026-12-23）
+ユーザー承認：原単位にMission・意味・適用条件・根拠・制約・改善方針を持たせ、共通AI Agentで探索・照合・候補比較・地域移転提案。過度な一律HOLDを避け、hard gate（次元整合・権利・秘匿等）とsoft gate（年次・地域・代表性）を分離。REFERENCE/EXPLORATORY/CONDITIONAL/APPROVED_FOR_SCOPE/HOLDの運用モード案。ES12指標を初期実証、FEW Nexus拡張に備える。原DB・既存値・計算成果は未変更、実装・科学採用は未実施。[設計MD](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/DESIGN_JA.md)・[HTML](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/DESIGN_JA.html)・[SVG](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/FLEXIBLE_AGENTIC_GATES.svg)。v0.1保持。
