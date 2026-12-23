@@ -113,3 +113,5 @@ LIT-P3-R04-A1-001,ChatGPT Library,/LIT_R04_Private/LIT-P3-R04-A1-001_v0.1_202612
 LIT-P3-R04-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A1_Existing_Asset_Diff_v0.1,public_report_and_architecture_diagram,GitHub_MD_HTML_SVG_readback
 LIT-P3-R04-A2-001,Private Library,/LIT_R04_Private/Accepted_Prototypes/LIT-P3-R04-A2-001_v0.1_20261223_PRIVATE.zip,derived_AE_viewer_Z03_report_and_original_JSON,sha256_975f465880eb9f4ed6c4664381168b12c9c646548b0008b2553cd54979cbdf79_byte_equal_55_zip_members
 LIT-P3-R04-A2-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A2_AE_Z03_Report_Viewer_v0.1,public_method_MD_HTML_SVG_no_private_data,GitHub_report_readback
+LIT-P3-R04-A3-001,Private Library,/LIT_R04_Private/Accepted_Prototypes/LIT-P3-R04-A3-001_v0.1_20261223_PRIVATE.zip,in_viewer_AE_report_module_and_source,sha256_d49611e145ecaf803eb2f00cac7157d9a79928446be2cb92d701cb2ae4851a0c_byte_equal_manifest_57_pass
+LIT-P3-R04-A3-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A3_AE_InViewer_Report_Module_v0.1,public_documentation_MD_HTML_SVG,readback_confirmed
