@@ -347,3 +347,7 @@ Mac成功版ZIP `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`（47ファイル、ZIP
 
 ## R04-A1 GEE Z03レポート既存データ実査（2026-12-23）
 R04-A1の工程限定調査を現チャットで実行。LIT-AE成功版47ファイルZIP（Private Library SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`）の`data/regions/Z03_1..32.json`を直接読み、**32地域×6系列の行数・元GEE期待列すべて一致**。85指標84320行の`N_valid+N_missing=N_class`は不一致0。Z03=3有効格子0を保持。再計算せず既存JSONでR04-A2の薄いレポートAdapterが可能と判定。公開可能な監査パッケージ`LIT-P3-R04-A1-001_v0.1_20261223_PUBLIC.zip`（19711 byte、SHA `47e6867a34a51b7661daf5fd5e7861e6672964b42fbe974b7c9071bbe26ffdb3`）をLibrary `/LIT_R04_Private/`に保存・バイト再読・ZIP CRC/内部SHA PASS。GitHubに[Markdown](../reports/R04_A1_Existing_Asset_Diff_v0.1/REVIEW.md)・[図版HTML](../reports/R04_A1_Existing_Asset_Diff_v0.1/REVIEW.html)・[原図SVG](../reports/R04_A1_Existing_Asset_Diff_v0.1/R04-A1_DATA_REUSE_FLOW.svg)。**R04-A2実装、CSVブラウザ生成、PDF未実施。研究責任者検収待ち**。実際に独立Agentを起動したものではなく現在チャットのツールで監査実行。
+
+
+## R04-A2 LIT-AE Z03レポート・6CSV派生Viewer v0.1（2026-12-23）
+R04-A1（32地区×6系列・84,320行整合PASS）の既存JSONを再利用し、LIT-AE実働成功版v0.3から46ファイル完全byte同一保全、派生indexにレポート・出力リンクだけ追加。Z03選択・AE5/10/15切替・地域概要/構成/構造/85指標・Z03位置図と全域参考地図・6CSV（元GEE列順）を別報告UIに実装。Node32地区/6系列/84320metric・CSVエスケープ・JS構文、ZIP CRC55項目と内部54 SHA PASS。非公開ZIP `LIT-P3-R04-A2-001_v0.1_20261223_PRIVATE.zip`（3,481,474 bytes、SHA `975f465880eb9f4ed6c4664381168b12c9c646548b0008b2553cd54979cbdf79`）をLibrary `/LIT_R04_Private/Accepted_Prototypes/`に保存・再取得byte一致。**本環境HTTP/Chromium制限のため実ブラウザ表示とCSV実ダウンロードは未検証、Mac検収待ち**。選択地区の景観マスク詳細図とPDFは未実装・独立HOLD。Phase2正式Release不変。[R04-A2報告](../reports/R04_A2_AE_Z03_Report_Viewer_v0.1/TECHNICAL_REPORT_JA.html)。
