@@ -357,3 +357,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 起動時README/MANAGEMENT_POLICY参照、55機能F01–F55、P6-04 Viewer v0.3、ES-A02/A05既存マニフェストを前提に工程R00〜R11を設計。
 - LIT1保全/レポート回収とLIT-ES独立Viewer開発の二系統、共通バックエンドを選択共有。最優先R00は正式Release/API/Private ES資産の実体回収。ES16 MapLibre→A05指標連動を初期M1とし、係数/シナリオ/知識/レポート/PDFは段階ゲート。
 - GitHub正本保存：roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/{ROADMAP_v1.0.md,ROADMAP_v1.0.html,ROADMAP_DEPENDENCIES.svg,STAGE_REGISTER.csv}。着手・日程・技術合格・科学的承認は未宣言。既存コード/データ不変。
+
+
+## 2026-12-23 P6-04 共通シェルと名称決定
+- 第4案：共通LIT入口・ナビゲーション＋独立LIT-AE（旧LIT 1）/LIT-ES Viewerを正式採用。初期は通常URL遷移、座標Context受け渡しは後続。
+- 設計MD・図版HTML・SVG保存。roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0 のR02N追加（13工程）・追補。旧資産ID/ソース/正式Release不変、実ブラウザ未受入。
