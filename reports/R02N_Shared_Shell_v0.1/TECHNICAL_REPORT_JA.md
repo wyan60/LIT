@@ -56,3 +56,16 @@
 
 ## 6. 根拠
 `specifications/LIT_Cross_Phase_Specification_v0.8.md`、`specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.md`、`reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.md`、既存Master Catalog。
+
+## 2026-12-23 Mac実ブラウザ画面証拠（ユーザー提供3画面）
+
+研究責任者がChromeの以下の画面を提示した（ユーザー提供画像を非公開原本として扱いGitHubに転載しない）。
+
+1. `http://127.0.0.1:8766/`：**既存の独立LIT-ES R02 v0.2 Viewer**、MapLibre GL JS 6.22.0ローカル同梱表示、診断16区分地図、Z03、Inspector選択状態を視認。
+2. `http://127.0.0.1:8767/`：**新規共通LIT入口**、LIT-AE（AE15）とLIT-ES（ES16）の独立アプリ2カードおよび各遷移ボタンを視認。LIT-AEカードの既定宛先は`127.0.0.1:8765`と表示されているが、AEサーバーの稼働はこの画面だけでは確認できない。
+3. `http://127.0.0.1:8767/lit-es-viewer/`：**共通入口同梱のLIT-ES R02N Viewer**、左上「LIT ›」戻りリンクとMapLibreローカル同梱動作表示、ES16地図、Z03、分類凡例を視認。Inspectorは「未選択」で、クリック済み属性をこの画面では確認していない。
+
+**検査済み：Macブラウザで共通入口、LIT-ES独立リンク先、地図描画および戻りリンクの表示。**
+**未確認：** LIT-AEへの実リンクと正式Release起動、LITボタン実クリックによる戻り動作、ブラウザの戻る/進む/再読込、GH50/75切替・各種操作の回帰。特に第3画面の未選択は初期画面状態として整合し、動作不良の証拠ではない。
+
+R02N判定を `MAC_SHELL_ES_RENDER_PASS__AE_LINK_AND_HISTORY_PENDING__DIRECTOR_GATE` に更新。既存LIT-AE正式Release、LIT-ES R02 v0.2データの変更なし。R03は未着手。
