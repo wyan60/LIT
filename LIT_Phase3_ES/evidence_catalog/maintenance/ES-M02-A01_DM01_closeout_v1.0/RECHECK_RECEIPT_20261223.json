@@ -1,0 +1,78 @@
+{
+  "date_JST": "2026-12-23",
+  "scope": "read-only recheck of frozen diagnostic assets; no new GIS computation or production approval",
+  "startup": {
+    "README_blob": "b9baa84960d2605f58f7010c18f28055e5ada183",
+    "policy_blob": "156a036f4986f03d66f57bf6e66580dae2e2d0cd",
+    "freeze_blob": "0823bfdbb7211f53fbcb122aa559a3e973e3e824",
+    "surface_manifest_blob": "a313ee12f6712fca193c240b4503d36e65a02758",
+    "workflow_blob": "84b9eded2ffde3e9fc417022e24260361bcfe634"
+  },
+  "method": "Materialized three existing Library files to isolated container; SHA256 over entire files, ZIP testzip CRC, DBF header inspection (record count, field type/width), compare embedded HTML PNG SHA256 with archive PNG originals; read archived Viewer code and official web pages. No new source download or spatial computation.",
+  "recheck": [
+    {
+      "asset": "Fujisawa R8 source archive",
+      "bytes": 3997806,
+      "sha256": "630028e7c9d2987fe61c7745df60a3dcf68df34f777b5a942243e4ace7811cff",
+      "registered_sha_match": true,
+      "crc": "PASS",
+      "members": 21,
+      "prj_present": false,
+      "dbf_records": 13882,
+      "price_field": "ROSEN_K",
+      "dbf_type": "C",
+      "width": 10,
+      "unit": "HOLD"
+    },
+    {
+      "asset": "A01 v0.8.0 diagnostic archive",
+      "bytes": 11051942,
+      "sha256": "2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd",
+      "registered_sha_match": true,
+      "crc": "PASS",
+      "members": 39,
+      "embedded_png_match": "3/3"
+    },
+    {
+      "asset": "A01 DM01 illustrated closeout HTML",
+      "bytes": 108886,
+      "sha256": "6936a6b63f2426c4c9ab2c7fa57e0d017bba3a97ebbdbd2b98a38b2869012b7b",
+      "registered_sha_match": true
+    }
+  ],
+  "viewer": {
+    "v01": "map.getCenter()",
+    "v02": "selected feature properties.lon/lat; not click event lngLat",
+    "live_mac": "NOT_VERIFIED",
+    "capture_center_truth": "HOLD"
+  },
+  "public_sources": [
+    {
+      "url": "https://www.city.fujisawa.kanagawa.jp/sisanzei/kurashi/zekin/koteshisan/rosenka.html",
+      "published": "2026-04-01",
+      "finding": "R8 SHP, 2026-01-01, Tokyo Datum IX; no explicit ROSEN_K multiplier or redistribution permission in checked page"
+    },
+    {
+      "url": "https://www.chikamap.jp/chikamap/chikamap/Content/pages/notice.html",
+      "published": "2026-07-01",
+      "finding": "browser-based viewing/printing; direct internal API or other out-of-scope use may be restricted; R8 displayed price reference date may differ from map year"
+    }
+  ],
+  "access": {
+    "GitHub": "read",
+    "Library": "3 materialized and verified",
+    "Drive": "r8rosenka folder listing found; contents not compared; LIT_Phase3_ES search no matches",
+    "Mac": "direct access unavailable"
+  },
+  "decision": "REUSE frozen v0.8.0; A02 parallel Z03/homogeneous-polygon diagnostic already executed; no new revision, no Viewer implementation; honor 2026-12-22 user freeze; stop recurring A01-only run",
+  "holds": [
+    "ROSEN_K unit multiplier",
+    "source rights and redistribution",
+    "capture center ground truth",
+    "independent absolute accuracy and frontage",
+    "distance cutoff",
+    "formal classification and price adoption",
+    "live Viewer and actual browser rendering"
+  ],
+  "gis_recalculation": 0
+}
