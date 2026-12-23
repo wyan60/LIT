@@ -677,3 +677,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 研究責任者が内部IDを変更せず利用者向け表示名称の共通辞書を作ることを承認。原典のINDICATOR_CATALOG.csv（12件）とR05-A1 27変種の既存台帳から`DISPLAY_NAME_REGISTER_v0.1.csv`39件を登録。すべて名称案（proposal）で、名称の個別承認や画面一括適用は未実施。
 - `DISPLAY_NAMING_POLICY_v0.1.md`で内部ID/研究・管理名称/表示名称を分離。短縮表示、注意/研究状態、原典、名称検収状態をフィールド管理。旧藤沢係数は主表示名から出し、管理由来/適用制約に保存する案、露地畑作などの候補を提起。分類名はAE15とES16を別管理し、既存正式ReleaseやCSV IDは不変。
 - `OPEN_ISSUES.csv`のP6-DISPLAY-I01、`ASSET_REGISTER.csv`のLIT-P6-DN-001、`LOCATION_REGISTER.csv`を更新し、[Issue #3](https://github.com/wyan60/LIT/issues/3)で横断管理。R07部分PoC→R08一括適用→R10検収。現行のR05-A2読取Viewerは変更なし。
+
+
+## 2026-12-23 GH50/75 UI配置とLIT-ES 6モジュールの予定登録
+- 研究責任者はGH50/GH75を主画面上部に長く出すことに疑問、50%で十分だった可能性を提示。元A02報告を再確認し、GH50 2121/21.21ha vs GH75 1502/15.02ha、差619/6.19ha（全体の0.370%、GH50施設農業セルの29.18%）、同質ポリゴン7255 vs 7264を再確認。全域差が小さいことだけで施設農業の科学的閾値を正式承認しない。
+- UI情報設計提案としてGH50を通常代表案、GH75は詳細・感度分析で保全、未承認警告は残す。LIT-ES地図常時表示＋6右モジュール「ES概要/ES構成/ES地域特性/ES地域比較/レポート/AIに聞く」、R07〜R09で段階設計・実装。名称辞書はR07 PoC→R08一括適用→R10検収をロードマップ追補にも明記。
+- [仕様案](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.md) MD・図版HTML・SVGを作成、ASSET/LOCATION/OPEN_ISSUES登録、[Issue #4](https://github.com/wyan60/LIT/issues/4)を起票。内部ID・原単位・GH診断・旧Viewer・Runを一切変更せず、現在の工程ステータスも維持。
