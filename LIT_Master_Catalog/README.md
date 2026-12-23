@@ -263,3 +263,7 @@ Agentへ全工程を一括委任しない。工程ごとに成果実体・コー
 
 ## R00 資産回収・読取専用第1次実査（2026-12-23）
 研究責任者承認でR00に着手。GitHub実装・RUN_MANIFESTを参照し、**ChatGPT LibraryのA05完成Viewer HTMLとA02評価レポートHTMLの現在の原バイトをmaterializeし、各既存RUN_MANIFESTのSHA-256と完全一致**を確認。実ブラウザは未受入。Mac上のPhase2正式Release/07f2・07f3/APIとPrivate Library A02 GIS/A05計算ZIPの実体照合は未了でHOLD。R00は部分PASS・検収ゲート待ち、R01未着手。外部Agentは起動していない。[R00図版HTML](../reports/R00_Asset_Recovery_Preflight_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R00_Asset_Recovery_Preflight_v0.1/TECHNICAL_REPORT_JA.md)・[原図](../reports/R00_Asset_Recovery_Preflight_v0.1/R00_REUSE_FLOW.svg)・[receipt](../reports/R00_Asset_Recovery_Preflight_v0.1/READBACK_RECEIPT.json)。工程台帳R00=PARTIAL_READBACK_PASS__REVIEW_GATE_HOLD。
+
+
+## R00第2次資産回収（2026-12-23）
+Library原バイトでPhase2 07f2/07f3技術報告ZIP（159/882 member CRC PASS）、ES-A02 GIS ZIP（SHA 702a79f3...、46 member CRC PASS）、A05評価ZIP（SHA 79c3ff76...、39 member CRC PASS）を検査。ES2件はRUN_MANIFESTと実SHA一致。07f2地域カルテViewerのmain.js、07f3の任意領域描画・FastAPI 4 endpointソースを回収。A02 ES16 431×402 EPSG:32654 10m 有効167245、GH50=2121セル、GH75=1502セルを実ラスタで確認。A05 JSON 27変種/default12/3 series実読。Mac正式Release実体は未照合、R00全体は検収保留・R01未着手。[第2次MD](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R00_Asset_Recovery_Readback_v0.2/R00_ARCHIVE_STATUS.svg)。
