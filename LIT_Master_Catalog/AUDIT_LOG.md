@@ -271,3 +271,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 既存DM02 Pilot B/C、EN03 Mission Packet v0.2、K1 Adapter v0.3のGit blob SHA一致を確認したローカル実関数を結合し、合成SQLite/CSV/JSONの隔離試験11/11 PASS（0.108秒）。実Mac正本、実Viewer、AIモデルは未接続。
 - 既存資料の変更なし。実行原テストスクリプトは隔離コンテナ側、GitHubには技術報告・図版・実行メタデータを登録。再現用スクリプトの同一版GitHub登録は継続課題。
 - 成果：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/。
+
+
+## 2026-12-23 P6-03 EN03 K1 v0.5
+- Mac実DB受入用のread-onlyランナーを新規作成（既存DM02 B/C、EN03 v0.2、K1 v0.3をREUSE）。歴史的Knowledge SQLite所在とSHAを既存DM02 Pilot Dから確認、現物未確認をHOLDとして区別。
+- 隔離合成fixtureでランナー同等ローカル版6/6テストPASS。GitHub登録コードの実行同一性は未確定。実Mac SQLite、実Viewer Context、原単位完全系譜の受入未完。成果：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/。既存DB・EN03計算・125m候補不変。
