@@ -187,3 +187,7 @@ DM02 Knowledge Coreの読み取り結果とP6-03 EN03 Mission Packetを共通研
 
 ## P6-03 EN03 K1 v0.4 実関数縦断検証（2026-12-23）
 Git blob SHA一致を確認したDM02 Pilot B/C、EN03 v0.2、K1 v0.3の実Python関数を、隔離合成Knowledge SQLite・CSV・JSONで接続して11/11 PASS（スタブなし）。実Mac DB、フル原単位CSV、実Viewer、AIモデル、科学的受入は未実施。図版入り報告と実行記録を保存。[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/TECHNICAL_REPORT_JA.md)・[HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/TECHNICAL_REPORT_JA.html)・[SVG](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/REAL_FUNCTION_TEST_FLOW.svg)・[Run](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/RUN_RECEIPT.json)。
+
+
+## P6-03 EN03 K1 v0.5（2026-12-23）
+Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取り専用で照合する受入ランナーを保存。隔離fixtureでランナー同等ローカル版6/6テストPASS。Macの正本SQLiteはこの環境から直接アクセス不能、GitHub保存ランナーとのバイト単位一致・実Mac実行は未確認/HOLD。旧DB歴史SHAの検査と版変更時の診断モードを実装。既存値・HOLD・係数・計算成果を変更しない。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/k1_mac_acceptance.py)・[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/TECHNICAL_REPORT_JA.html)・[Run](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/RUN_RECEIPT.json)。
