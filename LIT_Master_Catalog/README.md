@@ -255,3 +255,7 @@ LIT 1既存MapLibre/AE景観15を保全、LIT-ES独立MapLibre/土地利用景�
 
 ## 横断システム開発仕様 v0.8（2026-12-23 正式構成反映）
 ユーザー採用方針を仕様化：共通LITシェル＋独立LIT-AE（旧LIT 1、AE景観15区分）/LIT-ES（土地利用景観16区分）Viewer、MapLibre機能継承・A05評価UI再利用、部分的Core共有、分類Crosswalkゲート、GEEレポート/CSV回収とPDF保留の分離。D76–D89・追加受入P6-T13–20をv0.7のD61–D75に追補。55機能/13工程の正式設計入口、実装未着手。既存Phase2・原DB・専門台帳の歴史版は無変更。[仕様v0.8 MD](../specifications/LIT_Cross_Phase_Specification_v0.8.md)・[図版入りHTML](../specifications/LIT_Cross_Phase_Specification_v0.8.html)・[SVG原図](../specifications/LIT_Cross_Phase_Specification_v0.8_architecture.svg)。今後の設計ではv0.8を優先参照。
+
+
+## Agent工程別検収ゲート（2026-12-23 確定）
+Agentへ全工程を一括委任しない。工程ごとに成果実体・コード・ログ・SHA・図版HTMLを回収・検証し、**研究責任者の明示的ACCEPTまで次工程に移らない**。REVISE/HOLD/REJECTは停止し、原本不変。R00は未起動。[運用規程](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.md)・[図版HTML](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.html)。
