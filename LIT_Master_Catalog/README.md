@@ -211,3 +211,7 @@ Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取�
 
 ## 分類体系の正式な区別（2026-12-23 ユーザー判断）
 **LIT 1：AE景観区分15区分** と **LIT-ES：土地利用景観区分16区分** は別目的・別定義の独立分類体系。旧版/新版の関係ではない。両者を固有のclassification_system_id・version・codeで管理し、必要な対応は根拠付きCrosswalkで示す。従前P6-01 v0.2・P6-03 v0.1にある「16景観型」等の曖昧表記は本決定を優先して解釈し、既存版は履歴保存する。Mac K1の15細分類はLIT 1用であり、ES16の接続承認を意味しない。[決定MD](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.md)・[図版入りHTML](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.html)・[SVG図版](../specifications/LIT_Phase3_Classification_System_Decision_v1.0.svg)。
+
+
+## P6-04 Viewer共通研究Context v0.1（2026-12-23）
+DM02既決の5連動表現を再利用。LIT 1のAE景観15区分とLIT-ESの土地利用景観16区分を独立classification_system_idで共通Contextへ保持し、実Viewerでの選択・クリック位置と格子中心・時点・根拠・原単位・シナリオを接続する設計草案。別分類間の変換は明示的Crosswalkに限り、未知関係はnot_established。実Viewer統合は未実施。[MD](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.html)・[原図SVG](../specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.svg)。
