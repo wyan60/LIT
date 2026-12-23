@@ -61,3 +61,8 @@ v0.1試作、v0.1.1静的検査改善、v0.1.2実装コード同梱の別版。�
 
 ## 8. 根拠
 `wyan60/LIT/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json`、`ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json`、`wyan60/note/LIT_Landscape_Intelligence_Toolkit/LIT-P2/scripts/LIT_ENV-07f1_MapLibre_Full_Grid_Viewer_v1.1.sh`、`specifications/LIT_Cross_Phase_Specification_v0.8.md`、R00 v0.2受入。
+
+
+## 9. 正式保管・回読（2026-12-23）
+非公開成果をChatGPT Personal Libraryの `/LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip` にアップロード。保存した原バイトをLibraryから再取得し、336,994 bytes、SHA-256 `f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009`が元ZIPとバイト一致（`cmp` exit 0）。ZIP内11ファイルはmanifest SHA・サイズ全件一致。原入力データは不変。
+資産ID `LIT-P3-ES-R01-MAP-001` によりASSET/LOCATION/DATASET_REGISTERへ正式索引登録（非公開原画像・GIS原本をGitHubへコピーしない）。工程台帳R01＝`STATIC_DATA_PASS__LIBRARY_READBACK_PASS__DIRECTOR_GATE`。**R02は未着手、R01の研究責任者検収待ち。**
