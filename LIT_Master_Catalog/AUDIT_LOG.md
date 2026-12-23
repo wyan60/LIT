@@ -616,3 +616,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 元AE分類の色別に輝度順位を割当てRGB160〜224のカテゴリ灰色へ変換し、選択域の元RGBA・NoDataアルファを不変とするv0.7を別版作成。AE5/10/15×Z03-6/7/15の9組の画素試験とNode地図/CSV/PDFコード4試験PASS。表示用診断PNGで周辺景観の明暗パターンを確認、Mac実ブラウザ描画とは区別。
 - private ZIP 3541135 bytes SHA `b319c0e784456f6c62186f78d9f154abc74a2a94dab548436315e2dad2768448`（65 files+manifest）CRC/個別SHA/サイズPASS、Private Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存後のraw取得とbyte一致、SHA PASS。GitHub MD/図版HTML/SVGとASSET/LOCATION/工程台帳を更新。
 - v0.6以前・Phase2正式Releaseを変更せず、Mac Chromeでのv0.7画面とPDF印刷が検収されるまでR04 HOLD。R05未着手。
+
+
+## 2026-12-23 R04-A3 v0.7 Mac実Canvas診断：グレー未描画
+- ユーザーMac実画面8783/reportにてZ03-7/15の選択地区カラーは表示されるが、周辺分類グレーは欠落。
+- ユーザーによる8773?ではなく8783実HTTP配信の`report/z03-focus.mjs`とMacファイルSHAは両者`8980d698b1d9fa604558b59574f723bd13ec3d45683b4a45db358d3c6b54292b`で一致。サーバーの古いディレクトリ配信は除外。
+- Chromeレポート用`canvas.z03-landscape-focus`をgetImageData計測：canvas640x480、gray=0、color=96732、light=210468。グレー色域140..225かつR=G=Bの画素が0。元PNGの約78万画素の地域外有効画素やNode/Pythonの静的PASSから実ブラウザPASSへは昇格不可。
+- これらの証拠は「灰色が薄い」ではなく「Canvasに灰色がない」を示す。Chromeのmodule cache／ロードされた描画コードの版／オフスクリーンCanvas合成を段階的に切り分ける。原因未確定でv0.7を正式検収にしない。R05未着手。
