@@ -1,0 +1,62 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6-04 Two Viewer Architecture v0.2</title><style>body{font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;max-width:1060px;margin:30px auto;padding:0 24px;color:#293849}h1{color:#163f70}figure{background:#f8fafc;border:1px solid #cbd5e1;padding:14px;border-radius:12px}svg{max-width:100%;height:auto}figcaption{font-size:12px;color:#64748b}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:#eef2f7}h2{border-bottom:1px solid #cbd5e1}</style></head><body><h1>P6-04 二Viewer構成 v0.2</h1><p><strong>LIT 1は既存Viewer継承、LIT-ESは独立Viewer追加。共通化はバックエンドの必要な部分だけ。</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-label="Two independent LIT viewers sharing selected backend capabilities"><rect width="1000" height="470" fill="#f8fafc" rx="15"/><g font-family="Arial,'Noto Sans JP',sans-serif" text-anchor="middle"><rect x="30" y="25" width="440" height="153" rx="14" fill="#dbeafe" stroke="#2563eb"/><text x="250" y="59" fill="#1e40af" font-size="23" font-weight="bold">LIT 1 Viewer</text><text x="250" y="91" fill="#1e40af" font-size="18">AE景観区分 15区分</text><text x="250" y="121" fill="#1e40af" font-size="15">既存MapLibre・景観・Z03・知識</text><text x="250" y="146" fill="#1e40af" font-size="13">既存機能をそのまま継承</text><rect x="530" y="25" width="440" height="153" rx="14" fill="#dcfce7" stroke="#16a34a"/><text x="750" y="59" fill="#166534" font-size="23" font-weight="bold">LIT-ES Viewer</text><text x="750" y="91" fill="#166534" font-size="18">土地利用景観区分 16区分</text><text x="750" y="121" fill="#166534" font-size="15">評価・原単位・シナリオ比較</text><text x="750" y="146" fill="#166534" font-size="13">独立Viewerとして追加</text><path d="M250 178V216H500V242 M750 178V216H500" stroke="#64748b" fill="none" stroke-width="2"/><rect x="92" y="242" width="816" height="119" rx="12" fill="#e2e8f0" stroke="#64748b"/><text x="500" y="275" fill="#334155" font-size="22" font-weight="bold">選択的な共通バックエンド</text><text x="500" y="304" fill="#334155" font-size="16">Data Core ・ Knowledge Core ・ Computation ・ Catalog / Run</text><text x="500" y="333" fill="#334155" font-size="15">共通契約・権限・出典・履歴／各応用固有モジュールを維持</text><rect x="210" y="390" width="580" height="57" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="500" y="415" fill="#92400e" font-size="17" font-weight="bold">必要な場合のみCrosswalk・Context受渡し</text><text x="500" y="434" fill="#92400e" font-size="13">画面の統合・常時同期は不要</text></g></svg><figcaption>独立した二Viewerと選択的共通Coreの設計図。実装済み接続図ではない。</figcaption></figure><h2>設計決定・仕様</h2><pre># P6-04 二Viewer・選択的共通Coreアーキテクチャ v0.2
+2026-12-23｜ユーザー明示決定｜設計記録・実装未実施
+
+## 1. 上位判断
+**LIT 1のViewerは既存のAE景観15区分ベースのまま継承し、LIT-ESには土地利用景観16区分ベースの独立Viewerを追加する。両Viewerを一画面に統合する必要はない。**
+バックエンドには共通部分と固有部分がある。共通化は必要性と既存実装に従って段階的に行い、双方の仕様・データ・IDを無理に一本化しない。以前のP6-04 Viewer Context v0.1にある「双方を同じ画面に表示する」前提は本決定で上書きする。v0.1自体は履歴として残す。
+
+## 2. 各Viewerの責務
+| 観点 | LIT 1 Viewer | LIT-ES Viewer |
+|---|---|---|
+| 主題 | AE景観区分15区分、GeoFM表現、分類解釈 | 土地利用景観区分16区分、エコシステムサービス評価 |
+| 状態 | 既存MapLibre Viewerを継承し不変を原則 | 追加開発。既存ES-A05診断Viewer等を再利用候補として所在・実機受入を確認 |
+| 主操作 | AEセル・景観型・Z03選択、景観・知識の閲覧 | 評価指標・対象区域・機能分母・シナリオ・原単位の操作 |
+| 専門情報 | GeoFM/AE・分類階層・空間解釈 | ES原単位DB・評価規則・土地利用/施設・診断結果 |
+| 機能境界 | AE分類からES16を自動推定しない | ES16をAE15と同一分類として扱わない |
+| 非破壊 | 既存Viewer JSや受入済みデータを保全 | ES版の新しいアプリ・設定を別版管理 |
+
+## 3. 共通化できるもの
+- Spatial/Data access：ROI、格子参照、CRS、時系列データ、Z03、Dataset/Asset Catalogと権限。
+- Knowledge Coreの共通インターフェース、出典・Claim・検証・履歴。ただし各応用固有の語彙・辞書・関係を保持。
+- P6-02 Agentic Coefficient Intelligence：特にES Viewerから利用。将来Nexusや他応用でも再利用するが、LIT 1へ不要な係数機能を強制しない。
+- Computation/Run/Workflow・Tool Layerの実行契約、fingerprint、再利用・承認・provenance。
+- Viewer ↔ Core 共通Contextの最小構造：site、selection kind、spatial unit、time、data/classification system+version、question、evidence refs等。ただしアプリ固有Extensionを許す。
+
+**共通Context ≠ 両Viewerの同時表示・状態常時同期。** 各Viewer独立。必要時のみ選択/結果の受渡しを行う。
+
+## 4. 分離を保つもの
+- LIT 1のAE景観15区分とLIT-ES土地利用景観16区分は別Classification Systemで、旧版／新版ではない。
+- LIT 1のMapLibre既存画面・分類辞書とLIT-ES独自の評価画面・機能面積・原単位変更UI。
+- AE15とES16のCrosswalkは専門データとして明示し、根拠・一対多/部分対応・検証状態を管理する。不要な機能では生成しない。
+- LIT-ESの経済性/生産性/環境性の計算規則・診断・人間承認はES専門台帳が正本。
+- Viewerごとの配布、テスト、実機受入、版管理を独立させる。
+
+## 5. 接続と工程の改訂
+1. **V1 保全**：LIT 1 ViewerにおけるAE15、クリック・10m、Z03、Inspectorの既存受入を維持。P6-04 Selection Adapter v0.1は任意の互換部品であり、既存Viewerへの組込を必須工程としない。
+2. **ES資産確認**：A05等の診断Viewer、ES-M02 16区分、Z03/同質ポリゴン、原単位/Run成果の所在・品質・再利用条件を選択照合。
+3. **ES独立Viewer最小構成**：MapLibreを共通UI技術として再利用してもよいが、専用の画面・レイヤー・Inspector・評価パネルで構築。基準シナリオ表示を先に実証。
+4. **P6-02連携**：原単位のMission・適用警告・選択と変更（Scenario Override）を接続。未承認正式採用禁止。
+5. **知識グラフ/対話連携**：5連動表現は各Viewerの必要な機能として任意・段階的に採用。両Viewerの常時双方向同期を受入条件にしない。
+6. **必要時のクロスアプリ連携**：AE分類→ES分類の意味的・空間的な対応は独立Crosswalkに依存。未検証はnot_establishedと表示。
+
+## 6. 受入試験の再定義
+- P6-V01 LIT 1 Viewerの従来機能・画面・AE15表示に退行なし。
+- P6-V02 ES ViewerはES16分類ベースで独立起動・選択・表示できる。
+- P6-V03 両Viewerは共通Context形式を使用可能だが常時同期を要求しない。
+- P6-V04 ES Viewerの評価値が原単位/Method/Run/入力版に逆引きできる。
+- P6-V05 ES Viewerで基準シナリオを保持したまま、許可された原単位overrideと差分比較が可能。
+- P6-V06 未承認の係数・価格・125m派生データを正式値へ自動昇格しない。
+- P6-V07 共有Data/Knowledge/Computationの参照権限と適用条件を各Viewerが守る。
+- P6-V08 CrosswalkなしにAE15とES16をコード値で結合しない。
+
+## 7. 技術境界と未解決
+この文書は設計決定の記録であり、LIT 1 Viewer・ES Viewerの実装、配備、ブラウザ試験、AI対話、15/16 Crosswalkを完了したものではない。ES Viewerの既存コード・表示資産は必要な専門台帳を選択照合してから実装方針を確定する。既存成果は上書きしない。
+
+## 8. 参照
+- LIT_Master_Catalog/README.md、MANAGEMENT_POLICY.md
+- specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.md（履歴）
+- specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/TECHNICAL_REPORT_JA.md（任意互換部品）
+- specifications/LIT_Phase3_Classification_System_Decision_v1.0.md
+- LIT_Master_Catalog/DM02_Linked_Representation_v0.1/DESIGN_DECISION_JA.md
+- LIT_Master_Catalog/DM02_Conversational_Viewer_UX_v0.1/UX_SPEC_JA.md
+</pre></body></html>
