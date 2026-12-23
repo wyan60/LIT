@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-03 K1 v0.5",
+  "test": "DM02 Pilot B actual Knowledge Core lookup",
+  "evidence_type": "user_supplied_mac_terminal_output",
+  "source": "LIT_Master_Catalog/DM02_AI_Dialogue_Minimal_v0.1/pilot_knowledge_v0.1/knowledge_lookup.py",
+  "source_git_blob_expected": "9ff37c6f2655b29f946d728dfec07ddb4c9968d5",
+  "source_git_blob_check": "ASSERTION_PASSED_IN_USER_EXECUTION",
+  "db_path": "~/LIT_Environment_Backup/ENV-07c5_20261217_204548_8Dr0i2/lit_fujisawa_knowledge.sqlite",
+  "test_context": "diagnostic_no_real_cell",
+  "selection": {
+    "classification_system": "AE landscape 15",
+    "major": {
+      "id": 3,
+      "label": "畑作系景観"
+    },
+    "small": {
+      "id": 2,
+      "label": "平坦畑作・道路混在"
+    },
+    "fine": {
+      "id": 22,
+      "label": "施設・道路混在型畑作"
+    },
+    "Z03": null
+  },
+  "result": {
+    "status": "registry_lookup_only",
+    "candidate_links_returned": 8,
+    "candidate_statuses": [
+      "unverified_candidate"
+    ],
+    "source_document_count": 4,
+    "db_sha_unchanged": true
+  },
+  "assessment": "PASS_REAL_DB_LOOKUP_DIAGNOSTIC_CONTEXT",
+  "not_validated": [
+    "real Viewer cell selection",
+    "spatial location Z03",
+    "ES land-use-landscape 16 crosswalk",
+    "EN03 combined packet",
+    "human scientific approval"
+  ],
+  "database_write": false
+}
