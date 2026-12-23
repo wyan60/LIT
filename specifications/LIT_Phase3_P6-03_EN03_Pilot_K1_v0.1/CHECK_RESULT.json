@@ -1,0 +1,35 @@
+{
+  "pilot": "P6-03-EN03-K1",
+  "result": "STRUCTURAL_PASS_WITH_HOLD",
+  "checks": 10,
+  "passed": 10,
+  "scope": "existing_GitHub_registry_readonly",
+  "mac_db": false,
+  "ai": false,
+  "viewer": false,
+  "recalculation": false,
+  "inputs": {
+    "indicator": "9fae420944baa119236071a277bdfc8d22c931cb",
+    "coefficient": "fdd0af0b3f4f2afcaeedb627dc4d1ce91a8b301c",
+    "mesh": "c1760b34706014ed4b4de78d7b0db28713f2bb44",
+    "a08": "58a29e86e0c0b42b3f89faf1841942220195aa9f"
+  },
+  "test_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10"
+  ],
+  "limitations": [
+    "not_scientific_validation",
+    "not_live_KG",
+    "not_real_browser",
+    "not_125m_computation"
+  ]
+}
