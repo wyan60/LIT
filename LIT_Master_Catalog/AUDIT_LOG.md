@@ -603,3 +603,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 400表示ピクセルの元UTM10m分類Z03逆投影検査PASS、Node選択色/境界/OSM依存なし、85指標84320行/CSV6系統/印刷準備回帰PASS。ZIP64 entries（63 files+manifest）CRCと内部63件SHA PASS。
 - 非公開ZIP 3,506,302 bytes SHA `ea97597c8f5cbd6b84a846e87caccdbaed914599150aa46e17bb73638bc6789e`をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へアップロード・再取得して完全byte一致（cmp exit 0）。図版MD/HTML/SVG報告、ASSET/LOCATION/工程台帳へ登録。
 - **Mac Chromeでの焦点図・他Z03・PDF印刷は未受入、研究責任者検収で停止**。旧Release原本・GH分類・係数の科学的承認は別ゲート。
+
+
+## 2026-12-23 R04-A3 v0.6 選択地区カラー・周辺同一景観の薄灰化
+- v0.5派生Viewerを別版でコピー。z03-focus.mjsの表示合成のみ修正し、選択Z03は元AE分類RGBA維持、その他の有効分類画素は元輝度から低コントラスト灰色、元アルファ変更なし。Z03の輪郭・中央配置は維持、OSMや外部タイルなし。
+- Node既存テスト4件PASS、元PNG+maskを使った独立ピクセル検査：Z03-7内142205カラー画素すべて元色一致、周辺866909画素灰色化、1080511画素全アルファ一致。ブラウザlocalhostはERR_BLOCKED_BY_ADMINISTRATORで実レンダリング未試験。
+- private ZIP 3506344 byte SHA `caa9b7b59d4f7bc2d321221656fb8bf8c7ba9adf2a20b2888eb4edf402d3f133`、63ファイル+manifest、内部個別SHA/CRC PASS、Library保存・raw再取得byte一致。ASSET/LOCATION/工程台帳、MD/図版HTML/SVG保存・回読。**R04-A3 v0.6 Mac ChromeとPDF検収待ち、R05未着手**。
