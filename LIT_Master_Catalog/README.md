@@ -191,3 +191,7 @@ Git blob SHA一致を確認したDM02 Pilot B/C、EN03 v0.2、K1 v0.3の実Pytho
 
 ## P6-03 EN03 K1 v0.5（2026-12-23）
 Mac正本Knowledge SQLiteと実ES原単位台帳・実選択Contextを読み取り専用で照合する受入ランナーを保存。隔離fixtureでランナー同等ローカル版6/6テストPASS。Macの正本SQLiteはこの環境から直接アクセス不能、GitHub保存ランナーとのバイト単位一致・実Mac実行は未確認/HOLD。旧DB歴史SHAの検査と版変更時の診断モードを実装。既存値・HOLD・係数・計算成果を変更しない。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/k1_mac_acceptance.py)・[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/TECHNICAL_REPORT_JA.html)・[Run](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/RUN_RECEIPT.json)。
+
+
+### P6-03 K1 v0.5 Mac利用者実機SHA照合（2026-12-23）
+ユーザーのMacターミナル結果により既存Knowledge SQLite（208K、12/17 20:45）のSHA256が過去登録値`6cb1ad4748c297e3138fe3c6a5ffda6acd9227c6bb01192781571aafa11404fd`と完全一致。独立バイト取得ではなくユーザー出力に基づく所在・整合確認。内部スキーマ、Pilot B実照会、EN03縦断試験は未実施。[受領記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SHA_ATTESTATION_20261223.json)。
