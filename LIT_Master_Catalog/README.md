@@ -395,3 +395,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R05-A1 v0.2：K19既存lineage再利用・A03明示ID照合（2026-12-23）
 既存[ES-K19基礎監査](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-K19_BASELINE_AUDIT_CLOSEOUT_20261221.md)に、baseline45/45規則対応、DB内来歴312/312、元資料23/23 SHA、算術MATCH41/MISMATCH1/BLOCKED3のMac検査結果が記録されていることを回収（今回元DBを再実行していない）。新たにA03の実設定に記載された9シナリオの15明示`value_id`を登録45台帳と照合し15/15存在PASS。ただしA05はPR03を訂正版へ置換しており、その他のA05各変種も実使用係数の個別Run/行単位継承は未証明。K18uをbaselineへ昇格しない。成果`LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip` 7784byte SHA `d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd`をPrivate Library`/LIT_R05_Private/`へ保存・回読、GitHub [技術報告](../reports/R05_A1_Coefficient_Provenance_Audit_v0.2/TECHNICAL_REPORT_JA.html)。R05-A2未着手。
+
+
+## R05-A1 v0.3：A05全27変種の上流計算経路監査（2026-12-23）
+既存Private A05元アーカイブSHA `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f`の`workflow/integrate.py`を直接調査し、**27変種の上流ソースA02=5・A03=8・PR03訂正版=1・A04環境=3・K14再利用=3・A04 K18u候補=7**を確認。A05は旧PR03を除外し訂正版v0.1.1に置換。A03設定9シナリオ/15明示値ID、既存K19登録45・312来歴リンク再利用（算術41一致/1不一致/3保留）。ただしA05最終出力行に個別`value_id/rule_id/run_id`が残っていないため、**実使用係数の行単位系譜はHOLD**。成果ZIP`LIT-P3-R05-A1-001_v0.3_20261223_PUBLIC.zip`（19011bytes SHA`e001eea57b6c855a41514ed4cf3464f50f48db328ab18cc1feb91a703e4aa771`）、Private Library`/LIT_R05_Private/`保存・raw取得と完全byte一致/CRC/内部SHA PASS。GitHub [図版HTML](../reports/R05_A1_Coefficient_Provenance_Audit_v0.3/TECHNICAL_REPORT_JA.html) と[27変種台帳](../reports/R05_A1_Coefficient_Provenance_Audit_v0.3/R05_A1_27_VARIANT_SOURCE_SUMMARY.csv)。元原単位・GIS・A05評価値不変、R05-A2未着手、研究責任者検収待ち。
