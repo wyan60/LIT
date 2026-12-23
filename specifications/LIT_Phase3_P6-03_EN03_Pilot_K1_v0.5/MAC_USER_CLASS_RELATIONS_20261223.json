@@ -28,11 +28,17 @@
       "label": "施設・道路混在型畑作"
     }
   },
-  "version_note": "Knowledge Core 15 fine classes; ES 16 landscape classes require explicit versioned crosswalk, not identity",
+  "version_note": "Correction: AE景観区分15区分 and ES用土地利用景観区分16区分 are separate classification systems with different definitions and purposes, not old/new versions of the same system. Maintain distinct classification_system_id and explicit crosswalk.",
   "limitations": [
     "No real Viewer cell selected",
     "No Pilot B function invocation yet",
     "Not proof that class-indicator relations are verified"
   ],
-  "db_write": false
+  "db_write": false,
+  "classification_system_distinction": {
+    "knowledge_core": "AE景観区分（15区分）",
+    "es": "土地利用景観区分（16区分）",
+    "relationship": "distinct_systems_crosswalk_required",
+    "not": "old_new_version_or_simple_code_conversion"
+  }
 }
