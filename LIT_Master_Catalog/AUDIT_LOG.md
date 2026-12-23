@@ -671,3 +671,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - LIT-ES評価パネル直下に「原単位・根拠（読取専用）」を追加。係数ID、元台帳登録数、単位、原単位/評価の各分母、上流Source、研究候補と学術未承認の警告、公開原典・移転/K19のリンクを表示。A05行の実使用value_idは全27件UNVERIFIED。登録例7行は本採用値と誤解されないよう分離、EN04 baseline0件も明示。
 - 新R05 Node(12/27 IDと全27未確認)、元R03 A05(27/12/81)、R02データ(108)、元grid(11fixture/1716) PASS。JS構文PASS、元A05 gzip byte一致、元32構成ファイルbyte一致。ZIP `LIT-P3-R05-A2-001_v0.1_20261223_PRIVATE.zip` 2438124bytes SHA `1da9f7f6194e0b7a69eb52b492a4968ab45000d7b2c20aede5944d8e284e3e53`。内部44ファイル個別SHA+ZIP CRC、Library `/LIT_R05_Private/Accepted_Prototypes/`から再取得完全byte一致PASS。
 - GitHub報告MD/図版HTML/SVG、ASSET/LOCATION/工程台帳を登録。**実Mac Chrome表示とGH50/GH75切替の操作・リンクはHOLD、R06は未開始**。外部独立Agentの起動ではない。
+
+
+## 2026-12-23 表示名称辞書の設計採用と初期登録
+- 研究責任者が内部IDを変更せず利用者向け表示名称の共通辞書を作ることを承認。原典のINDICATOR_CATALOG.csv（12件）とR05-A1 27変種の既存台帳から`DISPLAY_NAME_REGISTER_v0.1.csv`39件を登録。すべて名称案（proposal）で、名称の個別承認や画面一括適用は未実施。
+- `DISPLAY_NAMING_POLICY_v0.1.md`で内部ID/研究・管理名称/表示名称を分離。短縮表示、注意/研究状態、原典、名称検収状態をフィールド管理。旧藤沢係数は主表示名から出し、管理由来/適用制約に保存する案、露地畑作などの候補を提起。分類名はAE15とES16を別管理し、既存正式ReleaseやCSV IDは不変。
+- `OPEN_ISSUES.csv`のP6-DISPLAY-I01、`ASSET_REGISTER.csv`のLIT-P6-DN-001、`LOCATION_REGISTER.csv`を更新し、[Issue #3](https://github.com/wyan60/LIT/issues/3)で横断管理。R07部分PoC→R08一括適用→R10検収。現行のR05-A2読取Viewerは変更なし。
