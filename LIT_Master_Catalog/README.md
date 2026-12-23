@@ -419,3 +419,7 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### 2026-12-23 Knowledge Coreの横断利用とES相関・比較（設計v0.3）
 知識基盤を`AIに聞く`だけに限定せず、**ES地域特性・ES相関／比較・AIに聞く**へ同じevidence-backed Knowledge Coreとして接続する方針。EV03既存252関連/256分母分解/7知識候補、EV03Aの66関連と各種検証を再利用。相関は因果・科学承認を意味しない。地図Z03選択は両Viewer既存方式を踏襲。6モジュールの第4を「ES相関・比較」とする設計候補で、地域比較はその中に保持。R07で根拠付き構造化知見・相関、R09でAI対話、R10で同一根拠検収。仕様[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.html)。既存Viewer不変。
+
+
+### Phase3-6 Master Catalog棚卸し v0.1（2026-12-23）
+[棚卸し監査の図版入りHTML](../reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.html)・[Markdown](../reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.md)を保存。R04-A3 v0.7表示/幾何PASS、R05-A2 PR05実Mac表示PASS（GH75等はHOLD）、R02N AE命名PASS・履歴回帰HOLD、R10依存にR02N/R04、ES情報設計v0.2/v0.3のAsset/Location版別登録を確認・修正。39表示名は提案段階、GH50科学的閾値未承認。カタログ登録段階の版別資産行64・固有ID54、所在141、課題56、工程13。監査報告自身の登録後は各資産・所在が+1。DM02の11資産IDには個別Location行がなく、`P6-CATALOG-I01`で所在の段階的照合を保留。Mac・Driveの全実体SHAを今回再実行したものではない。
