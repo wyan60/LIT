@@ -522,3 +522,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - AE v0.3 Mac archive 47files/SHA cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe は研究責任者端末ログでPASS済。Library検索では当該zip実体未取得、未複製。
 - ES用`archive_working_lit_es_ui.py`を作り、保存済ソースfixture 32filesでZIP/内部ハッシュ/原ソース前後一致をテストPASS（fixture結果をMac実測とはしない）。ユーザーMac上の実働`lit-shell`を対象にした実行待ち。ASSET_REGISTERで `LIT-P3-UI-ES-001` をPENDINGとして登録。
 - ソースフォルダ、既存Release、旧ZIPは未変更。成功ZIPをLibraryに持ち込んだ後、元SHAとバイト一致を回読して別拠点保存PASSとする。
+
+
+## 2026-12-23 LIT-AE v0.3 成功版の非公開Libraryバックアップ検収完了
+- 添付Mac成功版ZIPを実際に取得し SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`、3469290byteでユーザーMac記録と一致。zip CRC全件PASS、PACKAGE_MANIFESTの47件についてbytes/sha256全件PASS。
+- Private Library `/LIT_UI_Private/Accepted_MAC_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip` へアップロード成功、Libraryからraw-byte再取得して元ZIPとのバイト単位一致、SHA一致、CRC合格。LOCATION_REGISTERを更新。
+- **LIT-AEの復元可能な保存コピーはMacとLibraryで検証完了。** LIT-ES実稼働UIのMac状態は依然ローカル別途回収が必要。データは非公開、GitHubへZIPを置かない。
