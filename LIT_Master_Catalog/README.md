@@ -271,3 +271,7 @@ Library原バイトでPhase2 07f2/07f3技術報告ZIP（159/882 member CRC PASS�
 
 ### R00 Mac正式Release読取専用監査の準備（2026-12-23）
 R00を継続し、Mac正式Releaseを元ファイル改変なしで確認する監査コード/手順を保存。629 SHA台帳・630 release実ファイル・Viewer/API/GEEレポート実装を回収確認する。現環境からMac実行は不可のため実行結果はHOLD。R01未着手。[Python監査](../reports/R00_Asset_Recovery_Readback_v0.2/R00_MAC_RELEASE_READONLY_AUDIT.py)・[Mac手順](../reports/R00_Asset_Recovery_Readback_v0.2/R00_MAC_RELEASE_READONLY_RUNBOOK.md)。
+
+
+### R00 Mac正式Release検証PASS（2026-12-23、研究責任者端末ログ）
+保存済みread-only監査スクリプトを実Macで実行。R00 verdict PASS、正式manifest一致、630ファイル、629 SHA件照合失敗0、Viewer候補23、API候補14、レポート候補0。ユーザー提示の端末ログに基づく技術確認で、生成JSON全文の直接回読は未実施。R00は研究責任者最終検収待ち、R01未着手。[R00第2次報告](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.md)。
