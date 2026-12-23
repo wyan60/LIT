@@ -372,3 +372,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 Agent段階実行・人間検収ゲート
 - 研究責任者決定：Agent委任は一括ではなく単一工程ずつ。成果・SHA・実行コード・ログ・HTML原図等の親検証後、人間の明示的ACCEPTまで後続を起動しない。R00の実行は未開始。
 - 運用記録：roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/AGENT_STAGE_GATE_v1.0.md/.html/.svg。旧工程表・既存Releaseを変更せず、現行工程ごとに適用。
+
+
+## 2026-12-23 R00開始・第1次読み取り証拠
+- GitHub既存RUN_MANIFESTとの照合：Library内A05完成HTML 2,084,330 bytes / SHA e2a985dc576e49be775b72e46bcaff310acf0bac75b0379b1999da593127f6e9 とA02評価HTML 739,442 bytes / SHA b128bc3a707f97b07a7612cc9aaf42791cbce4df8729c44dd7ecf7125729561b、いずれも**実ファイルから再計算したSHA一致**。ローカルReleaseは直接検査不能につき未実施。
+- GitHub：reports/R00_Asset_Recovery_Preflight_v0.1の報告MD・図版HTML/SVG・READBACK_RECEIPT.json。STAGE_REGISTER R00=PARTIAL_READBACK_PASS__REVIEW_GATE_HOLD。外部Agent実行なし、実Mac/ブラウザ実行なし、原本変更なし。次工程R01未着手、人間検収待ち。
