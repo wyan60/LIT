@@ -163,3 +163,7 @@ Data CoreをES専用でなく多主題・多尺度（景観、人口・世帯、
 
 ## P6-02 v0.2 Agentic Coefficient Intelligence（2026-12-23）
 ユーザー承認：原単位にMission・意味・適用条件・根拠・制約・改善方針を持たせ、共通AI Agentで探索・照合・候補比較・地域移転提案。過度な一律HOLDを避け、hard gate（次元整合・権利・秘匿等）とsoft gate（年次・地域・代表性）を分離。REFERENCE/EXPLORATORY/CONDITIONAL/APPROVED_FOR_SCOPE/HOLDの運用モード案。ES12指標を初期実証、FEW Nexus拡張に備える。原DB・既存値・計算成果は未変更、実装・科学採用は未実施。[設計MD](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/DESIGN_JA.md)・[HTML](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/DESIGN_JA.html)・[SVG](../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.2/FLEXIBLE_AGENTIC_GATES.svg)。v0.1保持。
+
+
+## Phase3-6 P6-03 Mission-aware Knowledge Graph v0.1（2026-12-23）
+P6-02 Agentic Coefficient IntelligenceとDM02共通研究Contextを接続する意味関係・根拠・適用判定の最小KG設計草案。既存IDを維持し、意味的関係と正式利用可能性を分離。EN03、EN04、PR03/04をPilot候補とし、時空間不整合は説明・条件付き診断、権利・次元・秘匿はhard gate。既存Knowledge Core、class_indicator_candidate 1275候補は自動承認しない。[設計MD](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.html)・[SVG原図](../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/KNOWLEDGE_GRAPH_ARCHITECTURE.svg)。設計のみ、実DB・Viewer試験未実施。
