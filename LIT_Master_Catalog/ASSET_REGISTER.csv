@@ -39,3 +39,4 @@ LIT-DM02-UX-001,DM02-6 Conversational Research Viewer UX,Phase3-6,v0.1,design_pr
 LIT-DM02-RESULT-001,Five linked representations with shared research context,Phase3-6,v0.1,approved_design_not_implemented,GitHub_MD_HTML_SVG
 LIT-P3-ES-R01-MAP-001,LIT-ES土地利用景観16区分GH50-GH75 MapLibre診断表示パッケージ,Phase3-P6,R01-v0.1.2,diagnostic_static_ready_browser_hold,source_zip_SHA_PNG_grid_area_Library_byte_equal
 LIT-P3-ES-R02-VIEWER-001,LIT-ES独立Viewer診断試作 MapLibre6.22+ES16,Phase3-P6,R02-v0.1,static_source_data_verified_browser_hold,coordinate_tests_11_1716_samples108_zip_sha_library_byte_equal
+LIT-P3-ES-R02-VIEWER-002,LIT-ES R02 v0.2 MapLibre v6 ESM修正BOOTSTRAP,Phase3-P6,R02-v0.2,source_data_pass_mac_vendor_browser_hold,Library_382168_byte_equal_vendor_not_bundled
