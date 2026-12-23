@@ -400,3 +400,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R00の研究責任者承認後R01実施。A02 GH50/75 TIFF＋A05 Z03元格子から10m分類bin 2案とWebMercator MapLibre用PNG 2案、16型凡例、108サンプル、地図contract、再現コードを新規版として生成。入力ZIPはSHA一致、元データは無変更。
 - 出力PRIVATE ZIP 336994 byte SHA f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009、Library `/LIT_R01_Private/` へ保存しByte等価読み戻しPASS。ASSET_REGISTER/LOCATION_REGISTER/DATASET_REGISTERに資産ID LIT-P3-ES-R01-MAP-001と派生D01-D03を登録。GitHubにMD・図版HTML・SVG、私有GIS PNG本体は非公開。
 - R01=STATIC_DATA_PASS__LIBRARY_READBACK_PASS__DIRECTOR_GATE、GH50/75科学承認なし、R02 MapLibre実ブラウザ未実装・未受入。研究責任者検収待ち。
+
+
+## 2026-12-23 R02 ES16独立Viewer静的実装・非公開保存
+- 研究責任者のR01→R02移行承認を受け実装。MapLibre依存を利用者環境で取得する独立LIT-ES App、GH50/GH75、16型凡例、Z03グリッド由来GeoJSON、10m bin選択・Inspector・座標、縮退表示。
+- 11件UTM対照、1716格子座標往復、108地点の分類/Z03、16型・167245セル・GH差619セル、JS構文、ZIP CRC/内部18件SHA照合PASS。
+- Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip` 379339byte SHA f140775ae05a757c30afb0ca665e033a2eddd4dc64a8e1dcbc3cf3585683f61c、再取得と原ZIP byte一致。ASSET/LOCATION/DATASET登録。
+- Chromium環境制限でHTTP/file URLがERR_BLOCKED_BY_ADMINISTRATOR、MapLibre runtime CDNにもアクセスできずブラウザ描画未受入。R02は静的PASS、ユーザーMac実ブラウザ検収待ち、R03未開始。既存LIT-AE Release非変更。
