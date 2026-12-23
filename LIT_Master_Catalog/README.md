@@ -183,3 +183,7 @@ EN03原単位Missionと2015/2020 125m候補の柔軟な参照・警告・HOLDを
 
 ## P6-03 EN03 Pilot K1 v0.3（2026-12-23）
 DM02 Knowledge Coreの読み取り結果とP6-03 EN03 Mission Packetを共通研究Contextで結ぶ薄いAdapterを新規開発。景観型とEN03の未確定機能関係はnot_establishedとして保持し、Z03・site・格子・分類版、承認禁止、125m Crosswalk未検証を検査。隔離Python合成fixtureと注入スタブの11/11テストPASS、GitHubコード・テストのGit blob SHAを現物と一致確認。Mac実Knowledge SQLite、既存DM02 B/C関数実ロード、Viewer連動、AI・科学承認は未実施。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/k1_adapter.py)・[テスト](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/test_k1_adapter.py)・[報告MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/TECHNICAL_REPORT_JA.html)・[実行記録](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/RUN_RECEIPT.json)。
+
+
+## P6-03 EN03 K1 v0.4 実関数縦断検証（2026-12-23）
+Git blob SHA一致を確認したDM02 Pilot B/C、EN03 v0.2、K1 v0.3の実Python関数を、隔離合成Knowledge SQLite・CSV・JSONで接続して11/11 PASS（スタブなし）。実Mac DB、フル原単位CSV、実Viewer、AIモデル、科学的受入は未実施。図版入り報告と実行記録を保存。[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/TECHNICAL_REPORT_JA.md)・[HTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/TECHNICAL_REPORT_JA.html)・[SVG](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/REAL_FUNCTION_TEST_FLOW.svg)・[Run](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/RUN_RECEIPT.json)。
