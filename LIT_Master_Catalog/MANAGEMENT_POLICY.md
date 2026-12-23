@@ -33,3 +33,7 @@ LIT関連の新規チャットでは最初に本カタログの存在とURLを�
 DM01棚卸しの目的は成果の保全だけでなく再利用・再計算削減である。工程開始前に関連Script/Run/Workflow/Computational Assetを選択照合し、REUSE（検証済み同等成果を参照し再実行しない）、UPDATE（変更した依存のみ実行）、NEW（未実施）、HOLD（欠落・不合格・未承認）を記録する。入力/コード/設定/環境/承認条件のfingerprintと出力SHA・検証状態で判定する。全部再実行を既定にしない。
 Agentには実行前の実コード・設定・入力manifest・環境・工程ID、実行後のrunログ・出力実体/所在・SHA・検証・採否・失敗・残課題・再利用演算の提出を要求し、親Agentが回収・確認・登録・回読する。報告だけでは受入不可。既存資産を上書きしない。個別Agentの私的原典などは公開禁止。診断実行合格と科学的妥当性・本番価格承認は別。実体が回収できない場合はHOLD、再構成は別版。
 初の実装と契約：[Tool/Agent成果回収](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/AGENT_HANDOFF.md)、[受入gate](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/asset_gate.py)、[Toolkit工程マップ](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_v0.3/tool/WORKFLOW_STAGE_MAP.json)。
+
+
+## 成果ZIP・展開フォルダ命名（2026-12-23）
+今後の新規成果は、Master Catalog登録済みの安定資産IDを用いて `<ASSET_ID>_<VERSION>_<YYYYMMDD>_<PRIVATE|PUBLIC>.zip`、展開フォルダは同名（.zipなし）とする。台帳への登録・PACKAGE_MANIFEST・SHA回読を要求。旧ZIPや正式Releaseは改名・上書きしない。詳細は[成果物命名規程 v1.0](ARTIFACT_NAMING_POLICY_v1.0.md)。
