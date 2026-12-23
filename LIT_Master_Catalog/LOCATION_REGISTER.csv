@@ -94,3 +94,5 @@ LIT-ES-M02-EV-DM01-001,Private Library,ES-M02-EV_DM01_PRIVATE_validation_closeou
 LIT-ES-M02-EV-DM01-001,Private Library,ES-M02-EV_DM01_PRIVATE_validation_closeout_report_v1.0.html; LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,private_illustrated_summary_report,byte_equal_readback
 LIT-P3-ES-R01-MAP-001,Private Library,/LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip,diagnostic_map_delivery_zip,sha256_f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009_readback_byte_equal
 LIT-P3-ES-R01-MAP-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R01_ES16_Map_Delivery_v0.1,public_method_report_svg_index,GitHub_saved_static_only
+LIT-P3-ES-R02-VIEWER-001,Private Library,/LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip,independent_viewer_source_and_private_map_data,sha256_f140775ae05a757c30afb0ca665e033a2eddd4dc64a8e1dcbc3cf3585683f61c_byte_equal
+LIT-P3-ES-R02-VIEWER-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R02_LIT_ES_MapLibre_Prototype_v0.1,public_technical_report_and_figure,report_saved_browser_hold
