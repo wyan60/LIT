@@ -489,3 +489,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザー指示：今後のZIPと展開フォルダ名にコードを付け、版識別と誤上書き回避を徹底。
 - LIT_Master_Catalog/ARTIFACT_NAMING_POLICY_v1.0.mdを新設。`<ASSET_ID>_<VERSION>_<YYYYMMDD>_<PRIVATE|PUBLIC>`をZIP/展開フォルダで統一し、台帳・manifest・SHAで追跡。例 `LIT-P3-UI-001_v0.2_20261223_PRIVATE`。
 - 従来のR02/R03などのファイル名は改めず、次の新成果に適用。歴史原本・Phase2正式ReleaseのSHA不変。
+
+
+## 2026-12-23 Mac Chrome UI配置表示受入（LIT-ES）
+ユーザー提供Chromeスクリーンショット `http://127.0.0.1:8771/lit-es-viewer/` で、左パネル「地図設定」の**直下**に既存「全域に戻る」ボタンが置かれ、その後GH75条件・未承認注意・Z03地域境界・不透明度・暫定凡例の順で表示されることを確認。MapLibre GL JS 6.22.0ローカル起動、ES16地図、セルInspector（row202/col204、code160）、A05評価パネルへのリンクも画面上で確認。
+判定：**ES_UI_LAYOUT_BROWSER_VISIBLE_PASS**。全域に戻る実クリック後の地図フィット、GH切替動作、A05評価再表示はこの画像だけでは未検証。LIT-AE派生版8769での左上`LIT-AE`・ボタン移動も未確認。元Release・元R03は変更していない。
