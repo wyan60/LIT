@@ -235,3 +235,7 @@ ES-M02-A02〜A06、A05統合評価ViewerテンプレートとRUN_MANIFEST、Mast
 
 ## P6-04 LIT 1全機能棚卸し × LIT-ES比較 v0.1（2026-12-23）
 Phase2の正式Release承認、07f1 MapLibre実コード/ブラウザ受入、Reports II–IVのデータ・知識・演算実測、A02/A05/A06のES実行マニフェストを選択照合。**53機能をコード・演算・Viewer実装・構想に区別して**REUSE / RECOVER / UPDATE / NEW / HOLDで比較。LIT-ESはMapLibreを継承して土地利用景観16区分を基底地図にし、A05 Canvas版は評価部品のみ回収。07f2/07f3最終UI・Phase2 release API・Private A02/A05実体は未直接回読＝RECOVER優先。実Viewer実装は未着手。[図版HTML比較](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/LIT1_ES_FUNCTION_AUDIT_v0.1.html)・[詳細MD](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/LIT1_ES_FUNCTION_AUDIT_v0.1.md)・[53機能CSV](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/FUNCTION_COMPARISON_REGISTER_v0.1.csv)・[SVG](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/FUNCTION_ARCHITECTURE.svg)。
+
+
+## P6-04 F54 GEEレポート機能の回収（2026-12-23）
+ユーザーの現行LIT 1画面確認から、GEE版小地域レポート機能の継承漏れ候補が判明。GEE Explorer β v13実コードで`buildReportWorkspace`、Z03レポート生成・CSV出力を確認。独立PDF印刷用HTML v04も存在、ただしExplorer統合は延期の記録あり。Phase2 07f1 MapLibreソースには同等UI未確認、07f2/07f3/正式Release本体は実コード未回読ゆえ完全欠落の断定は保留。**機能比較CSVは53→54件（F54 RECOVER追加）**。[補遺MD](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/REPORT_FEATURE_F54_ADDENDUM_v0.1.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/REPORT_FEATURE_F54_ADDENDUM_v0.1.html)。
