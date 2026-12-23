@@ -314,3 +314,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - note Phase2 ENV-07f1 MapLibre v1.1のクリック・cellAt・select・classification参照を選択照合（既存コード無変更）。
 - 独立JSモジュールとNode.jsテスト15件、図版HTML・SVG・検証記録を作成。合成metadata/hitで15/15 PASS、GitHub保存blobとのSHA一致。実Viewer表示・ブラウザ実機・真の空間CrosswalkはHOLD。
 - AE15=LIT 1、土地利用景観16=LIT-ESを独立体系として扱い、クリック位置と10mセル中心は別フィールド。成果：specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/。
+
+
+## 2026-12-23 P6-04 二Viewer構成の設計変更
+- ユーザー明示判断：LIT 1＝AE景観15区分ベースの既存Viewer継承、LIT-ES＝土地利用景観16区分ベースの独立Viewerを追加。各Viewer独立、共通Coreは必要な部分のみ共有。単一画面統合を必須要件から除外。
+- 旧仕様v0.1は保全し、設計決定v0.2（MD/図版HTML/SVG）を新規登録。既存LIT 1 Viewer・ES診断・原単位DB・Knowledge DB・GISの実体は変更せず。実Viewer連動未検証。
