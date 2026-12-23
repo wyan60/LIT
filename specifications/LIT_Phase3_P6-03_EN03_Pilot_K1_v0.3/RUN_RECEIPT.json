@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-03 K1 v0.3",
+  "scope": "isolated synthetic SQLite + injected DM02/EN03 API stubs",
+  "command": "python test_k1_adapter.py",
+  "tests": 11,
+  "passed": 11,
+  "failed": 0,
+  "python_runtime": "container Python",
+  "source": {
+    "file": "k1_adapter.py",
+    "git_blob_sha": "1492f494644162de9187c7a00b12fa686fce5d3e",
+    "github_blob_verified": true
+  },
+  "test": {
+    "file": "test_k1_adapter.py",
+    "git_blob_sha": "bcc7c1ad4d2ed2b8472884e3779d02f06c786527",
+    "github_blob_verified": true
+  },
+  "status": "ISOLATED_CONTRACT_PASS_NOT_REAL_CORE_INTEGRATION",
+  "no_original_db_writes": true,
+  "not_verified": [
+    "actual_DM02_B_C_execution",
+    "actual_EN03_v0_2_execution",
+    "Mac_Knowledge_Core_SQLite",
+    "Viewer_browser",
+    "AI",
+    "scientific_approval",
+    "125m_GIS"
+  ]
+}
