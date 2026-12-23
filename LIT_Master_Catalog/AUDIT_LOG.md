@@ -388,3 +388,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 R00 Mac release監査コード作成
 - R00後続としてMac release/のSHA256SUMS（629）、ファイル630件、Viewer/API/Reportコードを読取専用で検査するPythonスクリプトとMac実行手順を登録。
 - 実Macの新規ハッシュ照合は未実施、R00検収未完、R01未着手。コードはGitHubへ保存、原Releaseには書込みなし。
+
+
+## 2026-12-23 R00 Mac正式Release read-only実測PASS
+- ユーザー実Mac端末ログ：R00 verdict PASS、manifest identity True、630物理ファイル、629 SHA照合、failures 0、Viewer候補23、API候補14、レポート候補0。
+- JSON保存先：~/LIT_R00_Audit_20261223_115417/R00_MAC_RELEASE_READONLY.json。今回JSON全文は未取得。レポート機能0は特定検索パターンの結果。
+- R00報告と工程台帳を更新。状態は技術確認主要ゲートPASS、最終検収待ち。R01未着手。
