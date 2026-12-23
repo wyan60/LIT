@@ -1,0 +1,61 @@
+{
+  "stage": "R00",
+  "version": "0.1-preflight",
+  "date_jst": "2026-12-23",
+  "status": "PARTIAL_READBACK_PASS__MAC_RELEASE_HOLD__RESEARCH_DIRECTOR_GATE_PENDING",
+  "execution_scope": "GitHub source/manifest inspection and Library exact-byte readback only; no Agent, no user Mac execution, no ES calculation",
+  "verified": [
+    {
+      "asset": "ES-M02-A05_PRIVATE_evaluation_viewer_v0.1.html",
+      "source": "ChatGPT Library",
+      "size_bytes": 2084330,
+      "sha256": "e2a985dc576e49be775b72e46bcaff310acf0bac75b0379b1999da593127f6e9",
+      "expected_source": "ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json",
+      "sha_match": true,
+      "observed": "Saved HTML has embedded data rather than __PAYLOAD__ placeholder; contains GH50/GH75/Z03, map/metric/sample controls; no browser render executed"
+    },
+    {
+      "asset": "ES-M02-A02_PRIVATE_evaluation_report_v0.1.html",
+      "source": "ChatGPT Library",
+      "size_bytes": 739442,
+      "sha256": "b128bc3a707f97b07a7612cc9aaf42791cbce4df8729c44dd7ecf7125729561b",
+      "expected_source": "ES-M02-A02_eval_base_v0.1/RUN_MANIFEST.json",
+      "sha_match": true
+    }
+  ],
+  "located_not_newly_byte_verified": [
+    {
+      "asset": "LIT_Phase2_v1.0/release",
+      "location": "~/LIT/LIT_Phase2_v1.0/release",
+      "evidence": "note Phase2 formal acceptance: 630 files, scoped same-host macOS arm64",
+      "status": "HOLD_MAC_ACCESS"
+    },
+    {
+      "asset": "07f2 fixed regional card integrated UI",
+      "location": "note/LIT-P2/evidence/20261218_ENV-07f2_Technical_Report_VI_v1.0.zip and Mac release",
+      "status": "HOLD_SOURCE_READBACK"
+    },
+    {
+      "asset": "07f3 arbitrary region integrated UI",
+      "location": "note/LIT-P2/evidence/20261218_ENV-07f3_Technical_Report_VII_v1.0.zip and Mac release",
+      "status": "HOLD_SOURCE_READBACK"
+    },
+    {
+      "asset": "ES-M02-A02_PRIVATE_evaluation_base_v0.1.zip",
+      "location": "Private Library (registered in RUN_MANIFEST)",
+      "status": "HOLD_RAW_BYTES"
+    },
+    {
+      "asset": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+      "location": "Private Library (registered in RUN_MANIFEST)",
+      "status": "HOLD_RAW_BYTES"
+    },
+    {
+      "asset": "Phase2 current API contract",
+      "location": "Phase2 release and operations docs, registered Mac path",
+      "status": "HOLD_SOURCE_READBACK"
+    }
+  ],
+  "scientific_approval": "NOT_IN_SCOPE; A02 GH50/GH75 and ES coefficients remain diagnostic",
+  "next_action": "Have authorized local-read-only inspection of existing Mac release and exact private ZIPs. No R01 start before research director acceptance."
+}
