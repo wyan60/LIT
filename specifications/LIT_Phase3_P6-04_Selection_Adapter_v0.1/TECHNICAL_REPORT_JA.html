@@ -1,0 +1,37 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6-04 Selection Adapter v0.1</title><style>body{font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;max-width:1030px;margin:30px auto;padding:0 24px;color:#263648}h1{color:#183e69}h2{margin-top:26px;border-bottom:1px solid #ccd5df}figure{border:1px solid #cbd5e1;padding:12px;border-radius:10px}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:14px}figcaption{font-size:12px;color:#64748b}</style></head><body><h1>P6-04 選択Context Adapter v0.1</h1><p><strong>Node.js隔離試験15/15 PASS、実Viewerの組込は未実施</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 310" width="920" height="310"><style>text{font-family:Arial,'Noto Sans JP',sans-serif;fill:#263648}.h{font-weight:700;font-size:18px}.s{font-size:13px}</style><rect width="920" height="310" rx="12" fill="#f8fafc"/><g text-anchor="middle"><rect x="19" y="28" width="256" height="99" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="147" y="58" class="h">既存MapLibre Viewer</text><text x="147" y="81" class="s">クリック → cellAt → select</text><text x="147" y="104" class="s">AE15 / row・col / Z03</text><rect x="332" y="28" width="256" height="99" rx="10" fill="#eee7ff" stroke="#8b5cf6"/><text x="460" y="58" class="h">Selection Adapter</text><text x="460" y="81" class="s">クリック点 ≠ セル中心</text><text x="460" y="104" class="s">分類体系ID・版・状態</text><rect x="645" y="28" width="256" height="99" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="773" y="58" class="h">共通研究Context</text><text x="773" y="81" class="s">DM02・Knowledge Core</text><text x="773" y="104" class="s">P6-03 Mission Packetへ</text><path d="M275 76H332 M588 76H645" stroke="#64748b" stroke-width="2" fill="none"/><rect x="160" y="170" width="600" height="97" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="460" y="201" class="h" text-anchor="middle">AE景観15 ≠ 土地利用景観16</text><text x="460" y="226" class="s" text-anchor="middle">ES16情報は自動推定しない。対応は根拠付きCrosswalkのみ。</text><text x="460" y="249" class="s" text-anchor="middle">JS合成入力15/15 PASS／実Viewer・実クリックは未実施</text><path d="M460 127V170" stroke="#64748b" stroke-width="2"/></g></svg><figcaption>既存Viewerからのクリック情報と独立分類体系の接続。設計模式図。</figcaption></figure><h2>技術報告全文</h2><pre># P6-04 Viewerクリック→共通Context Adapter v0.1 技術報告
+2026-12-23｜Node.js隔離実行15/15 PASS｜実Viewer組込み・実ブラウザ未実施
+
+## 1. 既存資産調査
+GitHub noteリポジトリの `LIT_Landscape_Intelligence_Toolkit/LIT-P2/scripts/LIT_ENV-07f1_MapLibre_Full_Grid_Viewer_v1.1.sh` （blob SHA `0c12f3e418afb5d6c6d1ecc9ef042ae0ed289d69`）を選択参照。
+既存実装：MapLibre `map.on("click")`→`cellAt(meta,view,lng,lat)`→`select(hit)`、選択輪郭は `cellPolygon`、AE Major5/Small10/Fine15/Z03をInspector表示。 `cellAt` は投影したクリック座標・行列・属性を返すが、セル中心とクリック位置は明示的に別管理されていない。
+Viewerの既存コードを上書きしない。
+
+## 2. 新規の小さな部品
+`selection_context.mjs`：`selectionContext({hit,clickedLngLat,meta,siteId,toLL})`を追加。DOM・MapLibre・外部DBに依存しないpure adapter。既存Viewerの`cellAt`の戻り値を直接入力とし、必要なら既存の`toLL`を注入する。
+- Pilot Aとの互換が必要な `schema`/ `grid`/ `selection.attributes`/ `classification_version`/ `site_id` を保持する。
+- クリック点はWGS84、セル中心はUTM54の格子原点＋row/col＋半セルから計算し、WGS84変換後も明示する。
+- LIT 1のAE景観15区分だけを分類参照に入れ、ES用土地利用景観16区分は`not_loaded`、Crosswalkは`not_established`として返す。提案論理ID`LIT1_AE_LANDSCAPE_15`は既存の正式台帳IDへの置換ではない。
+- 無効セル・矩形外・不正分類・不正Z03・不正座標・誤った地域を拒否／未選択状態とする。
+- 外部副作用・DB書込・AI呼出しなし。既存P6-03 K1の実行承認を代行しない。
+
+## 3. 隔離試験
+`node --test test_selection_context.mjs`で**15/15 PASS、失敗0**。実行Node.js v22.16.0。合成meta・hit・座標変換のunit testである。
+確認項目：選択Context、クリック位置とセル中心の相違、Z03保持、ES16の未推定、入力不変、矩形外、無効セル、分類欠測、Z03誤値、座標変換誤値、メタデータ欠落、範囲外行列、クリック座標範囲、地域不整合、格子版欠落。
+実行コードとGitHub保存コードのGit blob SHAは一致：
+`selection_context.mjs` `5f84d5e27eea7aafff64e2d42e0b695439d5a8b5`、
+`test_selection_context.mjs` `d47e7cd3a8310346e2a7f3adc0d5c126cc9274f6`。
+
+## 4. 組込接続点（提案・未実装）
+既存 `map.on("click",e=&gt;{const h=cellAt(...);select(h);...})` の選択ハンドラの後で `selectionContext({hit:h,clickedLngLat:e.lngLat,meta,toLL})` を呼び、Result Composer / Dialogue Adapterへ選択Contextを渡す。現行の地図・レイヤー・Inspectorはそのまま維持する。
+`selectionContext`は演算関数であり、Viewer側のクリックイベントや非同期APIを自動発火させない。Contextの有効性や元データの正しさは別受入試験。
+
+## 5. 未実施
+- MapLibre本体へのコード組込、実クリック、実grid binary読出し
+- 実地物の座標・Z03・分類体系IDの正式レジストリ照合
+- LIT-ESの別分類16との空間Crosswalk／実表示
+- Pilot B/CやEN-03との実選択Context接続、5連動表現、AI推論・正式科学受入
+元Phase2 Viewer、Knowledge Core、ES係数、GIS成果を変更しない。
+
+## 6. 次工程
+実Mac Viewerの作業コピー所在を既存記録から確認し、まず副作用のない選択Contextの出力をデバッグ表示またはJSONへ保存する。次にDM02 Pilot A/B/C、K1 v0.5の契約検証へつなぐ。変更したJSだけ別版として保存し、受入まで既存Viewerを上書きしない。
+</pre></body></html>
