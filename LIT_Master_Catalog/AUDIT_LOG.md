@@ -500,3 +500,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーMac実読の `~/LIT/LIT_AE_UI_v0.2/index.html` には `LIT-AE` も `ae-reset-top` も存在しない（HTML4657文字）。これにより「ブラウザの古い表示」という推測より先に、**配信元HTMLが未パッチ**であることが確認された。配信8773の `GET /health` 404は静的http.serverにAPIヘルスエンドポイントがないためであり、ブランド修正とは無関係。
 - 既存v0.2を上書きしない `LIT-P3-UI-001_v0.3_20261223_PUBLIC.zip`（Pythonパッチスクリプト/README）を新規作成。07f3の保存済本物のViewer index.htmlをfixtureとして、派生index.htmlに `LIT-AE</strong>` および `#fit`が `#site` より前のHTMLで生成されることと原版index SHA不変をテストPASS。
 - 実Mac v0.3起動未実施。既存正式Release・v0.1/v0.2派生版は非改変。実画面検収まで全項目PASSとはしない。
+
+
+## 2026-12-23 LIT-AE UI v0.3 Mac表示PASS
+- ユーザー実機 Chrome `127.0.0.1:8774`：左上 `LIT-AE` 表示、左「景観地図」直下に「全域に戻る」、AE5景観地図・Z03境界・地域カルテを確認。LIT-ESの左パネル配置も既報の8771実画面で確認済。
+- v0.3当初は派生index.htmlがwrite protectedでPermission denied。ユーザーMacの**派生ファイルだけ**をwrite可能にしてHTMLパッチ成功、同URL画面で反映確認。過去のv0.1/v0.2の不具合は履歴として保持。
+- **判定 UI_VISUAL_ACCEPTED_BOTH**。全域に戻るボタンの実押下試験は未実施。正式Phase2の630件の新規SHA再照合は今回未実施（前回R00で検証済）。
