@@ -286,3 +286,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 K1 v0.5 Mac内部schema確認
 - ユーザー提示のMac read-only SQLite結果を受領。PRAGMA integrity_check=ok、class_dictionary=30、indicator_dictionary=85、class_indicator_candidate=1275、source_document=4、SHA before/after一致。実体DBの変更なし。
 - 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_USER_SQLITE_SCHEMA_ATTESTATION_20261223.json。科学的承認・実lookupは別判定。
+
+
+## 2026-12-23 P6-03 K1 v0.5 Mac実Knowledge Core検索
+- ユーザー実行結果：GitHubのknowledge_lookup.py Git blob SHA照合後、Mac上の実SQLiteへread-only lookup成功。AE大3、中2、細22、候補8件すべてunverified_candidate、原典文書4、DB前後SHA不変。実セル選択なしの診断Contextのため空間対応・ES16区分・EN03統合は未確認。
+- 証跡：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.5/MAC_REAL_LOOKUP_ACCEPTANCE_20261223.json。既存DB・原単位・GIS計算は不変。
