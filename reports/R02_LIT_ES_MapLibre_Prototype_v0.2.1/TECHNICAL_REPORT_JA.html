@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R02 v0.2.1 Installer correction</title><style>body{max-width:1050px;margin:35px auto;padding:0 25px;font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;color:#263648}h1{color:#17416f}figure{border:1px solid #cbd5e1;border-radius:10px;padding:10px}svg{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:18px}</style></head><body><h1>R02 v0.2.1 インストーラ修正</h1><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270"><rect width="900" height="270" rx="12" fill="#f8fafc"/><g text-anchor="middle" font-family="Arial,sans-serif"><rect x="20" y="24" width="270" height="93" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="155" y="57" font-size="19" font-weight="bold" fill="#991b1b">v0.2 Installer</text><text x="155" y="84" font-size="14" fill="#991b1b">Path + string / Temp SHA</text><rect x="315" y="24" width="270" height="93" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="450" y="57" font-size="19" font-weight="bold" fill="#166534">v0.2.1 fixed</text><text x="450" y="84" font-size="14" fill="#166534">Mock npm end-to-end PASS</text><rect x="610" y="24" width="270" height="93" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="745" y="57" font-size="19" font-weight="bold" fill="#92400e">Mac Browser</text><text x="745" y="84" font-size="14" fill="#92400e">npm/WebGL still HOLD</text><path d="M290 71H315 M585 71H610" stroke="#64748b" stroke-width="2"/><rect x="130" y="165" width="640" height="80" rx="11" fill="#dbeafe" stroke="#2563eb"/><text x="450" y="197" font-size="17" font-weight="bold" fill="#1e40af">Data unchanged: ES16 / 167,245 valid cells</text><text x="450" y="226" font-size="15" fill="#1e40af">11 + 1,716 + 108 tests PASS | R03 not started</text></g></svg></figure><pre># R02 v0.2.1 MapLibreインストーラ修正・検証
+2026-12-23｜ユーザーMac実行エラー対応｜**MOCK_INSTALL_PASS / REAL_NPM_PENDING / BROWSER_HOLD**
+
+## 症状と原因
+ユーザーのMacで `python3 install_local_maplibre.py` が `unsupported operand type(s) for +: 'PosixPath' and 'str'` を出して中断。その結果MapLibre vendorファイルが生成されず、Viewerは静的地図表示のままだった。既存Node座標11/1716、分類108/Z03 testsはPASS。
+
+v0.2の実コードを確認したところ以下の問題があった：
+1. `open(dest/name+'.tmp','wb')` が `Path + str` となりTypeError。**`open(dest/(name+'.tmp'),'wb')`** に修正。
+2. `tempfile.TemporaryDirectory`を抜けた後に `sha(tgz)` を実行していた。展開一時ファイル削除後にFileNotFoundErrorとなるため、**`tgz_sha=sha(tgz)` を一時ディレクトリ内**で計算し、出力JSONでその値を使用。
+3. `vendor`フォルダは最初に`mkdir(exist_ok=True)`を実行（未展開時の防御）。
+
+## 再検証
+- Python `py_compile` PASS。
+- ネットワーク・本物のMapLibreを使用せず、3つの公式distファイル名を含む**模擬npm tarball**を返す一時npmスタブを別テストディレクトリに生成。インストーラを最初から最後まで実行し、`RUNTIME_SHA256.json`の3ファイルとtarball SHAを検証、PASS。2回目の起動は既存vendor上書き拒否、PASS。
+- 元のNodeテストも再実行、11座標・1716格子・108サンプル・167245 mask・GH50=2121/GH75=1502・619差分・Z03=31/43、PASS。
+- 新しい独立ZIP `LIT_ES_R02_Viewer_v0.2.1_BOOTSTRAP_PRIVATE.zip` を作成。**382311 bytes / SHA256 837ebd57afd88cbe49b7f6a1443903f1109c8bd6ea09eaa976900e32a114225e**、20実ファイルをmanifestでSHA/サイズ照合、ZIP CRC PASS。
+- Private Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.2.1_BOOTSTRAP_PRIVATE.zip` に保存。
+- **本物のnpm registryへのアクセス・本物のMapLibre動的import・実ブラウザ・Worker/WebGL動作は今回未実行**。模擬テストの成功をMapLibre実画面PASSと混同しない。
+
+## Macでの最小修正
+すでに展開したv0.2の`lit-es-viewer`にいるなら、`Ctrl+C`でHTTP serverを終了し、以下を実行する。新規ZIPへ移動して再展開してもよい。
+
+```bash
+python3 - &lt;&lt;'PY'
+from pathlib import Path
+p=Path('install_local_maplibre.py')
+s=p.read_text()
+assert "open(dest/name+'.tmp','wb')" in s
+assert "'npm_tgz_sha256':sha(tgz)" in s
+s=s.replace("open(dest/name+'.tmp','wb')","open(dest/(name+'.tmp'),'wb')")
+s=s.replace("with tarfile.open(tgz,'r:gz') as tar:", "tgz_sha=sha(tgz)\n  with tarfile.open(tgz,'r:gz') as tar:")
+s=s.replace("'npm_tgz_sha256':sha(tgz)","'npm_tgz_sha256':tgz_sha")
+p.write_text(s)
+print('Patched v0.2 installer → v0.2.1 logic')
+PY
+python3 install_local_maplibre.py
+python3 -m http.server 8766 --bind 127.0.0.1
+```
+ブラウザで `http://127.0.0.1:8766/` を開き直し、左欄の`MapLibre GL JS 6.22.0・ローカル同梱・地図操作有効`を確認。静的地図モードのままならブラウザConsoleの最初のエラー、`vendor/`の実ファイルを診断。GH50/75・Z03・ズーム/パン・Inspectorを実測する。旧Phase2正式Releaseへの変更はしない。
+
+## 工程判定
+**R02: installer fix independently verified; runtime/browser still HOLD; R03 not started.** 本v0.2.1はv0.2を上書きせず別版保存。未承認分類・色はそのまま。
+</pre></body></html>
