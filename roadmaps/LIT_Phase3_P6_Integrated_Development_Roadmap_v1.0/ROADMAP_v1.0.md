@@ -90,3 +90,7 @@ ES16のGH50/GH75正式採用、初期画面で選ぶ候補表示の優先、正�
 
 ### 2026-12-23 Z03選択の追加決定（R07冒頭）
 LIT-ESのメイン画面にZ03地域の選択欄を設け、**LIT-AE既存の固定地域選択・Z00全域復帰・地図fit・地域カルテ更新方式を継承**する。新方式の重複実装を避ける。既存AEの実イベントを回収・照合したうえで、ESではZ03評価単位（同質ポリゴンとは別）へ接続する。R07最初の実装・Mac検収として、ES概要/構成/特性/比較への選択状態の受渡を先に固定する。設計[MD](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.md)・[HTML](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.html)。現在は設計登録のみ。
+
+
+### 2026-12-23 Knowledge Core・相関分析の反映（仕様v0.3）
+研究責任者が知識基盤のES分析への実装を採用。LIT-ESの6モジュールは`ES概要／ES構成／ES地域特性／ES相関・比較／レポート／AIに聞く`を提案名称として構成（従来のES地域比較は相関・比較へ拡張し地域対照機能は残す）。同一Knowledge Coreが**R07 ES地域特性の根拠付き定型知見**と**R07 ES相関・比較（EV03/EV03Aの診断関連）**、**R09 AIに聞くの質問探索**を支える。相関と因果、構造的ゼロとNULL、未承認の係数、型間と型内、GH50/75系列を区別する。R07冒頭のZ03選択移植と併せて部分Knowledge Coreのread-only ID/evidence接続を実装・検収。R10で3モジュールの根拠整合検査。既存A05/EV結果は無変更。[仕様v0.3](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.3/DESIGN_NOTE.html)。
