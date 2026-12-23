@@ -237,3 +237,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 既存ESのREADME/指標/45登録値/249研究候補/12移転プロファイル/既存SQLiteビルダーとMaster Catalogの規程を選択参照。新たな係数計算・原DB更新は実施していない。
 - 原単位管理の6機能、由来・検証・採否・公開の4独立状態、用途別human approval、地域移転、baselineに対するoverride、版付き影響解析、P6-C01〜C12試験案を作成。
 - 成果：../specifications/LIT_Phase3_P6-02_Coefficient_Governance_v0.1/TECHNICAL_DESIGN_JA.md、TECHNICAL_DESIGN_JA.html、COEFFICIENT_GOVERNANCE_FLOW.svg。既存LIT-ES v1.0-rc1、45件、249件、計算結果を保持。実ブラウザ・科学的受入試験は未実施。
+
+
+## 2026-12-23 P6-03 KG設計v0.1
+- P6-02 v0.2、DM02連動表現、DM02 Pilot D、横断仕様v0.7を照合。既存Knowledge Coreを差替えず、Node/typed Edge/Evidence/Scope/Decisionの最小契約を設計。
+- EN03/EN04/PR03を段階的Pilot対象とし、P6-K01〜K10を受入試験案として記録。実際のDB読込・科学的受入・browser試験は未実施。既存資産・係数・結果に変更なし。
+- 成果: ../specifications/LIT_Phase3_P6-03_Knowledge_Graph_v0.1/DESIGN_JA.md、DESIGN_JA.html、KNOWLEDGE_GRAPH_ARCHITECTURE.svg。
