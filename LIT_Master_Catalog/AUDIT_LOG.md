@@ -308,3 +308,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - DM02のViewer UX/5連動表現、P6-01 Data Core、AE15／ES16分類体系正式決定とP6-03実Mac診断試験を選択照合。
 - site・selection・空間単位・分類system/version/code・時点・係数/Scenario・evidenceを共通Contextで連携する契約と受入試験P6-V01〜07を設計。既存MapLibre/DB/係数/GISは不変。実ブラウザ・実セル選択・15→16 Crosswalkは未実施。
 - 成果: specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.md/.html/.svg。
+
+
+## 2026-12-23 P6-04 選択Context Adapter v0.1
+- note Phase2 ENV-07f1 MapLibre v1.1のクリック・cellAt・select・classification参照を選択照合（既存コード無変更）。
+- 独立JSモジュールとNode.jsテスト15件、図版HTML・SVG・検証記録を作成。合成metadata/hitで15/15 PASS、GitHub保存blobとのSHA一致。実Viewer表示・ブラウザ実機・真の空間CrosswalkはHOLD。
+- AE15=LIT 1、土地利用景観16=LIT-ESを独立体系として扱い、クリック位置と10mセル中心は別フィールド。成果：specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/。
