@@ -644,3 +644,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R05全体を一括実行せず、A1「指標/係数/規則/出典/Runの実証済み来歴照合とread-only Adapter仕様」だけを委任。DB書込なし、研究候補の昇格なし、R05-A2/R06着手禁止。
 - 正式指示書 `agent_handoffs/R05_ES_Coefficient_Provenance/AGENT_TASK_v1.0.md` と GitHub Issue https://github.com/wyan60/LIT/issues/2 を作成。納品はCSV3種/JSON契約/fixture/Run manifest/MD・図版HTML・SVG・SHA、ユーザー検収でSTOP。
 - この会話で独立Agentの実行は開始していない。R05工程台帳のNOT_STARTEDはそのまま維持。外部Workなどで実行する際に指示書を利用する。
+
+
+## 2026-12-23 R05-A1第一段階の実査・証拠保全
+- GitHub Master Catalog/Policy/R05-A1指示書とES evidence_catalogの指標12、baseline登録45、研究候補249、移転プロファイル12の実レコードを読み取った。45 baseline status candidate38/legacy7、K18u status 164/68/5/12。12指標のうちEN-04 baseline値0件、45のcoefficient_id全行が指標IDと照合、value_id重複0。
+- R00保存済Private A05元ZIP（SHA79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f）を解凍し、27変種・12default・Z03/GH50/GH75・81 totalsを実バイト確認。変種のsource_stage、単位、分母、noteを27行の公開可能なCSVに保存。個別value_id/Rule/Source/Runの実際の適用経路は**未立証、HOLD**、決してindicator_id一致だけでVERIFIEDにしない。
+- `LIT-P3-R05-A1-001_v0.1_20261223_PUBLIC.zip` SHA `31abe7f180d4034ff649ad4be2427b2a6ed9f77a66f21d736fdcc89bea64987f`、ZIP CRC/manifest SHA PASS、Private Library `/LIT_R05_Private/`へ保存後に同一原バイト再取得・cmp exit0・SHA一致。MD/図版HTML/SVG報告とASSET/LOCATION/STAGE登録。
+- R05状態は第一段階監査PASS・個別来歴HOLD・研究責任者検収待ち。独立Agent実行の主張はしない。R05-A2/R06/R07は未着手。
