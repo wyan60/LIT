@@ -265,3 +265,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-03 EN03 Pilot K1 v0.3
 - 既存DM02 Pilot B/C、EN03 v0.2本体コードとP6-02、P6-03仕様を選択参照。既存のclass_indicator_candidate（景観候補）をEN03原単位適用の証拠とみなさず、別正本のまま説明パケットで結ぶAdapterを新規作成。
 - Python合成SQLite/APIスタブ試験11/11 PASS。GitHubコード・試験コードのGit blob SHAは実行コピーと同一。既存DM02実関数・Mac Knowledge SQLite/Viewer/AIは未実行。正式承認や125m計算なし。成果は specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/ に保存。
+
+
+## 2026-12-23 P6-03 K1 v0.4
+- 既存DM02 Pilot B/C、EN03 Mission Packet v0.2、K1 Adapter v0.3のGit blob SHA一致を確認したローカル実関数を結合し、合成SQLite/CSV/JSONの隔離試験11/11 PASS（0.108秒）。実Mac正本、実Viewer、AIモデルは未接続。
+- 既存資料の変更なし。実行原テストスクリプトは隔離コンテナ側、GitHubには技術報告・図版・実行メタデータを登録。再現用スクリプトの同一版GitHub登録は継続課題。
+- 成果：specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.4/。
