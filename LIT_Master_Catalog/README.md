@@ -379,3 +379,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.7 修正：周辺景観グレーの階調が薄すぎる問題（2026-12-23）
 研究責任者Mac Chrome画像ではv0.6周辺がほぼ白に見える。実ピクセル解析で旧変換がRGB 228〜244（標準偏差6.1）に集中、周辺の景観有効ピクセルは十分存在しておりデータ欠落ではないと判定。v0.7を別版として作成、元AE分類色を輝度順にRGB160〜224のカテゴリ別グレー（AE5/10/15の5/10/15階調）へ表示変換。選択Z03内RGBA・透明度不変。9組の元PNG/マスクPythonピクセル検査、Node4件、ZIP65ファイルSHA/CRC PASS。非公開ZIP`LIT-P3-R04-A3-001_v0.7_20261223_PRIVATE.zip` 3,541,135bytes SHA `b319c0e784456f6c62186f78d9f154abc74a2a94dab548436315e2dad2768448`をPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存して原バイト再取得一致。Z03-7診断PNGでは周辺景観の濃淡を視認。**Mac実ブラウザ・PDF印刷の検収待ち、R05未着手**。[図版報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.7/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3幾何照合：投影方向差・Z03境界（2026-12-23）
+研究責任者の境界の傾きに関する質問を元AE正式解析資産R04-A3 v0.7で読取専用実査。UTM54 10m矩形の四隅をWeb Mercatorへ変換した結果、東西方向の傾きは**0.9204°**。表示画像はWeb Mercatorの水平外枠であり、見た目の角度差は正常な座標系方向差と説明できる。Z03-6/7/9/15の各20,000画素で元表示マスクとZ03ベクトルポリゴンを照合し、境界外0.335〜0.595%、距離最大6.805m。10m基底セルと約5m表示画素の離散化に整合し、大きな位置ずれは認めず**描画を回転させない**。カラーテーブルはユーザー指示により追加しない。元分類・CSV・PDFコード不変更。読取専用監査ZIP `LIT-P3-R04-GEOM-001_v0.1_20261223_PUBLIC.zip` SHA `f787a1dfe73310583a91c4b28e6e5f7d5e167a42b135b8c0c0fb90d8ccca5015` をLibrary `/LIT_R04_Private/Geometry_Audits/`へ保存・再取得原バイト一致/CRC PASS。[図版HTML](../reports/R04_A3_Geometry_Alignment_Audit_v0.1/TECHNICAL_REPORT_JA.html)。
