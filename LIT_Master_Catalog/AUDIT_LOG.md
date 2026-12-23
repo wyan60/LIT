@@ -547,3 +547,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R02N台帳に残るAE branding pendingの古い記載、R10の依存にR02N/R04が明記されないこと、R04とR08の報告機能重複可能性を監査上の修正候補として指摘。正本の工程状態は研究責任者判断前に変更しない。
 - LIT-AE 47ファイル・LIT-ES 37ファイルのMac/Private Library二拠点SHA検証済み。全UI操作・科学承認・R11公開は別gate。
 - 報告：reports/P6_All_Stages_Review_20261223_v0.1/REVIEW.md、REVIEW.html、STAGE_STATUS.svg。実装・計算は今回行わず。
+
+
+## 2026-12-23 R04-A1 Agent工程委任準備
+- Phase3-6全13工程レビューの次工程として、GEE Explorer βv13 Z03レポート/6CSVの既存資産・差分だけを調査するAgent指示書を `agent_handoffs/R04_AE_Z03_REPORT/AGENT_TASK_v1.0.md` に保存・回読。
+- A1成果：GEE→Release差分表、CSV契約表、実在API/DB method map、技術報告MD+図版HTML/SVG、Run manifest、残課題。原本保全・検索選択・科学承認と実装試験の区別・研究責任者検収時停止を要求。
+- **Agent実行環境は当チャットで起動可能なものがなく、実際の委任実行は未開始**。指示書は `ASSIGNMENT_PREPARED`。Workで開始する場合、作業範囲はR04-A1のみ。R04のローカル実装・R05は未着手。
