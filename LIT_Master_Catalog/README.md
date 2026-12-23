@@ -339,3 +339,7 @@ Mac成功版ZIP `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`（47ファイル、ZIP
 
 ### LIT-ES UI成功版MacアーカイブPASS（2026-12-23）
 ユーザーMacで、`~/LIT/LIT-ES/LIT_R03_UI_Layout_and_AE_Brand_v0.1_PRIVATE/lit-shell` の実働成果**37ファイル**を読取専用でZIP化し、`ES_ARCHIVE_READBACK_PASS`。保存先 `~/LIT/LIT_Archives/LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`、SHA `5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be`、元フォルダ前後SHA一致。ASSET/LOCATION登録済み。**Mac内アーカイブ合格、Library/Driveへの別拠点コピー・原バイト回読は未了**。LIT-AE成功版は既にMacとPrivate Libraryの二拠点PASS。
+
+
+### LIT-AE・LIT-ES UI実働版の二拠点バックアップ完了（2026-12-23）
+ユーザーがMacで作成したLIT-ES成功版`LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`を実バイト回収（2,421,958 bytes、37収録ファイル＋manifest、38 ZIP member）。ユーザーの`.sha256`と一致する`5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be`を再計算し、ZIP CRC・manifest全37件のサイズと個別SHAがPASS。非公開Library`/LIT_UI_Private/Accepted_MAC_Archives/`へ保存し、再取得の完全バイト一致・SHA・CRCを再確認。**LIT-AE（47ファイル）とLIT-ES（37ファイル）双方ともMacおよびPrivate Libraryの二拠点保存・回読PASS。** 今回の保存は研究用UI動作状態の保全であり、すべてのブラウザ操作・科学的指標値の最終承認ではない。旧Phase2 Release・既存ローカルフォルダは不変更。
