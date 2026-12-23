@@ -427,3 +427,7 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### LIT-AE/ES共通「地図レイヤ」管理 v0.1（2026-12-24）
 研究責任者が両ViewerのZ03境界単独チェックを「地図レイヤ」折畳み＋主題1種類選択＋重ね合わせ複数ON/OFF＋不透明度へ拡張する設計を採用。GEE P1-06b Explorer β v13実ソースに12主題・Z03境界、分類修正、Z01/Z03差の3重ね合わせとopacityを確認。ただしローカルに12レイヤ全部が既存するとは未確認。R07-L0資産/権利/原座標/版監査→R07-L1 AE/ES派生共通UI→R07-L2参照レイヤ段階追加。R08報告・R10ブラウザ検収。Z03地域選択とレイヤ表示は別機能、GH50/GH75は分類シナリオなので単なるlayer checkboxにしない。元AE R04-A3 v0.7、ES R05-A2、Phase2 Release、原単位と解析値は変更せず。仕様[MD](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)・[図版HTML](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.html)、[Issue #5](https://github.com/wyan60/LIT/issues/5)。**仕様・工程登録のみ、未実装**。
+
+
+### 2026-12-24 R07-L0 地図レイヤ資産監査実施
+共通地図レイヤ管理の先行工程R07-L0を実行。GEE β v13の主題12種・overlay3種を、前日Library保全済LIT-AE R04-A3 v0.7とLIT-ES R05-A2 v0.1の**ZIP実体**に照合。AEの景観PNG3枚、元10m i32のOriginalFine15/GISFine15/Z01_Z03_mismatch/Z03、ESのES16 GH50/75画像とZ03境界を確認。AE/ESのZ03チェック・主題opacityは既存。H27土地利用・地形・相対LST・制度系の表示画像は両Viewer ZIPにないため、GEE元アセットをそのまま移植済みとせずHOLD。公開可能監査ZIP`LIT-P6-MAP-LAYERS-001_v0.2_20261224_PUBLIC.zip`（10488 bytes SHA `719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608`）の16レイヤ台帳・入力SHA/静的検査・図版報告をLibrary `/LIT_R07_Private/`へ保存し、再取得原バイト一致。GitHub [図版技術報告](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.1/TECHNICAL_REPORT_JA.html)。**L0監査PASS／L1共通UI・L2参照追加は未着手**。現行Viewer/原データ不変更。
