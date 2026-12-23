@@ -1,0 +1,50 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R05-A2 原単位来歴 read-only Viewer</title><style>body{max-width:1170px;margin:26px auto;padding:0 24px;font:14px/1.7 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;color:#273747}h1{color:#17496d}figure{border:1px solid #cbd5e1;padding:12px;border-radius:12px}svg{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:16px}</style></head><body><h1>R05-A2：原単位・根拠（読取専用）</h1><p><strong>コード／データ回帰PASS、Private Library保存PASS、実Mac Chrome未検収</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300"><rect width="1080" height="300" rx="14" fill="#f8fafc"/><g font-family="Arial,'Noto Sans JP',sans-serif" text-anchor="middle"><rect x="20" y="25" width="307" height="109" rx="12" stroke="#2563eb" fill="#dbeafe"/><text x="174" y="58" font-size="20" font-weight="bold" fill="#1e40af">既存 LIT-ES / A05</text><text x="174" y="85" font-size="16" fill="#1e40af">Z03 / GH50 / GH75</text><text x="174" y="110" font-size="15" fill="#1e40af">12指標 / 27変種</text><rect x="385" y="25" width="307" height="109" rx="12" stroke="#16a34a" fill="#dcfce7"/><text x="538" y="58" font-size="20" font-weight="bold" fill="#166534">R05-A2 読取専用</text><text x="538" y="85" font-size="16" fill="#166534">指標→原単位ID→来歴</text><text x="538" y="110" font-size="15" fill="#166534">分母・適用範囲・原典</text><rect x="750" y="25" width="307" height="109" rx="12" stroke="#d97706" fill="#fef3c7"/><text x="904" y="58" font-size="20" font-weight="bold" fill="#92400e">UNVERIFIED</text><text x="904" y="85" font-size="16" fill="#92400e">A05行の実使用value_id</text><text x="904" y="110" font-size="15" fill="#92400e">科学的承認なし</text><path d="M327 80H385M692 80H750" stroke="#64748b" stroke-width="2.5"/><rect x="149" y="185" width="786" height="87" rx="12" stroke="#7c3aed" fill="#ede9fe"/><text x="542" y="218" font-size="21" font-weight="bold" fill="#5b21b6">A05評価値と原単位DBは変更しない</text><text x="542" y="247" font-size="15" fill="#5b21b6">Static/ZIP/Library PASS ｜ Mac実ブラウザ検収HOLD</text></g></svg></figure><pre># R05-A2 v0.1 原単位・評価来歴の読取専用Viewer
+
+2026-12-23｜**STATIC_AND_PRIVATE_ARCHIVE_PASS / MAC_BROWSER_HOLD / DIRECTOR_GATE**
+
+## 目的とデータ契約
+LIT-ES A05成功Viewerに「原単位・根拠（読取専用）」を追加。地図選択セル、Z03またはGH50/GH75同質ポリゴン、評価指標12・変種27をそのまま引き継ぐ。上流評価成果（A02/A03/PR03訂正/A04/K14）、原単位ID、基準登録件数、単位と分母、注意・科学的承認状態、元GitHub証拠リンクを表示する。A05実評価の数値、状態、シナリオを更新しない。
+
+元のA05最終行には`value_id/rule_id/run_id`が埋め込まれていないため、**27変種すべてA05実使用原単位ID=UNVERIFIED**と表示する。A03に明示されたIDは「上流設定ID」であり最終値の実使用確証ではない。EN04 baseline登録0件とK18u研究候補249件、K19算術45件（41一致/1不一致/3保留）を区別する。係数DB書込・科学的承認・地域移転の自動採用は行わない。
+
+## 構成と保全
+- 元Mac成功版 `LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip` を派生元とし、正式Phase2 Releaseや既存R03実働版を不変更で保存。
+- `lit-es-viewer/index.html` に表示領域、`src/provenance_core.mjs`（純粋な27変種契約）、`src/provenance_panel.mjs`（DOM表示）、`data/provenance_readonly_v0.1.json`（R05-A1確認済メタデータ）を追加。
+- `src/evaluation_panel.mjs`の表示関数からread-onlyレンダーを呼び、A05選択と同期。元A05計算関数・元payloadは改変しない。
+- 元成功版の非管理ファイルを除く36件のうち32件バイト同一、4件はREADME/HTML/evaluation_panel/CSSの派生変更。
+- ローカルに表示する個別baseline値は**7つの登録例のみ**。45件全行はGitHub元CSVリンクで確認可能。表示している例の値を「A05実使用値」と呼ばない。
+
+## 静的受入
+| テスト | 結果 |
+|---|---|
+| R05 12指標と27変種のキー対応 | PASS |
+| A05実使用value_idは全27変種UNVERIFIED | PASS |
+| PR03訂正ID・EN04 baseline 0件・EC02感度仮説 | PASS |
+| R03 A05 27変種・12default・81 totals | PASS |
+| R02 108セル/GH50・GH75/Z03 | PASS |
+| 元Gridの11座標/1716格子 | PASS |
+| ESM JavaScript構文 | PASS |
+| 元A05 JSON.gzのバイト一致 | PASS |
+| ZIP内部44ファイルのSHA/サイズ・CRC、Library再取得byte一致 | PASS |
+| **Mac Chrome表示・リンク操作・評価単位切替** | **未実施、HOLD** |
+
+## 成果
+- 非公開ZIP：`LIT-P3-R05-A2-001_v0.1_20261223_PRIVATE.zip`、**2,438,124 bytes**、SHA256 `1da9f7f6194e0b7a69eb52b492a4968ab45000d7b2c20aede5944d8e284e3e53`。
+- ChatGPT Private Library `/LIT_R05_Private/Accepted_Prototypes/`へ保存後、raw再取得して完全byte一致、SHA・ZIP CRC PASS。
+- ZIP内に実働派生Viewer、元A05評価payload、診断メタデータ、テスト、PACKAGE_MANIFEST、MD＋図版入りHTML＋SVGがある。元ファイルを書き換えない。
+
+## Mac検収
+ZIPを旧版と別フォルダに展開し、最上位フォルダへ移動：
+```bash
+cd lit-es-viewer
+node tests/test_r05_provenance.mjs
+node tests/test_r03_eval.mjs
+node tests/test_r02_data.mjs
+node tests/test_grid.mjs
+cd ..
+python3 -m http.server 8784 --bind 127.0.0.1
+```
+Chrome `http://127.0.0.1:8784/lit-es-viewer/`。地図の有効セルを選択→A05評価パネルでPR-03・EN-04・EC-02等を選ぶ→下の「原単位・根拠」の表示を確認。GH50/GH75、Z03/ポリゴン切替、候補係数の警告、GitHub原典リンクを確認し研究責任者が検収。
+
+**この段階ではR05-A2はMacブラウザ検収待ち。R06は開始せず、独立Agent起動とも表現しない。**
+</pre></body></html>
