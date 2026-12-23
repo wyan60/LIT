@@ -227,3 +227,7 @@ DM02既決の5連動表現を再利用。LIT 1のAE景観15区分とLIT-ESの土
 
 ## P6-04 LIT-ES Viewer既存資産再利用監査 v0.1（2026-12-23）
 ES-M02-A02〜A06、A05統合評価ViewerテンプレートとRUN_MANIFEST、Master CatalogのASSET/DATASET/LOCATION登録を選択照合。A05は独立Canvas HTML Viewer（Z03/GH50/GH75・12指標27変種・クリック・診断状態）で、GitHub実コード参照確認。既存私有HTMLは過去のバイト一致登録あり、今回のPrivate Libraryバイト再取得とMac実ブラウザ描画は未実施。**LIT 1 Viewerの変更不要。LIT-ES専用ViewerへA05を第一REUSE候補**、原単位変更・シナリオUIはNEW、科学的承認はHOLD。[監査MD](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.html)・[SVG](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.svg)。
+
+
+## P6-04 LIT-ES Viewer 地図基盤設計 v0.3（2026-12-23）
+ユーザー判断：**LIT-ES ViewerはLIT 1の既存MapLibre Viewer機能（地図操作・クリック・Z03・Inspector等）をほぼ継承、基底地図はES土地利用景観16区分**。LIT 1のAE景観15区分はそのまま維持。A05 Canvas Viewerは主地図の土台ではなく12指標・比較・欠測など評価機能の参照実装に変更。先のA05第一Viewerベース提案を訂正（履歴保存）。A02のGH50/GH75は診断候補で未承認のまま、元GIS/係数/Viewerを不変。設計のみ、ブラウザ実装未実施。[MD](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.html)・[SVG](../specifications/LIT_Phase3_P6-04_ES_MapLibre_Inheritance_v0.3.svg)。
