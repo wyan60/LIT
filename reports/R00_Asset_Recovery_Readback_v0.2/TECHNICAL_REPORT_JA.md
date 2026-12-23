@@ -40,3 +40,10 @@
 - `wyan60/LIT/LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json`
 - `wyan60/LIT/LIT_Master_Catalog/ASSET_REGISTER.csv`、`LOCATION_REGISTER.csv`
 - `reports/R00_Asset_Recovery_Preflight_v0.1/`、55機能台帳と工程表
+
+
+## R00後続（2026-12-23）：Mac正式Release照合スクリプト準備
+実Macのバイトはこの環境から直接取得できないため、既存Releaseのハッシュ台帳・630ファイル・実装ソースとレポート候補を**読取専用で検査するPythonスクリプト**をGitHubへ保存した。
+- `R00_MAC_RELEASE_READONLY_AUDIT.py`、`R00_MAC_RELEASE_READONLY_RUNBOOK.md`
+- 公式Releaseへの書込み・サービス起動・API実行をしない。新しい外部証拠フォルダへJSONとSHAを出力する。
+- 現在の判定：`SCRIPT_PREPARED / MAC_EXECUTION_NOT_PERFORMED / R00_REVIEW_PENDING`。Mac実行ログがない間はR00完了としない。R01は着手しない。
