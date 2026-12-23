@@ -283,3 +283,7 @@ R00検収後、既存ES-M02-A02 16区分GH50/75ラスタとA05 Z03を再利用�
 
 ## R02 LIT-ES独立Viewer試作 v0.1（2026-12-23）
 研究責任者がR01を検収しR02着手。R01の土地利用景観16区分（GH50/GH75未承認）を接続した独立LIT-ES Viewerソースを作成。MapLibre GL JS 6.22.0参照、10m元属性による選択、Z03グリッド境界ON/OFF、16型凡例、2シナリオ切替、Inspector・座標・不透明度・fit、通信不能時の縮退画像表示を実装。Node 11 UTM対照/1716格子・108サンプルとデータ集計合格。ZIP 379339 bytes SHA `f140775ae05a757c30afb0ca665e033a2eddd4dc64a8e1dcbc3cf3585683f61c`、Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip`でbyte一致再読。資産ID `LIT-P3-ES-R02-VIEWER-001`を登録。**実ブラウザMapLibreの描画はChromium管理制限でHOLD、R02検収待ち。R03未着手。** [R02図版入りHTML](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/TECHNICAL_REPORT_JA.md)・[図版SVG](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/R02_VIEWER_ACCEPTANCE.svg)。
+
+
+## R02 v0.2 MapLibre ESM修正（2026-12-23）
+R02 v0.1 のMapLibre 6.22.0の旧UMD URLが誤りと判明し、v6 ESM/worker/CSSのローカル参照に変更したv0.2 BOOTSTRAPを作成。元Viewer・分類原本・Phase2正式Releaseは無変更。Node/分類/108地点等既存回帰PASS。非公開ZIP `LIT_ES_R02_Viewer_v0.2_BOOTSTRAP_PRIVATE.zip`（Library `/LIT_R02_Private/`、382168byte、SHA `d7217b4b817fd33788e1c7cc426c1fe54d972e7be52e0d3c8c55e9cca3c87f45`）の回読完全一致。npmアクセス不可のため配布ZIPにMapLibre本体は**未同梱**。Mac上でnpm packにより固定版を取得する別手順を同梱。Mac実ブラウザHOLD、R02検収待ち、R03未着手。[v0.2報告](../reports/R02_LIT_ES_MapLibre_Prototype_v0.2/TECHNICAL_REPORT_JA.html)。
