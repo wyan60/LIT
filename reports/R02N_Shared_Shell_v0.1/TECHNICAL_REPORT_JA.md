@@ -1,0 +1,58 @@
+# R02N 共通LITシェル＋独立Viewer切替 実装・検証報告 v0.1
+
+2026-12-23｜**SOURCE_STATIC_AND_HTTP_PASS / MAC_BROWSER_NAVIGATION_HOLD / RESEARCH_DIRECTOR_GATE**
+
+## 1. 研究責任者が確定した構成
+- **LIT**：軽量共通入口・ナビゲーション。
+- **LIT-AE**：旧LIT 1、GeoFM/AE景観15区分の既存Phase2 Local Research Edition。**正式Releaseは不変**。既存の起動済みHTTP URLへ通常リンクで遷移する。
+- **LIT-ES**：土地利用景観16区分（GH50/GH75未承認診断）を用いた独立Viewer。R02 v0.2.1のソースを新しいR02N専用パッケージ内に別コピーして使用。
+- AE15とES16の分類コード・選択状態・係数・シナリオを自動変換/同期しない。iframeや統合Canvas・共通巨大SPAを導入しない。
+- 第1段階は**同じブラウザの通常URL遷移**。LIT-ES画面には「LIT ›」入口リンクを追加。LIT-AEは原本変更を避けるため同リンクを注入せず、ブラウザ「戻る」で入口に戻る。将来共通ヘッダを両Viewerへ付ける可能性は別受入。
+
+## 2. 出力
+**Private Library正本**
+- `/LIT_R02N_Private/LIT_R02N_Shared_Shell_v0.1_PRIVATE.zip`
+- 390,922 bytes、SHA-256 `23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c`。
+- Libraryアップロード後、同じ原バイトを再取得し `cmp`でbyte一致、両SHA一致。ZIP CRC全件PASS、`R02N_PACKAGE_MANIFEST.json`の28ファイルについてサイズ・SHA完全一致。
+- `lit-shell/index.html`、`shell.css`、`shell.mjs`：共通入口。Viewerごとの説明と独立遷移リンク。
+- `lit-shell/config.json`：初期値`ae.url=http://127.0.0.1:8765/`、`es.url=./lit-es-viewer/`、個別分類名と版。**AE起動先は仮の既定値であり、利用者環境の実URLと照合して調整する**。
+- `lit-shell/lit-es-viewer/`：R02 v0.2.1試作を別コピーで保持し、表示名と「LIT共通入口へ戻る」リンクのみ追加。原本R02、Phase2 Release、ES-A02/A05原本は変更しない。
+- `lit-shell/verify_vendor.py`：既存で動作確認済みMapLibre6.22.0のvendorファイル3件をコピーした際、`RUNTIME_SHA256.json`とサイズ・SHAで一致するか検査。
+- `lit-shell/tests/test_shell.mjs`：分類体系を取り違えないリンク設定、ES戻り先URL、設定の静的構造を検証。
+
+**注意**：ZIPにMapLibre本体のmjs/worker/CSSは同梱していない。Macで既存R02のvendorをSHA検証付きでコピーするか、別コピーのインストーラで`npm pack maplibre-gl@6.22.0`を一度実行する。**完全オフライン配布版とはまだ呼ばない**。
+
+## 3. 実施した試験と限界
+
+| 対象 | 検査結果 |
+|---|---|
+| `node tests/test_shell.mjs` | PASS：AE/ESリンク設定、ES→入口、通常URL、iframeなし |
+| R02元Grid座標11fixture / 1716格子 | PASS |
+| R02 GH50/GH75・Z03 108固定サンプル | PASS：有効167245、GH50施設農業2121、GH75 1502、差619 |
+| shell/ESのES Modules構文 | PASS：`node --check` |
+| HTTPの7ページ・資産URL応答 | PASS：共通入口、config、JS、ES入口、ES JS、地図契約、画像の7件全て200 |
+| ZIP CRC・28構成ファイルSHA | PASS |
+| Private Library保存後のバイト一致 | PASS |
+| **MacでのLIT-AE接続とブラウザ戻る/進む/再読込** | **HOLD**：本環境から既存Macサーバーへ接続不可 |
+| **実MapLibre描画と本体vendor持込後の動作** | **HOLD**：旧R02のMac実描画は別工程で確認済みだが、本R02Nの実ブラウザ試験はまだ未実施 |
+
+静的テストやHTTP200は実ブラウザでの操作結果と異なる。確認できていないものをPASSに含めない。
+
+## 4. Mac実ブラウザ検収手順
+
+1. 新しい作業フォルダにZIPを展開し、`lit-shell/`へ移動。**既存Releaseの中に置かない**。
+2. `lit-es-viewer/vendor/`へ、すでにMacで動作実績のあるR02 v0.2.1の `maplibre-gl.mjs`、`maplibre-gl-worker.mjs`、`maplibre-gl.css`、`RUNTIME_SHA256.json` の4ファイルを**コピー**する（旧ディレクトリは変更しない）。または `python3 lit-es-viewer/install_local_maplibre.py` を一回だけ実行する。
+3. `python3 verify_vendor.py` と `node tests/test_shell.mjs` を実行してPASSを確認。
+4. `python3 -m http.server 8767 --bind 127.0.0.1`、Chromeで `http://127.0.0.1:8767/` を開く。
+5. **LIT-ES**：入口→ES Viewer→地図起動・セル表示→「LIT ›」で入口へ戻る。URL直接入力、戻る・進む、リロードを確認。
+6. **LIT-AE**：旧Releaseの既存HTTPサーバーを別途起動。接続先の実URLが8765でなければ `config.json` の `ae.url` を変更（旧Releaseのファイルは編集しない）。入口→AE→ブラウザ戻るで入口へ復帰できることを確認。
+7. Chrome Consoleに異常がないこと、AE15とES16が別々の分類として表示されていることを確認。ネット遮断による完全オフライン試験は独立ゲート。
+
+## 5. 工程状態・判断
+- **R02N**：SOURCE_STATIC_AND_HTTP_PASS / MAC_BROWSER_NAVIGATION_HOLD / DIRECTOR_ACCEPTANCE_PENDING
+- **R03**：NOT_STARTED。R02Nの研究責任者検収前に開始しない。
+- **R02**：旧R02の独立Viewer実地図表示はユーザーMac画面で確認済み（全操作回帰は継続事項）。
+- **GH50/GH75・原単位の科学的採用**：従来どおりHOLD。
+
+## 6. 根拠
+`specifications/LIT_Cross_Phase_Specification_v0.8.md`、`specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.md`、`reports/R02_LIT_ES_MapLibre_Prototype_v0.2.1/TECHNICAL_REPORT_JA.md`、既存Master Catalog。
