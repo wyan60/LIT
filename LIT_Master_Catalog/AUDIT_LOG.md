@@ -440,3 +440,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーMac Chromeの8765画面で正式Phase2 ViewerのAE景観5/10/15分類、地域カルテ、Z03が確認できた。ESは8766。AEクリックの誤接続はポート/リンク設定の是正で解消したとユーザー報告。
 - 要望：AE左上ブランド表示を`LIT`→`LIT-AE`。旧Release原本は上書きせず、シェル用派生版に適用する。戻る進むの個別動作ログと表示名の実ブラウザ回読が未了。
 - R02N=`MAC_AE_ES_ROUTING_PASS__HISTORY_AND_AE_BRANDING_PENDING__DIRECTOR_GATE`。R03未着手。
+
+
+## 2026-12-23 R03 A05地図選択評価連動
+- ユーザーのR03着手許可を受け、既存R02N Viewerの別コピーへA05元評価payloadを読み取り専用接続。原数値・状態の上書き/再計算なし。10mセル→Z03/同質景観ポリゴンIDで評価値を参照する構成。
+- 27変種、12基準項目、81合計、31Z03・7255 GH50・7264 GH75、A05 Z03 gridをR02と173262全件、両polygon gridをA02元TIFF各173262全件照合PASS。Node選択/座標/分類回帰・ローカルHTTP8URL・ZIP CRC/内部34SHA PASS。
+- Private Library `/LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip` 1,949,846bytes、SHA 500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a。Library再取得バイト一致。GitHub R03 MD/HTML/SVG登録、ASSET/LOCATION/DATASET/工程台帳更新。
+- R03：STATIC_PASS／MAC_Browser_UI_PENDING。科学承認GH50/75と原単位はHOLD、既存AE Release・R02N旧版は不変。研究責任者検収まで次の工程開始なし。
