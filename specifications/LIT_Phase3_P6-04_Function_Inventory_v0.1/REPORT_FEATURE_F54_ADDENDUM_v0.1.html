@@ -1,0 +1,26 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>P6-04 F54 レポート機能継承追補</title><style>body{max-width:1080px;margin:30px auto;padding:0 24px;color:#263648;font:15px/1.65 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif}h1{color:#173f71}figure{border:1px solid #cbd5e1;border-radius:10px;padding:12px}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:15px}figcaption{font-size:12px;color:#64748b}</style></head><body><h1>F54：GEE版レポートの継承漏れ候補</h1><p>2026-12-23｜既存実コード調査と棚卸し訂正</p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 290" width="990" height="290"><rect width="990" height="290" rx="12" fill="#f8fafc"/><g text-anchor="middle" font-family="Arial,'Noto Sans JP',sans-serif"><rect x="18" y="22" width="290" height="92" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="163" y="52" font-size="18" font-weight="bold" fill="#1e40af">GEE Explorer β v13</text><text x="163" y="77" font-size="14" fill="#1e40af">Z03レポート・CSV生成</text><text x="163" y="99" font-size="12" fill="#1e40af">印刷HTMLは独立部品</text><rect x="348" y="22" width="290" height="92" rx="10" fill="#fee2e2" stroke="#dc2626"/><text x="493" y="52" font-size="18" font-weight="bold" fill="#991b1b">LIT 1 現行Viewer</text><text x="493" y="77" font-size="14" fill="#991b1b">07f1のレポート機能未確認</text><text x="493" y="99" font-size="12" fill="#991b1b">最終Releaseの確認が必要</text><rect x="678" y="22" width="294" height="92" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="825" y="52" font-size="18" font-weight="bold" fill="#166534">LIT-ES 独立Viewer</text><text x="825" y="77" font-size="14" fill="#166534">ES16・12指標・シナリオ</text><text x="825" y="99" font-size="12" fill="#166534">ES専用レポートを追加</text><path d="M308 70H348 M638 70H678" stroke="#64748b" stroke-width="2" fill="none"/><rect x="155" y="169" width="680" height="88" rx="11" fill="#fef3c7" stroke="#d97706"/><text x="495" y="199" font-size="20" font-weight="bold" fill="#92400e">F54 RECOVER：地域レポート生成・CSV・印刷</text><text x="495" y="225" font-size="14" fill="#92400e">LIT1の欠落確認 → 既存資産回収 → ES16用データ契約で再利用</text><text x="495" y="245" font-size="12" fill="#92400e">正式Releaseと実ブラウザは未検証、既存正本は不変</text><path d="M493 114V169" stroke="#64748b" stroke-width="2" fill="none"/></g></svg><figcaption>確認済みGEE実装、現行LIT1の回収確認、ES専用再利用の境界。</figcaption></figure><h2>検証・判断全文</h2><pre># P6-04 棚卸し追補 F54：GEE版レポート機能の継承漏れ候補
+2026-12-23｜実GEEコード・採用記録・印刷HTML・Phase2受入範囲を照合
+
+## 発見と訂正
+ユーザーが現在のLIT 1 Viewerを確認し「GEE版にあったレポート機能が見えない」と指摘。従前の53項目機能比較表は小地域カルテや技術報告を記録したが、**ユーザー向けのレポート生成・CSV出力・印刷**を独立機能として数えていなかった。F54を追記して54項目とした。元53機能版の技術報告は履歴として残す。
+
+## GEE版の実装を確認
+- `wyan60/note/C_series_geofm_japan/LIT_Landscape_Intelligence_Toolkit/LIT-P1_GEE_Beta/LIT-P1-06_Explorer/scripts/LIT-P1-06b_Explorer_Beta_v13.js`：`buildReportWorkspace()`、`レポートを作成`ボタン、`Z03`小地域、5/10/15分類レベル選択、景観構成・85指標・地域構造を参照するレポート、出力CSV群。ソースGit blob `a6b72e3fc3ac39edf94fa6b30252b3a254a08811`。
+- `LIT-P1-06_Explorer/reports/LIT-P1-06b_Explorer_Beta_Acceptance_v13.md`：小地域レポート・CSV維持と明記。ただしCSVダウンロード回帰確認は未完。v13暫定採用、完全受入ではない。
+- `LIT-P1-06_Explorer/reports/LIT-P1-06b_Report_Print_v04.html`：小地域レポート `LIT_Z03_Report_v04`のJSON/GeoJSONをブラウザで読み、景観構成等・地図画像をA4で印刷する独立HTML。Git blob `6694a57710e968e3b1595368b4861aaad1d00a44`。GEE版採用記録ではPDF印刷のExplorer統合は延期と明記。独立HTMLが存在することと統合済/ユーザー受入を区別する。
+- **適用範囲**：GEE版のレポート対象はZ03小地域のROI内部分。全域や任意領域の同等レポートが実装済みとは言わない。
+
+## 現在のLIT 1への移植状態
+- Phase2 `ENV-07f1` MapLibre Viewer生成v1.1の`main.js`を回読：地図/分類/Z03/10m選択/Inspector/座標/opacity/fitは存在するが、レポート生成ボタン、CSV/PDF出力に対応する実装は確認されない。
+- ただしPhase2 `ENV-07f2`固定地域カルテ統合UI、`ENV-07f3`任意領域統合UI、最終正式Release内部の実コードは今回のGitHub照会だけでは直接読めていない。**したがって、正式LIT 1で「完全未実装」とまでは断定しない**。ユーザー現行Viewerの目視と07f1ソースからの「継承漏れ疑い」を受け入れ、Release実体を確認する。
+- 技術報告HTML/ZIPを残す「研究記録生成」と、Viewer利用者が地域を選んで出す「レポート機能」は異なる。後者の欠落を前者で埋め合わせたとみなさない。
+
+## 再利用決定
+F54 `RECOVER`。以前の53件 `FUNCTION_COMPARISON_REGISTER_v0.1.csv`を54機能へ追記。
+1. **LIT 1**：GEEの`buildReportWorkspace()`、レポートデータ構造、CSV出力、印刷HTMLを回収。まず最終Release内の類似機能と現行Viewerの不足分を正確に比較し、最小移植で回復する（既存Viewer正本への直接上書き禁止）。
+2. **LIT-ES**：MapLibreを継承して土地利用景観16区分をベース地図とする。レポート・CSV・印刷のUI/フォーマットは共通コンポーネント候補。ただしESはZ03/ES16型・同質景観ポリゴン、12評価指標・係数/シナリオ/Runの別データ契約を持つ。GEEの85指標レポートを名称だけ変えて流用しない。
+3. **HOLD**：GEEのPDF印刷がExplorer本体に統合されていたとする認定、Phase2最終Release内のレポート機能の不在の確定、ES16の正式分類基準/係数の承認、レポート自動生成とAI解釈の実動作。
+
+## 修正後の全体像
+LIT 1で **マップ/選択 → 地域・景観カルテ → レポート → CSV・印刷** を継承すべき研究成果の流れとして明示。LIT-ESは **ES16地図 → 空間評価/原単位/シナリオ → ESレポート/エビデンス** に拡張する。LIT1とESは独立Viewer、UI部品は必要時共有。
+</pre></body></html>
