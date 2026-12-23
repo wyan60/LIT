@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>EN03 Pilot K1 v0.2</title><style>body{max-width:1080px;margin:30px auto;padding:0 24px;font:15px/1.65 -apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif;color:#283747}h1{color:#173e68}h2{border-bottom:1px solid #cbd5e1;padding-bottom:6px;margin-top:28px}figure{background:#f8fafc;border:1px solid #cbd5e1;padding:12px;border-radius:10px}svg{width:100%;height:auto}figcaption{font-size:12px;color:#64748b}</style></head><body><h1>P6-03 Pilot K1 v0.2 — EN-03 Mission-aware read-only packet</h1>
+<p>2026-12-23｜コード・試験スイート作成、静的確認済み／Python実行未検証</p>
+
+<h2>目的と変更</h2>
+<p>v0.1の登録資産構造照合を、実際に呼び出せるPython CLIの設計・ソースコードへ進めた。入力は現行INDICATOR_CATALOG、COEFFICIENT_VALUE_REGISTER_BASELINE、125m改訂候補判断JSON、研究Context。出力はMission・原単位・警告・代替案・適用モード・根拠SHA・人間判断を含むJSON説明パケット。未承認の正式利用・125mの数値計算と置換は常に拒否。既存値・DB・凍結結果は読み取り専用。</p>
+
+<h2>保存資産</h2>
+<p>- `en03_mission_packet.py`：Python標準ライブラリのみ使用の読取専用CLI・関数packet。</p>
+<p>- `test_en03_mission_packet.py`：隔離fixtureに対する11件の想定ユニットテスト。</p>
+<p>- `CHECK_RESULT.json`：静的構造確認・未実行制約。</p>
+<p>- `TECHNICAL_REPORT_JA.html`：図版入り本報告、SVG図版はHTMLに内包。</p>
+<p>- `EN03_PACKET_FLOW.svg`：図版原本。</p>
+
+<h2>入力例</h2>
+<p>```json</p>
+<p>{"indicator_id":"EN-03","target_year":2015,"site_id":"fujisawa","mode":"EXPLORATORY","question":"2015年世帯数と2023年CO₂原単位を組み合わせてよいか"}</p>
+<p>```</p>
+<p>既存ファイルの絶対パスを指定して実行:</p>
+<p>```bash</p>
+<p>python3 en03_mission_packet.py --indicator /path/INDICATOR_CATALOG.csv --coefficient /path/COEFFICIENT_VALUE_REGISTER_BASELINE.csv --mesh /path/EN03_125M_REVISION_CANDIDATE.json --context /path/context.json</p>
+<p>python3 test_en03_mission_packet.py</p>
+<p>```</p>
+<p>`--context`に合成値を使う場合は実運用の承認ではない。</p>
+
+<h2>設計された説明</h2>
+<p>- 2023年関東甲信原単位2.38 t-CO₂/世帯/年、対象2015年との年差。</p>
+<p>- 県・広域係数は藤沢市直接測定ではない。</p>
+<p>- 主世帯/一般世帯/総世帯は同義と仮定しない。</p>
+<p>- 2015小地域評価は既存診断。2015/2020年125m原資料は参照可だがGIS派生・計算置換はHOLD。</p>
+<p>- REFERENCEは参照のみ。EXPLORATORYは既存診断参照のみ。CONDITIONAL・APPROVED_FOR_SCOPEの指定も、このPilotは承認証拠を検証できないため正式適用へ昇格させずEXPLORATORYへ安全に制限する。</p>
+<p>- 数値再計算、AIモデル呼び出し、Knowledge Coreへの書込み、公式承認は実装しない。</p>
+
+<h2>検証</h2>
+<p>- v0.1ではGitHub原典4件による10/10構造照合済み。</p>
+<p>- v0.2ではGitHubに保存したPythonコードと原典台帳について**静的11/11項目**（CLI、単位確認、HOLD、承認禁則、実台帳の存在等）を確認。</p>
+<p>- 一方、GitHub raw取得のDNS障害により、作成したPythonを同一実行環境に取り込めず、**Pythonユニットテストは未実行**。11件の実行合格を主張しない。</p>
+<p>- 実Mac SQLite、実Viewer、実AI、125m原ZIP・GIS変換、原典の独立精度検証は未実施。</p>
+<p>- 新規コードは既存のDM02 Pilot A–Dを変更せず、将来のAdapter接続を想定する。</p>
+
+<h2>次の受入ゲート</h2>
+<p>1. 保存済みGitHubのPythonソースを実Mac/一時環境に配置し、`python3 test_en03_mission_packet.py`を実行してexit 0と出力を記録。</p>
+<p>2. GitHubの現行CSV/JSON原本を読み取り専用で入力し、パケットの値・ID・3種以上の不整合警告・125m HOLDを回読。</p>
+<p>3. Phase2 Knowledge Core SQLiteの実体・SHAを確認して、既存DM02 Pilot A–DへAdapter経由接続。</p>
+<p>4. 実ブラウザ5連動表現テストはその後。科学的採用・正式係数更新は別ゲート。</p>
+
+<h2>実施しない変更</h2>
+<p>元LIT-ES v1.0-rc1、係数45件、K18u候補249件、EN03 A08/EV01、125m原本・HOLD、既存Knowledge Core SQLiteの変更なし。</p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260"><style>text{font-family:Arial,'Noto Sans JP',sans-serif;fill:#243649} .a{font-size:17px;font-weight:bold}.b{font-size:13px}</style><rect x="1" y="1" width="958" height="258" rx="12" fill="#f8fafc" stroke="#cbd5e1"/><rect x="22" y="36" width="258" height="137" rx="9" fill="#dbeafe" stroke="#3b82f6"/><text x="151" y="65" text-anchor="middle" class="a">既存正本／参照</text><text x="151" y="93" text-anchor="middle" class="b">指標登録・原単位値</text><text x="151" y="116" text-anchor="middle" class="b">125m候補・HOLD決定</text><text x="151" y="139" text-anchor="middle" class="b">研究Context</text><rect x="352" y="36" width="258" height="137" rx="9" fill="#eee7ff" stroke="#8b5cf6"/><text x="481" y="65" text-anchor="middle" class="a">EN03 Mission Packet</text><text x="481" y="93" text-anchor="middle" class="b">候補とIDの接続</text><text x="481" y="116" text-anchor="middle" class="b">年次・地域・世帯定義の警告</text><text x="481" y="139" text-anchor="middle" class="b">適用モードの安全な制限</text><rect x="682" y="36" width="258" height="137" rx="9" fill="#dcfce7" stroke="#16a34a"/><text x="811" y="65" text-anchor="middle" class="a">説明JSON</text><text x="811" y="93" text-anchor="middle" class="b">Mission・根拠SHA・代替案</text><text x="811" y="116" text-anchor="middle" class="b">人間判断 pending</text><text x="811" y="139" text-anchor="middle" class="b">125m正式置換なし</text><g stroke="#64748b" stroke-width="2"><path d="M280 104H352 M610 104H682"/></g><text x="481" y="210" text-anchor="middle" font-size="15" font-weight="bold">実装範囲：読み取り専用・計算なし・AIモデルなし</text><text x="481" y="237" text-anchor="middle" font-size="13">Pythonテスト実行・Mac実DB・Viewer接続は未検証</text></svg><figcaption>図1 EN-03 Mission Packet接続図。実装境界とHOLDを示す模式図。</figcaption></figure></body></html>
