@@ -279,3 +279,7 @@ R00を継続し、Mac正式Releaseを元ファイル改変なしで確認する�
 
 ## R01 LIT-ES ES16 MapLibre用診断地図データ v0.1.2（2026-12-23）
 R00検収後、既存ES-M02-A02 16区分GH50/75ラスタとA05 Z03を再利用し、LIT-ESの10m分類属性（431×402 uint16）・Web Mercator表示PNG（1073×1007）・16型凡例・地図契約・108地点試験値を再計算なしで構築。施設農業候補160=GH50 2121セル/GH75 1502セル、差619セル、16型全部`UNAPPROVED_16_CLASS`。非公開ZIPはLibrary `/LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip`、336994 byte、SHA `f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009`、再読バイト一致。資産ID `LIT-P3-ES-R01-MAP-001`、ASSET/LOCATION/DATASET登録済。**R01静的PASS、実ブラウザと科学的採用はHOLD、R02未着手、検収待ち**。[R01 MD](../reports/R01_ES16_Map_Delivery_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R01_ES16_Map_Delivery_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R01_ES16_Map_Delivery_v0.1/R01_MAP_DATA_ARCHITECTURE.svg)。
+
+
+## R02 LIT-ES独立Viewer試作 v0.1（2026-12-23）
+研究責任者がR01を検収しR02着手。R01の土地利用景観16区分（GH50/GH75未承認）を接続した独立LIT-ES Viewerソースを作成。MapLibre GL JS 6.22.0参照、10m元属性による選択、Z03グリッド境界ON/OFF、16型凡例、2シナリオ切替、Inspector・座標・不透明度・fit、通信不能時の縮退画像表示を実装。Node 11 UTM対照/1716格子・108サンプルとデータ集計合格。ZIP 379339 bytes SHA `f140775ae05a757c30afb0ca665e033a2eddd4dc64a8e1dcbc3cf3585683f61c`、Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip`でbyte一致再読。資産ID `LIT-P3-ES-R02-VIEWER-001`を登録。**実ブラウザMapLibreの描画はChromium管理制限でHOLD、R02検収待ち。R03未着手。** [R02図版入りHTML](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/TECHNICAL_REPORT_JA.md)・[図版SVG](../reports/R02_LIT_ES_MapLibre_Prototype_v0.1/R02_VIEWER_ACCEPTANCE.svg)。
