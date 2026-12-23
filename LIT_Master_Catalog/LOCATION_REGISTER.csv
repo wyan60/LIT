@@ -131,3 +131,5 @@ LIT-P3-R04-GEOM-001,ChatGPT Library,/LIT_R04_Private/Geometry_Audits/LIT-P3-R04-
 LIT-P3-R04-GEOM-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R04_A3_Geometry_Alignment_Audit_v0.1,public_MD_HTML_SVG_technical_report,source_projection_validation
 LIT-P3-R05-A1-001,ChatGPT Library,/LIT_R05_Private/LIT-P3-R05-A1-001_v0.1_20261223_PUBLIC.zip,public_metadata_crosswalk_readonly_contract_and_reports,sha256_31abe7f180d4034ff649ad4be2427b2a6ed9f77a66f21d736fdcc89bea64987f_byte_equal
 LIT-P3-R05-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R05_A1_Coefficient_Provenance_Audit_v0.1,public_MD_HTML_SVG_evidence_report,git_readback_pending
+LIT-P3-R05-A1-001,ChatGPT Library,/LIT_R05_Private/LIT-P3-R05-A1-001_v0.2_20261223_PUBLIC.zip,public_delta_audit_A03_explicit_ids_K19_evidence,sha256_d8bf0dcf09dac840057a012b98fd7d0ee1341785b83e0e4ea6f67996e912bedd_byte_equal
+LIT-P3-R05-A1-001,GitHub,https://github.com/wyan60/LIT/tree/main/reports/R05_A1_Coefficient_Provenance_Audit_v0.2,public_MD_HTML_SVG_CSV,readback_verified
