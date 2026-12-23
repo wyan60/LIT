@@ -88,3 +88,5 @@ LIT-ES-M02-EV-DM01-001-D05,LIT-ES-M02-EV-DM01-001,25原図版・4原報告・総
 LIT-ES-R01-D01,LIT-P3-ES-R01-MAP-001,GH50-GH75土地利用景観16区分元10m uint16 bin,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::class16_*.bin,static_grid_pass_unapproved_16_class
 LIT-ES-R01-D02,LIT-P3-ES-R01-MAP-001,GH50-GH75 MapLibre用EPSG3857 RGBA PNG,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::landscape16_*.png,static_render_1073x1007_browser_hold
 LIT-ES-R01-D03,LIT-P3-ES-R01-MAP-001,Z03 10m属性・16型凡例・地図表示契約,Private Library /LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip::map_contract.json,z03_valid_mask_and_16_legend_pass
+LIT-ES-R02-D01,LIT-P3-ES-R02-VIEWER-001,ES16 MapLibre試作用10m属性とRGBA画像,Private Library /LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip::lit-es-viewer/data,static_mask_and_sample_pass_browser_hold
+LIT-ES-R02-D02,LIT-P3-ES-R02-VIEWER-001,Grid帰属Z03表示用geoJSON,Private Library /LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip::lit-es-viewer/data/z03_grid_boundary.geojson,31_valid_zone_codes_43_polygon_parts_grid_derived
