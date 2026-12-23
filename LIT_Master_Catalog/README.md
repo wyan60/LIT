@@ -243,3 +243,7 @@ Phase2の正式Release承認、07f1 MapLibre実コード/ブラウザ受入、Re
 
 ### P6-04 F54/F55 分離（2026-12-23）
 研究責任者の追加確認：GEE版ではPDFを作れず保留にした。小地域レポート生成・CSVとは別機能としてF55 PDF出力（NEW_HOLD）を追加。F54レポート・CSV（RECOVER）と分離し**比較台帳55件**。印刷HTML v04は独立部品、統合・成功は未確認。[比較台帳](../specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/FUNCTION_COMPARISON_REGISTER_v0.1.csv)。
+
+
+## LIT Phase3-6 次期開発工程表 v1.0（2026-12-23）
+LIT 1既存MapLibre/AE景観15を保全、LIT-ES独立MapLibre/土地利用景観16を実装する二系統開発を55機能台帳で統括。工程R00〜R11（12工程）、優先順位P0→P3、依存・成果・受入ゲートを管理。最優先R00はPhase2正式Release 07f2/07f3/実APIとPrivate Library A02 GIS/A05 Viewerの回収・照合。ES初期実動作M1=R00→R01→R02→R03、LIT1 GEE Z03レポート/CSV回復R04は並行。A05 Canvasは評価部品、GEE PDFはF55として別ゲート、科学/分類/係数HOLD尊重。工程と工期は提案であり開始/完了していない。[詳細MD](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_v1.0.md)・[図版入りHTML](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_v1.0.html)・[工程CSV](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/STAGE_REGISTER.csv)・[依存図SVG](../roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/ROADMAP_DEPENDENCIES.svg)。
