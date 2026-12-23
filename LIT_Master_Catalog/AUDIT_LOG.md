@@ -337,3 +337,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - GitHubソース照合：07f1 MapLibre生成実コード、ブラウザ7項目受入、正式Phase2 v1.0限定受入、技術報告II–IVの数値演算、ES A02/A05/A06マニフェストとA05 Viewer実コード。設計仕様と実装/受入を峻別。
 - 53件CSV台帳でREUSE（ソース/方法/部品）、RECOVER（未回読のrelease/Private Library）、UPDATE（ES16へ変更）、NEW、HOLDに分類。A05 Canvasは地図ベースにせず評価UIを回収。07f2/07f3/正式APIは未直接照合でRECOVER優先。
 - 成果：specifications/LIT_Phase3_P6-04_Function_Inventory_v0.1/{FUNCTION_COMPARISON_REGISTER_v0.1.csv,LIT1_ES_FUNCTION_AUDIT_v0.1.md,LIT1_ES_FUNCTION_AUDIT_v0.1.html,FUNCTION_ARCHITECTURE.svg}。既存正本は無変更。
+
+
+## 2026-12-23 P6-04 機能比較台帳 F54（GEEレポート出力）追記
+- GEE Explorer β v13 `buildReportWorkspace`にZ03小地域レポート・CSV、別HTML `LIT-P1-06b_Report_Print_v04.html`にA4印刷UIを実コードで確認。採用記録はPDF印刷統合延期、CSVダウンロード回帰試験未完を明記。
+- Phase2 07f1 MapLibreには該当UIを見いだせず、07f2/07f3・最終Release全実装は未回読。ユーザー目視所見を継承漏れ候補として記録、完全不在は未断定。
+- `FUNCTION_COMPARISON_REGISTER_v0.1.csv` 54件へF54 RECOVER追加、図版HTML・MD・SVG追補。既存コード・DB不変。
