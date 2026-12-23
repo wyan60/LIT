@@ -429,3 +429,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R02Nユーザー着手承認。LIT入口の新規HTML/CSS/JS・設定、R02 v0.2.1を別コピーしたES Viewerに入口リンクを追加。既存LIT-AE正式Release本体、ES A02/A05原本に書き込みなし。AEサーバーの暫定既定URLは127.0.0.1:8765、実起動は未確認。
 - NodeシェルURL/ルート、R02の11座標/1716格子・108地点検証、JS構文合格。ローカルHTTP 7 URLs 200、ZIP CRC・manifest 28ファイルSHA/サイズPASS。
 - 私用ZIP 390922 byte SHA 23d3157c28874f2183c2262a27f0ee927cc7d6aa43b6de9daf6e1de0a6d1669c、Library `/LIT_R02N_Private/` へ保存し原バイト比較・SHA一致で回読。公開GitHubにMD・図版HTML・SVG登録、ASSET/LOCATION_REGISTERと工程台帳更新。MapLibre本体vendorは未同梱、Mac browser history/AE direct起動未確認。R02N検収待ち、R03未開始。
+
+
+## 2026-12-23 R02N Mac Chrome共通入口・ES表示確認
+- ユーザー提示3画面：`8766/`独立ES(MapLibre/Inspector表示)、`8767/`共通シェル(AE15/ES16カード)、`8767/lit-es-viewer/`R02N同梱ES(MapLibre/16区分/Z03/戻りリンク表示)。ブラウザ実表示PASS。
+- 未検証：AEリンク先8765の実起動、LIT戻りリンク実クリック、ブラウザ戻る/進む/再読込。Screenshotから機能試験合格を推定しない。R03未着手。画面原本は公開GitHubに転載していない。
