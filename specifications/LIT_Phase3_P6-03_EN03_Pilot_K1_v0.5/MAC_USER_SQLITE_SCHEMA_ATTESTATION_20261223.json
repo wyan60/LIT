@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-23",
+  "stage": "P6-03 K1 v0.5 Mac acceptance step 2",
+  "evidence_type": "user_reported_terminal_output",
+  "database": "~/LIT_Environment_Backup/ENV-07c5_20261217_204548_8Dr0i2/lit_fujisawa_knowledge.sqlite",
+  "sqlite_integrity_check": "ok",
+  "tables": {
+    "class_dictionary": 30,
+    "indicator_dictionary": 85,
+    "class_indicator_candidate": 1275,
+    "source_document": 4
+  },
+  "sha_unchanged": true,
+  "judgment": "PASS_REPORTED_SQLITE_INTEGRITY_SCHEMA_NONDESTRUCTIVE",
+  "qualifications": [
+    "User-reported run, not directly executed on Mac by assistant",
+    "Counts indicate registered records, not independently approved semantic claims",
+    "DM02 Pilot B lookup and real selected context not yet tested"
+  ],
+  "writes_to_original_database": false
+}
