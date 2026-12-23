@@ -664,3 +664,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 27変種の上流ソースはA02(5)/A03(8)/PR03訂正(1)/A04環境(3)/K14(3)/K18u候補(7)。コードでA05のA03旧PR03排除と訂正版上書き、EC02 3/5/7%数値仮説、EN04 Q1/median/Q3とCO2欠測、EN03 Z03のみを確認。A03 config15件ID存在とK19既存312系譜リンクを混同せず、A05最終結果行の`value_id`欠損＝行単位実使用値証明HOLD。
 - 公開可能な監査ZIP 19011bytes SHA `e001eea57b6c855a41514ed4cf3464f50f48db328ab18cc1feb91a703e4aa771`（メタCSV・実コード監査・MD/図版HTML/SVG・manifest）、Private Libraryに保存し同一原バイトを再取得、完全一致/CRC/SHA PASS。GitHub報告v0.3/27行台帳とASSET/LOCATION/STAGE更新・回読。
 - **R05-A1上流経路コード監査PASS、完結した個別原単位lineageは未達。R05-A2と科学承認は未着手。研究責任者判断で停止。**
+
+
+## 2026-12-23 R05-A2原単位来歴read-only Viewer作成（Mac検収待ち）
+- ユーザー「はい」によりR05-A1の技術的区切り検収を受入、次小工程R05-A2開始。Private Libraryに受入保存済みLIT-ES成功版の実バイトZIPとR05-A1の27変種上流追跡CSVを再利用。Phase2正式Release、元ES UI、係数DB/A05本体は変更なし。
+- LIT-ES評価パネル直下に「原単位・根拠（読取専用）」を追加。係数ID、元台帳登録数、単位、原単位/評価の各分母、上流Source、研究候補と学術未承認の警告、公開原典・移転/K19のリンクを表示。A05行の実使用value_idは全27件UNVERIFIED。登録例7行は本採用値と誤解されないよう分離、EN04 baseline0件も明示。
+- 新R05 Node(12/27 IDと全27未確認)、元R03 A05(27/12/81)、R02データ(108)、元grid(11fixture/1716) PASS。JS構文PASS、元A05 gzip byte一致、元32構成ファイルbyte一致。ZIP `LIT-P3-R05-A2-001_v0.1_20261223_PRIVATE.zip` 2438124bytes SHA `1da9f7f6194e0b7a69eb52b492a4968ab45000d7b2c20aede5944d8e284e3e53`。内部44ファイル個別SHA+ZIP CRC、Library `/LIT_R05_Private/Accepted_Prototypes/`から再取得完全byte一致PASS。
+- GitHub報告MD/図版HTML/SVG、ASSET/LOCATION/工程台帳を登録。**実Mac Chrome表示とGH50/GH75切替の操作・リンクはHOLD、R06は未開始**。外部独立Agentの起動ではない。
