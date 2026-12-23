@@ -223,3 +223,7 @@ DM02既決の5連動表現を再利用。LIT 1のAE景観15区分とLIT-ESの土
 
 ## P6-04 二Viewer構成 v0.2（2026-12-23 ユーザー承認）
 **LIT 1 ViewerはAE景観15区分を基盤とした既存Viewerをそのまま継承、LIT-ES Viewerは土地利用景観16区分を基盤とした独立Viewerとして追加。** 一画面統合・常時同期は必要ない。Data/Knowledge/Computation、Catalog/Run、Context契約などの共通機能は必要範囲のみ共有し、応用固有の分類・UI・係数・評価規則は分離する。以前のP6-04 Context v0.1の単一Viewer前提を本決定で改訂、旧版保持。P6-04 Selection Adapter v0.1は任意互換部品とし既存LIT 1 Viewerへの必須組込ではない。[決定MD](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.html)・[SVG原図](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.svg)。実ES Viewer組込・実ブラウザ試験は未実施。
+
+
+## P6-04 LIT-ES Viewer既存資産再利用監査 v0.1（2026-12-23）
+ES-M02-A02〜A06、A05統合評価ViewerテンプレートとRUN_MANIFEST、Master CatalogのASSET/DATASET/LOCATION登録を選択照合。A05は独立Canvas HTML Viewer（Z03/GH50/GH75・12指標27変種・クリック・診断状態）で、GitHub実コード参照確認。既存私有HTMLは過去のバイト一致登録あり、今回のPrivate Libraryバイト再取得とMac実ブラウザ描画は未実施。**LIT 1 Viewerの変更不要。LIT-ES専用ViewerへA05を第一REUSE候補**、原単位変更・シナリオUIはNEW、科学的承認はHOLD。[監査MD](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.html)・[SVG](../specifications/LIT_Phase3_P6-04_ES_Viewer_Reuse_Audit_v0.1.svg)。
