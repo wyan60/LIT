@@ -560,3 +560,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - `Z03_1..32.json`にGEE6出力相当の実テーブル6種が32地区すべて固定行数・期待列完全一致。85指標2635行×32地区=84320行の`N_valid+N_missing=N_class`を全件確認し不一致0。Z03=3は有効格子0でも表行数を維持。
 - 元GEE CSVのダウンロード/原サービスとの値等価性、API現稼働、PDF、研究上の科学認証は**未検証**。R04-A2は未開始。
 - `LIT-P3-R04-A1-001_v0.1_20261223_PUBLIC.zip` 19711 byte SHA `47e6867a34a51b7661daf5fd5e7861e6672964b42fbe974b7c9071bbe26ffdb3`（監査コード＋3CSV＋source map/報告＋図版＋run manifest）をLibrary `/LIT_R04_Private/`へ保存、再取得完全バイト一致/CRC/内部11 SHA PASS。ASSET・LOCATION・工程台帳更新、GitHub図版HTML/Markdown/SVG登録。R04は`A1_32ZONE_6SERIES_84320_PASS__A2_NOT_STARTED__DIRECTOR_GATE`で停止。
+
+
+## 2026-12-23 R04-A2 Z03レポート派生Viewer実装・私用アーカイブ
+- ユーザー「go」によりA1技術検収、R04-A2着手。Phase2 LIT-AE成功UI v0.3(47files)から46元ファイルbyte不変、index.htmlのみ派生リンク追記、新規report/ HTML/CSS/JSを追加。旧正式Releaseおよび元UI ZIPは非変更。
+- 保存済みZ03全32地区の6系列行数/列および84320指標データをNode純関数テストで検証。UTF-8 BOM、CSV quoting、NULL≠0の確認、JS構文PASS。9実ファイル存在PASS。ローカルHTTPへのアクセスは本実行環境では拒否されるためHTTP200やChromium動作をPASSとしない。
+- R04-A2 PRIVATE ZIP 3481474 bytes、SHA `975f465880eb9f4ed6c4664381168b12c9c646548b0008b2553cd54979cbdf79`、55 ZIP members / 内部54ファイルmanifest SHAとCRC一致。Library`/LIT_R04_Private/Accepted_Prototypes/`へ保存し原バイト再取得、完全一致・SHA PASS。ASSET/LOCATION_REGISTERと工程台帳更新、図版HTML/Markdown/SVG報告保存。
+- 今後のユーザーMac検収：8775/report/で実画面、Z03=7/3、AE5/10/15、6CSVの実保存、地区切抜き地図との差分・未承認情報確認。R04完了やPDF成功を主張せず、R04-A3/R05は未着手。
