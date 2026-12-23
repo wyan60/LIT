@@ -260,3 +260,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ネットワーク制約を避け、GitHubの本体ソースとGit blob SHA一致の隔離配置コードをPython実行。合成fixtureによる11/11ユニットテストPASS。
 - テスト用スクリプトは再構成版であり、GitHub版のテストファイルとはblob SHA不一致。したがってGitHub上のテストスクリプトそのものの実行受入とは区別する。
 - 結果は仕様フォルダのPYTHON_EXECUTION_RECEIPT_v0.2.jsonに保存。Mac本体Knowledge/Viewer/AI/元125mには未接続。既存資産・正式データの変更なし。
+
+
+## 2026-12-23 P6-03 EN03 Pilot K1 v0.3
+- 既存DM02 Pilot B/C、EN03 v0.2本体コードとP6-02、P6-03仕様を選択参照。既存のclass_indicator_candidate（景観候補）をEN03原単位適用の証拠とみなさず、別正本のまま説明パケットで結ぶAdapterを新規作成。
+- Python合成SQLite/APIスタブ試験11/11 PASS。GitHubコード・試験コードのGit blob SHAは実行コピーと同一。既存DM02実関数・Mac Knowledge SQLite/Viewer/AIは未実行。正式承認や125m計算なし。成果は specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.3/ に保存。
