@@ -327,3 +327,7 @@ R03は研究責任者「go」による技術検収（GH75原本データ照合PA
 
 ### LIT-AE v0.3成功版：Mac実体アーカイブ作成PASS（2026-12-23）
 研究責任者Macで`~/Downloads/archive_verified_ui.py`を実行し`UI_ARCHIVE_READBACK_PASS`を確認。**47ファイル**の成功版を`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`へ保存。ZIP SHA-256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`、別置き`.sha256`あり。元ソースフォルダは前後ハッシュ一致。ASSET/LOCATION台帳へユーザー実機検査として登録。**Library/Driveへの複製・回読は未完**。実体確認なしに別拠点保存済みとしない。LIT-ES成功版Macスナップショットの同等検証も別途必要。
+
+
+### 実働UIの別拠点保全・第2段階（2026-12-23）
+AE v0.3 47ファイルMac ZIP SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe` はMacでPASS済み。ただしこのチャット/LibraryへZIP実バイトがまだ届いていないため、遠隔SHA/Library保存は保留。ES実働版のアーカイブ用読み取り専用スクリプト `archive_working_lit_es_ui.py` を準備し、保存済ソースfixtureでZIP/内部SHA/元フォルダ不変の模擬PASS。現Mac実行未了。新資産ID `LIT-P3-UI-ES-001` を割当、ES archiveの実名は `LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`。実体確認後にLOCATION登録。古い成功版削除禁止。
