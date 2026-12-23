@@ -362,3 +362,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 P6-04 共通シェルと名称決定
 - 第4案：共通LIT入口・ナビゲーション＋独立LIT-AE（旧LIT 1）/LIT-ES Viewerを正式採用。初期は通常URL遷移、座標Context受け渡しは後続。
 - 設計MD・図版HTML・SVG保存。roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0 のR02N追加（13工程）・追補。旧資産ID/ソース/正式Release不変、実ブラウザ未受入。
+
+
+## 2026-12-23 横断システム開発仕様 v0.8改訂
+- v0.7の原文条項を保持した新規版v0.8を作成。D76–D89のLITシェル・LIT-AE/ES・分類・MapLibre継承・レポート・部分共有・受入を追加、P6-T13–20受入ゲート、55機能/13工程への紐づけ。
+- 保存：specifications/LIT_Cross_Phase_Specification_v0.8.md/.html、LIT_Cross_Phase_Specification_v0.8_architecture.svg。実ブラウザ/ES16科学承認/再計算は未実施。Phase2原資料や現行Viewerを上書きしていない。
