@@ -411,3 +411,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ### 2026-12-23 LIT-ES 6モジュールとGH50/GH75の画面整理案
 ユーザーが表示名辞書の工程予定、GH50/GH75二択の主画面過密、将来の`ES概要／ES構成／ES地域特性／ES地域比較／レポート／AIに聞く`構成を議題とした。A02実測はGH50 2121セル(21.21ha)、GH75 1502セル(15.02ha)、差619セル(6.19ha)=全167245格子0.37%、ただしGH50施設農業格子約29.2%。形態ポリゴン7255/7264の差9。UIでGH50を代表表示候補としGH75を詳細設定・感度分析に移すが、分類閾値の科学的採用は保留、二系統のデータ・Run保存。R07にES構成・特性・比較を既存A06/EVから接続し、R08で辞書全面適用とESレポート、R09根拠付きAI、R10総合検収を計画。設計[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.html)、[Issue #4](https://github.com/wyan60/LIT/issues/4)。既存Viewerを変更していない。
+
+
+### LIT-ES Z03地域選択はLIT-AE方式を継承（2026-12-23）
+LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z03）、地図fit・地域カルテ同期・全域復帰の操作と同じ仕組みを採用。R07冒頭で実コードのイベント契約を確認後、ES独立のZ03評価状態・6モジュールContextに接続する。GH感度・正式採否は別管理。仕様[MD](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.md)/[図版HTML](../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.2/DESIGN_NOTE.html)、Issue #4。設計登録のみで元Viewerは不変更。
