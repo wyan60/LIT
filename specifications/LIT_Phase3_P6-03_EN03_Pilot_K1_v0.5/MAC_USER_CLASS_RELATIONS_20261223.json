@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-23",
+  "stage": "K1-v0.5",
+  "verification": "user_reported_mac_readonly_sql_query",
+  "class_dictionary": {
+    "major": 5,
+    "small": 10,
+    "fine": 15
+  },
+  "metric_count": 85,
+  "relation_count": 1275,
+  "relation_status": {
+    "unverified_candidate": 1275
+  },
+  "observed_hierarchy": {
+    "major": {
+      "class_id": 3,
+      "label": "畑作系景観"
+    },
+    "small": {
+      "class_id": 2,
+      "parent_id": 3,
+      "label": "平坦畑作・道路混在"
+    },
+    "fine": {
+      "class_id": 22,
+      "parent_id": 2,
+      "label": "施設・道路混在型畑作"
+    }
+  },
+  "version_note": "Knowledge Core 15 fine classes; ES 16 landscape classes require explicit versioned crosswalk, not identity",
+  "limitations": [
+    "No real Viewer cell selected",
+    "No Pilot B function invocation yet",
+    "Not proof that class-indicator relations are verified"
+  ],
+  "db_write": false
+}
