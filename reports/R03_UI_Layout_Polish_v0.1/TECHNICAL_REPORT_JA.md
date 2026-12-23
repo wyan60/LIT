@@ -65,3 +65,7 @@ Chromeで `http://127.0.0.1:8770/lit-es-viewer/`。左側「地図設定」直�
 ## 2026-12-23 UI改訂版のMac表示検収：両Viewer合格
 研究責任者がChrome `127.0.0.1:8774` の画面を提示した。LIT-AEヘッダー、景観地図直下の全域に戻るボタン、AE景観5区分の地図、地域カルテ、Z03表示を直接確認。`8771/lit-es-viewer/` のES版も地図設定直下に全域に戻るを表示確認済み。
 **判定：両ViewerのUI配置をVISUAL_PASS**。旧Phase2正式Releaseの改変はしておらず、AE表示変更は別の派生版のみ。なお、既存ボタンの実操作によるfit動作、GH選択・A05評価回帰などは本スクリーンショット単独では確認していない。v0.3生成時にはコピー済み `index.html` の書込権限が不足し修正を要した経緯を保持する。新規成果の命名はARTIFACT_NAMING_POLICY v1.0を適用。
+
+
+## 2026-12-23 LIT-AE v0.3実機成功版・原ファイル保存
+ユーザーMac端末で`UI_ARCHIVE_READBACK_PASS`を確認。実働派生版の**47ファイル**を`~/LIT/LIT_Archives/LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`として保存（ZIP SHA256 `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`）。実行スクリプトは元フォルダ前後SHA不変とアーカイブ回読を検査。これは**Macローカル保存成功**であり、独立拠点Library/Driveへの実バイト複製は未実施。古い版やPhase2正式Releaseを削除・上書きしない。
