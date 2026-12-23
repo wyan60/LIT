@@ -351,3 +351,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 
 ## 2026-12-23 ES-M02-A01 凍結成果の読取専用再確認
 - 起動時規程・凍結判断・現行manifest・再利用工程を回読。Library原本ZIP、v0.8.0 ZIP、DM01 HTMLの現物SHA256を登録値と再照合し3/3一致。ZIP CRC 2/2、DBF 13,882行・ROSEN_K文字型10桁・PRJなし、HTML内PNG 3/3原本一致。藤沢市公開仕様・全国地価マップの利用留意事項を再確認。Viewer旧コードの送出はv0.1地図中心、v0.2選択格子属性。実Mac・実ブラウザ・撮影中心実測・正式単位・権利・距離閾値は未確認。A02の並列評価を再利用し新規GIS演算なし。凍結判断に従いA01単独の再実行を終了する方針。[回読再確認記録](../LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A01_DM01_closeout_v1.0/RECHECK_RECEIPT_20261223.json)（登録コミット 76cb7b0ff26bb30f24eeba43dffab12a9adc26d8）。
+
+
+## 2026-12-23 LIT Phase3-6 次期開発工程表 v1.0
+- 起動時README/MANAGEMENT_POLICY参照、55機能F01–F55、P6-04 Viewer v0.3、ES-A02/A05既存マニフェストを前提に工程R00〜R11を設計。
+- LIT1保全/レポート回収とLIT-ES独立Viewer開発の二系統、共通バックエンドを選択共有。最優先R00は正式Release/API/Private ES資産の実体回収。ES16 MapLibre→A05指標連動を初期M1とし、係数/シナリオ/知識/レポート/PDFは段階ゲート。
+- GitHub正本保存：roadmaps/LIT_Phase3_P6_Integrated_Development_Roadmap_v1.0/{ROADMAP_v1.0.md,ROADMAP_v1.0.html,ROADMAP_DEPENDENCIES.svg,STAGE_REGISTER.csv}。着手・日程・技術合格・科学的承認は未宣言。既存コード/データ不変。
