@@ -46,4 +46,4 @@ LIT-P3-R02N-SHELL-001,LIT共通シェルと独立LIT-AE/ES Viewer切替,Phase3-P
 LIT-P3-ES-R03-A05-001,LIT-ES R03 A05 12指標27変種の地図連動Viewer,Phase3-P6,R03-v0.1,static_data_regression_pass_mac_browser_pending,library_bytes_1949846_sha500456a7981d913674b9dd6db6b7ac510f32dcdb4d1a33e07f7cecf3fd5a4c9a
 LIT-P3-UI-001,LIT-AE・LIT-ES左パネルUI配置改善派生版,Phase3-P6,R03-UI-v0.1,static_regression_pass_browser_hold,Private_Library_zip_SHA_0f5975657b9e84163f8dd6178e24ef3ed308f165978c11ba410487bb9f2ac127
 LIT-P3-UI-001-AE03,LIT-AE成功UI派生版47ファイルMac保存,Phase3-P6,v0.3,Mac_archive_pass_remote_copy_pending,user_terminal_47files_SHA_cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe
-LIT-P3-UI-ES-001,LIT-ES UI改善のMac実働成功版保全,Phase3-P6,v0.1,Mac_capture_pending,archive_script_fixture_PASS_real_Mac_readback_not_done
+LIT-P3-UI-ES-001,LIT-ES UI改善のMac実働成功版保全,Phase3-P6,v0.1,Mac_37_files_archive_pass_private_Library_pending,user_terminal_ES_ARCHIVE_READBACK_PASS_SHA_5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be
