@@ -703,3 +703,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ES情報設計v0.2（AE方式Z03選択）とv0.3（Knowledge Core共有、ES相関・比較）を版別にASSETとLOCATIONへ登録、v0.1履歴保存。表示名39候補はproposal。Issue #4の範囲をv0.3の6モジュール案へ改訂。GH50はUI代表候補のみで科学的未承認。
 - DM02系の11資産IDがASSETに存在する一方、同じIDのLOCATION行はない。ファイル欠如ではなく**所在索引不足**としてOPEN_ISSUES `P6-CATALOG-I01`へ登録。古い登録の広範囲置換・原本削除・計算再実行は行わない。
 - 公開GitHubの監査報告 `reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.md`、図版HTMLとSVGを保存・回読し、資産ID `LIT-P6-CAT-AUDIT-001`をASSET/LOCATIONに追記。**Catalog整合：主要成果PASS／DM02所在11件HOLD／Mac・Drive全件再hashは対象外**。
+
+
+## 2026-12-24 P6共通Mapレイヤ管理の設計採用・工程登録
+- ユーザーはLIT-AE/ES双方のZ03境界チェックを折畳み地図レイヤ管理へ発展させ、他のGIS参照レイヤも選択重ね合わせ可能にする方針を採用。GEE β v13実コードで主題12種・overlay 3種・透過調整が実装されていたことを確認（ローカル移植状況の確定ではない）。
+- 共通仕様`specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/`のMarkdown・図版HTML・SVGを保存。独立AE5/10/15・ES16、Z03地域選択、GH分類閾値、元A05評価と係数の意味を保全。R07-L0で実データ所在/ライセンス/CRS監査、L1で共通UI、L2で利用可能な参照レイヤ追加。R08報告・R10回帰検証。
+- ROADMAP_v1.0.mdへ追加、R07工程行のdeliverables/acceptanceを拡張（statusはNOT_STARTEDのまま）。ASSET/LOCATION/OPEN_ISSUESへLIT-P6-MAP-LAYERS-001/P6-MAP-LAYERS-I01を登録し、[Issue #5](https://github.com/wyan60/LIT/issues/5)作成。元Viewer、元データ、Phase2 Releaseは変更せず。科学・利用許諾が未確認のレイヤはHOLD。
