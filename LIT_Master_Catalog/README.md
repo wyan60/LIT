@@ -219,3 +219,7 @@ DM02既決の5連動表現を再利用。LIT 1のAE景観15区分とLIT-ESの土
 
 ## P6-04 Selection Context Adapter v0.1（2026-12-23）
 既存Phase2 MapLibre Viewer v1.1（note repository, ENV-07f1）のクリック→cellAt→select経路を照合し、10mセル選択から共通研究Contextを作るpure JS Moduleを新規作成。クリック点とセル中心を分離、AE15はLIT 1用と明記、ES16の無根拠な自動変換を禁止。Node.js合成15/15 PASS、GitHub source/test blob SHA照合。実Viewer組込み・ブラウザクリック・ES16 Crosswalk・5連動表現は未実施。[コード](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/selection_context.mjs)・[テスト](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/test_selection_context.mjs)・[MD](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/TECHNICAL_REPORT_JA.html)・[受入記録](../specifications/LIT_Phase3_P6-04_Selection_Adapter_v0.1/RUN_RECEIPT.json)。
+
+
+## P6-04 二Viewer構成 v0.2（2026-12-23 ユーザー承認）
+**LIT 1 ViewerはAE景観15区分を基盤とした既存Viewerをそのまま継承、LIT-ES Viewerは土地利用景観16区分を基盤とした独立Viewerとして追加。** 一画面統合・常時同期は必要ない。Data/Knowledge/Computation、Catalog/Run、Context契約などの共通機能は必要範囲のみ共有し、応用固有の分類・UI・係数・評価規則は分離する。以前のP6-04 Context v0.1の単一Viewer前提を本決定で改訂、旧版保持。P6-04 Selection Adapter v0.1は任意互換部品とし既存LIT 1 Viewerへの必須組込ではない。[決定MD](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.md)・[図版HTML](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.html)・[SVG原図](../specifications/LIT_Phase3_P6-04_Two_Viewer_Architecture_v0.2.svg)。実ES Viewer組込・実ブラウザ試験は未実施。
