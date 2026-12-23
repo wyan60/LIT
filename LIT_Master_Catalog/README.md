@@ -171,3 +171,7 @@ P6-02 Agentic Coefficient IntelligenceとDM02共通研究Contextを接続する�
 
 ## P6-03 Pilot K1：EN-03原単位・KG構造照合（2026-12-23）
 EN03 2.38 t-CO₂/世帯/年（2023関東甲信）と2015小地域・2015/2020 125m原資料の時空間・母集団不整合を既存登録から照合。読取専用構造確認10/10 PASS、正式適用・125m派生・AI/Viewer連動はHOLD。新規原単位計算なし。 [技術報告MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/EN03_KG_FLOW.svg)・[判定JSON](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.1/CHECK_RESULT.json)。
+
+
+## P6-03 EN03 Pilot K1 v0.2（2026-12-23）
+EN03原単位Missionと2015/2020 125m候補の柔軟な参照・警告・HOLDをJSONパケットで返す読取専用Python CLIと隔離テスト11件を保存。GitHub回読・静的11チェックはPASS、実Pythonテストは環境のraw GitHub DNS障害で未実行/HOLD。Mac Knowledge DB・Viewer・AI・GIS再計算なし。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/en03_mission_packet.py)・[試験コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/test_en03_mission_packet.py)・[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/TECHNICAL_REPORT_JA.md)・[HTML図版](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/TECHNICAL_REPORT_JA.html)・[検証結果](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/CHECK_RESULT.json)。
