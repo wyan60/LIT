@@ -175,3 +175,7 @@ EN03 2.38 t-CO₂/世帯/年（2023関東甲信）と2015小地域・2015/2020 1
 
 ## P6-03 EN03 Pilot K1 v0.2（2026-12-23）
 EN03原単位Missionと2015/2020 125m候補の柔軟な参照・警告・HOLDをJSONパケットで返す読取専用Python CLIと隔離テスト11件を保存。GitHub回読・静的11チェックはPASS、実Pythonテストは環境のraw GitHub DNS障害で未実行/HOLD。Mac Knowledge DB・Viewer・AI・GIS再計算なし。[コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/en03_mission_packet.py)・[試験コード](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/test_en03_mission_packet.py)・[MD](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/TECHNICAL_REPORT_JA.md)・[HTML図版](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/TECHNICAL_REPORT_JA.html)・[検証結果](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/CHECK_RESULT.json)。
+
+
+### P6-03 EN03 K1 v0.2 Python隔離実行追補（2026-12-23）
+本体ソースのGit blob SHA一致を確認した再配置コードに対し、合成fixtureを用いたPython11/11テストPASS。テストスクリプトは再構成した同等版でありGitHub原本とのバイト一致は未確認。Mac Knowledge SQLite、実CSV/JSON入力によるCLI、実Viewer/AIの接続はHOLD。[実行受領](../specifications/LIT_Phase3_P6-03_EN03_Pilot_K1_v0.2/PYTHON_EXECUTION_RECEIPT_v0.2.json)。旧CHECK_RESULT.jsonは実行前の履歴として維持。
