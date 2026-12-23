@@ -359,3 +359,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.2 右側地域カルテの「レポート」タブ（2026-12-23）
 ユーザーのUI設計判断により、地図はLIT-AEのメイン機能として維持し、最上部の「地図・景観探索／レポート・出力」二択を削除。「レポート」の名称で、右側地域カルテの概要・景観構成・隣接構造・パッチ・地域特性と同列に追加。元R04-A3 v0.1、AE正式Release、AE成功版UIは保全。既存レポート85指標/6CSV・32地区の元JSONは改変なし。NodeのHTML構造・レポートソース・CSV整合PASS。private ZIP `LIT-P3-R04-A3-001_v0.2_20261223_PRIVATE.zip` (3,490,801bytes SHA `6f216f298f9f08ac9238290b570053ae2e8788fae4669458f5b18a2430b0a145`)、ZIP CRC/57ファイルSHA・Library再取得byte一致PASS。Macで実際の右パネル切替、レポート内CSV、地図/カルテへの復帰は未検収。[図版入り技術報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.2/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 v0.3 レポート別タブ表示（2026-12-23）
+ユーザー実画面で右カルテの「レポート」タブ表示PASS。研究責任者判断により、**レポート詳細は右パネル内ではなく別ブラウザタブ/ウィンドウ**で開くよう修正。既存地図とInspectorは元タブで保持、現在Z03・AE5/10/15選択を`./report/?zone=..&level=..&autoload=1`経由で新タブに渡す。元の6CSVと85指標Adapterを再利用。R04-A3 v0.2、AE成功v0.3、Phase2正式Release不変。Node検査2件/CSV 32地区×6系列84320指標、ESM構文・ZIP CRC/内部57SHA PASS。成果`LIT-P3-R04-A3-001_v0.3_20261223_PRIVATE.zip` 3490093 bytes SHA `4036c58eace135c6e687984afc9b0cbde276f35deb11d58835d2e67da4adec90`をPrivate Libraryへ保存・再取得byte一致。**Mac実ブラウザの別タブ起動とCSV実保存は未検収、R05未着手**。[R04-A3 v0.3報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.3/TECHNICAL_REPORT_JA.html)。
