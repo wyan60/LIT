@@ -423,3 +423,7 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### Phase3-6 Master Catalog棚卸し v0.1（2026-12-23）
 [棚卸し監査の図版入りHTML](../reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.html)・[Markdown](../reports/P6_Catalog_Inventory_Audit_20261223_v0.1/AUDIT_REPORT.md)を保存。R04-A3 v0.7表示/幾何PASS、R05-A2 PR05実Mac表示PASS（GH75等はHOLD）、R02N AE命名PASS・履歴回帰HOLD、R10依存にR02N/R04、ES情報設計v0.2/v0.3のAsset/Location版別登録を確認・修正。39表示名は提案段階、GH50科学的閾値未承認。カタログ登録段階の版別資産行64・固有ID54、所在141、課題56、工程13。監査報告自身の登録後は各資産・所在が+1。DM02の11資産IDには個別Location行がなく、`P6-CATALOG-I01`で所在の段階的照合を保留。Mac・Driveの全実体SHAを今回再実行したものではない。
+
+
+### LIT-AE/ES共通「地図レイヤ」管理 v0.1（2026-12-24）
+研究責任者が両ViewerのZ03境界単独チェックを「地図レイヤ」折畳み＋主題1種類選択＋重ね合わせ複数ON/OFF＋不透明度へ拡張する設計を採用。GEE P1-06b Explorer β v13実ソースに12主題・Z03境界、分類修正、Z01/Z03差の3重ね合わせとopacityを確認。ただしローカルに12レイヤ全部が既存するとは未確認。R07-L0資産/権利/原座標/版監査→R07-L1 AE/ES派生共通UI→R07-L2参照レイヤ段階追加。R08報告・R10ブラウザ検収。Z03地域選択とレイヤ表示は別機能、GH50/GH75は分類シナリオなので単なるlayer checkboxにしない。元AE R04-A3 v0.7、ES R05-A2、Phase2 Release、原単位と解析値は変更せず。仕様[MD](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)・[図版HTML](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.html)、[Issue #5](https://github.com/wyan60/LIT/issues/5)。**仕様・工程登録のみ、未実装**。
