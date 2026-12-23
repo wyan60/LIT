@@ -407,3 +407,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 11件UTM対照、1716格子座標往復、108地点の分類/Z03、16型・167245セル・GH差619セル、JS構文、ZIP CRC/内部18件SHA照合PASS。
 - Library `/LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip` 379339byte SHA f140775ae05a757c30afb0ca665e033a2eddd4dc64a8e1dcbc3cf3585683f61c、再取得と原ZIP byte一致。ASSET/LOCATION/DATASET登録。
 - Chromium環境制限でHTTP/file URLがERR_BLOCKED_BY_ADMINISTRATOR、MapLibre runtime CDNにもアクセスできずブラウザ描画未受入。R02は静的PASS、ユーザーMac実ブラウザ検収待ち、R03未開始。既存LIT-AE Release非変更。
+
+
+## 2026-12-23 R02 v0.2 ESM修正
+- 旧R02 v0.1の`maplibre-gl@6.22.0/dist/maplibre-gl.js`（v6では廃止済UMD）を原因として特定。公式移行ガイドを確認し、ローカルESM `.mjs`＋worker＋CSS方式に変更。
+- v0.2 BOOTSTRAP ZIP 382168byte SHA d7217b4b817fd33788e1c7cc426c1fe54d972e7be52e0d3c8c55e9cca3c87f45、Library保存・再取得バイト一致、内部20ファイルSHA・CRC合格。Node静的回帰PASS。
+- npm registry到達不可により本体JS/Worker/CSSはパッケージ**未同梱**。Macで別途一度だけ公式固定npm版を取得して初めて完全オフラインViewerとなる。ブラウザ未受入。R02は検収HOLD、R03未着手。旧Release無変更。
