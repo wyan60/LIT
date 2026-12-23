@@ -387,3 +387,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ### R04-A3 v0.7 表示・座標系の検収PASS（2026-12-23）
 研究責任者が現状維持を明示的に承認。AE景観内部カラー・周辺グレーのレポート表示、EPSG:32654の10m分析格子とEPSG:3857の画像表示による約0.9204°の方向差を正常として受入。**変更なし**（EPSG:2451への変更・画像回転・セル追加・カラーテーブル追加なし）。工程台帳はA3_V07_DIRECTOR_ACCEPTED__GEOMETRY_ACCEPTEDとし、印刷・CSVの全件回帰はR10へ継承。科学的承認とは区別。
+
+
+## R05-A1原単位・評価来歴第一段階監査（2026-12-23）
+研究責任者のgoを受けR05-A1の源泉監査を実行。GitHub指標12、登録原単位45（candidate38/legacy7）、研究候補249（通常研究候補164/標本不足68/年次差5/定義未確認12）、移転プロファイル12を実ファイルから照合。元Private A05 payload ZIP SHA `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f`を実読みし、27変種/12基準/3系列/全域81を確認。EN-04に直接対応するbaseline値0件。**指標ID接続のみPASS、具体的な使用value_id/rule/source/runは未立証でHOLD**、R05-A2は未開始。監査ZIP `LIT-P3-R05-A1-001_v0.1_20261223_PUBLIC.zip`（SHA `31abe7f180d4034ff649ad4be2427b2a6ed9f77a66f21d736fdcc89bea64987f`）をPrivate Library `/LIT_R05_Private/`へ保存・再取得byte一致。GitHub [図版入り監査報告](../reports/R05_A1_Coefficient_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.html)。独立Agentの外部起動ではなく当チャットの読取専用調査として実行、研究責任者ゲートで停止。
