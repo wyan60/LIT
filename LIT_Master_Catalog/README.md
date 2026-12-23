@@ -275,3 +275,7 @@ R00を継続し、Mac正式Releaseを元ファイル改変なしで確認する�
 
 ### R00 Mac正式Release検証PASS（2026-12-23、研究責任者端末ログ）
 保存済みread-only監査スクリプトを実Macで実行。R00 verdict PASS、正式manifest一致、630ファイル、629 SHA件照合失敗0、Viewer候補23、API候補14、レポート候補0。ユーザー提示の端末ログに基づく技術確認で、生成JSON全文の直接回読は未実施。R00は研究責任者最終検収待ち、R01未着手。[R00第2次報告](../reports/R00_Asset_Recovery_Readback_v0.2/TECHNICAL_REPORT_JA.md)。
+
+
+## R01 LIT-ES ES16 MapLibre用診断地図データ v0.1.2（2026-12-23）
+R00検収後、既存ES-M02-A02 16区分GH50/75ラスタとA05 Z03を再利用し、LIT-ESの10m分類属性（431×402 uint16）・Web Mercator表示PNG（1073×1007）・16型凡例・地図契約・108地点試験値を再計算なしで構築。施設農業候補160=GH50 2121セル/GH75 1502セル、差619セル、16型全部`UNAPPROVED_16_CLASS`。非公開ZIPはLibrary `/LIT_R01_Private/LIT_ES_R01_ES16_diagnostic_map_v0.1.2_PRIVATE.zip`、336994 byte、SHA `f7818fc14f429540cdf021c5b59d0bfe5c9d0e3b4f34d028ecc6d9bb84eb2009`、再読バイト一致。資産ID `LIT-P3-ES-R01-MAP-001`、ASSET/LOCATION/DATASET登録済。**R01静的PASS、実ブラウザと科学的採用はHOLD、R02未着手、検収待ち**。[R01 MD](../reports/R01_ES16_Map_Delivery_v0.1/TECHNICAL_REPORT_JA.md)・[図版HTML](../reports/R01_ES16_Map_Delivery_v0.1/TECHNICAL_REPORT_JA.html)・[SVG](../reports/R01_ES16_Map_Delivery_v0.1/R01_MAP_DATA_ARCHITECTURE.svg)。
