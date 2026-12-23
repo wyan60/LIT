@@ -343,3 +343,7 @@ Mac成功版ZIP `LIT-P3-UI-001_v0.3_20261223_PRIVATE.zip`（47ファイル、ZIP
 
 ### LIT-AE・LIT-ES UI実働版の二拠点バックアップ完了（2026-12-23）
 ユーザーがMacで作成したLIT-ES成功版`LIT-P3-UI-ES-001_v0.1_20261223_PRIVATE.zip`を実バイト回収（2,421,958 bytes、37収録ファイル＋manifest、38 ZIP member）。ユーザーの`.sha256`と一致する`5c475f9744526236136050c8d73d4a79a08415d07cace7ee9b6297c954a095be`を再計算し、ZIP CRC・manifest全37件のサイズと個別SHAがPASS。非公開Library`/LIT_UI_Private/Accepted_MAC_Archives/`へ保存し、再取得の完全バイト一致・SHA・CRCを再確認。**LIT-AE（47ファイル）とLIT-ES（37ファイル）双方ともMacおよびPrivate Libraryの二拠点保存・回読PASS。** 今回の保存は研究用UI動作状態の保全であり、すべてのブラウザ操作・科学的指標値の最終承認ではない。旧Phase2 Release・既存ローカルフォルダは不変更。
+
+
+## R04-A1 GEE Z03レポート既存データ実査（2026-12-23）
+R04-A1の工程限定調査を現チャットで実行。LIT-AE成功版47ファイルZIP（Private Library SHA `cd2d9441a3e7e1fcf9c59dea0215a67e74e57eed3c5d8c0a3dbeb8c923647bbe`）の`data/regions/Z03_1..32.json`を直接読み、**32地域×6系列の行数・元GEE期待列すべて一致**。85指標84320行の`N_valid+N_missing=N_class`は不一致0。Z03=3有効格子0を保持。再計算せず既存JSONでR04-A2の薄いレポートAdapterが可能と判定。公開可能な監査パッケージ`LIT-P3-R04-A1-001_v0.1_20261223_PUBLIC.zip`（19711 byte、SHA `47e6867a34a51b7661daf5fd5e7861e6672964b42fbe974b7c9071bbe26ffdb3`）をLibrary `/LIT_R04_Private/`に保存・バイト再読・ZIP CRC/内部SHA PASS。GitHubに[Markdown](../reports/R04_A1_Existing_Asset_Diff_v0.1/REVIEW.md)・[図版HTML](../reports/R04_A1_Existing_Asset_Diff_v0.1/REVIEW.html)・[原図SVG](../reports/R04_A1_Existing_Asset_Diff_v0.1/R04-A1_DATA_REUSE_FLOW.svg)。**R04-A2実装、CSVブラウザ生成、PDF未実施。研究責任者検収待ち**。実際に独立Agentを起動したものではなく現在チャットのツールで監査実行。
