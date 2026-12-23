@@ -471,3 +471,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 R03 GH50施設農業同質ポリゴン数値の実画面
 - MacブラウザでGH50 candidate unit7199 (row199/col246)、code160、45セル=0.45ha、EC-01=51000 raw/m²仮定・診断未承認、適用100%、EC-02=11475000、PR-03=1440688.78、PR-01/02非該当を視認。画面上GH50でありGH75ではないためGH75切替は引続き未検証。
 - 工程R03はZ03及びGH50表示確認までPASS、GH75と全操作受入・科学承認を別管理。元画像非公開、GitHubに数値と検証境界のみ記録。
+
+
+## 2026-12-23 R04原典ソース回読開始
+- wyan60/note GEE Explorer β v13（167412文字）にbuildReportWorkspace、Z03レポート、AE分類5/10/15、85指標、6系列CSV、LIT_Z03_Report_v04を確認。印刷HTML v04は別実体として確認、PDF成功未確認F55 HOLD。
+- R04はSOURCE_RECOVERY_SPEC_PASS__IMPLEMENTATION_PENDING、専用MD/図版HTML/SVGをGitHubで保存。旧Phase2 Release・既存Viewer未変更。
+- R03はユーザーgoで技術検収、GH75実ブラウザ切替の個別回帰はR10へ継承。添付画像は内容・値が確実に確認できたもののみ追加証拠とし、不確かな画像でGH75全項目PASSに変更しない。
