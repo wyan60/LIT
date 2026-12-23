@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-23",
+  "pilot": "P6-03-K1-v0.4",
+  "status": "PASS_ISOLATED_REAL_FUNCTIONS",
+  "python_tests": {
+    "run": 11,
+    "passed": 11,
+    "failed": 0,
+    "seconds": 0.108
+  },
+  "fixtures": "isolated synthetic SQLite, CSV, JSON",
+  "real_functions": [
+    "DM02 Pilot B lookup",
+    "DM02 Pilot C prepare_packet",
+    "EN03 v0.2 packet",
+    "K1 v0.3 compose"
+  ],
+  "source_git_blobs": {
+    "dm02_b": "9ff37c6f2655b29f946d728dfec07ddb4c9968d5",
+    "dm02_c": "4d5257b6d49bf64aa6fb7afd8085c27284b84290",
+    "en03": "d5f40b6b9386b37a37f2b50b399f4d1ccd9269a1",
+    "adapter": "1492f494644162de9187c7a00b12fa686fce5d3e"
+  },
+  "not_tested": [
+    "real Mac Knowledge SQLite",
+    "real source full CSV",
+    "real Viewer and JS context",
+    "AI model inference",
+    "125m GIS conversion",
+    "scientific acceptance"
+  ],
+  "data_modified": false
+}
