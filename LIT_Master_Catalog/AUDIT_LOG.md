@@ -302,3 +302,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-23 LIT 1 AE15 と LIT-ES土地利用景観16の区別
 - ユーザー明示決定を反映。従前の「15/16が新旧版」という説明を撤回。異なるClassification Systemとして管理し、未承認Crosswalkの自動対応を禁止する。
 - 仕様・図版：specifications/LIT_Phase3_Classification_System_Decision_v1.0.md/.html/.svg。既存P6-01/P6-03文書の曖昧表記は追補で訂正、履歴保存。コード・DB・評価成果への変更はなし。
+
+
+## 2026-12-23 P6-04 Viewer Context設計 v0.1
+- DM02のViewer UX/5連動表現、P6-01 Data Core、AE15／ES16分類体系正式決定とP6-03実Mac診断試験を選択照合。
+- site・selection・空間単位・分類system/version/code・時点・係数/Scenario・evidenceを共通Contextで連携する契約と受入試験P6-V01〜07を設計。既存MapLibre/DB/係数/GISは不変。実ブラウザ・実セル選択・15→16 Crosswalkは未実施。
+- 成果: specifications/LIT_Phase3_P6-04_Viewer_Context_v0.1.md/.html/.svg。
