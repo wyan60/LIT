@@ -371,3 +371,7 @@ R04-A2既存Z03/6CSVレポートを別ページではなく**LIT-AE内の同一H
 
 ## R04-A3 v0.5 Z03焦点景観図・A案（2026-12-23）
 研究責任者採用：Z03小地域レポートの右景観区分図は選択地区を中央に置き、ROI内有効景観セルのみAE景観色で表示し、外側は薄灰＋既存Z03境界線。OSM/外部タイルは使用しない。既存AE分類PNGと10m格子のZ03からEPSG3857表示専用mask 8011 bytesを新規派生、全32地区/3分類で共用。元GIS・85指標・6CSV・正式Phase2 Release・R04-A3 v0.4は不変。マスク400ピクセルの元10m格子逆投影一致、Node既存回帰・ZIP63ファイルCRC/個別SHA PASS。非公開ZIP `LIT-P3-R04-A3-001_v0.5_20261223_PRIVATE.zip`（3506302byte SHA `ea97597c8f5cbd6b84a846e87caccdbaed914599150aa46e17bb73638bc6789e`）をLibrary `/LIT_R04_Private/Accepted_Prototypes/`に保存して再取得完全byte一致。**Mac実地図・PDF印刷検収待ち、R05未着手。** [図版報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.5/TECHNICAL_REPORT_JA.html)。
+
+
+## R04-A3 v0.6：Z03周辺景観のグレースケール表示（2026-12-23）
+ユーザーの希望に従い、右Z03焦点図の対象内部はAE景観元色、外側は**同じ既存AE PNGを低コントラストのグレースケール**に変換し、周辺Z03境界線と対象地区輪郭を残した。別背景やOSMは増やさない。既存10m Z03マスク・景観PNG・85指標・6CSVとPDF印刷ロジックは不変。Node4種PASS。元PNGとZ03表示マスクを使った画像ピクセル実測ではZ03-7内部142205画素のRGBA完全保持、外側866909画素R=G=B、全アルファ一致。Chromiumは管理制限でlocalhost遮断、Mac実画面/PDFはHOLD。ZIP `LIT-P3-R04-A3-001_v0.6_20261223_PRIVATE.zip`（3506344 bytes、SHA `caa9b7b59d4f7bc2d321221656fb8bf8c7ba9adf2a20b2888eb4edf402d3f133`）はPrivate Library `/LIT_R04_Private/Accepted_Prototypes/`へ保存・再取得原バイト一致/63件manifest SHA/CRC PASS。[図版入り報告](../reports/R04_A3_AE_InViewer_Report_Module_v0.6/TECHNICAL_REPORT_JA.html)。
