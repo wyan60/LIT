@@ -1,0 +1,49 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LIT-ES 情報設計 v0.1</title><style>body{max-width:1160px;margin:26px auto;padding:0 22px;font:14px/1.7 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;color:#27394a}h1{color:#175449}figure{border:1px solid #cbd5e1;border-radius:12px;padding:10px}svg{width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:15px}</style></head><body><h1>LIT-ES 情報設計・GH感度の配置</h1><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 345"><rect width="1050" height="345" rx="14" fill="#f8fafc"/><g font-family="Arial,'Noto Sans JP',sans-serif" text-anchor="middle"><rect x="20" y="18" width="1010" height="91" rx="10" fill="#164e43"/><text x="525" y="51" font-size="24" font-weight="bold" fill="white">LIT-ES : 地図が主画面</text><text x="525" y="82" font-size="17" fill="#e0f2ea">GH50は代表表示候補／GH75は詳細・感度分析へ（科学的未承認）</text><g fill="#dbeafe" stroke="#2563eb"><rect x="20" y="142" width="322" height="76" rx="10"/><rect x="364" y="142" width="322" height="76" rx="10"/><rect x="708" y="142" width="322" height="76" rx="10"/></g><g fill="#dcfce7" stroke="#16a34a"><rect x="20" y="235" width="322" height="76" rx="10"/><rect x="364" y="235" width="322" height="76" rx="10"/><rect x="708" y="235" width="322" height="76" rx="10"/></g><g fill="#1e40af" font-size="20" font-weight="bold"><text x="181" y="187">ES概要</text><text x="525" y="187">ES構成</text><text x="869" y="187">ES地域特性</text></g><g fill="#166534" font-size="20" font-weight="bold"><text x="181" y="280">ES地域比較</text><text x="525" y="280">レポート</text><text x="869" y="280">AIに聞く</text></g><g stroke="#64748b" stroke-width="2"><path d="M525 109V127H181V142"/><path d="M525 127V142"/><path d="M525 127H869V142"/></g></g></svg></figure><pre># LIT-ES 情報設計・GH感度表示・名称辞書工程 v0.1
+2026-12-23｜**DESIGN_PROPOSAL / IMPLEMENTATION_NOT_STARTED / GH50_SCIENTIFIC_APPROVAL_HOLD**
+
+## 判断背景
+- LIT-ESはLIT-AEとは独立Viewerとし、土地利用景観16区分を主題図、地図を基本画面とする。
+- 今回の研究責任者コメント：GH50/GH75が最上位UIで過度に目立つ。全域格子数への影響は比較的小さいためGH50を通常案としGH75は感度分析へ移す方向を検討。今後のES分析モジュールは「ES概要、ES構成、ES地域特性、ES地域比較、レポート、AIに聞く」。
+- 既存台帳の情報設計を追加するだけで、科学的未承認な分類や係数の正式採用はしない。
+
+## GH50/GH75既存証拠
+原典：`LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A02_eval_base_v0.1/TECHNICAL_REPORT_JA.md`、A05統合報告。
+| 比較 | GH50 | GH75 | 差分 |
+|---|---:|---:|---:|
+| 施設農業として表示される10m格子 | 2,121 | 1,502 | 619 |
+| 対象面積 (ha) | 21.21 | 15.02 | 6.19 |
+| 同質景観4近傍ポリゴン | 7,255 | 7,264 | 9 |
+
+全体167,245有効格子に対する619セルは**約0.3701%**、GH50施設農業格子2,121に対しては**約29.18%**。このため「全体指標への影響が小さい」ことから「施設農業指標への影響も小さい」とは言えない。既存A02報告はGH50を表示・形態の第一候補と記録し、評価数量はGH被覆の連続面積を優先する。GH50とGH75の選択は科学的には未承認。
+
+### UI推奨（科学的採否とは独立）
+- 初期地図：GH50候補を**代表表示**とし、画面上部の二択を廃止してヘッダを簡潔化。ただし「16景観型は未承認」の状態は主題図の近くに保持。
+- GH75候補：削除せず「詳細設定／感度分析／施設農業の閾値比較」に格納し、いつでも元の候補データに切替可能にする。A02/A05の二系統元データとRunを不変保存。
+- GH感度の比較では**619セル・6.19ha／GH50施設農業面積の約29.2%**を見せ、全体ポリゴン差9件だけで影響を判断させない。
+- 代表案と正式分類の語を混同しない。シナリオ変更時も経済・生産・環境の結果を無条件に加算しない。
+
+## 地図が常時主画面、右側6モジュール構成案
+| モジュール | 定義 | 再利用 / 実装工程 | 現在 |
+|---|---|---|---|
+| ES概要 | 選択したZ03/景観型/単位の三軸サマリー、状態、注記 | R03 + R05 | 既存指標/係数パネルを統合して再配置 |
+| ES構成 | 16景観型の構成面積と指標別寄与、ストック/フローの内訳 | A02/A05/A06、R07 | 新しい図表/集計接続が必要 |
+| ES地域特性 | 指標プロファイル、型内差、地域の特徴と根拠 | A06、EV01/02/03、R07 | 解釈の意味付けをレビュー |
+| ES地域比較 | Z03と同質景観、複数地域の比較、GH50/75など感度分析 | A06/EV02/EV03、R07/R06 | 比較単位と分母の違いを必ず表示 |
+| レポート | 右モジュールから別タブ報告、地図・グラフ、CSV/PDF | R04の印刷方式を参考、R08 | ES専用の報告は未実装 |
+| AIに聞く | 選択文脈・原典・計算条件に基づく説明/質問 | Knowledge Core/KG、R09 | 未実装。偽の応答UIを出さない |
+
+**構成**はどの景観型や機能がどれだけ存在/寄与するか、**地域特性**はその意味・比較・根拠の解釈。表示用名称は`DISPLAY_NAME_REGISTER`から読み、内部`metric_key`、`value_id`、`class_id`は維持。現在の12指標・27変種の名称案はproposalのままで自動適用しない。
+
+## ロードマップへ反映する検討順
+- 今〜R06：表示名称辞書（12指標・27変種からAE15/ES16・旧方式・注意書きを拡充）の名称監査。GH表示方針と6モジュールのUIワイヤー設計。今のR05-A2のバージョンを改変しない。
+- R07：ES概要/構成/地域特性/比較の試作。表示名称辞書の選択PoC。GH50代表表示・GH75詳細比較の可視化と既存値比較。
+- R08：LIT-AEとLIT-ESの名称辞書を一括適用（名称の採否は研究責任者検収後）。ESレポートの実装・PDF/CSV。
+- R09：AIに聞くを根拠追跡可能な独立機能として試験し、未承認値を正式値と誤認させない。
+- R10：分類候補の感度・名称・ナビ・数値不変・ブラウザ・成果保全を総合受入。
+
+## 明示的HOLD
+1. GH50正式閾値、施設農業315候補とGH-Cを含む分類境界の学術採否。
+2. 景観16分類そのものの承認、係数・地価代理の正式採用。
+3. ES構成/地域特性の比較分母・因果/説明の妥当性、AIの証拠保証。
+4. 既存ViewerとReleaseの上書き。今回の成果は**設計案のみ**。
+</pre></body></html>
