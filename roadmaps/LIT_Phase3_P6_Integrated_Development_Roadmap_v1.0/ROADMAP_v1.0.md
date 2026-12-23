@@ -79,3 +79,10 @@ ES16のGH50/GH75正式採用、初期画面で選ぶ候補表示の優先、正�
 研究責任者決定：LIT 1のユーザー表示名を**LIT-AE（旧LIT 1）**へ変更。プラットフォームLITは共通の入口・ナビゲーションを持ち、LIT-AEとLIT-ESは独立Viewerとして切り替える。初期実装は同一ブラウザ内の通常URL遷移。各Viewerの本体・状態と既存Releaseは独立であり、無条件の同期はしない。別アプリ間の座標/Z03引継ぎは後続ゲートとする。
 工程台帳に**R02N：共通シェルと二Viewer切替**を追加（R02に依存しR03と並行可能）。工程総数は13。R10は戻る・進む、各直URL、無効入力、既存LIT-AE不変性と第三Viewer追加性を受入対象に含める。既存工程番号・研究資料・GitHubパス・資産IDは変更しない。
 設計記録：`specifications/LIT_Phase3_P6-04_Shared_Shell_and_Naming_v1.0.md/.html/.svg`。本書v1.0の旧名称は履歴として保存し、本追補で読み替える。
+
+
+## 2026-12-23 追補：表示名称辞書・GH感度・ES 6モジュールの計画配置
+- **表示名称辞書**：Master Catalogの`DISPLAY_NAME_REGISTER_v0.1.csv`（12指標＋27変種の39提案名）を基に、今〜R06でAE5/10/15・ES16・旧暫定表示の意味を棚卸し。R07に辞書読取PoC、R08にAE/ESの画面・PDF等への採用済み名称の一括適用、R10に内部ID・指標数値・CSV互換・警告表現の回帰。検収前の名称候補は自動適用しない。[表示名称Issue #3](https://github.com/wyan60/LIT/issues/3)。
+- **GH50/GH75**：両案の分類・Runは保全し、通常画面ではGH50を代表表示候補、GH75は詳細設定・感度分析へ移すUIをR07で試験。GH50=2121セル/21.21ha、GH75=1502セル/15.02ha、差619セル=全体167245セルの約0.37%、GH50施設農業の約29.2%。**正式閾値や16区分の科学的採用は未承認**。
+- **LIT-ESモジュール設計案**：地図を主画面として維持し、右側に`ES概要／ES構成／ES地域特性／ES地域比較／レポート／AIに聞く`を配置。R03/R05の既存評価を概要へ、R07で構成・特性・比較を作成、R08でレポート、R09で根拠付きAI、R10で総合検収。未実装AIを動作するような装飾ボタンにしない。構成は存在量・寄与、地域特性は意味・特徴・来歴を中心に区別。[ES UI Issue #4](https://github.com/wyan60/LIT/issues/4)。
+- これらは**予定・情報設計**であり、`STAGE_REGISTER.csv`の現在の実装・検収ステータスを変更するものではない。既存LIT-AE/ES成功ZIPとPhase2 Releaseは不変更。[設計MD](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.md)・[図版HTML](../../specifications/LIT_Phase3_P6-ES_Module_Information_Architecture_v0.1/DESIGN_NOTE.html)。
