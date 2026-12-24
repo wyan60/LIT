@@ -780,3 +780,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 旧R07-L2 v0.6（ベクトル道路＋地価面の表示、クリック照会延期）の独立派生v0.7へ、追加解析レイヤSelect（同時1枚）とopacityを追加。各元TIF指定bandのEPSG32654 431×402 10mからEPSG3857 1073×1007 RGBAへ再投影。表示色に正値2-98%分位を採用、ゼロを表示透明、NID CO₂吸収元負値は濃淡用にabs利用。元GISの値・NULL・符号・A05 27変種/81集計・GH50/75を変更していない。アクティブレイヤ別クリックは追加せず。
 - Sourceの6 SHA、14 PNG寸法/SHA、元v0.6 data全ファイルSHA、JS構文、既存Node4件、ZIP122member CRC・内部manifest PASS。Private Libraryへ`LIT-P6-MAP-LAYERS-001_v0.7_20261224_PRIVATE.zip`（6,692,074bytes SHA `1e502ca1a6bbe9ceeb5628c071d477c827e7bc81352cf4443177d551671370cb`）保存・raw再取得完全byte一致PASS。再構築Python、元ZIP SHA、14一覧、MD/図版HTML/SVGを同Private成果へ記録。GitHubには公開可能なメタ情報と報告のみ。
 - レイヤ台帳は`LAYER_REGISTER_v0.3.csv`へ45行（旧31＋派生14）に更新し、v0.2の誤った最終列ヘッダを**新しい版で**訂正（元版不変）。ASSET/LOCATION/STAGEとIssue #5を更新。**実Mac Chromeの選択と画像表示は未検収、コンテナChromiumはGPU初期化失敗**。科学的採用・単位・許諾HOLD、GEEのH27土地利用/DEM/LSTは原本確認待ち。元正式Release変更なし。
+
+
+## 2026-12-24 R07-L2 v0.9 GEE参考のベクトル重ね合わせとラスタ主題の分離
+- ユーザー追補指示によりv0.8の道路vectorを単一主題Selectから外し、共通「ベクトルレイヤ」（Z03境界＋道路）の独立チェックリストへ移設。追加GISラスタは元14解析バンド＋価格代理面15種をSelectで排他的に選ぶ。GEE v13の主題Select＋overlay Checkbox＋Opacity思想を継承。道路・ラスタクリックで個別値を取得する機能は研究責任者判断どおり**延期/HOLD**。
+- 元v0.8私用ZIPからv0.9を別フォルダ非破壊構築。元データ29ファイルのSHA一致、ES既存Node4テスト、JS構文、模擬MapLibre DOMイベントによるチェックの独立性とroad/rasters切替試験PASS。ZIP `LIT-P6-MAP-LAYERS-001_v0.9_20261224_PRIVATE.zip` 6692832bytes SHA `bc35b41bb8a1b4add19fb065f0df49c049587ce0ae5ad61dac20f4fc02cf934e`、CRC/内部manifest PASS。
+- Private Library `/LIT_R07_Private/Prototypes/`にZIP、ビルドPython（SHA662f798305d2b32a6c6ac1cdc20c5007fefe14702a13e4e1dcb32a395f947008）、イベントテストNode（SHA0eee32b23873f565f545a1b250515b2e5ab12809e39552d50a3bd462336967ec）保存。再取得ZIP同一原バイト/sha256 PASS。GitHub公開MD/図版HTML/SVG、ASSET/LOCATION/STAGEを追加・回読予定。
+- **v0.9 Mac Chrome実操作は未検収HOLD**。v0.8中間版、v0.7 14レイヤ、v0.6価格面・道路、AE正式派生、ES A05評価/原単位、GIS原本不変更。価格単位/公開許諾/科学的採用のHOLD継続。
