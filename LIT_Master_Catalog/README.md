@@ -439,3 +439,8 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### R07地図レイヤ：ベクトル原本ネイティブ表示の方針（2026-12-24）
 路線価道路・Z03/行政境界・GH同質景観ポリゴン・施設/筆界などは元ベクトルを保持しMapLibreのGeoJSON/ベクトルタイルで扱う。景観・地価10mサーフェイス・DEM/LSTはラスタを維持。両者を一律変換せず元geometry/ID/CRS/属性/権利と表示派生物を分離。道路元価格と地価代理面は別レイヤ。R07-L0bの形式・利用可否の台帳追加とR07-L2の属性照会・重畳検収に組込み。[共通レイヤ仕様](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)。
+
+
+### 2026-12-24 R07-L0bレイヤ台帳31件・R07-L1共通パネル試作
+GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER_REGISTER_v0.1.csv`（31件）を作成。source_asset_id、形式、元CRS（未検証はVERIFY）、ネイティブvector/raster、アーカイブmember、科学的状態、利用条件HOLDを別列で管理。元GISベクトルはvector・地価代理/解析10mはraster。原バイト・権利・実ブラウザの完全検収ではない。[図版監査報告](../reports/R07_L0b_Layer_Registry_Audit_v0.1/TECHNICAL_REPORT_JA.html)。
+この辞書を踏まえ、受入保管済みAE R04-A3 v0.7とES R05-A2 v0.1を**変更せず別派生版**`LIT-P6-MAP-LAYERS-001_v0.5_20261224_PRIVATE.zip`（5,927,796bytes、SHA `2d0eba81560abe090c98d7b36b6f1360c58679bf9c4b0894b66f3ab4f3b84b57`）へ複製。各ViewerのZ03チェック/主題opacityを折畳み地図レイヤパネルへ移設し、AEは5/10/15主題セレクトを既存ラジオのchangeへ中継、ESは現存する景観16区分を主題選択候補として登録。元のGIS/評価データはバイト不変、ES Node回帰4件/AE新JS構文/ZIP CRCとLibrary再読バイト一致PASS。派生ビルドスクリプト`LIT-P6-MAP-LAYERS-001_v0.5_build_l1.py`（Library保存・SHA `8a14718fa62ed8db90d429eb2a0cd1e066a99dbb8e2ad045ca1570d0427954be`）も回収。ただし**Mac ChromeでのUI動作・AEレポート・ESセル選択は未確認HOLD**、現行正式版として採用しない。[R07-L1図版報告](../reports/R07_L1_Common_Layer_Panel_Prototype_v0.1/TECHNICAL_REPORT_JA.html)。R07-L2の地価元GIS/DEM等は未着手。
