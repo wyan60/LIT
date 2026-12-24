@@ -494,3 +494,7 @@ R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/E
 
 ### 2026-12-24 R06-3 Mac Chrome限定検収
 研究責任者提示の`127.0.0.1:8790/lit-es-viewer/#evaluate`スクリーンショットと「ok」により、TESTシナリオ欄の**画面表示・既定仮想計算（1000×2.38=2380、1000×2.60=2600、差220）をMac visual PASS**として受領。[受入記録](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_VISUAL_ACCEPTANCE_20261224.md)。負数拒否・係数変更・リセット・GH切替の実操作はこの画像では未検収HOLD。実A05・R06-2 Python Runnerとの接続、Run生成・科学的採用は未実装。R06-4への自動着手なし。
+
+
+### 2026-12-24 R06-3 Mac Chrome操作試験PASS追補
+研究責任者提示の追加Mac画面で、係数変更に対する正負差分（GH75: 2800→3200 +400、GH50: 2800→2000 -800）、入力`-1`への`VALUE_FORMAT_OR_NEGATIVE`拒否、初期値復帰（1000・2.38・2.60、2380/2600/+220）を確認。**R06-3架空JS操作UIのMac操作試験PASS**。前回「負値入力拒否を判読できない」とした判断を訂正。既存A05全数値回帰・実A05/Python Runner接続・正式Run・科学的承認はHOLD。 [Mac検収追補](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_INTERACTION_CLOSEOUT_20261224.md)。R06-4未着手。
