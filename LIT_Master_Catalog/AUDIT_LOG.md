@@ -755,3 +755,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ES地図レイヤに道路vector、価格代理rasterの独立チェックと価格opacity、道路クリックraw診断値の警告を追加。**元A05 27指標変種/81集計、GH50/75、Z03、AE v0.5は不変更**。元Node4件、ES JS構文、派生GeoJSON ID/geometry、PNGと透明NoData、99ファイルmanifest、100 ZIP member CRC PASS。
 - Private ZIP `LIT-P6-MAP-LAYERS-001_v0.6_20261224_PRIVATE.zip` 6359991bytes SHA `92d0fba0f141c80a3745bf25aef7d7bba3d6bb9e7c2193381749994b130cec47`、ビルドscript SHA a8e250703125ebe2f783360cac5c4e301a7e5a095573543c8824521a961f22ec、検証script SHA aa9823bfab7b1ebc71a273a98f3eaefa07384180b369dd1e9694cc7398d4ed0b。Library `/LIT_R07_Private/Prototypes/`に3件保存し再取得全byte一致。GitHub公開可能なMD/図版HTML/SVG報告、ASSET/LOCATION/STAGEとLayer Registry v0.2を登録し回読。
 - **Mac実ブラウザの地価道路描画/クリック/opacityは未検収HOLD**。価格の単位・再配布許諾・GH科学閾値もHOLD。原路線価/元地価TIF/A05評価・正式AE Releaseは改変せず、原GISデータ自体はGitHubへ公開していない。
+
+
+## 2026-12-24 R07-L2 v0.6 地価レイヤMac表示の部分検収
+- 研究責任者がLIT-ES地図レイヤ折畳み内に地価・道路群が収まっているスクリーンショットを提示。地価代理ラスタON/opacity100%で青黄橙の代理面が実表示され、Z03境界OFF・道路セグメントvector OFF、右セルInspectorは表示維持。**折畳み内の地価コントロール表示と地価代理ラスタ描画はMac視認PASS**。
+- 道路ベクトルON/OFF、道路線geometry・原ID/raw値・由来のクリック、地価opacity変更の実操作、地図選択とA05数値・GH50/75の回帰は今回の証拠では未検収HOLD。価格の単位・再配布権・科学承認もHOLD。R07-L2全体のPASSとは扱わない。
