@@ -188,3 +188,4 @@ LIT-P3-R06-4-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224
 LIT-P3-R06-4-001,GitHub,reports/R06_4_Synthetic_Incremental_Validation_v0.1,public_MD_illustrated_HTML_SVG_report,git_source_readback_pending
 LIT-P3-R06-5-001,GitHub,reports/R06_5_Real_Data_ReadOnly_Preflight_v0.1,public_catalog_metadata_36metric_csv_source_checks_JSON_MD_HTML_SVG,GitHub_source_readback_pending
 LIT-P3-R06-6-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-6-001_v0.1_20261224_PUBLIC.zip,read_only_Mac_audit_script_receipt_MD_HTML_SVG_package,raw_byte_equal_SHA_d638d8eb5e0c8e86873f98f69a834e2cc0afc3db11566721dcbcb3b8b1fa75d2
+LIT-P3-R06-6-001,GitHub,reports/R06_6_Original_ReadOnly_Audit_v0.1,public_illustrated_HTML_MD_SVG_provenance_gate,GitHub_readback_pending
