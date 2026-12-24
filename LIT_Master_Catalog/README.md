@@ -531,3 +531,7 @@ R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/E
 Google Driveの`04_LIT開発`/`LIT開発`および主要LIT関連サブフォルダを調査、接続ChatGPT Space一覧は0件。一方、ChatGPT Private Library**ルートをページング**して`ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip`を取得。ファイルサイズ**16,727,397 bytes**、実SHA256 `79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f` がA05 Run Manifestの旧登録値と完全一致。ZIP全39メンバーCRC PASS、内部`ARCHIVE_MANIFEST.json`記載38個の個別SHA・サイズ38/38 PASS。
 **原A05 ZIPの実体取得・SHA・CRCのHOLDは解消。** Mac原単位SQLiteについてはユーザーが`/Users/w.yan16/LIT/LIT_Phase3_ES/knowledge/lit_coefficient_registry_v02.sqlite`の所在を確認済みだが、当環境で直接SHA・SQLite `quick_check`やスキーマを検証していないためHOLD。A05結果行の`value_id/rule_id/run_id`個別lineageもHOLD。原ZIPの評価実値は公開せず、実データ再計算は行わない。
 [追補図版HTML](../reports/R06_6_Original_ReadOnly_Audit_v0.1/A05_ARCHIVE_RECOVERY_20261224.html)・[MD](../reports/R06_6_Original_ReadOnly_Audit_v0.1/A05_ARCHIVE_RECOVERY_20261224.md)、Issue #14。今後はMacへの中間ZIP一括ダウンロードに依存せず、GitHub/Private Library/Google Driveの既存資産直接取得を優先。
+
+
+## 2026-12-24 ユーザー指示：横断資産管理・Macダウンロード最小化（恒久規程）
+LIT資産はGitHub・Google Drive・ChatGPT Private Library／アクセス可能なGPT Space・Macに分散。研究責任者は**Master Catalogを唯一の横断索引として厳格に管理し、AIが接続先から直接既存ファイルを探索・回収・SHA検査すること**を正式指示。ユーザーの手動ダウンロードはMac GUI/実機検収・Mac固有未接続原本等、直接取得不可能で人間の確認が必須の場合に限定。通常のZIPダウンロードや再アップロードを当然視しない。探索時は登録済み所在・フォルダ・ルートの選択的ページングを用い、未発見・アクセス不能・不存在を区別。各Assetの保存先・版・SHA・真正性検査・科学的承認/秘匿区分・Run/Workflowの根拠を更新して再取得照合。詳細は[管理規程の2026-12-24追補](MANAGEMENT_POLICY.md#横断的な所在管理と手動ダウンロードの最小化2026-12-24ユーザー正式指示)。原本A05 ZIP復旧実例にも適用。既存の「三拠点」は正本の従来整理であり、**探索対象を三拠点に限定しない**。
