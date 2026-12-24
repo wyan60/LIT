@@ -40,3 +40,4 @@ LIT-P3-R06-4-W01,0.1,R06-4,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.
 LIT-P3-R06-7-W01,0.1,R06-7,Private Library:/LIT_R05_Private/LIT-P3-R06-7-001_v0.1_20261224_PUBLIC.zip::INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/15,synthetic_validation_pass_director_gate
 LIT-P3-R06-8-W01,0.1,R06-8,Private Library:/LIT_R05_Private/LIT-P3-R06-8-001_v0.1_20261224_PUBLIC.zip::INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/16,synthetic_validated_director_gate
 LIT-P3-R06-9-W01,0.1,R06-9,Private Library:/LIT_R05_Private/LIT-P3-R06-9-001_v0.1_20261224_PUBLIC.zip::INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/17,synthetic_validation_PASS_director_gate
+LIT-P3-R06-10-W01,0.1,R06-10,Private Library:/LIT_R05_Private/LIT-P3-R06-10-001_v0.1_20261224_PUBLIC.zip::INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/18,synthetic_only_director_gate
