@@ -176,3 +176,4 @@ ES-M02-EV-DM01-R-REPORT,ES-M02-EV-DM01-S-REPORT,1.0,LIT_Phase3_ES/evidence_catal
 ES-M02-EV-DM01-R-PACKAGE,ES-M02-EV-DM01-S-PACKAGE,1.0,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-EV_DM01_validation_closeout_v1.0/RUN_MANIFEST.json,ES-M02-EV-DM01,0,61_members_CRC_SHA_2_Library_byte_equal
 LIT-P3-R06-4-R-TEST,LIT-P3-R06-4-S-DAG,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip::runs/TEST_RUN.log,R06-4,0,40_unit_tests_PASS_synthetic_only
 LIT-P3-R06-4-R-DEMO,LIT-P3-R06-4-S-RUN,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip::runs/DEMO_RUN.log,R06-4,0,incremental_full_recompute_fingerprint_equal_2_of_5_reused
+LIT-P3-R06-4-R-REPLAY,LIT-P3-R06-4-S-RUN,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip::runs/REPLAY_VALIDATION.json,R06-4,0,independent_4_artifact_sha_replay_PASS
