@@ -847,3 +847,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-24 R06-3 Mac操作試験の最終追補
 - 研究責任者Mac Chromeの一連の画像から、既定1000×2.38/2.60、変更後の+400/-800差分、GH75/GH50文脈追随、負数`-1`の拒否`VALUE_FORMAT_OR_NEGATIVE`、初期値復帰1000/2.38/2.60、2380/2600/+220を確認。先の「負値拒否判読不能」は誤判定として訂正。
 - [Mac操作検収](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_INTERACTION_CLOSEOUT_20261224.md)、Issue #11、STAGE_REGISTER R06、OPEN_ISSUES I04を更新。**架空シナリオUI操作PASSと実A05・係数DB・Python Runner・正式Run統合HOLDを分離**。研究責任者が次工程を明示するまで停止。
+
+
+## 2026-12-24 R06-4 Agent作業契約の登録（実行前）
+- 研究責任者の「そうしてください」を受けR06-4を合成fixture限定の増分再計算・再現性検証Agent作業として切出し、GitHub [Issue #12](https://github.com/wyan60/LIT/issues/12)に既存R06-2 Runnerの回収/SHA、依存グラフ、dirty-set更新、変更外SHA一致、full対incremental差分、異常入力、MD/図版HTML/原図、Script/Run/Workflow/Asset/Locationの登録と研究責任者ゲート停止を定義。
+- 本操作は**委任契約の登録のみ**。Work Agentの外部起動・合成再計算・新Runnerの生成は未実施。R06-4の状態を成果PASSに変更しない。元A05、SQLite、GIS、Viewer、既存Run一切不変。
