@@ -842,3 +842,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 研究責任者がMac Chrome `127.0.0.1:8790/lit-es-viewer/#evaluate`の画面を提示、「ok」と応答。TESTパネル、架空1000世帯、係数2.38/2.60、基準2380/変更2600/差220の表示、既存R05読取専用情報・警告の保持を視認。これは**Mac画面・既定値の限定PASS**。
 - 係数2.80変更後の再計算、負値拒否、リセット、地図セル/GH50/GH75回帰は画像から独立検証できないためHOLD。実係数DB/A05・R06-2 Python Runner結合、正式Run生成・科学的承認は未実装。
 - [Mac Chrome受入記録](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_VISUAL_ACCEPTANCE_20261224.md)をGitHub保存、Issue #11、STAGE_REGISTER R06、OPEN_ISSUES I04を更新。旧Viewer/GIS/係数/評価は不変、R06-4未着手。
+
+
+## 2026-12-24 R06-3 Mac操作試験の最終追補
+- 研究責任者Mac Chromeの一連の画像から、既定1000×2.38/2.60、変更後の+400/-800差分、GH75/GH50文脈追随、負数`-1`の拒否`VALUE_FORMAT_OR_NEGATIVE`、初期値復帰1000/2.38/2.60、2380/2600/+220を確認。先の「負値拒否判読不能」は誤判定として訂正。
+- [Mac操作検収](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_INTERACTION_CLOSEOUT_20261224.md)、Issue #11、STAGE_REGISTER R06、OPEN_ISSUES I04を更新。**架空シナリオUI操作PASSと実A05・係数DB・Python Runner・正式Run統合HOLDを分離**。研究責任者が次工程を明示するまで停止。
