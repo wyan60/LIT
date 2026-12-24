@@ -773,3 +773,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - この記録は前段の「全部PASS」をクリックまで拡大解釈した助手の記録を**取り消す**。直前の`DIRECTOR_MAC_UI_PASS`記述は履歴として保存するが、**最新判定：表示・チェックON/OFF・不透明度PASS、地価ベクトル／ラスタのクリックによる属性取得FAIL/未接続・開発延期（HOLD）**。元のセルInspectorが表示されることは地価面の属性照会PASSではない。
 - 右側の既存10mセル照会とA05評価は現在どおり維持。表示のON/OFFだけではactive inspection targetを変えない。将来の独立工程でレイヤ選択・ヒットテスト・クリック優先順位・重なり・価格属性と診断警告・UI検収を設計。今は追修正しない。
 - STAGE_REGISTERのR07を`CLICK_INSPECTION_NOT_WORKING_DEFERRED`へ修正、OPEN_ISSUES `P6-MAP-LAYERS-I03`追加。元R07-L2 v0.6 ZIP・登録済みSHAや地価元GISは不変更。科学的単位・ライセンスHOLDも継続。
+
+
+## 2026-12-24 R07-L2 v0.7 14 GISレイヤ一括追加の資産回収と表示派生
+- GEE中心の旧レイヤ群とPhase3の地価・ES原成果を棚卸しした上で、実体回収可能なA01/A02/A03/A04/A07/A08の元6 ZIPをPrivate Libraryから取得。各元ZIPのSHA実照合PASS（一覧は`reports/R07_L2_Batch_14_Layers_v0.1/TECHNICAL_REPORT_JA.md`）。対象は地価の距離・由来、GH A/B・C、PR01/02/04分母、A07 PR05/06候補、EN01/02/04、A08 EN03/04候補の**14種類**。
+- 旧R07-L2 v0.6（ベクトル道路＋地価面の表示、クリック照会延期）の独立派生v0.7へ、追加解析レイヤSelect（同時1枚）とopacityを追加。各元TIF指定bandのEPSG32654 431×402 10mからEPSG3857 1073×1007 RGBAへ再投影。表示色に正値2-98%分位を採用、ゼロを表示透明、NID CO₂吸収元負値は濃淡用にabs利用。元GISの値・NULL・符号・A05 27変種/81集計・GH50/75を変更していない。アクティブレイヤ別クリックは追加せず。
+- Sourceの6 SHA、14 PNG寸法/SHA、元v0.6 data全ファイルSHA、JS構文、既存Node4件、ZIP122member CRC・内部manifest PASS。Private Libraryへ`LIT-P6-MAP-LAYERS-001_v0.7_20261224_PRIVATE.zip`（6,692,074bytes SHA `1e502ca1a6bbe9ceeb5628c071d477c827e7bc81352cf4443177d551671370cb`）保存・raw再取得完全byte一致PASS。再構築Python、元ZIP SHA、14一覧、MD/図版HTML/SVGを同Private成果へ記録。GitHubには公開可能なメタ情報と報告のみ。
+- レイヤ台帳は`LAYER_REGISTER_v0.3.csv`へ45行（旧31＋派生14）に更新し、v0.2の誤った最終列ヘッダを**新しい版で**訂正（元版不変）。ASSET/LOCATION/STAGEとIssue #5を更新。**実Mac Chromeの選択と画像表示は未検収、コンテナChromiumはGPU初期化失敗**。科学的採用・単位・許諾HOLD、GEEのH27土地利用/DEM/LSTは原本確認待ち。元正式Release変更なし。
