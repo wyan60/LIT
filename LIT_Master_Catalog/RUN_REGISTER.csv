@@ -191,3 +191,4 @@ LIT-P3-R06-12-R-TEST,LIT-P3-R06-12-S-DOM,0.1,Private Library:/LIT_R05_Private/LI
 LIT-P3-R06-12-R-STATIC,LIT-P3-R06-12-S-STATIC,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-12-001_v0.1_20261224_PUBLIC.zip::runs/R06_12_STATIC.log,R06-12,0,9_checks_PASS_initial_false_positive_preserved
 LIT-P3-R07-P1-R-BUILD,LIT-P3-R07-P1-S-BUILD,0.1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::runs/RUN.log,R07-P1,0,32_Z03_1024_landscape_864_A05_profile_readonly
 LIT-P3-R07-P1-R-TEST,LIT-P3-R07-P1-S-TEST,0.1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::runs/TEST.log,R07-P1,0,22_tests_PASS_real_source_original_unchanged
+LIT-P3-R07-P1-R-REPLAY,LIT-P3-R07-P1-S-BUILD,0.1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::runs/REPLAY_SHA.json,R07-P1,0,4_results_SHA_identical_in_independent_output_path
