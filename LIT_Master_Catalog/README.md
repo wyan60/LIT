@@ -431,3 +431,7 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### 2026-12-24 R07-L0 地図レイヤ資産監査実施
 共通地図レイヤ管理の先行工程R07-L0を実行。GEE β v13の主題12種・overlay3種を、前日Library保全済LIT-AE R04-A3 v0.7とLIT-ES R05-A2 v0.1の**ZIP実体**に照合。AEの景観PNG3枚、元10m i32のOriginalFine15/GISFine15/Z01_Z03_mismatch/Z03、ESのES16 GH50/75画像とZ03境界を確認。AE/ESのZ03チェック・主題opacityは既存。H27土地利用・地形・相対LST・制度系の表示画像は両Viewer ZIPにないため、GEE元アセットをそのまま移植済みとせずHOLD。公開可能監査ZIP`LIT-P6-MAP-LAYERS-001_v0.2_20261224_PUBLIC.zip`（10488 bytes SHA `719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608`）の16レイヤ台帳・入力SHA/静的検査・図版報告をLibrary `/LIT_R07_Private/`へ保存し、再取得原バイト一致。GitHub [図版技術報告](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.1/TECHNICAL_REPORT_JA.html)。**L0監査PASS／L1共通UI・L2参照追加は未着手**。現行Viewer/原データ不変更。
+
+
+### R07-L0追加：Phase3生成地価・ESレイヤ（2026-12-24）
+前回のGEE12主題/3overlayの監査に、地価・生産性・環境性など**Phase3生成レイヤ15候補**を追加。A01 v0.8.0（統合道路14,417線・10m地価代理面167,245セル・距離と由来・地番照合）、A02（Z03×16区分経済評価/施設GH）、A03/A07生産GIS、A04/A08環境GIS、A05評価単位、A06プロフィール、EV03相関を各Runと既存DATASET台帳から照合。価格は市場取引値ではなく路線価由来の条件付き代理で、単位・出典・利用許諾・科学的採用・Mac実画面はHOLD。EV03相関は地図overlayではなくES相関・比較モジュールに配置する。[15候補台帳](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/PHASE3_LAYER_CANDIDATES.csv)・[図版HTML報告](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/TECHNICAL_REPORT_JA.html)。R07-L1/L2未着手、原本・計算値不変更。
