@@ -1,0 +1,35 @@
+{
+  "stage": "R06-0",
+  "source_blobs": {
+    "reports/R05_A1_Coefficient_Provenance_Audit_v0.3/R05_A1_27_VARIANT_SOURCE_SUMMARY.csv": "743bfd0b13eaef1253e91e3a0de4a81da037ea77",
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A03_productivity_v0.1/config.json": "6c93a2b41dcf7459e8c4d2c6aaa5fb260fadefe0",
+    "LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv": "fdd0af0b3f4f2afcaeedb627dc4d1ce91a8b301c",
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv": "2c33259d5f4591d8546fa0b46537f1c9a64c85d4"
+  },
+  "checks": {
+    "rows27": true,
+    "unique_keys": true,
+    "upstream_counts": {
+      "A02": 5,
+      "A03": 8,
+      "PR03_CORRECTION": 1,
+      "A04": 3,
+      "K14": 3,
+      "A04_K18u": 7
+    },
+    "registered_baseline": 45,
+    "baseline_unique": 45,
+    "scenario9": 9,
+    "scenario_ids": 15,
+    "config_refs_in_baseline": 15,
+    "all_final_lineage_unverified": true,
+    "metric_catalog_entries": 36,
+    "follow_on_candidates": 9
+  },
+  "limitations": [
+    "No direct retrieval or new SHA readback of Private A05 ZIP in this R06-0 execution",
+    "A05 final rows contain no individual value_id/rule_id/run_id",
+    "K19 45-value arithmetic validation is historic Mac attestation not new replay",
+    "R06-1 scenario engine not started"
+  ]
+}
