@@ -502,3 +502,7 @@ R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/E
 
 ### 2026-12-24 R06-4 Agent工程限定委任契約（未実行）
 研究責任者の指示により、R06-4は**合成fixtureに限定した依存グラフ・変更影響範囲・増分再計算・SHA不変性・再現性**の独立Agent検証として切り出した。実A05/係数DB/GIS/正式Viewerの変更・再実行禁止、A05最終27行のvalue_id/rule_id/run_id未立証を保持、旧Runnerの優先REUSE、元コード・入力・Run・テスト・図版HTML・台帳回読の回収と研究責任者検収停止を指示。[R06-4 Agent handoff Issue #12](https://github.com/wyan60/LIT/issues/12)。**Issue登録はAgentの起動・実行完了を意味しない。**
+
+
+## 2026-12-24 R06-4 合成増分再計算・再現性検証 v0.1
+研究責任者の着手指示「始めてください」を受け、Issue #12の**合成データ限定作業**をこのチャットの同期実行として完了。独立Work Agentを起動したものではない。R06-2元ZIPのSHA `2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9`を検査し、契約・診断Runnerの2コードをバイト不変で再利用。新規DAG＋dirty-set合成fixtureで旧19＋新21＝40テストPASS、変更A→AB→TOTALだけ3/5再実行、B/Cは結果値とSHA不変。全量/増分出力fingerprint一致、独立4JSON再実行SHA一致。初回テスト4失敗（previous引数をRun全体として渡したテスト誤り）を記録し修正後PASS。**実A05/GIS/係数DB/Viewerは計算・変更していない**。Private Library `/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip`、28,031bytes SHA `4be154f84e99df344926d5be0d1a6359e52c2e2b264d7d0c014afca59ff91f80`、Library再取得原バイト一致。Script/Run/Workflow/Computation各台帳へ実体所在を登録。 [図版HTML](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.html)、[MD](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.md)。**合成技術試験PASS、実データ/HOLD、研究責任者検収待ち**、次工程自動着手なし。
