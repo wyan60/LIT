@@ -1,0 +1,7 @@
+stage,variants,source_mechanism,available_evidence,remaining_hold
+"A02","5","Price proxy; EC02 hypothetical 3/5/7%","A02 price/area diagnostic; rate is explicit hypothesis","Raw price unit/rights not approved"
+"A03","8","PR01/02/04/05/06 historical production","9 scenarios; 15 config value IDs confirmed in registered baseline","A05 applied IDs missing; PR03 older result superseded"
+"PR03 v0.1.1","1","Corrected PR03_FieldLegacy","VAL-LEGACY-PR-FIELD config explicitly recorded","Non-facility residual / municipality scope HOLD; nonadditive"
+"A04","3","EN01, EN02_NID and legacy","Separate signed stock/flux diagnostic","EN02 sign preserved; model bounds and coefficients unapproved"
+"K14","3","Historic EN01_K14, EN02_K14, EN03","Archived Z03 reference","EN03 K19 household arithmetic MISMATCH; spatial year gap"
+"A04/K18u","7","EN04 Q1/median/Q3 primary & electricity, full fuel CO2 HOLD","Research-only DECC candidate method","No approved baseline EN04; non-electric CO2 missing"
