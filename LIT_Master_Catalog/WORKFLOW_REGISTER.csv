@@ -44,3 +44,4 @@ LIT-P3-R06-10-W01,0.1,R06-10,Private Library:/LIT_R05_Private/LIT-P3-R06-10-001_
 LIT-P3-R06-11-W01,0.1,R06-11,Private Library:/LIT_R05_Private/LIT-P3-R06-11-001_v0.1_20261224_PUBLIC.zip::runs/INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/19,synthetic_node_pass_browser_hold_director_gate
 LIT-P3-R06-12-W01,0.1,R06-12,Private Library:/LIT_R05_Private/LIT-P3-R06-12-001_v0.1_20261224_PUBLIC.zip::runs/REUSE_AUDIT.json,https://github.com/wyan60/LIT/issues/20,synthetic_static_node_PASS_browser_HOLD_director_gate
 LIT-P3-R07-P1-W01,0.1,R07-P1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::INPUT_MANIFEST.json,https://github.com/wyan60/LIT/issues/21,real_source_readonly_technical_pass_director_gate
+LIT-R07-P11-W01,0.1,R07-P11,/LIT_R07_Private/Prototypes/LIT-P3-R07-P11-001_v0.1_20261224_PRIVATE.zip::RUN_MANIFEST_P11.json,reports/R07_P11_T1_Viewer_Drawing_v0.1/TECHNICAL_REPORT_JA.html,independent_diagnostic_Mac_GUI_and_T2_hold
