@@ -482,3 +482,7 @@ GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER
 ## R06-1 ScenarioOverride契約の非破壊試作（2026-12-24）
 R06-0の後続としてR06-1だけを着手。原単位と評価の正式DBを書き換えず、別JSONのScenarioOverrideに対する単位/分母/stock-flow/欠測/秘匿/根拠/権限のhard gateと時点/地域/来歴不足のsoft warningを独立Pythonで実装。合成EN03 fixtureの14/14試験PASS。入力にhuman_approvalと書いても信頼できる承認台帳未接続なら正式モード拒否。create-onlyによる同名上書き防止とSHA fingerprintもPASS。既存A05 27行の個別value_id/rule_id/run_idは未立証のまま。R06-2計算Runner・Mac実DB接続・Viewerは未着手。
 [図版入りHTML](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.md)。コード・14試験・ログ・図版付き非破壊ZIP `LIT-P3-R06-1-001_v0.1_20261224_PUBLIC.zip`（SHA `5a43b9e61fe86f9705c497367a4355a2a7aec96fdf329e11c39ac26235fcc283`）をPrivate Library `/LIT_R05_Private/`へ保存し再取得完全byte一致PASS。資産・所在・工程状態とIssue #9を登録、研究責任者検収ゲートで停止。
+
+
+## R06-2 最小診断計算Runner v0.1（2026-12-24）
+研究責任者のR06-1了承後、R06-2単独工程に着手。R06-1 ScenarioOverride契約をREUSEし、活動量×係数をDecimalで計算して入力fingerprint・出典SHA・結果SHA・警告を別Run JSONへcreate-only保存する合成fixture専用Runnerを実装。Python19/19 PASS、元SQLite/A05/GIS/Viewer不変更。A05最終27行の係数/Run未立証によりA05厳密Baseline再現はHOLD、実データresolver/権限が未接続のため本Runnerは実データを受け付けない。数値・差分は仮想試験のみ。研究責任者ACCEPTまでR06-3を開始しない。[図版HTML](../reports/R06_2_Diagnostic_Runner_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_2_Diagnostic_Runner_v0.1/TECHNICAL_REPORT_JA.md)。コード・19試験・Runログ同梱ZIP `LIT-P3-R06-2-001_v0.1_20261224_PUBLIC.zip`（SHA `2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9`）をPrivate Library `/LIT_R05_Private/`に保存し原バイト回読PASS。Issue #10、ASSET/LOCATION/OPEN_ISSUES、工程表へ登録。
