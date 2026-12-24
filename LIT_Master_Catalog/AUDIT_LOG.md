@@ -860,3 +860,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 初回4失敗はテストのpreviousにbaseline全体を渡した契約不一致で修正。DECISIONSに記録、修正後再テストPASS。合成5ノードにおける更新対象3、再利用2（40%のノード再計算省略）。実GIS計算量・性能改善を証明したわけではない。
 - `LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip` 28031bytes SHA `4be154f84e99df344926d5be0d1a6359e52c2e2b264d7d0c014afca59ff91f80` ZIP CRC/22ファイルSHAとLibrary raw byte一致。GitHub [図版HTML](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.html)、[MD](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.md)。MasterのAsset/Location、Script2、Run3、Workflow1、Computation1、Issue I05と工程表R06更新。
 - **R06-4_SYNTHETIC_INCREMENTAL_AND_REPLAY_PASS / REAL_A05_HOLD / DIRECTOR_GATE**。実A05最終行係数・規則・Run系譜未確認、科学的承認・一般公開の権利未決。研究責任者が検収するまで次工程へ進まない。
+
+
+## 2026-12-24 R06-4限定検収・R06-5実データ接続preflight（読取専用）
+研究責任者がR06-4合成40/40・dirty-set値/出力SHA・独立再実行PASS、実A05/GIS未検証を了承し「はい、進めましょう」と指示。**R06-4合成計算技術だけ限定ACCEPT**。実データ計算は未承認。R06-5としてMaster Catalog README/規程、係数登録45レコード、DM01 METRIC_CATALOG36レコード、R06-0 A05 27マトリクス、A05 RUN_MANIFESTを選択回読。45固有value_id、A05旧27＋A07/A08後続9を構造照合。実A05元Private ZIPおよびMac元係数SQLiteの直接SHA/スキーマ照合は今回できておらず**アクセス検証HOLD**。過去A05 392877評価行/105チェックのManifest情報を今回の再実行結果と混同しない。実A05/GIS/SQLite/Viewerは不変更・再計算なし。
+[図版HTML事前監査](../reports/R06_5_Real_Data_ReadOnly_Preflight_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_5_Real_Data_ReadOnly_Preflight_v0.1/TECHNICAL_REPORT_JA.md)・[36接続ゲート](../reports/R06_5_Real_Data_ReadOnly_Preflight_v0.1/METRIC_CONNECTION_GATE_36.csv)・[検証JSON](../reports/R06_5_Real_Data_ReadOnly_Preflight_v0.1/SOURCE_CHECKS.json)、Issue #13。資産・所在・OPEN_ISSUES I06・STAGE_REGISTERを更新。次工程は元Private A05 ZIP/SQLiteのread-only直接照合を先行し、信頼できる実データresolverと権利検証までは計算に入れない。
