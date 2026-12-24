@@ -716,3 +716,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 元保管LIT-AE R04-A3 v0.7 private ZIP、ES R05-A2 v0.1 private ZIPを読取専用ZIP CRC検査。AE3 PNG + grid i32にOriginalFine15/GISFine15/Z01_Z03_mismatch/Z03、ES GH50/75 PNGとZ03境界・10mコードが存在。H27土地利用/DEM/LST/制度のGEE用アセットは現行Viewer ZIPには表示データ無しと判断し、Private原典/ライセンス回収はHOLD。
 - 監査成果`LIT-P6-MAP-LAYERS-001_v0.2_20261224_PUBLIC.zip` 10488bytes SHA `719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608`、16層台帳/静的9試験/入力アーカイブSHA、MD/図版HTML/SVG/manifest。ZIP CRCと内部ファイルSHA PASS、Private Library `/LIT_R07_Private/`に保存・再取得byte一致。公開GitHub図版報告+CSV、ASSET/LOCATION/STAGE更新。
 - R07 Status＝L0 source PASS、L1/L2 NOT_STARTED、科学的/ライセンスHOLD。元のAE/ES Viewerと正式Phase2 Releaseへの書込みなし。独立AgentやMacの今朝のChrome描画試験は実施していない。
+
+
+## 2026-12-24 R07-L0 v0.2：地価・ES生成レイヤの棚卸し追加
+- 研究責任者より、GEE由来レイヤの棚卸しにPhase3生成地価データ等を含める指示。既存Master CatalogのDATASET/ASSET/LOCATIONとA01 v0.8.0/A02等のRUN_MANIFEST、DM01 SERIES_LOCATORの原アーカイブ内member参照を直接読み、重複GIS再計算なし。
+- 15追加候補を`reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/PHASE3_LAYER_CANDIDATES.csv`に登録：藤沢R8原道路線価、統合道路価格セグメント、10m地価代理面、距離、原典由来、茅ヶ崎地番照合、A02地価評価、GH連続面積、PR/EN空間レイヤ、A07/A08更新候補、A05評価単位、A06プロフィール、EV03相関（後者はMap overlayではなく分析チャート）。
+- A01 `ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip`の登録SHA `2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd` と10m frozen surface SHA `fc2344d8203600514b6849c6b51d2f02ca8ef713cdaa3eca9d9eb3ed1f8cc4de`を既存manifestから確認。**今回private原ZIPの実バイト再取得・再SHAは未実施**であり、登録済み履歴を再利用。
+- Markdown・図版HTML・SVG・15行CSVをGitHubへ保存、ASSET/LOCATION/OPEN_ISSUES/工程台帳を更新。新課題`P6-MAP-LAYERS-I02`で利用許諾・単位・未移植・科学的承認をHOLD。現行Viewersと解析結果は不変更。R07-L1/L2未着手。
