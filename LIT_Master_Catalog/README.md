@@ -465,3 +465,7 @@ GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER
 ### 2026-12-24 R07 v0.9実画面確認・新規レイヤ自動発見の次工程
 研究責任者がGEE式vector checklist＋15 raster SelectをMac画面で確認し「OK」。Z03・道路ベクトル同時表示と解析ラスタの選択状態は**v0.9画面構成のMAC_VISUAL_PASS**。道路や地価面の個別属性クリックは旧決定どおり未動作・延期HOLD。今後新しいVector/Rasterが登録された時に両Viewerの相応しいレイヤグループへ現れることを将来契約として採用。ただしv0.9は静的メニューで、**登録するだけでは自動反映しない**。
 - R07-L3でLayer Registry→元SHA・権限・表示データ・科学的状態を確認したmanifestを生成し、チェック式ベクトル・選択式ラスタのメニューを動的構成。登録IDと正式表示名を分離し、許諾未確認レイヤは表示可扱いにしない。仕様[MD](../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.md)、[図版HTML](../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.html)。資産`LIT-P6-MAP-AUTO-001`・課題`P6-MAP-LAYERS-I04`。元Viewer/計算値不変。
+
+
+### 2026-12-24 茅ヶ崎生成道路の北偏位・南側欠落：位置精度HOLD
+研究責任者がv0.9ベクトル線を再確認し、藤沢公式R8は概ね合う一方、画像由来の茅ヶ崎道路線が北へずれ南側が欠けると指摘。A01 v0.7.3の相対画像位置合わせ`[-285.202762m East,+368.226355m North]`、合計**465.758804m**を原`summary.json`から実査。これは画像と抽出線の**相対一致**で、道路線のGIS絶対位置の承認ではない。A01 v0.8は画像由来線を市町界で先にclip、R07のv0.6表示用ビルドはROI周辺200mをBBox filterするため、位置ずれと線欠落の両要因を診断対象とする。現v0.9で道路は表示されるという**UI表示PASSは維持**するが、生成線の正確な地理位置・網羅率、派生地価面の位置由来精度はHOLD。藤沢公式道路を一律平行移動しない。切断前生成候補を照合する独立課題`P6-MAP-LAYERS-I05`を登録。[図版HTML監査](../reports/R07_L2_Road_Vector_Alignment_Audit_v0.1/TECHNICAL_REPORT_JA.html)。元GIS・Viewer/A05は不変。
