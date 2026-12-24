@@ -747,3 +747,11 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - AEの5/10/15分類切替、セル・Z03選択/Inspector連動、レポート、ES A05値/原単位、GH50/75、再読込・履歴はこの報告には含まれず、別操作の検収HOLDを維持。R07-L1全機能PASS、R07-L2開始済みと扱わない。元Viewer・計算結果・資産SHA不変。
 
 - 追加の研究責任者実操作報告：「地図レイヤの開閉も問題ありません」。**折畳みパネルの開閉PASS**を前記overlay ON/OFF・opacity PASSに追加。分類切替/カルテ・A05連動/報告/再読込など他の検収は未完了。
+
+
+## 2026-12-24 R07-L2 v0.6：元A01地価ベクトル・地価代理面からの非破壊派生
+- ユーザーの「行きましょう」でR07-L2の地価先行工程を開始。LibraryのA01 v0.8.0元ZIP（SHA 2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd）とA02 v0.1原ZIP（SHA 702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9）を実バイト回収。GIS原本GPKGのEPSG32654 MultiLineString 14,417、TIF 431×402 EPSG32654 5band（raw価格、距離、セグメントID、出典、行政コード）、NODATA -9999、元有効格子167245を確認。A02 GPKG gh50=7255, gh75=7264を再読（表示は今回未追加）。
+- R07-L1 v0.5から非破壊に独立ES派生v0.6を作成。ROI表示矩形＋200mに交差する道路2413件（元seg_idx+全MultiLineString geometry）をEPSG4326 GeoJSONとしてPrivate ZIPに収録。価格10m rasterは最近傍でEPSG3857 display 1073×1007 RGBAへ変換、NoDataを透明処理（有効1,009,108表示画素）。
+- ES地図レイヤに道路vector、価格代理rasterの独立チェックと価格opacity、道路クリックraw診断値の警告を追加。**元A05 27指標変種/81集計、GH50/75、Z03、AE v0.5は不変更**。元Node4件、ES JS構文、派生GeoJSON ID/geometry、PNGと透明NoData、99ファイルmanifest、100 ZIP member CRC PASS。
+- Private ZIP `LIT-P6-MAP-LAYERS-001_v0.6_20261224_PRIVATE.zip` 6359991bytes SHA `92d0fba0f141c80a3745bf25aef7d7bba3d6bb9e7c2193381749994b130cec47`、ビルドscript SHA a8e250703125ebe2f783360cac5c4e301a7e5a095573543c8824521a961f22ec、検証script SHA aa9823bfab7b1ebc71a273a98f3eaefa07384180b369dd1e9694cc7398d4ed0b。Library `/LIT_R07_Private/Prototypes/`に3件保存し再取得全byte一致。GitHub公開可能なMD/図版HTML/SVG報告、ASSET/LOCATION/STAGEとLayer Registry v0.2を登録し回読。
+- **Mac実ブラウザの地価道路描画/クリック/opacityは未検収HOLD**。価格の単位・再配布許諾・GH科学閾値もHOLD。原路線価/元地価TIF/A05評価・正式AE Releaseは改変せず、原GISデータ自体はGitHubへ公開していない。
