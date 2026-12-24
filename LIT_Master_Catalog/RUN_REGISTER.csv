@@ -181,3 +181,4 @@ LIT-P3-R06-7-R-TEST,LIT-P3-R06-7-S-TEST,0.1,Private Library:/LIT_R05_Private/LIT
 LIT-P3-R06-7-R-REPLAY,LIT-P3-R06-7-S-TEST,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-7-001_v0.1_20261224_PUBLIC.zip::runs/REPLAY_TEST.log,R06-7,0,67_regression_replay_pass_synthetic_only
 LIT-P3-R06-8-R-TEST,LIT-P3-R06-8-S-TEST,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-8-001_v0.1_20261224_PUBLIC.zip::runs/TEST_FINAL.log,R06-8,0,old67_plus_new25_pass
 LIT-P3-R06-8-R-REPLAY,LIT-P3-R06-8-S-CONTRACT,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-8-001_v0.1_20261224_PUBLIC.zip::runs/REPLAY_SHA256.json,R06-8,0,independent_python_process_7_json_sha_PASS
+LIT-P3-R06-9-R-TEST,LIT-P3-R06-9-S-API,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-9-001_v0.1_20261224_PUBLIC.zip::runs/TEST_RUN.log,R06-9,0,116_python_tests_PASS
