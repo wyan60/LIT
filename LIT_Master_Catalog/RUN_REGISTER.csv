@@ -178,3 +178,4 @@ LIT-P3-R06-4-R-TEST,LIT-P3-R06-4-S-DAG,0.1,Private Library:/LIT_R05_Private/LIT-
 LIT-P3-R06-4-R-DEMO,LIT-P3-R06-4-S-RUN,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip::runs/DEMO_RUN.log,R06-4,0,incremental_full_recompute_fingerprint_equal_2_of_5_reused
 LIT-P3-R06-4-R-REPLAY,LIT-P3-R06-4-S-RUN,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip::runs/REPLAY_VALIDATION.json,R06-4,0,independent_4_artifact_sha_replay_PASS
 LIT-P3-R06-7-R-TEST,LIT-P3-R06-7-S-TEST,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-7-001_v0.1_20261224_PUBLIC.zip::runs/TEST_RUN.log,R06-7,0,existing40_plus_new27_pass_synthetic_only
+LIT-P3-R06-7-R-REPLAY,LIT-P3-R06-7-S-TEST,0.1,Private Library:/LIT_R05_Private/LIT-P3-R06-7-001_v0.1_20261224_PUBLIC.zip::runs/REPLAY_TEST.log,R06-7,0,67_regression_replay_pass_synthetic_only
