@@ -193,3 +193,4 @@ LIT-P3-R07-P1-R-BUILD,LIT-P3-R07-P1-S-BUILD,0.1,Private Library:/LIT_R07_Private
 LIT-P3-R07-P1-R-TEST,LIT-P3-R07-P1-S-TEST,0.1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::runs/TEST.log,R07-P1,0,22_tests_PASS_real_source_original_unchanged
 LIT-P3-R07-P1-R-REPLAY,LIT-P3-R07-P1-S-BUILD,0.1,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::runs/REPLAY_SHA.json,R07-P1,0,4_results_SHA_identical_in_independent_output_path
 LIT-R07-P11-R01,LIT-R07-P11-S01,0.1,/LIT_R07_Private/Prototypes/LIT-P3-R07-P11-001_v0.1_20261224_PRIVATE.zip::RUN_MANIFEST_P11.json,R07-P11,0,real_A02_python12_post200_node6_pass_mac_gui_hold
+LIT-R07-UX01-R01,LIT-R07-UX01-S03,0.1,/LIT_R07_Private/Prototypes/LIT-P3-R07-UX01-001_v0.1_20261224_PRIVATE.zip::VALIDATION_UX01.json,R07-UX01,0,node_and_JS_syntax_22_commands_PASS_GUI_HOLD
