@@ -823,3 +823,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - hard gate：単位、係数/指標ID、分母、stock-flow、NULL・秘匿、権限、根拠。soft warning：年次、地域、来歴不足。正式承認の自己申告を拒否しapprovedモードは外部検証までHOLD。計算Runnerなし、既存DB・GIS・Viewer不変更。
 - 合成EN03 fixtureのPython14/14試験PASS、create-only重複拒否・canonical SHAを検証。公開可能ソース/ログ/図版入りHTML/MD/SVGをZIP化（12260 bytes、SHA `5a43b9e61fe86f9705c497367a4355a2a7aec96fdf329e11c39ac26235fcc283`）。Library再読byte一致・ZIP CRC/個別SHA PASS。
 - [R06-1 MD](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.html)。ASSET/LOCATION、STAGE R06、OPEN_ISSUES I02とIssue #9登録。R06-2は未着手、研究責任者検収HOLD。
+
+
+## 2026-12-24 R06-2 合成診断Runner実装・段階検収
+- 既存R06-1 `src/scenario_contract.py`を入力として独立Runnerを作成。Decimal計算・活動量の分母/単位・欠測/秘匿・正確な入力fingerprint・Run SHA・create-only保存を実装した。Trusted resolverがないため実データは拒否しA05基準との厳密な比較も拒否。
+- `python -m unittest discover -s tests -v` 19/19 PASS。仮想例2600、合成基準2380との差220。**研究実績値ではない**。
+- ZIP 12157bytes SHA `2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9`、内部CRC/7 SHA PASS、Private Libraryに保存後再取得byte一致。MD・図版HTML・原図をGitHubへ保存・登録。
+- 工程R06はR06-0構造、R06-1契約、R06-2合成Runnerの部分PASS、R06-3 Viewer・実データ接続は未着手。R06-2研究責任者検収待ち、旧DB/Viewer/地価面/A05不変。
