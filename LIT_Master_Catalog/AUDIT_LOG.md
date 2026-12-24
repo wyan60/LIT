@@ -830,3 +830,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - `python -m unittest discover -s tests -v` 19/19 PASS。仮想例2600、合成基準2380との差220。**研究実績値ではない**。
 - ZIP 12157bytes SHA `2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9`、内部CRC/7 SHA PASS、Private Libraryに保存後再取得byte一致。MD・図版HTML・原図をGitHubへ保存・登録。
 - 工程R06はR06-0構造、R06-1契約、R06-2合成Runnerの部分PASS、R06-3 Viewer・実データ接続は未着手。R06-2研究責任者検収待ち、旧DB/Viewer/地価面/A05不変。
+
+
+## 2026-12-24 R06-3 Viewer診断操作の別派生試験
+- R07-L3 v0.4 Mac受入済Viewer ZIP、R06-2合成Runner公開コードを既存Libraryから選択取得。元Private Viewerを別資産ID `LIT-P3-R06-3-001` v0.1へ複製し、右A05パネルに架空シナリオ入力/差分/リセットを実装。JS BigIntで小数演算し、A05実データやR06-2 Python Runnerは参照・呼出・上書きしない。
+- 元Viewerの3ファイル（index.html/style.css/evaluation_panel.mjs）を変更、その他byte一致。JS構文3・Node既存5＋追加1 PASS。コンテナPlaywrightでのlocalhostページ試験は `ERR_BLOCKED_BY_ADMINISTRATOR`のため未検収、Mac Chromeも未実施。画面が動作したと断定しない。
+- Private ZIP 6777736byte SHA256 `4124b7849562e10d2ad6bd308409d1b54034bfbc27e3a802190d6d5a43ce826c`、ZIP CRCと内部sha、Library保存後raw取得byte一致。図版[HTML](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.md)。ASSET/LOCATION/OPEN_ISSUES/STAGE/Issue #11登録。研究責任者検収待ちで停止、R06-4実行なし。
