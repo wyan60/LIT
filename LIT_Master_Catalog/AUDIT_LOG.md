@@ -735,3 +735,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - Private Libraryで既存AE R04-A3 v0.7（ZIP3541135byte）とES R05-A2 v0.1（ZIP2438124byte）を実バイト取得し、**元フォルダ改変なし**で派生Viewerを生成。AEの元radio inputをDOM内に隠して新主題selectからchange eventで連動、AE zoneToggle/opacity、ES z03/opacityを同形の折畳み「地図レイヤ」に収める。ES景観16区分以外の原レイヤや新たな架空のcheckboxは表示しない。
 - R07-L1 ZIP `LIT-P6-MAP-LAYERS-001_v0.5_20261224_PRIVATE.zip` 5,927,796bytes SHA `2d0eba81560abe090c98d7b36b6f1360c58679bf9c4b0894b66f3ab4f3b84b57`、95 ZIP entries CRC PASS、元AE/ES data全ファイルSHA不変、ES元Node4件 exit0、AE新橋渡しJS node --check PASS。Private Library `/LIT_R07_Private/Prototypes/`に保管後、実ZIPの再取得/byte一致 PASS。派生ビルドscriptも別保管・Libraryバイト一致（SHA `8a14718fa62ed8db90d429eb2a0cd1e066a99dbb8e2ad045ca1570d0427954be`）。
 - ASSET/LOCATION/STAGE台帳とGitHub技術報告を追加・読戻検証。**Mac実ブラウザでのAE5/10/15・Z03・opacity・カルテ/報告、ES Z03・評価・GH感度は未検収**。R07-L1静的PASS・実画面HOLD、R07-L2未着手、正式ReleaseやGIS/DB原本書換なし。
+
+
+## 2026-12-24 R07-L1 v0.5 Mac画面確認（表示のみPASS）
+- ユーザーが同一のlocalhost:8786試作からLIT-ESとLIT-AEのスクリーンショットを提示し、両画面が更新されたことを確認。AEはレイヤ折畳み内に5/10/15選択・Z03チェック・主題不透明度、ESはES16主題選択・Z03チェック・主題不透明度が表示され、基本景観図と右Inspector/カルテは画面上維持されている。
+- **MAC_VISUAL_PASS**（パネル描画と基底景観表示に限定）。Z03チェック切替、AE分類5/10/15選択、opacity変化、クリック連動、レポート、A05数値/警告、GH50/GH75切替、再読込と履歴はまだ操作証拠不足でHOLD。R07-L1全面検収とはしない。R07-L2未着手。元正式版・評価値・分類GISは変更なし。
