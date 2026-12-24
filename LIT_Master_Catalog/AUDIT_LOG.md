@@ -809,3 +809,11 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - [13工程・台帳監査報告](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.html)・[原図](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/STAGE_OVERVIEW.svg)・[13工程CSV](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/STAGE_STATUS_SNAPSHOT.csv)を新規GitHub保存。
 - 監査前台帳件数：ASSET83版別/59固有ID、LOCATION177、OPEN_ISSUES62、LAYER45、STAGE13。監査報告自身のASSET/LOCATION1行追加後はASSET84/LOCATION178、件数自体は科学的受入・Mac/Drive全数ハッシュ検証を意味しない。
 - Master READMEに報告索引追記、ASSET/LOCATION登録。関係GitHubファイルを再読し整合確認。技術報告のブラウザ描画を実機で全検査したわけではなく、HTML/SVG構成と相対リンクのソース照合にとどまる。研究責任者が次工程を選ぶまでAgentは自動進行しない。
+
+
+## 2026-12-24 R06-0 系譜監査（R06-1未着手）
+- Master README/管理規程・R06工程表、ES専門台帳、A03/A04/A05/A07/A08既存config/RUN_MANIFEST、K19既往検証、R05-A1 v0.3系譜、Master Script/Run/Computationを選択照合。新GIS計算・DB更新は0。
+- A05 27変種をA02=5/A03=8/PR03 v0.1.1=1/A04=3/K14=3/A04-K18u=7に区分。A03 configの9シナリオ・15個value_idは登録45値に15/15存在。ただし**最終A05出力行に個別value_id/rule_id/run_idを記録していないため0/27証明**。その欠落を修復推測せずHOLD。
+- 既往K19監査45/45規則・312/312系譜、41算術一致/1不一致/3保留は今回再実行していない。A07/A08の9新指標候補はA05旧27に自動統合しない。
+- [R06-0 MD](../reports/R06_0_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.md)／[図版HTML](../reports/R06_0_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.html)／[系譜CSV](../reports/R06_0_Provenance_Audit_v0.1/A05_27_LINEAGE_MATRIX.csv)／[チェックJSON](../reports/R06_0_Provenance_Audit_v0.1/SOURCE_CHECKS.json)をGitHub保存し、ASSET/LOCATION、README、STAGE R06、OPEN_ISSUES I01へ登録。Private A05 ZIP原バイトの今回独立回読は未実施。
+- 状態：`R06-0_SOURCE_LINEAGE_STRUCTURAL_PASS__FINAL_ROW_LINK_HOLD__DIRECTOR_GATE`。R06-1以降は研究責任者の明示的ACCEPT待ち。
