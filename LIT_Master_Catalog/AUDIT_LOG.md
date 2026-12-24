@@ -800,3 +800,12 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - GitHub A01 v0.7.3`summary.json`のfixed shift 東西−285.202762m/南北＋368.226355m、合成465.758804m、formal_position_approved=falseを実読。v0.7.3のQGISは補正された画像と既存抽出ベクトルの**相対整合**のみ合格。道路ベクトルを一律466m動かす根拠ではない。
 - A01 v0.8`build_surface.py`でimage_v072を市町界にintersectionして統合した実コード、R07-L2 v0.6 buildで表示ROI+200m bbox後に32654→4326変換する実コードを読取。現在のv0.9 GeoJSONは総2,413（official_R8 1,878 / image_v072 535；茅ヶ崎240・寒川275・海老名20）。Viewerで独自466m移動は行っていない。市町界clip済み線の南部欠落、BBoxでの選外、源泉原点の可能性をそれぞれHOLD。
 - `reports/R07_L2_Road_Vector_Alignment_Audit_v0.1/`へMD/図版HTML/SVGを保存、`LIT-P6-MAP-ALIGN-001`をASSET/LOCATION、`P6-MAP-LAYERS-I05`をOPEN_ISSUES登録。R07工程は表示MAC_VISUAL_PASSと生成幾何HOLDを明示して分離。元価格GPKG/地価TIF/ES A05/成功Viewerは**無変更**。次は切断前画像由来候補の絶対位置比較を独立監査し、補正方向を検証してから次の派生判断を行う。
+
+
+## 2026-12-24 Phase3-6 Master Catalog・13工程再監査 v0.2
+- 起動規程に従い`README.md`と`MANAGEMENT_POLICY.md`、選択したSTAGE/ASSET/LOCATION/OPEN_ISSUES/LAYER台帳と既存ロードマップ、Issue #3〜#7を回読。R07-L3 v0.4のMac Chrome TESTベクトル＋ラスタOFF→ON→OFF（16→18→16）を研究責任者技術ACCEPTとして再確認。
+- `STAGE_REGISTER.csv`のR07ステータスを更新。L0/L1/L2のMac表示・L3 Manifest E2EはPASS、ただしR07全体は**部分完了**。Z03地域選択同期、ESプロフィール・相関/比較、AE汎用overlay等は未実施・HOLD。R06/R08/R09/R10は未着手、R11将来HOLD。R00/R01/R03/R04の限定ACCEPT、R02/R02N/R05の保留を維持。
+- `OPEN_ISSUES.csv`のI04をL3技術検収済に更新、I05を研究責任者指示どおりIssue #6の将来増分更新テストへ延期。466mのずれは原因未確定で、A01 v0.8.0地価面・元道路GIS・現行Viewerは変更しない。
+- [13工程・台帳監査報告](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.md)・[図版入りHTML](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.html)・[原図](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/STAGE_OVERVIEW.svg)・[13工程CSV](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/STAGE_STATUS_SNAPSHOT.csv)を新規GitHub保存。
+- 監査前台帳件数：ASSET83版別/59固有ID、LOCATION177、OPEN_ISSUES62、LAYER45、STAGE13。監査報告自身のASSET/LOCATION1行追加後はASSET84/LOCATION178、件数自体は科学的受入・Mac/Drive全数ハッシュ検証を意味しない。
+- Master READMEに報告索引追記、ASSET/LOCATION登録。関係GitHubファイルを再読し整合確認。技術報告のブラウザ描画を実機で全検査したわけではなく、HTML/SVG構成と相対リンクのソース照合にとどまる。研究責任者が次工程を選ぶまでAgentは自動進行しない。
