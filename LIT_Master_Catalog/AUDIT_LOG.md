@@ -728,3 +728,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-24 R07 共通地図レイヤ：ベクトル原本をネイティブ表示する決定
 - ユーザーはPhase3地価・ES派生GIS棚卸しの後、ベクトルはベクトルレイヤとして保持することを明示。道路線価（公式R8/統合候補）、Z03/行政/制度境界、GH同質景観ポリゴン、筆界・施設はMapLibreのGeoJSONまたはVector Tilesとして表示。10m地価代理面、土地利用景観・DEM/LSTなどはラスタとして保持し、元道路線価と条件付き代理面を混同しない。
 - 共通仕様MD/HTMLとロードマップに追補。Layer Registryのgeometry_type/source_crs/render_source_type/attribute_id/公開条件をR07-L0bで照合し、R07-L2で選択ID・属性・画素/ベクトル重畳・未承認/欠測/権利・元数値不変を検収する。既存Viewer/原GISは不変更。
+
+
+## 2026-12-24 R07-L0b 31レイヤ台帳とR07-L1独立派生パネル実装
+- 原本を保持するルールのもとでGEE由来16候補＋Phase3生成15候補を`LAYER_REGISTER_v0.1.csv`31件として統合。原本geometry_type/CRS/原ID、表示source、利用権利/科学的承認を分離し、未確定はVERIFY/HOLD。GitHub MD+図版HTML+SVGへ方法と限界記録。
+- Private Libraryで既存AE R04-A3 v0.7（ZIP3541135byte）とES R05-A2 v0.1（ZIP2438124byte）を実バイト取得し、**元フォルダ改変なし**で派生Viewerを生成。AEの元radio inputをDOM内に隠して新主題selectからchange eventで連動、AE zoneToggle/opacity、ES z03/opacityを同形の折畳み「地図レイヤ」に収める。ES景観16区分以外の原レイヤや新たな架空のcheckboxは表示しない。
+- R07-L1 ZIP `LIT-P6-MAP-LAYERS-001_v0.5_20261224_PRIVATE.zip` 5,927,796bytes SHA `2d0eba81560abe090c98d7b36b6f1360c58679bf9c4b0894b66f3ab4f3b84b57`、95 ZIP entries CRC PASS、元AE/ES data全ファイルSHA不変、ES元Node4件 exit0、AE新橋渡しJS node --check PASS。Private Library `/LIT_R07_Private/Prototypes/`に保管後、実ZIPの再取得/byte一致 PASS。派生ビルドscriptも別保管・Libraryバイト一致（SHA `8a14718fa62ed8db90d429eb2a0cd1e066a99dbb8e2ad045ca1570d0427954be`）。
+- ASSET/LOCATION/STAGE台帳とGitHub技術報告を追加・読戻検証。**Mac実ブラウザでのAE5/10/15・Z03・opacity・カルテ/報告、ES Z03・評価・GH感度は未検収**。R07-L1静的PASS・実画面HOLD、R07-L2未着手、正式ReleaseやGIS/DB原本書換なし。
