@@ -817,3 +817,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 既往K19監査45/45規則・312/312系譜、41算術一致/1不一致/3保留は今回再実行していない。A07/A08の9新指標候補はA05旧27に自動統合しない。
 - [R06-0 MD](../reports/R06_0_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.md)／[図版HTML](../reports/R06_0_Provenance_Audit_v0.1/TECHNICAL_REPORT_JA.html)／[系譜CSV](../reports/R06_0_Provenance_Audit_v0.1/A05_27_LINEAGE_MATRIX.csv)／[チェックJSON](../reports/R06_0_Provenance_Audit_v0.1/SOURCE_CHECKS.json)をGitHub保存し、ASSET/LOCATION、README、STAGE R06、OPEN_ISSUES I01へ登録。Private A05 ZIP原バイトの今回独立回読は未実施。
 - 状態：`R06-0_SOURCE_LINEAGE_STRUCTURAL_PASS__FINAL_ROW_LINK_HOLD__DIRECTOR_GATE`。R06-1以降は研究責任者の明示的ACCEPT待ち。
+
+## 2026-12-24 R06-1 ScenarioOverride契約試作
+- R06-0検収後、R06-1単独工程としてPython ScenarioOverride検証/保存コードを独立生成。P6-02 v0.2、R06-0系譜、12指標台帳を選択回読。A05最終係数・規則・Runの未確認を補完しない。
+- hard gate：単位、係数/指標ID、分母、stock-flow、NULL・秘匿、権限、根拠。soft warning：年次、地域、来歴不足。正式承認の自己申告を拒否しapprovedモードは外部検証までHOLD。計算Runnerなし、既存DB・GIS・Viewer不変更。
+- 合成EN03 fixtureのPython14/14試験PASS、create-only重複拒否・canonical SHAを検証。公開可能ソース/ログ/図版入りHTML/MD/SVGをZIP化（12260 bytes、SHA `5a43b9e61fe86f9705c497367a4355a2a7aec96fdf329e11c39ac26235fcc283`）。Library再読byte一致・ZIP CRC/個別SHA PASS。
+- [R06-1 MD](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.md)・[HTML](../reports/R06_1_Scenario_Override_Contract_v0.1/TECHNICAL_REPORT_JA.html)。ASSET/LOCATION、STAGE R06、OPEN_ISSUES I02とIssue #9登録。R06-2は未着手、研究責任者検収HOLD。
