@@ -469,3 +469,8 @@ GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER
 
 ### 2026-12-24 茅ヶ崎生成道路の北偏位・南側欠落：位置精度HOLD
 研究責任者がv0.9ベクトル線を再確認し、藤沢公式R8は概ね合う一方、画像由来の茅ヶ崎道路線が北へずれ南側が欠けると指摘。A01 v0.7.3の相対画像位置合わせ`[-285.202762m East,+368.226355m North]`、合計**465.758804m**を原`summary.json`から実査。これは画像と抽出線の**相対一致**で、道路線のGIS絶対位置の承認ではない。A01 v0.8は画像由来線を市町界で先にclip、R07のv0.6表示用ビルドはROI周辺200mをBBox filterするため、位置ずれと線欠落の両要因を診断対象とする。現v0.9で道路は表示されるという**UI表示PASSは維持**するが、生成線の正確な地理位置・網羅率、派生地価面の位置由来精度はHOLD。藤沢公式道路を一律平行移動しない。切断前生成候補を照合する独立課題`P6-MAP-LAYERS-I05`を登録。[図版HTML監査](../reports/R07_L2_Road_Vector_Alignment_Audit_v0.1/TECHNICAL_REPORT_JA.html)。元GIS・Viewer/A05は不変。
+
+## 2026-12-24 Phase3-6 全工程棚卸し v0.2・R07-L3検収反映
+研究責任者Macで GitHub `LAYER_REGISTER_v0.3.csv` 全45行×14列の実台帳検査PASS、LIT-AE/ES両画面表示PASS、R07-L3 v0.4の合成TESTラスタ＋ベクトルをOFF→ON→OFFで追加・削除・消失するChrome E2E PASS。研究責任者の限定ACCEPTを取得。**これはR07-L3のManifest増分発見機能だけの技術受入**であり、R07全体・AE汎用overlay・科学的承認・公開許諾とは区別する。[受入記録](../reports/R07_L3_Chrome_E2E_Test_v0.4/DIRECTOR_GATE_DECISION_20261224.md)。
+
+[13工程統合監査（図版HTML）](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.html)・[Markdown](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/TECHNICAL_REPORT_JA.md)・[工程別状態CSV](../reports/P6_Master_Catalog_Stage_Review_20261224_v0.2/STAGE_STATUS_SNAPSHOT.csv)。監査時点の登録件数はASSET版別83行/固有59 ID、LOCATION177行、OPEN_ISSUES62件、LAYER45行、STAGE13工程（報告自身の登録前）。`STAGE_REGISTER.csv` R07をL3受入＋R07残工程HOLDに訂正、`OPEN_ISSUES.csv` I04をE2E受入済みに更新。**R06/R08/R09/R10は未着手、R11将来HOLD**。R07のES地域選択・地域プロフィール・Knowledge Core連携、AE汎用overlayなどは未完。茅ヶ崎格子追加はIssue #6で延期し地価GIS不変。後続工程は研究責任者が別途承認する。
