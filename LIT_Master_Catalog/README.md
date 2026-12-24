@@ -486,3 +486,7 @@ R06-0の後続としてR06-1だけを着手。原単位と評価の正式DBを�
 
 ## R06-2 最小診断計算Runner v0.1（2026-12-24）
 研究責任者のR06-1了承後、R06-2単独工程に着手。R06-1 ScenarioOverride契約をREUSEし、活動量×係数をDecimalで計算して入力fingerprint・出典SHA・結果SHA・警告を別Run JSONへcreate-only保存する合成fixture専用Runnerを実装。Python19/19 PASS、元SQLite/A05/GIS/Viewer不変更。A05最終27行の係数/Run未立証によりA05厳密Baseline再現はHOLD、実データresolver/権限が未接続のため本Runnerは実データを受け付けない。数値・差分は仮想試験のみ。研究責任者ACCEPTまでR06-3を開始しない。[図版HTML](../reports/R06_2_Diagnostic_Runner_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_2_Diagnostic_Runner_v0.1/TECHNICAL_REPORT_JA.md)。コード・19試験・Runログ同梱ZIP `LIT-P3-R06-2-001_v0.1_20261224_PUBLIC.zip`（SHA `2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9`）をPrivate Library `/LIT_R05_Private/`に保存し原バイト回読PASS。Issue #10、ASSET/LOCATION/OPEN_ISSUES、工程表へ登録。
+
+
+## 2026-12-24 R06-3 Viewerシナリオ操作UI独立派生 v0.1
+R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/ES Viewerを上書きせずPrivate別派生し、LIT-ES右A05評価パネル末尾に**TEST明記の架空シナリオ操作UI**を追加。世帯数・係数のBigInt十進計算・差分・入力拒否・リセット、地図セル/GH/metric_keyの参照表示を実装。地図の実A05評価・係数DBを演算に投入せず、R06-2 Python Runnerとも未接続、Run保存なし。JS構文と既存Node5＋新規Node1検証PASS、元Viewer3ファイルだけ変更し他はbyte一致。コンテナChromiumのlocalhost試験は管理者ブロック、**Mac Chrome実機HOLD**。Private ZIP `LIT-P3-R06-3-001_v0.1_20261224_PRIVATE.zip`、6777736bytes SHA `4124b7849562e10d2ad6bd308409d1b54034bfbc27e3a802190d6d5a43ce826c` をLibrary `/LIT_R07_Private/Prototypes/`に保存・raw再読byte一致。 [図版技術報告](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.html)、[MD](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.md)。Issue #11で検収管理、R06-4自動着手なし。
