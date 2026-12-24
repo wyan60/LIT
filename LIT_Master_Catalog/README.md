@@ -460,3 +460,8 @@ GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER
 
 ### 2026-12-24 R07-L2 v0.9：GEE方式のベクトル／ラスタ操作分離
 ユーザーが「道路ベクトルはほかのベクトルレイヤとまとめて一つのグループ」「GEEレイヤUIを参考」と決定。v0.8中間版の道路をラスタSelectから外し、**ベクトルレイヤにZ03境界＋道路価格線の独立2チェック**、ラスタSelectに元14解析バンド＋地価代理面＝**15主題候補**を配置。GEE Explorerβ v13に倣って主題一つ＋重ね合わせ複数ON/OFF。不透明度も主景観・追加ラスタで独立。ベクトルクリックによる属性照会は従前の延期判断を維持。既存AE/ESデータ29実ファイルSHA不変、ES Node既存4件/新イベントテスト、JS構文・ZIP CRC PASS。派生試作`LIT-P6-MAP-LAYERS-001_v0.9_20261224_PRIVATE.zip` 6692832 bytes SHA `bc35b41bb8a1b4add19fb065f0df49c049587ce0ae5ad61dac20f4fc02cf934e`とbuild/testコードをPrivate Library`/LIT_R07_Private/Prototypes/`に保存、raw再取得完全一致。[図版入り仕様・監査報告](../reports/R07_L2_GEE_Style_Vector_Raster_UI_v0.1/TECHNICAL_REPORT_JA.html)。**Mac実ブラウザのv0.9表示は未検収**。旧v0.8は履歴保存、元A05・地価GIS・正式Releaseは不変更。
+
+
+### 2026-12-24 R07 v0.9実画面確認・新規レイヤ自動発見の次工程
+研究責任者がGEE式vector checklist＋15 raster SelectをMac画面で確認し「OK」。Z03・道路ベクトル同時表示と解析ラスタの選択状態は**v0.9画面構成のMAC_VISUAL_PASS**。道路や地価面の個別属性クリックは旧決定どおり未動作・延期HOLD。今後新しいVector/Rasterが登録された時に両Viewerの相応しいレイヤグループへ現れることを将来契約として採用。ただしv0.9は静的メニューで、**登録するだけでは自動反映しない**。
+- R07-L3でLayer Registry→元SHA・権限・表示データ・科学的状態を確認したmanifestを生成し、チェック式ベクトル・選択式ラスタのメニューを動的構成。登録IDと正式表示名を分離し、許諾未確認レイヤは表示可扱いにしない。仕様[MD](../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.md)、[図版HTML](../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.html)。資産`LIT-P6-MAP-AUTO-001`・課題`P6-MAP-LAYERS-I04`。元Viewer/計算値不変。
