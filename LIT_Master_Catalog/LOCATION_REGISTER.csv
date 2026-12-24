@@ -170,3 +170,4 @@ LIT-P6-MAP-AUTO-001,Private_Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-AUTO-
 LIT-P6-MAP-AUTO-001,GitHub,reports/R07_L3_Layer_Auto_Discovery_v0.1,public_MD_HTML_SVG_partial_validation_report,readback_pending
 LIT-P6-MAP-AUTO-001,Private_Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-AUTO-001_v0.2_20261224_PRIVATE.zip,derived_v02_security_retest_code_logs_MD_HTML_SVG,byte_SHA_CRC_PASS_82a55b2095ace3ba5d4eca0b04900fe1d45880cfb62c1a3574b2fa199a01d03c
 LIT-P6-MAP-AUTO-001,GitHub,reports/R07_L3_Layer_Auto_Discovery_v0.1/SECURITY_REGRESSION_V02.md,public_security_regression_summary,GitHub_readback_pending
+LIT-P6-MAP-AUTO-001,Private_Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-AUTO-001_v0.2.1_20261224_PUBLIC.zip,acceptance_runner_synthetic_fixture_run_logs_MD_HTML_SVG,readback_byte_sha_PASS_4babe92339e26ebd0f10573308c469e12e75adfbf3d92f860e0d78f1639c5e44
