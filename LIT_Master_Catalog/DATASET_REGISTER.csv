@@ -91,3 +91,4 @@ LIT-ES-R01-D03,LIT-P3-ES-R01-MAP-001,Z03 10m属性・16型凡例・地図表示�
 LIT-ES-R02-D01,LIT-P3-ES-R02-VIEWER-001,ES16 MapLibre試作用10m属性とRGBA画像,Private Library /LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip::lit-es-viewer/data,static_mask_and_sample_pass_browser_hold
 LIT-ES-R02-D02,LIT-P3-ES-R02-VIEWER-001,Grid帰属Z03表示用geoJSON,Private Library /LIT_R02_Private/LIT_ES_R02_Viewer_v0.1_PRIVATE.zip::lit-es-viewer/data/z03_grid_boundary.geojson,31_valid_zone_codes_43_polygon_parts_grid_derived
 LIT-ES-R03-D01,LIT-P3-ES-R03-A05-001,A05元評価payload 27変種12デフォルト3系列,Private Library /LIT_R03_Private/LIT_ES_R03_A05_Integrated_Viewer_v0.1_PRIVATE.zip::lit-shell/lit-es-viewer/data/a05_evaluation_payload.json.gz,diagnostic_provenance_A05_source_grids_verified
+LIT-P3-R07-P1-D01,LIT-P3-R07-P1-001,Z03×ES16×GH50/GH75の10mセル景観構成1024行,Private Library:/LIT_R07_Private/LIT-P3-R07-P1-001_v0.1_20261224_PRIVATE.zip::outputs_private/Z03_ES16_COMPOSITION_PRIVATE.csv,22_unit_tests_and_4sha_replay_PASS
