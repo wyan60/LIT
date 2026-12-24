@@ -86,3 +86,5 @@ LIT-ES-VIS-I01,LIT-ES-VIS-001,12指標の実値分布と軸の比較可能性は
 LIT-ES-VIS-I02,LIT-ES-VIS-001,地域ESバランスシートの正式画面実装と人間検収は未実施,hold,表示設計検収後に既存Viewerから別版で実装
 LIT-ES-MOD-I01,LIT-ES-MOD-001,3軸6モジュールの機能は設計候補でありViewer実装未着手,open,設計ゲート後に小規模分割実装とMac一括検収
 LIT-ES-MOD-I02,LIT-ES-MOD-001,比較可能性・原単位・適用面積・Run系譜の科学的承認なし,hold,指標27変種の原定義と地域別数値分布を独立監査
+LIT-ES-UI-I01,LIT-ES-UI-DESIGN-001,画面モックのブラウザ描画と操作の実機検収未完了,open,Mac実機で6タブと選択順序・レイアウトをレビュー
+LIT-ES-UI-I02,LIT-ES-UI-DESIGN-001,10類型の実値比較可能性およびグラフとA05原本結果一致未検証,hold,元の時間基準単位分母欠測率Runを監査後に実データ接続
