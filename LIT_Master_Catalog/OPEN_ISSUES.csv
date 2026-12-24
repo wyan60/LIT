@@ -88,3 +88,5 @@ LIT-ES-MOD-I01,LIT-ES-MOD-001,3軸6モジュールの機能は設計候補であ
 LIT-ES-MOD-I02,LIT-ES-MOD-001,比較可能性・原単位・適用面積・Run系譜の科学的承認なし,hold,指標27変種の原定義と地域別数値分布を独立監査
 LIT-ES-UI-I01,LIT-ES-UI-DESIGN-001,画面モックのブラウザ描画と操作の実機検収未完了,open,Mac実機で6タブと選択順序・レイアウトをレビュー
 LIT-ES-UI-I02,LIT-ES-UI-DESIGN-001,10類型の実値比較可能性およびグラフとA05原本結果一致未検証,hold,元の時間基準単位分母欠測率Runを監査後に実データ接続
+LIT-ES-MOD-IMP01-I01,LIT-ES-MOD-IMP01-001,Mac実機の6モジュールとA05フィルタと旧地図機能の回帰検収未実施,open,研究責任者による6タブとZ03/EV02/GH75/T1のMac一括GUI検収
+LIT-ES-MOD-IMP01-I02,LIT-ES-MOD-IMP01-001,M04統計相関M05完成バランスシートM06 AI Knowledge Coreは未実装,hold,承認済み設計に基づく後続工程で各機能のデータ契約を個別実装
