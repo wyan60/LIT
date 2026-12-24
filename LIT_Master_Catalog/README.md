@@ -570,3 +570,6 @@ R07-L0〜L3・R03の検収済みViewer、元A05/GIS/原単位SQLiteは変更な�
 
 ## R07-P2 v0.2 Z03プロフィールのPrivate Viewer試作（2026-12-24）
 R07-P1の実原本から作成した読取専用Viewer v0.2をPrivate Libraryに保存。32 Z03・ES16 1,024行・A05 864行（NULL301、全行NOT_APPROVED）。P1由来Private JSON不変、追加14静的チェック・Node6試験PASS。独立プレビューで地図/セル領域を維持してA05上部にZ03プロフィールを配置し、Z03直接選択を追加。実ブラウザ検収・正式Viewer反映・科学承認はHOLD。資産ID `LIT-P3-R07-P2-001`、[公開可能な図版HTML](../reports/R07_P2_Viewer_ReadOnly_v0.2/TECHNICAL_REPORT_JA.html)、[検収Issue #22](https://github.com/wyan60/LIT/issues/22)。Private ZIP SHA `a9422bdcd06f40a2d6cad0aabbd521ef95f224bd537d6506e0f58d7e73d83fd8`。GitHubには実値を公開しない。
+
+## R07-P2 v0.2 研究責任者Mac実機一括検収（2026-12-24）
+研究責任者はZ03地図クリック、GH50/GH75切替、Z03-3空領域、A05 NULL/NOT_APPROVED、既存レイヤ・地図・A05共存の**5/5項目PASS**をチャットで明示。**独立Private Viewer v0.2の操作・表示について限定技術ACCEPT**。スクリーンショットやConsoleログは新たに受領しておらず、独立自動ブラウザ試験とは区別。先行静的14/14・Node6/6・Manifest134/134・Private Library byte一致を維持。元ZIP・R01/A05・係数DB・正式Viewerは不変。科学的採用と正式Viewer統合・公開はHOLD。[検収MD](../reports/R07_P2_Viewer_ReadOnly_v0.2/MAC_VIEWER_ACCEPTANCE_20261224.md)・[図版HTML](../reports/R07_P2_Viewer_ReadOnly_v0.2/MAC_VIEWER_ACCEPTANCE_20261224.html)・[Issue #22](https://github.com/wyan60/LIT/issues/22)。
