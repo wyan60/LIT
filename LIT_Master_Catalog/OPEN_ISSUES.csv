@@ -75,3 +75,5 @@ P6-R06-I11,LIT-P3-R06-10-001,R06-10のJS独立表示単体試験はPASSだが本
 P6-R06-I12,LIT-P3-R06-11-001,R06-11独立HTMLとNode表示試験はPASSだがChromiumが管理者制限で未実行および正式Viewer・実Python通信・元SQLite・A05行系譜が未検証,synthetic_16_19_PASS_browser_and_real_data_HOLD,必要時Mac Chromeで独立TESTのみ目視検収し本番Viewerへの結合と原単位SQLiteの読取照合を別工程として制限する
 P6-R06-I13,LIT-P3-R06-12-001,R06-12 Mac Chromeでlocalhost HTTP合成表示2.60 PASS_係数2.70 HOLD表示と値非表示 PASS_クリアIDLE復帰は研究責任者申告によりPASS;元file URLでは無反応,mac_chrome_synthetic_viewer_director_ACCEPT__real_A05_SQLite_Python_comm_formal_Viewer_HOLD,実A05/係数SQLiteのread_only検査と行単位lineage確認を別工程で実施;Pythonリアルタイム通信や正式Viewer統合は未着手;TEST用ES Modulesはlocalhost HTTP起動
 P6-R07-I-P1,LIT-P3-R07-P1-001,R07-P1実原本のZ03景観とA05評価プロフィールは直接照合PASSだがA05行係数系譜と科学的承認_公式面積との関係_Viewer組込_任意領域解析が未検収,read_only_22_PASS_4SHA_REPLAY__SCIENCE_VIEWER_HOLD,研究責任者のR07-P1検収後に独立R07-P2を判断;A05最終value_id_rule_id_run_id未立証を保持し実評価値を公開しない
+R07-P11-I01,LIT-P3-R07-P11-001,Mac実機での任意領域描画とP3-P8旧機能の一括検収未実施,open,研究責任者によるMac localhost一括GUI検収
+R07-P11-I02,LIT-P3-R07-P11-001,T2新規ES指標評価と科学的承認および正式Viewer統合は未実施,hold,原単位分母Run系譜の独立計算契約を設計し別工程検収
