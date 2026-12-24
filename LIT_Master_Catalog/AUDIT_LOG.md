@@ -723,3 +723,8 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 15追加候補を`reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/PHASE3_LAYER_CANDIDATES.csv`に登録：藤沢R8原道路線価、統合道路価格セグメント、10m地価代理面、距離、原典由来、茅ヶ崎地番照合、A02地価評価、GH連続面積、PR/EN空間レイヤ、A07/A08更新候補、A05評価単位、A06プロフィール、EV03相関（後者はMap overlayではなく分析チャート）。
 - A01 `ES-M02-A01_PRIVATE_landprice_surface_v0.8.0.zip`の登録SHA `2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd` と10m frozen surface SHA `fc2344d8203600514b6849c6b51d2f02ca8ef713cdaa3eca9d9eb3ed1f8cc4de`を既存manifestから確認。**今回private原ZIPの実バイト再取得・再SHAは未実施**であり、登録済み履歴を再利用。
 - Markdown・図版HTML・SVG・15行CSVをGitHubへ保存、ASSET/LOCATION/OPEN_ISSUES/工程台帳を更新。新課題`P6-MAP-LAYERS-I02`で利用許諾・単位・未移植・科学的承認をHOLD。現行Viewersと解析結果は不変更。R07-L1/L2未着手。
+
+
+## 2026-12-24 R07 共通地図レイヤ：ベクトル原本をネイティブ表示する決定
+- ユーザーはPhase3地価・ES派生GIS棚卸しの後、ベクトルはベクトルレイヤとして保持することを明示。道路線価（公式R8/統合候補）、Z03/行政/制度境界、GH同質景観ポリゴン、筆界・施設はMapLibreのGeoJSONまたはVector Tilesとして表示。10m地価代理面、土地利用景観・DEM/LSTなどはラスタとして保持し、元道路線価と条件付き代理面を混同しない。
+- 共通仕様MD/HTMLとロードマップに追補。Layer Registryのgeometry_type/source_crs/render_source_type/attribute_id/公開条件をR07-L0bで照合し、R07-L2で選択ID・属性・画素/ベクトル重畳・未承認/欠測/権利・元数値不変を検収する。既存Viewer/原GISは不変更。
