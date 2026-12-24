@@ -889,3 +889,9 @@ Google Driveの`04_LIT開発`/`LIT開発`および主要LIT関連サブフォル
 
 ## 2026-12-24 ユーザー指示：横断資産管理・Macダウンロード最小化（恒久規程）
 LIT資産はGitHub・Google Drive・ChatGPT Private Library／アクセス可能なGPT Space・Macに分散。研究責任者は**Master Catalogを唯一の横断索引として厳格に管理し、AIが接続先から直接既存ファイルを探索・回収・SHA検査すること**を正式指示。ユーザーの手動ダウンロードはMac GUI/実機検収・Mac固有未接続原本等、直接取得不可能で人間の確認が必須の場合に限定。通常のZIPダウンロードや再アップロードを当然視しない。探索時は登録済み所在・フォルダ・ルートの選択的ページングを用い、未発見・アクセス不能・不存在を区別。各Assetの保存先・版・SHA・真正性検査・科学的承認/秘匿区分・Run/Workflowの根拠を更新して再取得照合。詳細は[管理規程の2026-12-24追補](MANAGEMENT_POLICY.md#横断的な所在管理と手動ダウンロードの最小化2026-12-24ユーザー正式指示)。原本A05 ZIP復旧実例にも適用。既存の「三拠点」は正本の従来整理であり、**探索対象を三拠点に限定しない**。
+
+
+## 2026-12-24 R06-7・R06-8研究責任者の限定技術ACCEPT／R06-9合成Python–Viewer API実装
+研究責任者は「6-7, 6-8はパスですね」と明示。R06-7（67件）とR06-8（92件・独立7 JSON SHA再現）を**合成fixture範囲限定で正式技術検収ACCEPT**として記録。実A05、Mac元係数SQLite、A05最終27行の行単位value_id/rule_id/run_idと科学的採用は引き続きHOLD。
+R06-9は既存R06-8 ZIP SHA `d6a23a8efcba67e8590dc87148f30f05a9f4d4d6c7f04ebb94921e81337feb3d`を再利用し、pure Python合成API `src/presentation_api.py` と独立JS `viewer_adapter.mjs`を開発。旧92＋新24＝**Python116/116 PASS**、JS7/7 PASS。別Pythonプロセスで116/116再実行PASS、プレビュー2 JSONのバイトSHA再現一致。合成A基準2380→2600・差220、dirty A/AB/TOTAL、再利用B/C、TOTAL8130→8350。**実Viewer配線・HTTPサーバ・Run正式保存・元A05/GIS/SQLiteへの書込み・実データ計算はなし**。
+成果 `LIT-P3-R06-9-001_v0.1_20261224_PUBLIC.zip` 39,249bytes SHA `62f00726e50b3ea28560581c0dfe8937f88c36883581b5c7a06b4be5b527e5b9`、Private Library `/LIT_R05_Private/`から原バイト再取得一致、ZIP CRC・Manifest33/33 SHA・サイズPASS。[図版HTML](../reports/R06_9_Synthetic_Viewer_API_Contract_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_9_Synthetic_Viewer_API_Contract_v0.1/TECHNICAL_REPORT_JA.md)・[Issue #17](https://github.com/wyan60/LIT/issues/17)。ASSET/LOCATION/SCRIPT2/RUN2/WORKFLOW1/COMPUTATION1/OPEN_ISSUES I10/工程表を登録。**R06-9合成契約PASS・研究責任者検収待ち**、次工程未着手。
