@@ -201,3 +201,4 @@ LIT-P3-R06-10-001,GitHub,reports/R06_10_Viewer_Display_Bridge_Synthetic_v0.1,pub
 LIT-P3-R06-11-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-11-001_v0.1_20261224_PUBLIC.zip,static_test_viewer_js_test_logs_fixtures_md_html_svg,raw_byte_equal_19zipCRC_18SHA_PASS
 LIT-P3-R06-11-001,GitHub,reports/R06_11_Standalone_Synthetic_Viewer_v0.1,public_illustrated_technical_report_MD_HTML_SVG,git_blob_readback_pending
 LIT-P3-R06-12-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-12-001_v0.1_20261224_PUBLIC.zip,synthetic_static_dom_test_scripts_logs_first_failure_MD_HTML_SVG,raw_byte_equal_CRC_manifest29sha_PASS
+LIT-P3-R06-12-001,GitHub,reports/R06_12_Browser_Acceptance_Preflight_v0.1,public_illustrated_HTML_MD_SVG_technical_gate,GitHub_readback_pending
