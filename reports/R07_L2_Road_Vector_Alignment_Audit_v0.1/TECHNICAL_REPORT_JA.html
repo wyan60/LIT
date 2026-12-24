@@ -1,0 +1,23 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>R07道路位置ずれ監査</title><style>body{max-width:1100px;margin:24px auto;font:14px/1.65 sans-serif}svg{width:100%;height:auto}pre{white-space:pre-wrap;background:#f1f5f9;padding:18px}</style></head><body><h1>R07-L2 道路生成線の位置ずれ・欠落</h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280"><rect width="1000" height="280" fill="#f8fafc"/><g font-family="sans-serif" text-anchor="middle"><rect x="12" y="18" width="303" height="100" rx="10" fill="#dcfce7" stroke="#16a34a"/><text x="163" y="51" font-size="20" fill="#166534">藤沢R8公式線</text><text x="163" y="83" font-size="16" fill="#166534">概ね整合・固定</text><rect x="349" y="18" width="303" height="100" rx="10" fill="#fef3c7" stroke="#d97706"/><text x="500" y="51" font-size="20" fill="#92400e">茅ヶ崎生成線</text><text x="500" y="83" font-size="16" fill="#92400e">北偏位・南部欠落</text><rect x="686" y="18" width="303" height="100" rx="10" fill="#dbeafe" stroke="#2563eb"/><text x="837" y="51" font-size="20" fill="#1e40af">A01画像相対変位</text><text x="837" y="83" font-size="16" fill="#1e40af">西285m / 北368m</text><rect x="120" y="155" width="760" height="100" rx="11" fill="#ede9fe" stroke="#7c3aed"/><text x="500" y="191" font-size="19" fill="#5b21b6">切断前生成線 → 位置候補を比較 → 自治体clip → Viewer抽出</text><text x="500" y="226" font-size="15" fill="#5b21b6">全道路の一律移動禁止・元GIS不変更・絶対位置HOLD</text></g></svg><pre># R07-L2 茅ヶ崎道路生成セグメントの位置・欠落監査 v0.1
+2026-12-24｜**USER_POSITION_FINDING / PRIOR_465.76M_SHIFT_FOUND / ABSOLUTE_ALIGNMENT_HOLD**
+
+## 実画面で判明したこと
+研究責任者は、藤沢の公式道路セグメントの位置は概ね一致する一方、**茅ヶ崎の生成セグメントが北へずれ、南側の線の一部が欠ける**と報告。v0.9の地図レイヤUIと線の描画PASSを維持するが、生成線の**地理的位置精度と完全性の受入はHOLD**。
+
+## 実ソース照合
+- A01 v0.7.3 `maintenance/ES-M02-A01_extract_v0.7.3/summary.json`に`fixed_shift_east_north_m=[-285.202762,+368.226355]`、合成**465.758804m**、`formal_position_approved=false`と記録。画像を元抽出線へ合わせる相対位置のQGIS検証で、道路線の公共GISに対する絶対位置承認ではない。
+- A01 v0.8 `build_surface.py`で、公式R8道路をそのまま再利用、画像由来線は自治体境界で`Intersection(mun[k])`してからGPKGへ統合。**先に切断された線は後から位置移動しても復元できない**。
+- R07-L2 v0.6 `build.py`は元EPSG:32654統合線をEPSG:4326へ投影するだけで独自の466m移動はなく、表示BBoxはROIの周辺200mまで。`collection.filter(bbox)`で選別。位置変位の大きさ（466m）が範囲幅200mを超えるため、表示選別でも落ちる可能性がある。
+- v0.9実GeoJSONは計**2,413件**。公式藤沢=**1,878件**、画像由来=**535件**（茅ヶ崎=**240**、寒川=**275**、海老名=**20**）。茅ヶ崎表示線のWGS84外接矩形は経度139.404623〜139.432344、緯度35.373216〜35.384721。
+- 参考：逆変位の東285.20m・南368.23mはこの緯度で経度約+0.00320°、緯度約−0.00328°に相当するが、**これが正しい座標修正とは未立証**。
+
+## 推定要因と非破壊診断手順
+1. 抽出線の相対画像枠とGIS絶対位置とのずれ。
+2. 位置がずれたまま自治体界でclipされ、南側の生成線が失われた可能性。
+3. さらにViewerのROI＋200m BBoxで一部が選外になった可能性。
+4. 藤沢公式R8を固定した上で、**画像由来線の切断前元候補**を再取得し、無補正／正負既存466m候補の3パターンを既存道路/行政界/参考元画像へ**表示のみ重ねて**比較する。市町界clipは正しい絶対幾何の選定後に行う。
+5. v0.8の地価代理ラスタ自体も元生成線の誤位置を継承した可能性があるので、修正前に独立GCP・誤差/影響を検証。**元GIS・原計算の再処理/修正は保留**。
+
+## 判定
+**地図レイヤのON/OFF・描画PASS、生成道路の絶対位置・南側網羅はFAIL/HOLD**。過去のv0.9「画面OK」は位置精度の科学的PASSではない。クリック属性照会の延期、価格単位・権利・科学的承認のHOLDも継続。専用Issueで診断工程として管理する。
+</pre></body></html>
