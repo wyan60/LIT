@@ -156,3 +156,4 @@ LIT-P6-MAP-LAYERS-001,Private Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-LAY
 LIT-P6-MAP-LAYERS-001,Private Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-LAYERS-001_v0.6_build.py,source_reproduction_script_original_private_GIS_required,sha256_a8e250703125ebe2f783360cac5c4e301a7e5a095573543c8824521a961f22ec_byte_equal
 LIT-P6-MAP-LAYERS-001,Private Library,/LIT_R07_Private/Prototypes/LIT-P6-MAP-LAYERS-001_v0.6_verify.py,derived_display_and_manifest_verification_script,sha256_aa9823bfab7b1ebc71a273a98f3eaefa07384180b369dd1e9694cc7398d4ed0b_byte_equal
 LIT-P6-MAP-LAYERS-001,GitHub,reports/R07_L2_Price_Vector_Raster_Prototype_v0.1,public_metadata_technical_report_MD_HTML_SVG,source_readback_MAC_browser_pending
+LIT-P6-MAP-LAYERS-001,GitHub,LIT_Master_Catalog/LAYER_REGISTER_v0.2.csv,native_vector_raster_source_metadata_31_layer_registry,live_source_metadata_readback
