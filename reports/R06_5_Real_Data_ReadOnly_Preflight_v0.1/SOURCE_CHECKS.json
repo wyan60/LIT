@@ -1,0 +1,45 @@
+{
+  "n36": 36,
+  "legacy27": 27,
+  "additional9": 9,
+  "baseline45": 45,
+  "unique45": 45,
+  "origin_counts": {
+    "A01/A02": 5,
+    "A03": 8,
+    "A03-correction": 1,
+    "A04": 13,
+    "A07": 2,
+    "A08": 7
+  },
+  "selection_counts": {
+    "CURRENT_DIAGNOSTIC": 14,
+    "SENSITIVITY": 12,
+    "REFERENCE_NONADDITIVE": 1,
+    "SUPERSEDED_LEGACY": 3,
+    "REFERENCE": 2,
+    "HOLD": 2,
+    "AUXILIARY": 2
+  },
+  "final_row_lineage_unverified": true,
+  "a05_meta": {
+    "valid_cells": 167245,
+    "unit_counts": {
+      "Z03": 32,
+      "GH50_polygon": 7255,
+      "GH75_polygon": 7264
+    },
+    "indicators": 12,
+    "variants": 27,
+    "rows": 392877,
+    "technical_checks_pass": 105,
+    "review_candidates": 20,
+    "review_truth": "not acquired"
+  },
+  "source_blobs": {
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv": "2c33259d5f4591d8546fa0b46537f1c9a64c85d4",
+    "reports/R06_0_Provenance_Audit_v0.1/A05_27_LINEAGE_MATRIX.csv": "4c1f73848ab28c955a05a0a15ae03aab7f48a16b",
+    "LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv": "fdd0af0b3f4f2afcaeedb627dc4d1ce91a8b301c",
+    "LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02-A05_integrated_validation_v0.1/RUN_MANIFEST.json": "6eecf183954ca7780324ee422b502b4ae8a0f8ca"
+  }
+}
