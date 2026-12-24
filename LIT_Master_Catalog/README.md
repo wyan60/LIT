@@ -498,3 +498,7 @@ R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/E
 
 ### 2026-12-24 R06-3 Mac Chrome操作試験PASS追補
 研究責任者提示の追加Mac画面で、係数変更に対する正負差分（GH75: 2800→3200 +400、GH50: 2800→2000 -800）、入力`-1`への`VALUE_FORMAT_OR_NEGATIVE`拒否、初期値復帰（1000・2.38・2.60、2380/2600/+220）を確認。**R06-3架空JS操作UIのMac操作試験PASS**。前回「負値入力拒否を判読できない」とした判断を訂正。既存A05全数値回帰・実A05/Python Runner接続・正式Run・科学的承認はHOLD。 [Mac検収追補](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_INTERACTION_CLOSEOUT_20261224.md)。R06-4未着手。
+
+
+### 2026-12-24 R06-4 Agent工程限定委任契約（未実行）
+研究責任者の指示により、R06-4は**合成fixtureに限定した依存グラフ・変更影響範囲・増分再計算・SHA不変性・再現性**の独立Agent検証として切り出した。実A05/係数DB/GIS/正式Viewerの変更・再実行禁止、A05最終27行のvalue_id/rule_id/run_id未立証を保持、旧Runnerの優先REUSE、元コード・入力・Run・テスト・図版HTML・台帳回読の回収と研究責任者検収停止を指示。[R06-4 Agent handoff Issue #12](https://github.com/wyan60/LIT/issues/12)。**Issue登録はAgentの起動・実行完了を意味しない。**
