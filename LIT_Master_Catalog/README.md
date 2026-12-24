@@ -448,3 +448,7 @@ GEE由来16候補とPhase3生成15候補を統合した`LIT_Master_Catalog/LAYER
 
 ### 2026-12-24 R07-L2 v0.6 地価ベクトル・代理面の表示試作
 レイヤ辞書`LAYER_REGISTER_v0.2.csv`（31件）は、元のv0.1履歴を維持した上でA01 GPKGの**実CRS EPSG:32654**・道路14,417件、地価代理TIF 10m/5band/167245有効セルを実査反映。非公開A01 v0.8.0 ZIP SHA `2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd`、A02 ZIP SHA `702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9`をLibraryから原バイト取得・SHA照合し、元GISを変更せずES用派生試作`LIT-P6-MAP-LAYERS-001_v0.6_20261224_PRIVATE.zip`（6359991bytes、SHA `92d0fba0f141c80a3745bf25aef7d7bba3d6bb9e7c2193381749994b130cec47`）を生成。ROI＋200mに交差する道路**2413 MultiLineString**を全線形状/seg_idxを保ってWGS84 GeoJSONへ、地価代理10mをEPSG3857の1073×1007 PNGへ表示専用変換し、両方を地図レイヤの独立チェックへ接続。元AE v0.5ディレクトリ、ES A05/分類/地理セル・データはSHA不変。Node元4種、新GIS/NULL/manifest検査PASS。Private Library`/LIT_R07_Private/Prototypes/`にZIPとビルド/検証Pythonを保存しraw再取得byte一致。**Mac Chromeでの新道路表示・クリック・透明度は未検収**。地価は固定資産税路線価由来の条件付き診断代理、単位/公開許諾/科学的承認はHOLD。公開GitHubに生GISや個別価格値は置かない。[図版入り監査報告](../reports/R07_L2_Price_Vector_Raster_Prototype_v0.1/TECHNICAL_REPORT_JA.html)。R07-L2の他の土地利用/地形/環境層は今後。
+
+
+### R07-L2 v0.6地価クリック照会の訂正と延期（2026-12-24）
+研究責任者の最新実機報告で、**道路セグメントと地価代理面は地図クリックに反応しない**と判明。過去にクリックまで「PASS」と記載した監査は過大判定のため、最新R07工程状態を**地図表示/重ね合わせ/opacityはPASS、地価レイヤ個別クリック属性照会は未接続・HOLD**へ修正。表示と解析の既存機能は維持。アクティブレイヤの選択とヒットテストは将来の独立課題`P6-MAP-LAYERS-I03`として延期し、R07-L2 v0.6を即時修正しない。地価の科学的価格単位・再配布許諾も引き続きHOLD。
