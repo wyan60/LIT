@@ -836,3 +836,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - R07-L3 v0.4 Mac受入済Viewer ZIP、R06-2合成Runner公開コードを既存Libraryから選択取得。元Private Viewerを別資産ID `LIT-P3-R06-3-001` v0.1へ複製し、右A05パネルに架空シナリオ入力/差分/リセットを実装。JS BigIntで小数演算し、A05実データやR06-2 Python Runnerは参照・呼出・上書きしない。
 - 元Viewerの3ファイル（index.html/style.css/evaluation_panel.mjs）を変更、その他byte一致。JS構文3・Node既存5＋追加1 PASS。コンテナPlaywrightでのlocalhostページ試験は `ERR_BLOCKED_BY_ADMINISTRATOR`のため未検収、Mac Chromeも未実施。画面が動作したと断定しない。
 - Private ZIP 6777736byte SHA256 `4124b7849562e10d2ad6bd308409d1b54034bfbc27e3a802190d6d5a43ce826c`、ZIP CRCと内部sha、Library保存後raw取得byte一致。図版[HTML](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.md)。ASSET/LOCATION/OPEN_ISSUES/STAGE/Issue #11登録。研究責任者検収待ちで停止、R06-4実行なし。
+
+
+## 2026-12-24 R06-3 Mac Chrome画面受領
+- 研究責任者がMac Chrome `127.0.0.1:8790/lit-es-viewer/#evaluate`の画面を提示、「ok」と応答。TESTパネル、架空1000世帯、係数2.38/2.60、基準2380/変更2600/差220の表示、既存R05読取専用情報・警告の保持を視認。これは**Mac画面・既定値の限定PASS**。
+- 係数2.80変更後の再計算、負値拒否、リセット、地図セル/GH50/GH75回帰は画像から独立検証できないためHOLD。実係数DB/A05・R06-2 Python Runner結合、正式Run生成・科学的承認は未実装。
+- [Mac Chrome受入記録](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_VISUAL_ACCEPTANCE_20261224.md)をGitHub保存、Issue #11、STAGE_REGISTER R06、OPEN_ISSUES I04を更新。旧Viewer/GIS/係数/評価は不変、R06-4未着手。
