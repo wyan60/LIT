@@ -435,3 +435,7 @@ LIT-ESメイン画面の地域選択はLIT-AE既存の固定地域（全域Z00/Z
 
 ### R07-L0追加：Phase3生成地価・ESレイヤ（2026-12-24）
 前回のGEE12主題/3overlayの監査に、地価・生産性・環境性など**Phase3生成レイヤ15候補**を追加。A01 v0.8.0（統合道路14,417線・10m地価代理面167,245セル・距離と由来・地番照合）、A02（Z03×16区分経済評価/施設GH）、A03/A07生産GIS、A04/A08環境GIS、A05評価単位、A06プロフィール、EV03相関を各Runと既存DATASET台帳から照合。価格は市場取引値ではなく路線価由来の条件付き代理で、単位・出典・利用許諾・科学的採用・Mac実画面はHOLD。EV03相関は地図overlayではなくES相関・比較モジュールに配置する。[15候補台帳](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/PHASE3_LAYER_CANDIDATES.csv)・[図版HTML報告](../reports/R07_L0_Common_Map_Layer_Asset_Audit_v0.2/TECHNICAL_REPORT_JA.html)。R07-L1/L2未着手、原本・計算値不変更。
+
+
+### R07地図レイヤ：ベクトル原本ネイティブ表示の方針（2026-12-24）
+路線価道路・Z03/行政境界・GH同質景観ポリゴン・施設/筆界などは元ベクトルを保持しMapLibreのGeoJSON/ベクトルタイルで扱う。景観・地価10mサーフェイス・DEM/LSTはラスタを維持。両者を一律変換せず元geometry/ID/CRS/属性/権利と表示派生物を分離。道路元価格と地価代理面は別レイヤ。R07-L0bの形式・利用可否の台帳追加とR07-L2の属性照会・重畳検収に組込み。[共通レイヤ仕様](../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)。
