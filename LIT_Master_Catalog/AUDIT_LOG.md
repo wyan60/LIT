@@ -852,3 +852,11 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 ## 2026-12-24 R06-4 Agent作業契約の登録（実行前）
 - 研究責任者の「そうしてください」を受けR06-4を合成fixture限定の増分再計算・再現性検証Agent作業として切出し、GitHub [Issue #12](https://github.com/wyan60/LIT/issues/12)に既存R06-2 Runnerの回収/SHA、依存グラフ、dirty-set更新、変更外SHA一致、full対incremental差分、異常入力、MD/図版HTML/原図、Script/Run/Workflow/Asset/Locationの登録と研究責任者ゲート停止を定義。
 - 本操作は**委任契約の登録のみ**。Work Agentの外部起動・合成再計算・新Runnerの生成は未実施。R06-4の状態を成果PASSに変更しない。元A05、SQLite、GIS、Viewer、既存Run一切不変。
+
+
+## 2026-12-24 R06-4 増分再計算・再現性検証（合成限定）
+- R06-2既存ZIP実体をLibraryから回収しSHA一致、`scenario_contract.py`と`diagnostic_runner.py`をバイト不変REUSE。新規DAG `incremental_graph.py` と合成fixture、dirty-set Runを別版作成。リアルなA05/SQLite/GIS/Viewerは対象外。
+- 既存19テストと新規21テスト、40/40 PASS。依存ノードA/AB/TOTALのみ変更、B/Cをキャッシュ再利用しノードSHA完全一致。full/partialの値/Run fingerprint一致、別空ディレクトリでの4JSON再実行バイトSHA一致。
+- 初回4失敗はテストのpreviousにbaseline全体を渡した契約不一致で修正。DECISIONSに記録、修正後再テストPASS。合成5ノードにおける更新対象3、再利用2（40%のノード再計算省略）。実GIS計算量・性能改善を証明したわけではない。
+- `LIT-P3-R06-4-001_v0.1_20261224_PUBLIC.zip` 28031bytes SHA `4be154f84e99df344926d5be0d1a6359e52c2e2b264d7d0c014afca59ff91f80` ZIP CRC/22ファイルSHAとLibrary raw byte一致。GitHub [図版HTML](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.html)、[MD](../reports/R06_4_Synthetic_Incremental_Validation_v0.1/TECHNICAL_REPORT_JA.md)。MasterのAsset/Location、Script2、Run3、Workflow1、Computation1、Issue I05と工程表R06更新。
+- **R06-4_SYNTHETIC_INCREMENTAL_AND_REPLAY_PASS / REAL_A05_HOLD / DIRECTOR_GATE**。実A05最終行係数・規則・Run系譜未確認、科学的承認・一般公開の権利未決。研究責任者が検収するまで次工程へ進まない。
