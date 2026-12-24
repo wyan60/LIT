@@ -64,4 +64,4 @@ P6-MAP-LAYERS-I05,LIT-P6-MAP-LAYERS-001,茅ヶ崎画像由来道路の相対466m
 P6-R06-I01,LIT-P3-R06-0-001,A05最終27変種に適用value_id_rule_id_run_idが欠落しR06 baseline完全再現系譜未確定,open_hold_result_row_lineage,上流config/RunとA05結果を推測で連結しない；R06-1は診断参照と厳密Baseline再現を分離し必要なら別版生成工程で明示IDを保持する
 P6-R06-I02,LIT-P3-R06-1-001,R06-1は合成契約試験PASSだが実Mac係数DBとA05の統合未実施・承認台帳未接続,open_real_integration_hold,R06-2前に実係数レジストリとR05の来歴を選択照合して安全なoverride入力を定義；自称科学承認は禁止し旧A05は不変更
 P6-R06-I03,LIT-P3-R06-2-001,計算Runnerは合成fixture限定で実データresolverとA05最終行の係数系譜が未接続,hold_real_data_runner_and_baseline_replay,実データ源の信頼検証とCode_Environment_Run系譜を独立受入した後に限定診断計算を許す；現行A05比較は厳密再現不可
-P6-R06-I04,LIT-P3-R06-3-001,R06-3は架空のJS操作UIのみでMac Chrome未検収・実A05とPython Runner未接続,open_browser_and_real_integration_hold,Mac Chromeで入力差分リセット負値拒否とA05評価不変を確認してから独立受入する；実計算はtrusted_resolverとlineageゲートが必要
+P6-R06-I04,LIT-P3-R06-3-001,R06-3架空JS操作UIはMac Chrome表示と既定値2380/2600/220がPASSしたが入力変更とGH切替未検収・実A05/Python Runner未接続,mac_visual_default_calc_PASS__interactive_regression_and_real_integration_HOLD,係数2.80へ変更で差420・負数拒否・リセット・セル/GH50/GH75の実機操作を個別検収する；実計算接続はtrusted_resolverとlineageゲートが必要
