@@ -1,0 +1,47 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>R07-L2 14レイヤ一括表示 v0.7</title><style>body{max-width:1160px;margin:26px auto;padding:0 20px;font:14px/1.67 -apple-system,BlinkMacSystemFont,'Noto Sans JP',sans-serif;color:#263748}h1{color:#14564a}figure{border:1px solid #cbd5e1;border-radius:12px;padding:12px}svg{max-width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f1f5f9;padding:18px}</style></head><body><h1>R07-L2：既存GISレイヤ14種の一括追加</h1><p><strong>入力6 ZIP照合＋Node/データ不変＋Library PASS｜Mac検収待ち</strong></p><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 330"><rect width="1040" height="330" rx="16" fill="#f8fafc"/><g font-family="Arial,sans-serif" text-anchor="middle"><rect x="16" y="24" width="306" height="98" rx="12" fill="#dbeafe" stroke="#2563eb"/><text x="169" y="61" font-size="23" font-weight="bold" fill="#1e40af">既存登録31候補</text><text x="169" y="93" font-size="15" fill="#1e40af">GEE 16 + Phase3 15</text><rect x="367" y="24" width="306" height="98" rx="12" fill="#dcfce7" stroke="#16a34a"/><text x="520" y="61" font-size="23" font-weight="bold" fill="#166534">追加表示14バンド</text><text x="520" y="93" font-size="15" fill="#166534">A01/A02/A03/A04/A07/A08</text><rect x="718" y="24" width="306" height="98" rx="12" fill="#fef3c7" stroke="#d97706"/><text x="871" y="61" font-size="23" font-weight="bold" fill="#92400e">新レイヤ台帳45</text><text x="871" y="93" font-size="15" fill="#92400e">形式・状態・証拠を保存</text><path d="M322 73H367M673 73H718" stroke="#64748b" stroke-width="2.5"/><rect x="110" y="166" width="820" height="136" rx="14" fill="#ede9fe" stroke="#7c3aed"/><text x="520" y="208" font-size="23" font-weight="bold" fill="#5b21b6">LIT-ES v0.7 診断レイヤを1種類選択表示</text><text x="520" y="242" font-size="17" fill="#5b21b6">元GIS・A05評価・GH分類・AE Viewerは不変</text><text x="520" y="274" font-size="16" fill="#5b21b6">Node・SHA・Library PASS ／ Mac表示・科学承認 HOLD</text></g></svg></figure><pre># R07-L2 v0.7 既存GIS解析レイヤ14種類の一括追加
+2026-12-24｜**STATIC_SOURCE_DATA_AND_LIBRARY_PASS / MAC_BROWSER_HOLD / SCIENTIFIC_APPROVAL_HOLD**
+
+## 目的・構成
+ユーザー提案「登録できるレイヤをリストして一度入れる」に基づき、先の地価道路ベクトル・価格代理面を保持したLIT-ES v0.6から、**14種類の診断レイヤを選択式で一括追加**。地図左の「地図レイヤ」内に`追加GIS解析レイヤ`の主題プルダウンと独立した透過スライダーを設け、**同時に1種類**だけ表示する。表示だけの変更で、Z03セルクリックは引き続き既存の10mセル照会、A05指標・原単位・GH50/75シナリオも不変。新たなアクティブレイヤクリックは追加しない（課題P6-MAP-LAYERS-I03で延期）。
+
+### 今回実際に実装した14種類
+| 区分 | レイヤ（元工程） |
+|---|---|
+| 地価・由来（2） | 参照道路までの距離、価格データの由来（A01） |
+| 施設農業（2） | GH A/B被覆面積、GH C候補増分（A02） |
+| 生産機能・対象面積（3） | 森林・水田・施設農業の対象面積（A03） |
+| 生産機能・更新候補（2） | 商業生産額代理、工業生産額代理（A07、**A05基準値に統合していない**） |
+| 環境性（3） | 炭素ストック、NID参照の年間CO₂吸収、非住宅一次エネルギー中央値候補（A04） |
+| 環境性・更新候補（2） | 住宅CO₂排出、非住宅電力由来CO₂中央値候補（A08、**A05基準値に統合していない**） |
+
+各レイヤは元GeoTIFF **EPSG:32654・431×402・10m**の明示したバンドから読取り、既存地図のEPSG:3857表示範囲 **1073×1007**へ最近傍で描画専用PNGを作成。元評価値を再計算したものではない。表示色は正の値の2〜98パーセンタイルで定義した5段階順序色を使用（NoDataと計算値0は元GISで区別したまま、描画ではいずれも透明）。**EN02は元データが負の吸収量**であるため絶対値を濃淡に用いる。元負符号と出典・年次は変更せず、メタデータに留保を明記する。
+
+## 入力原本の照合とプライバシー
+Private Libraryに保存済みのA01/A02/A03/A04/A07/A08の6原ZIPを再取得し、実原バイトのSHAを照合。
+| 元工程 | 原ZIP SHA256 |
+|---|---|
+| A01 | `2b75ef8fce624408651db9bbc41dad5c346b7df0d77c43eaf7b620cf3a202fdd` |
+| A02 | `702a79f348ad84f5b985918ef87d808aada99a0bb877f2d522a396dfd64028b9` |
+| A03 | `9bd84d53cdfe3933786039c64d23716878029594df2106abfd9b98250aaf3f4f` |
+| A04 | `ba6e5dba33ed738dac4b3df0470d5c83e26aad32d71c021c04d3592aeca03e65` |
+| A07 | `073e2267a0c8798ca921bc1a28bd6919dbdf9482941d1a521763746274754fb8` |
+| A08 | `7cbc5f26895afd7b32a59861c7e23b0c3955c2ee5ba7738f3816a6941ba7043c` |
+
+地価・生産・環境の個別GIS派生画像、元価格のセグメント及び元ファイルは**Private ZIPのみに保持**し、GitHubへ生データを転載しない。著作権/再配布条件、路線価単位・科学的妥当性、GH採用閾値は引き続きHOLD。
+
+## 実検査（実施済み）
+- 14 PNGすべてのRGBA・1073×1007、非透明画素数、入力band・出典とSHAの対応PASS。
+- 旧v0.6に含まれる全`data/`ファイルのバイトSHA一致PASS。AE原派生と元A05 payloadも不変更。
+- ES Module構文 `node --check` PASS。既存Node4テスト：Grid 11 fixture/1716格子、R02 108セル／GH50/75、R03 A05 27変種/81集計、R05 12/27原単位の状態PASS。
+- `PACKAGE_MANIFEST.json` 122ファイル、ZIP CRC、Private Library再取得ZIPの元バイト一致/完全SHA一致PASS。
+- **Mac Chromeでの14選択・画面描画・レイヤ透明度・評価不変の実操作は未検収。** この作業環境のChromiumではGPU/WebGLを起動できず、実ブラウザ描画PASSとは主張しない。
+
+## 次段階・HOLD
+GEE時代のH27土地利用、標高、傾斜、LST、制度区域については今回アクセス可能な元GeoTIFF実体を確認できておらず、**空レイヤを捏造せずHOLD**。元がベクトルの道路・境界・同質景観ポリゴンについては前工程のネイティブベクトル方針を維持し、再ラスタ化しない。相関表は「ES相関・比較」へ。LIT-AEへの新規14 ESテーマの強制移植はしない。
+
+## 成果保管
+- **Private** `LIT-P6-MAP-LAYERS-001_v0.7_20261224_PRIVATE.zip`：6,692,074 bytes／SHA256 **`1e502ca1a6bbe9ceeb5628c071d477c827e7bc81352cf4443177d551671370cb`**。
+- 内部 `LAYER_BATCH_LIST.csv`、`TECHNICAL_REPORT_JA.md`、図版HTML・SVG、`build_r07_l2_batch_v07.py`、元入力SHAと出力色の`extra_layers_manifest.json`、PACKAGE_MANIFESTを保管。
+- `LIT_Master_Catalog/LAYER_REGISTER_v0.3.csv`：従来31候補に**14表示用バンドをID別登録して計45行**。v0.2のヘッダ表記の不整合も新しいv0.3で訂正、旧版は保持。
+- **公開用**のGitHubは技術報告・根拠と実装状態のみ。
+</pre></body></html>
