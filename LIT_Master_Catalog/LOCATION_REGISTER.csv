@@ -182,3 +182,4 @@ LIT-P3-R06-1-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-1-001_v0.1_20261224
 LIT-P3-R06-1-001,GitHub,reports/R06_1_Scenario_Override_Contract_v0.1,public_MD_HTML_SVG_technical_report,github_readback_pending
 LIT-P3-R06-2-001,Private_Library,/LIT_R05_Private/LIT-P3-R06-2-001_v0.1_20261224_PUBLIC.zip,public_code_tests_Run_manifest_MD_HTML_SVG,readback_byte_sha_PASS_2c246e44ff4f04c3f890884417aa2ea702b066ed15a1f5b074b395fcd4329df9
 LIT-P3-R06-2-001,GitHub,reports/R06_2_Diagnostic_Runner_v0.1,public_md_html_svg_technical_report,github_readback_pending
+LIT-P3-R06-3-001,Private_Library,/LIT_R07_Private/Prototypes/LIT-P3-R06-3-001_v0.1_20261224_PRIVATE.zip,derived_AE_ES_Viewer_tests_report_MD_HTML_SVG_readback,6777736bytes_SHA_4124b7849562e10d2ad6bd308409d1b54034bfbc27e3a802190d6d5a43ce826c_byte_equal_PASS
