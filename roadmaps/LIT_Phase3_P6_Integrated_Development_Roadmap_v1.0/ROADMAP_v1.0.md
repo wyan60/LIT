@@ -103,3 +103,7 @@ LIT-ESのメイン画面にZ03地域の選択欄を設け、**LIT-AE既存の固
 - **R07-L2**：2015土地利用、標高・傾斜等の参照レイヤを元データと利用権限が確かめられたものだけ追加。残るGEEレイヤはHOLD継続。ESのGH50/75は分類シナリオなので単なるoverlayとは区別。
 - R08でレポートのレイヤ表示条件と出典、R10で透過・重ね合わせ・数値不変・ブラウザ/異常系の総合検収。
 設計[Markdown](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)・[図版HTML](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.html)。**今回の登録は設計・工程の追加であり実装済みを意味しない。**
+
+
+### 2026-12-24 R07ベクトル・ラスタのネイティブ表示原則
+研究責任者が**元ベクトルはベクトルレイヤのまま扱う**方針を採用。道路線価、Z03/行政境界、同質景観ポリゴン、施設形状等はGeoJSON/ベクトルタイルなどMapLibreのvectorソースとし、元geometry・ID・属性・CRS・ライセンスを保全。景観10m格子・地価代理サーフェイス・DEM/LST等はrasterのまま。路線価元ベクトルと最近傍10m地価面は異なるレイヤ・異なる科学的意味。R07-L0bで`geometry_type/source_crs/render_source_type/attribute_id/rights`を台帳へ追加、R07-L2でベクトル属性照会・重ね合わせ・不変数値・権限の実機検収。独立派生表示物の登録であり原本上書きなし。[地図レイヤ仕様](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)。
