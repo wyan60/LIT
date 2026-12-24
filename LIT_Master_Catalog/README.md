@@ -573,3 +573,6 @@ R07-P1の実原本から作成した読取専用Viewer v0.2をPrivate Libraryに
 
 ## R07-P2 v0.2 研究責任者Mac実機一括検収（2026-12-24）
 研究責任者はZ03地図クリック、GH50/GH75切替、Z03-3空領域、A05 NULL/NOT_APPROVED、既存レイヤ・地図・A05共存の**5/5項目PASS**をチャットで明示。**独立Private Viewer v0.2の操作・表示について限定技術ACCEPT**。スクリーンショットやConsoleログは新たに受領しておらず、独立自動ブラウザ試験とは区別。先行静的14/14・Node6/6・Manifest134/134・Private Library byte一致を維持。元ZIP・R01/A05・係数DB・正式Viewerは不変。科学的採用と正式Viewer統合・公開はHOLD。[検収MD](../reports/R07_P2_Viewer_ReadOnly_v0.2/MAC_VIEWER_ACCEPTANCE_20261224.md)・[図版HTML](../reports/R07_P2_Viewer_ReadOnly_v0.2/MAC_VIEWER_ACCEPTANCE_20261224.html)・[Issue #22](https://github.com/wyan60/LIT/issues/22)。
+
+## R07-P3 v0.1 非破壊統合候補・回帰監査（2026-12-24）
+R07-P2 v0.2の研究責任者Mac GUI 5/5 ACCEPTを入力証拠としてREUSE。R07-L2 v0.9・R07-P1・R07-P2のZIP現物SHA一致、P1 CSV3本とP2 JSON文字列一致、146機械チェック・Node旧4スイートPASS。Viewer実装はP2と完全byte identicalで保持。独立候補 `LIT-P3-R07-P3-001_v0.1_20261224_PRIVATE.zip`（6,731,023 bytes、SHA `350697c74430d0f3bf4a55698a6b37a1f7ac65170046435d0ef221c75e3c8adb`）をPrivate Library `/LIT_R07_Private/Prototypes/`へ保存・再取得byte一致、ZIP CRC・Manifest140ファイルSHA照合。正式Viewerの更新・P3の新規Mac GUI検収・A05科学的採用はHOLD。[図版HTML](../reports/R07_P3_NonDestructive_Integration_v0.1/TECHNICAL_REPORT_JA.html)・[MD](../reports/R07_P3_NonDestructive_Integration_v0.1/TECHNICAL_REPORT_JA.md)・[Issue #23](https://github.com/wyan60/LIT/issues/23)。独立Agentではなく当チャットの同期実行。
