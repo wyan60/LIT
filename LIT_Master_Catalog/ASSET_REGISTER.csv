@@ -69,3 +69,4 @@ LIT-P6-CAT-AUDIT-001,Phase3-6 Master Catalog棚卸しと最新版・検収状態
 LIT-P6-MAP-LAYERS-001,LIT-AE/ES共通地図レイヤ管理仕様・GEE v13レイヤ移植計画,Phase3-P6,v0.1,design_accepted_not_implemented,GEE_12_thematic_3_overlays_R07L0_L1_L2_source_review_pending
 LIT-P6-MAP-LAYERS-001,R07-L0 GEE主題とAE/ES現行ZIPレイヤ資産監査,Phase3-P6,v0.2,R07_L0_source_and_Library_PASS_L1_not_started,16_layers_9_static_checks_ZIP_SHA_719c9e0afb0867a6924eafc4c618a3efb7ddac4a69f0d7c20602b1540990e608
 LIT-P6-MAP-LAYERS-001,R07-L0 Phase3生成地価・ESレイヤ15候補の追加監査,Phase3-P6,v0.3,source_catalog_PASS_private_pixel_and_licence_HOLD,15_generated_layer_candidates_A01_A02_A03_A04_A05_A06_A07_A08_EV03
+LIT-P6-MAP-LAYERS-001,R07-L0b統合31レイヤ台帳とベクトル/ラスタ配信契約,Phase3-P6,v0.4,source_catalog_31_PASS_private_geometry_license_HOLD,16_GEE_and_15_Phase3_candidates_native_format_registry
