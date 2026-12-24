@@ -107,3 +107,7 @@ LIT-ESのメイン画面にZ03地域の選択欄を設け、**LIT-AE既存の固
 
 ### 2026-12-24 R07ベクトル・ラスタのネイティブ表示原則
 研究責任者が**元ベクトルはベクトルレイヤのまま扱う**方針を採用。道路線価、Z03/行政境界、同質景観ポリゴン、施設形状等はGeoJSON/ベクトルタイルなどMapLibreのvectorソースとし、元geometry・ID・属性・CRS・ライセンスを保全。景観10m格子・地価代理サーフェイス・DEM/LST等はrasterのまま。路線価元ベクトルと最近傍10m地価面は異なるレイヤ・異なる科学的意味。R07-L0bで`geometry_type/source_crs/render_source_type/attribute_id/rights`を台帳へ追加、R07-L2でベクトル属性照会・重ね合わせ・不変数値・権限の実機検収。独立派生表示物の登録であり原本上書きなし。[地図レイヤ仕様](../../specifications/LIT_Phase3_P6_Common_Map_Layer_Control_v0.1/SPECIFICATION.md)。
+
+
+### 2026-12-24 R07-L2実画面合格・R07-L3自動発見仕様
+研究責任者がv0.9のGEE式「主題ES16、ベクトルZ03/道路複数チェック、解析ラスタ15候補Select」のMac表示を確認しOK。**R07-L2 v0.9の表示構成MAC_VISUAL_PASS**。地価等レイヤのクリック属性照会は従前どおり延期。今後、新規に作られるベクトルとラスタをMaster Catalogに登録すると該当グループから選べることを正式な将来要件とする。現v0.9は静的メニューなので、**R07-L3を内部工程として追加**し、Layer Registryから利用条件・元SHA・表示データ・CRS・科学的状態を検証済みのdeployable manifestを作り、ベクトルchecklist/ラスタSelectを動的に構成する。カタログ行だけでは自動公開しない。R10で自動追加/未許可HOLD/分類・評価数値不変の実ブラウザ回帰。[仕様MD](../../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.md)・[HTML](../../specifications/LIT_Phase3_P6_Layer_Auto_Discovery_v0.1.html)。
