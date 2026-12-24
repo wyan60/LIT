@@ -793,3 +793,10 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - ユーザーがMac Chromeのv0.9スクリーンショットを提示。Z03境界と道路ベクトルが同時表示され、解析ラスタ選択プルダウンがあり、研究責任者「確認しました。ok」。**GEE方式の画面構成と実描画はMAC_VISUAL_PASS**。クリック地価/道路値取得は依然として開発延期。
 - ユーザーの次の要求「新規に生まれるベクトル、ラスターレイヤが登録されればそこに選ばれるようになる」に合わせ、Layer Registry登録とViewer公開可否ゲートを分離した`LIT_Phase3_P6_Layer_Auto_Discovery_v0.1`仕様MD/図版HTML/SVGを追加。登録だけでは配信せず、表示ソース・SHA・CRS・権利・科学的statusがそろう候補のみmanifestから動的ベクトルcheckbox/ラスタSelectを作るR07-L3を新小工程として予定。
 - 工程台帳でv0.9実画面PASS／L3設計のみ・未実装、OPEN_ISSUESのP6-MAP-LAYERS-I04、ASSET/LOCATIONのLIT-P6-MAP-AUTO-001、ロードマップを更新。元A05/AE/ES/GISデータ、版別履歴不変更。科学的承認・配布権限は従来どおりHOLD。
+
+
+## 2026-12-24 R07-L2 茅ヶ崎画像由来道路セグメント位置・欠落監査（優先新記録）
+- ユーザーMacスクリーンショットと追補観察：藤沢公式R8線は概ね一致、茅ヶ崎の生成線が北に偏り、南側に欠落。過去のv0.9「OK」は**UI表示の合格**であり、絶対位置・道路線の網羅の科学的検収ではない。
+- GitHub A01 v0.7.3`summary.json`のfixed shift 東西−285.202762m/南北＋368.226355m、合成465.758804m、formal_position_approved=falseを実読。v0.7.3のQGISは補正された画像と既存抽出ベクトルの**相対整合**のみ合格。道路ベクトルを一律466m動かす根拠ではない。
+- A01 v0.8`build_surface.py`でimage_v072を市町界にintersectionして統合した実コード、R07-L2 v0.6 buildで表示ROI+200m bbox後に32654→4326変換する実コードを読取。現在のv0.9 GeoJSONは総2,413（official_R8 1,878 / image_v072 535；茅ヶ崎240・寒川275・海老名20）。Viewerで独自466m移動は行っていない。市町界clip済み線の南部欠落、BBoxでの選外、源泉原点の可能性をそれぞれHOLD。
+- `reports/R07_L2_Road_Vector_Alignment_Audit_v0.1/`へMD/図版HTML/SVGを保存、`LIT-P6-MAP-ALIGN-001`をASSET/LOCATION、`P6-MAP-LAYERS-I05`をOPEN_ISSUES登録。R07工程は表示MAC_VISUAL_PASSと生成幾何HOLDを明示して分離。元価格GPKG/地価TIF/ES A05/成功Viewerは**無変更**。次は切断前画像由来候補の絶対位置比較を独立監査し、補正方向を検証してから次の派生判断を行う。
