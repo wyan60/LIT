@@ -1,0 +1,2 @@
+date_jst,asset_id,action,source_asset_ids,verification,evidence_ref,decision
+2026-12-24,LIT-P3-R07-P11-001,create_non_destructive_T1_viewer,LIT-P3-R07-P8-001;LIT-P3-R07-P10-001;LIT-ES-M02-A02-001,Python12_PASS_Node6_PASS_API_POST200_Private_SHA_and_179_manifest_PASS,https://github.com/wyan60/LIT/issues/31,Mac_GUI_and_T2_and_science_HOLD
