@@ -490,3 +490,7 @@ R06-0の後続としてR06-1だけを着手。原単位と評価の正式DBを�
 
 ## 2026-12-24 R06-3 Viewerシナリオ操作UI独立派生 v0.1
 R06-2限定技術検収後、R06-3を単独実施。既存R07-L3 v0.4のLIT-AE/ES Viewerを上書きせずPrivate別派生し、LIT-ES右A05評価パネル末尾に**TEST明記の架空シナリオ操作UI**を追加。世帯数・係数のBigInt十進計算・差分・入力拒否・リセット、地図セル/GH/metric_keyの参照表示を実装。地図の実A05評価・係数DBを演算に投入せず、R06-2 Python Runnerとも未接続、Run保存なし。JS構文と既存Node5＋新規Node1検証PASS、元Viewer3ファイルだけ変更し他はbyte一致。コンテナChromiumのlocalhost試験は管理者ブロック、**Mac Chrome実機HOLD**。Private ZIP `LIT-P3-R06-3-001_v0.1_20261224_PRIVATE.zip`、6777736bytes SHA `4124b7849562e10d2ad6bd308409d1b54034bfbc27e3a802190d6d5a43ce826c` をLibrary `/LIT_R07_Private/Prototypes/`に保存・raw再読byte一致。 [図版技術報告](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.html)、[MD](../reports/R06_3_Scenario_UI_Prototype_v0.1/TECHNICAL_REPORT_JA.md)。Issue #11で検収管理、R06-4自動着手なし。
+
+
+### 2026-12-24 R06-3 Mac Chrome限定検収
+研究責任者提示の`127.0.0.1:8790/lit-es-viewer/#evaluate`スクリーンショットと「ok」により、TESTシナリオ欄の**画面表示・既定仮想計算（1000×2.38=2380、1000×2.60=2600、差220）をMac visual PASS**として受領。[受入記録](../reports/R06_3_Scenario_UI_Prototype_v0.1/MAC_CHROME_VISUAL_ACCEPTANCE_20261224.md)。負数拒否・係数変更・リセット・GH切替の実操作はこの画像では未検収HOLD。実A05・R06-2 Python Runnerとの接続、Run生成・科学的採用は未実装。R06-4への自動着手なし。
