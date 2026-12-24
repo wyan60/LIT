@@ -787,3 +787,9 @@ AI対話は一つの機能群で統合し、画面に表示するA〜Dを固定�
 - 元v0.8私用ZIPからv0.9を別フォルダ非破壊構築。元データ29ファイルのSHA一致、ES既存Node4テスト、JS構文、模擬MapLibre DOMイベントによるチェックの独立性とroad/rasters切替試験PASS。ZIP `LIT-P6-MAP-LAYERS-001_v0.9_20261224_PRIVATE.zip` 6692832bytes SHA `bc35b41bb8a1b4add19fb065f0df49c049587ce0ae5ad61dac20f4fc02cf934e`、CRC/内部manifest PASS。
 - Private Library `/LIT_R07_Private/Prototypes/`にZIP、ビルドPython（SHA662f798305d2b32a6c6ac1cdc20c5007fefe14702a13e4e1dcb32a395f947008）、イベントテストNode（SHA0eee32b23873f565f545a1b250515b2e5ab12809e39552d50a3bd462336967ec）保存。再取得ZIP同一原バイト/sha256 PASS。GitHub公開MD/図版HTML/SVG、ASSET/LOCATION/STAGEを追加・回読予定。
 - **v0.9 Mac Chrome実操作は未検収HOLD**。v0.8中間版、v0.7 14レイヤ、v0.6価格面・道路、AE正式派生、ES A05評価/原単位、GIS原本不変更。価格単位/公開許諾/科学的採用のHOLD継続。
+
+
+## 2026-12-24 R07-L2 v0.9検収・レイヤ登録の自動発見へ
+- ユーザーがMac Chromeのv0.9スクリーンショットを提示。Z03境界と道路ベクトルが同時表示され、解析ラスタ選択プルダウンがあり、研究責任者「確認しました。ok」。**GEE方式の画面構成と実描画はMAC_VISUAL_PASS**。クリック地価/道路値取得は依然として開発延期。
+- ユーザーの次の要求「新規に生まれるベクトル、ラスターレイヤが登録されればそこに選ばれるようになる」に合わせ、Layer Registry登録とViewer公開可否ゲートを分離した`LIT_Phase3_P6_Layer_Auto_Discovery_v0.1`仕様MD/図版HTML/SVGを追加。登録だけでは配信せず、表示ソース・SHA・CRS・権利・科学的statusがそろう候補のみmanifestから動的ベクトルcheckbox/ラスタSelectを作るR07-L3を新小工程として予定。
+- 工程台帳でv0.9実画面PASS／L3設計のみ・未実装、OPEN_ISSUESのP6-MAP-LAYERS-I04、ASSET/LOCATIONのLIT-P6-MAP-AUTO-001、ロードマップを更新。元A05/AE/ES/GISデータ、版別履歴不変更。科学的承認・配布権限は従来どおりHOLD。
