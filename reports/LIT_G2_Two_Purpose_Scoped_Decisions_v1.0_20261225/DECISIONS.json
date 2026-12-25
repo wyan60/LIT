@@ -1,0 +1,44 @@
+{
+  "record_version": "G2-purpose-scoped-v1.0",
+  "decision_date": "2026-12-25",
+  "authority": "research_director",
+  "decision_ids": [
+    "G2-DR-AE71-001",
+    "G2-DR-EN01-001"
+  ],
+  "scope": "current_LIT_ES_exploratory_regional_assessment",
+  "records": [
+    {
+      "id": "G2-DR-AE71-001",
+      "asset": "AE71",
+      "status": "fitness_for_purpose_accepted",
+      "classification_change": false,
+      "scientific_accuracy": "not_established",
+      "rationale": "Current ES indicators do not specifically assess slope woodland ecological value; local boundary ambiguity judged not material to current intended use.",
+      "reopen": [
+        "new_slope_woodland_ES_indicator",
+        "material_effect_on_forest_carbon_area",
+        "higher_precision_use"
+      ]
+    },
+    {
+      "id": "G2-DR-EN01-001",
+      "asset": "EN01",
+      "status": "coefficient_use_accepted_for_current_screening",
+      "calculation_spatial_consistency": "PASS",
+      "estimate_old_tC": 29085.99,
+      "estimate_new_tC": 29089.26,
+      "percent_difference_between_estimates": 0.011242526,
+      "accuracy_against_truth": "not_established",
+      "shared_coefficients": true,
+      "coefficient_use": "NID_forest_type_for_suburban_remnant_woodland",
+      "reopen": [
+        "precise_stand_carbon_claim",
+        "different_management_or_carbon_pool",
+        "regional_coefficient_evidence",
+        "NID_year_or_land_cover_change"
+      ]
+    }
+  ],
+  "revisions_to_source_data": false
+}
