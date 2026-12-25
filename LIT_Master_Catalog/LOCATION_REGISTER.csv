@@ -301,3 +301,5 @@ LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Vi
 LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_UI_Integration_v1.0_rc6/TECHNICAL_REPORT_JA.html,public_html_report_v1.0_rc6,GitHub_saved
 LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Viewer_G3/LIT-ES-G3-INTEGRATION-001_v1.0-rc7_20261225_PRIVATE.zip,private_viewer_rc7_mac_gui_candidate,sha256_47e7ff065def6fb8bece736cc6a2f9af8585f55bca07bbb0f64c74f0e26d702d_readback_PASS
 LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_UI_Integration_v1.0_rc7/TECHNICAL_REPORT_JA.html,public_illustrated_technical_report_rc7,GitHub_saved
+LIT-G2-VALIDATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_Scientific_Validation_Framework_v0.1_20261225/G2_FRAMEWORK_DRAFT_JA.md,scientific_validation_protocol_draft_MD,GitHub_readback_PASS
+LIT-G2-VALIDATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_Scientific_Validation_Framework_v0.1_20261225/G2_FRAMEWORK_DRAFT_JA.html,illustrated_protocol_draft_HTML,GitHub_readback_PASS
