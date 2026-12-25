@@ -97,3 +97,5 @@ LIT-ID-ONTOLOGY-I02,LIT-ID-ONTOLOGY-001,2012教材と2012NIDの原典同一性�
 LIT-ID-ONTOLOGY-I03,LIT-ID-ONTOLOGY-001,A05最終評価値の原単位IDとrule_id run_id完全系譜未確認,hold,既存R05/R06の監査を継続し科学的承認前の値表示は状態を維持
 LIT-ES-M01-I01,LIT-ES-M01-AUDIT-001,AE5-10-15とES16の正式階層クロスウォーク未確定,open,コード160と他コード差分の分類規則を上流原典に照合し研究責任者が設計承認
 LIT-ES-M01-I02,LIT-ES-M01-AUDIT-001,M01人口世帯建物の年次空間単位権利と集計仕様未監査,hold,既存原本の定向探索と入出力契約の承認
+LIT-ES-M01-LAYOUT-I01,LIT-ES-M01-LAYOUT-001,M01単独HTMLのMac表示と既存Viewer地図選択連動のGUI未検収,open,独立M01プレビューの検収後に地図イベント連携を別版実装
+LIT-ES-M01-LAYOUT-I02,LIT-ES-M01-LAYOUT-001,人口世帯建物と同質景観ポリゴン選択は未接続,hold,原典所在空間単位と人口世帯建物データの監査により接続を判断
