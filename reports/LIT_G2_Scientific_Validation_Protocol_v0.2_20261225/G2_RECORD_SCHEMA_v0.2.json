@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_Scientific_Validation_Protocol_v0.2_20261225/G2_RECORD_SCHEMA_v0.2.json",
+  "title": "LIT G2-01 Validation Plan / Evidence / Decision Record",
+  "description": "Proposed pilot schema. No scientific acceptance implied.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "record_type",
+    "target",
+    "status",
+    "created_at",
+    "evidence_refs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "G2-01-v0.2"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "record_type": {
+      "enum": [
+        "validation_plan",
+        "evidence_test",
+        "decision_record"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "asset_id",
+        "claim",
+        "domain",
+        "intended_use",
+        "spatial_scope",
+        "temporal_scope"
+      ],
+      "properties": {
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "claim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "domain": {
+          "enum": [
+            "AE",
+            "ES",
+            "CROSS",
+            "M04"
+          ]
+        },
+        "intended_use": {
+          "enum": [
+            "exploratory_research",
+            "education",
+            "screening_assessment",
+            "policy_decision_support"
+          ]
+        },
+        "spatial_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temporal_scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "planned",
+        "in_progress",
+        "evidence_gap",
+        "conditional",
+        "approved",
+        "revision_required",
+        "rejected",
+        "revalidation_due"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "plan_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "rule_selection": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "applicable",
+          "rationale"
+        ],
+        "properties": {
+          "rule_id": {
+            "enum": [
+              "R01",
+              "R02",
+              "R03",
+              "R04",
+              "R05",
+              "R06",
+              "R07",
+              "R08"
+            ]
+          },
+          "applicable": {
+            "type": "boolean"
+          },
+          "rationale": {
+            "type": "string"
+          },
+          "pass_criterion_predeclared": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "domain_checks": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "AE01",
+          "AE02",
+          "AE03",
+          "AE04",
+          "ES01",
+          "ES02",
+          "ES03",
+          "ES04",
+          "ES05",
+          "ES06"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "evidence_id",
+          "locator",
+          "access_status",
+          "independence_group"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string"
+          },
+          "locator": {
+            "type": "string"
+          },
+          "access_status": {
+            "enum": [
+              "verified",
+              "located_unchecked",
+              "not_found",
+              "access_denied",
+              "not_measured",
+              "not_applicable"
+            ]
+          },
+          "independence_group": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sha256_verified": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "test_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "result"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string"
+          },
+          "result": {
+            "enum": [
+              "pass",
+              "warning",
+              "fail",
+              "not_applicable",
+              "not_tested"
+            ]
+          },
+          "run_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "observation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "uncertainty_type": {
+            "enum": [
+              "not_quantified",
+              "statistical_interval",
+              "scenario_range",
+              "measurement_uncertainty",
+              "not_applicable"
+            ]
+          }
+        }
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "candidate_id",
+          "disposition",
+          "rationale"
+        ],
+        "properties": {
+          "candidate_id": {
+            "type": "string"
+          },
+          "disposition": {
+            "enum": [
+              "selected",
+              "rejected",
+              "pending"
+            ]
+          },
+          "rationale": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "decision": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": false,
+      "required": [
+        "outcome",
+        "rationale",
+        "limitations",
+        "review_triggers",
+        "proposed_by",
+        "approved_by"
+      ],
+      "properties": {
+        "outcome": {
+          "enum": [
+            "pending",
+            "conditional",
+            "approved",
+            "revision_required",
+            "rejected"
+          ]
+        },
+        "rationale": {
+          "type": "string"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_triggers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "proposed_by": {
+          "type": "string"
+        },
+        "approved_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "decision_time": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        }
+      }
+    },
+    "version_history": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
