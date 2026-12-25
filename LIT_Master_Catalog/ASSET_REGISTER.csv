@@ -139,3 +139,4 @@ LIT-ES-M04-SPECIAL-001,施設農業GH50GH75特別解釈レポート,Phase3-M04,v
 LIT-ES-M04-SPECIAL-001,施設農業GH50GH75特別レポート・空間推論補遺,Phase3-M04,v0.2,editorial_addendum_review_hold,parent_v0.1_preserved_private_4figures_CSV_byte_equal_v0.2_ZIP_CRC_13_manifest_SHA_readback_PASS
 LIT-ES-G3-INTEGRATION-001,M04解釈ワークベンチ・施設農業特別レポート統合,Phase3-G3,v0.8,technical_pass_mac_gui_hold,4inputZIP_SHA_CRC_13node_PASS_239manifest_SHA_private_readback_PASS
 LIT-ES-G3-INTEGRATION-001,G3共通操作・レイアウト・数値表表示統合,Phase3-G3,v0.9,technical_pass_mac_gui_hold,3_shell_files_changed_9_node_suites_SYNC_Z03_243_manifest_SHA_zip_crc_library_readback_PASS
+LIT-ES-G3-INTEGRATION-001,G3最終レイアウト統合v1.0-rc1常時地図・M03下部A/B・6モジュール全幅,Phase3-G3,v1.0-rc1,static_pass_mac_gui_hold,source_v0.9_preserved_5_file_display_changes_247_manifest_SHA_Node_sync_names_ZIP_CRC_Library_readback_PASS_GUI_NOT_RUN
