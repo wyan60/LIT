@@ -632,3 +632,7 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## LIT表示用語辞書 v0.2（2026-12-25）
 研究責任者がv0.1の全93語をレビューし、「旧藤沢係数→藤沢係数2012」（PR03/PR05/PR06）、「森林年間吸収 2012教材→森林年間吸収 2012NID」を表示名として指定。原本ラベル・内部ID・係数・評価値・科学的状態は変更しない。K14はA05で再利用した過去のZ03単位環境評価アーカイブの内部参照記号（EN01/EN02/EN03）で、現A04環境系列とは別。**K14略号の正式展開と2012教材⇔2012NIDの原典対応は未確認でHOLD**。辞書93語、画面表示変更4行、全93行HTML、JSON、CSV、図を`LIT-DISPLAY-TERMS-001_v0.2_20261225_PUBLIC.zip`（19,715 bytes、SHA `7cb74e07cba64fe850805bd62127f80418dcb69248c5070e4ca44166a1d48530`）としてPrivate Library `/LIT_R07_Private/Display_Dictionary/`保存。元v0.1は不変。ZIP CRC・Manifest5件SHA照合PASS。[図版入りHTML報告](../reports/LIT_Display_Terms_v0.2/TECHNICAL_REPORT_JA.html)。Viewerソース未変更。
+
+## LIT-ID-ONTOLOGY v0.1 工程・指標・原典・表示IDの分離（2026-12-25）
+研究責任者の要請により開発工程A05／資料参照K14／指標EN02／評価変種EN02_K14／外部原典NID-JPN-2024／画面M02を独立した名前空間に整理。識別子67件、根拠つき関係44件、確認度をCONFIRMED/PLAUSIBLE/UNVERIFIED/REJECTED等で区別。A04のK14既存Z03環境評価の再利用はマニフェスト確認済み。環境省・国立環境研究所によるNID 2024年提出版の公式存在を確認（森林・土地利用の第6章、提出年とデータ対象年は異なる）。ただし**K14の正式展開名とNID 2024の実際の係数/表参照、2012教材↔2012NIDの原典一致は未検証**であり、K14とNIDを同一資料扱いしない。
+新規候補辞書`LIT-ID-ONTOLOGY-001_v0.1_20261225_PUBLIC.zip`（8,995 bytes、SHA256 `7a24d74d6c76a0629088649a086150c6b013dfa011474cd021a0ebece02102ac`）はPrivate Library `/LIT_R07_Private/Knowledge_ID_Dictionary/` に保存、CRC・6原本SHA照合PASS。既存Knowledge Core SQLite・原単位・A05・Viewerは不変。[仕様MD](../reports/LIT_ID_Ontology_v0.1/IDENTIFIER_SCHEMA.md)・[図版入りHTML](../reports/LIT_ID_Ontology_v0.1/IDENTIFIER_REPORT_JA.html)。後続の正式Knowledge Core統合と最終値のvalue_id/rule_id/run_id追跡は別工程でHOLD。
