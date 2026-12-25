@@ -107,3 +107,5 @@ LIT-ES-M05-I01,LIT-ES-M05-BALANCE-001,M05の単独レポートは共通Viewerの
 LIT-ES-M05-I02,LIT-ES-M05-BALANCE-001,A05全指標の科学的承認とKnowledgeCore value-rule-run完全追跡未完,hold,原典・年次・適用条件の独立監査を要する
 LIT-ES-M06-I01,LIT-ES-M06-QA-001,M06はルールベース試作で生成AIとKnowledge Core実時検索未接続,hold,知識検索と厳密な引用系譜と回答監査を実装する研究計画の判断
 LIT-ES-M06-I02,LIT-ES-M06-QA-001,全6モジュール独立試作の地図イベント・共通Viewer統合とMac一括検収は未実施,open,M01-M06を段階的に統合し地図選択・原数値・表示を一括GUI検収
+LIT-ES-VIEWER-V10-I01,LIT-ES-VIEWER-DESIGN-001,6独立プレビューは共通地図・6タブに未統合,open,G3で非破壊統合と回帰試験を行いG4でMac一括実機検収
+LIT-ES-VIEWER-V10-I02,LIT-ES-VIEWER-DESIGN-001,科学的承認とM04因果・M06実AI/KG接続およびT2計算はHOLD,hold,G2/G5科学的検証と別承認工程で対応
