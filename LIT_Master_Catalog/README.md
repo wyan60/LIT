@@ -668,3 +668,6 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## G3第二増分 v0.2 Z03地図選択ブリッジ（2026-12-25）
 第一増分v0.1から非破壊派生。既存地図の`lit:z03Selection`イベントをG3シェルへpostMessageで転送し、共通Z03対象選択と連動。逆方向の地図Z03強調通知、ESM読込完了後の反映を実装。M03比較は対象Aのみ切替。M04の全域探索相関は変更しない。既存独立6HTML・GIS・原単位・A05計算値は不変。Node構文・旧資産byte不変・ZIP CRC・219ファイルManifest SHA・Library再取得SHA一致PASS。成果`LIT-ES-G3-INTEGRATION-001_v0.2_20261225_PRIVATE.zip` 10,131,126 bytes、SHA256`002c949518d2a3a626c6864fc7bae9315b4c1fc6b12a705e0eea4f2397a69332`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[図版入り技術報告](../reports/LIT_ES_G3_Z03_Bridge_v0.2/TECHNICAL_REPORT_JA.html)。**Mac GUIクリック、GH75個別選択・地図常時表示・G3正式統合・科学的承認HOLD**。
+
+### G3 v0.2 Mac GUI限定検収（2026-12-25）
+研究責任者がG3第二増分のMac確認結果を「pass」と明示。直前に提示したZ03地図選択・共通欄・対応モジュール同期の確認に対する**利用者申告に基づく限定GUI PASS**として登録する。AIによる独立ブラウザ自動検査や、全6モジュールのG4一括GUI受入を意味しない。既存v0.2 ZIP・計算・GIS・係数は変更しない。**G3統合全体、GH75個別ポリゴン同期、G2科学監査、G4一括検収、G5正式昇格はHOLD**。
