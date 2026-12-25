@@ -686,3 +686,7 @@ Mac限定受入済みv0.4から非破壊派生。M01/M05/M06は全域/Z03の対�
 
 ### G3 v0.5 Mac GUI限定検収（2026-12-25）
 研究責任者はG3第五増分v0.5のMac実機確認に「pass」と回答。直前の検収項目（M01・M02・M05・M06のZ03地域同期、M02のEC/PR/ENとstock/flow切替、M03 GH75 A/BおよびZ03境界OFF回帰）を対象とする**利用者申告に基づく限定GUI PASS**として記録。個別試験の独立自動実行を意味しない。既存成果ZIP・A05・GIS・原単位は変更しない。**G3全体統合、G2科学的監査、G4全6モジュール一括検収、G5正式昇格はHOLD**。
+
+## G3第六増分 v0.6 — Z03地域名復活・M05/M06契約確認（2026-12-25）
+研究責任者の要請で共通Z03地域選択肢に既存LIT-AE由来32地域名称を復活（例：Z03-1 大庭、Z03-7 打戻、Z03-32 倉見）。選択値1〜32不変。元M01〜M06 HTML/評価値/GIS/係数は無変更。M05 HTML/CSVダウンロードとM06根拠表示の既存コードを静的確認したがブラウザ実行は未検収。v0.5旧227登録ファイルSHA、Node名称試験、出力230登録ファイルManifest SHA、ZIP CRC、Private Library再取得byte一致PASS。成果 `LIT-ES-G3-INTEGRATION-001_v0.6_20261225_PRIVATE.zip` 10,176,976 bytes SHA256 `46e58ff9d60a7c2c3b4935414ebdbc687489156a2577d6d0fb992b26af302555`。Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[図版入り報告](../reports/LIT_ES_G3_Named_Z03_v0.6/TECHNICAL_REPORT_JA.html)。Mac GUI、G3全体、G2、G4、G5はHOLD。
+
