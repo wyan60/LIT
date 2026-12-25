@@ -742,3 +742,6 @@ G3 v0.7（5モジュール18/18技術検査）を非破壊再利用し、既存4
 ## G3 v0.9 — 共通UI・数値表の表示整備（2026-12-25）
 G3 v0.8の研究責任者Mac機能検収4/4を維持し、共通シェルのみ非破壊変更。空間対象→評価群→stock/flow→MAP/M01〜M06の操作順序、コンパクトなGH75参考比較、MAPタブ先頭、幅・高さに応じた表示領域を整備。表は表示アダプタで数値セル右寄せ・tabular-nums・列幅上限・長文折返しを適用、**元M01〜M06 HTML・GIS・A05評価値・原単位・42相関・施設農業特別レポート原本はbyte不変**。変更した親v0.8既存ファイルはindex.html、shell.css、shell.jsの3件だけ。地図とモジュールは引き続き切替表示で、同時表示への改築は未実施。
 親v0.8 SHA・CRC照合、既存Viewer Node 9テストファイル、同期契約、Z03名称32件、JS構文、出力ZIP CRC・**Manifest243ファイルSHA**、Private Libraryへの保存・再取得SHA一致PASS。成果 `LIT-ES-G3-INTEGRATION-001_v0.9_20261225_PRIVATE.zip` 10,654,191 bytes SHA256 `acd0183eab7521dfbe83aded23921b77bef595e7d597b382326e292779000c5e`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[公開可能な図版入りHTML報告](../reports/LIT_ES_G3_UI_Integration_v0.9/TECHNICAL_REPORT_JA.html)。**Mac実機でのv0.9レイアウト・数値表右寄せ・幅依存・操作回帰は未検収、G4完了・G5正式昇格・科学的G2はHOLD**。ライブRAG/KG/LLMも未実装。
+
+### G3 v0.9 Mac GUI検収PASS（2026-12-25）
+研究責任者はG3 v0.9のUI変更について「pass」と報告。共通操作・GH75比較・M01〜M06表示・表の列幅／数値右寄せを対象とする利用者Mac GUIの**限定検収PASS**として記録。ただし独立した全画面サイズ・例外系の自動ブラウザ検査、G4総合検収・科学的G2/G5・正式リリースは未完了。ユーザーはこの後、**最終レイアウトを比較検討する**ことを指示。v0.9原本を保持し、変更候補は別版にする。
