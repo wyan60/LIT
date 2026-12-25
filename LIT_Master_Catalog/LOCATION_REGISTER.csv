@@ -269,3 +269,5 @@ LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Vi
 LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_Named_Z03_v0.6/TECHNICAL_REPORT_JA.html,public_technical_report_v0.6,GitHub_write_confirmed
 LIT-ES-G3-M05M06-AUDIT-001,ChatGPT_Private_Library,/LIT_R07_Private/G3_Validation/LIT-ES-G3-M05M06-AUDIT-001_v0.1_20261225_PUBLIC.zip,validation_package,sha256_3344ef88620450013dc34b14704c35775596f5082e7ef32116a27dba2495a54d_readback_PASS
 LIT-ES-G3-M05M06-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_M05M06_Audit_v0.1/TECHNICAL_REPORT_JA.html,figure_html_report,GitHub_write_confirmed
+LIT-ES-G3-FIVE-MODULE-AUDIT-001,ChatGPT_Private_Library,/LIT_R07_Private/G3_Validation/LIT-ES-G3-FIVE-MODULE-AUDIT-001_v0.1_20261225_PRIVATE.zip,private_audit_zip,sha256_405faec4bcf0c207b30b18330437d9a0a22668bbe2ae05381fe91c184f0cbfff_readback_PASS
+LIT-ES-G3-FIVE-MODULE-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_Five_Module_Audit_v0.1/TECHNICAL_REPORT_JA.html,public_figure_report,git_blob_readback_required
