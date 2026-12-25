@@ -787,3 +787,6 @@ v0.9をbyte保全し、左共通操作3段＋景観主題図・Z03境界ON/OFF�
 
 ### G3 v1.0-rc7 モジュール機能・M03比較の研究責任者受入PASS（2026-12-25）
 研究責任者は、ビジュアル統合PASSに続き、**「各モジュールの機能検収、M03比較：これでpassとしてよい」**と明示した。これを**G3統合ViewerのM01〜M06機能・M03 A/B比較に対する研究責任者受入PASS**として確定。rc7は**G3ビジュアル＋モジュール機能受入の凍結基準版**。本発言による承認を新たな個別Mac操作・自動ブラウザテストと混同しない。G2科学的承認/原単位・GH75正式承認、G4独立の総合ブラウザ回帰、G5正式リリースは別ゲートで未完了/HOLD。次回UI改善TODO「全地域へ戻る」復活は維持。[受入記録MD](../reports/LIT_ES_G3_Acceptance_v1.0_rc7/ACCEPTANCE_RECORD_JA.md)・[図版入りHTML](../reports/LIT_ES_G3_Acceptance_v1.0_rc7/ACCEPTANCE_RECORD_JA.html)。既存ZIP/GIS/計算/係数は無変更。
+
+## G2-00 科学的検証・判断来歴フレームワーク v0.1 草案（2026-12-25）
+G3 v1.0-rc7の機能・視覚の研究責任者受入と区別し、**科学的成果物の信頼性を用途別・根拠付きで検証する新工程G2-00**を開始。G2-A（AE景観区分）、G2-B（ES評価・原単位・地域比較）、G2-C（共通検証規程・判断来歴・Knowledge Core/KG接続）の3領域。R01–R08（常識/物理・内部整合・近隣空間・類似事例・暦年・独立照合・矛盾感度・利用目的）を候補とし、対象ごとに適用ルールを事前登録。原典の独立性、候補の採否理由、反例、限定承認、不確実性、再検証条件をDecision Recordで保存。全件の一律詳細監査は避けT0–T3段階化。AE C11/C12、ES M02森林炭素、M03地域比較、M04探索相関から数件を試行候補とする。国連SEEA Biophysical Modelling、Olofsson et al. (2014)、IPBESの方法論を初期参照とし、LITの完全準拠は未主張。**今回は規程草案作成まで、G2科学的承認・新しい係数採用・KG実装はHOLD。研究責任者の次ゲートを待つ。** [草案MD](../reports/LIT_G2_Scientific_Validation_Framework_v0.1_20261225/G2_FRAMEWORK_DRAFT_JA.md)・[図版入りHTML](../reports/LIT_G2_Scientific_Validation_Framework_v0.1_20261225/G2_FRAMEWORK_DRAFT_JA.html)。
