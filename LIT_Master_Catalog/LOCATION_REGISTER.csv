@@ -259,3 +259,5 @@ LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Vi
 LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_Integration_First_Increment_v0.1/TECHNICAL_REPORT_JA.html,public_technical_report,GitHub_content_write_confirmed
 LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Viewer_G3/LIT-ES-G3-INTEGRATION-001_v0.2_20261225_PRIVATE.zip,private_package_v0.2,sha256_002c949518d2a3a626c6864fc7bae9315b4c1fc6b12a705e0eea4f2397a69332_readback_PASS
 LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_Z03_Bridge_v0.2/TECHNICAL_REPORT_JA.html,public_technical_report_v0.2,readback_required
+LIT-ES-G3-INTEGRATION-001,ChatGPT_Private_Library,/LIT_R07_Private/Integrated_Viewer_G3/LIT-ES-G3-INTEGRATION-001_v0.3_20261225_PRIVATE.zip,private_package_v0.3,sha256_bde2f76e3bf6830eb37a2da6b094d96aafdeb896613694ce4177eadc655221e0_readback_PASS
+LIT-ES-G3-INTEGRATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_GH75_Bridge_v0.3/TECHNICAL_REPORT_JA.html,public_technical_report_v0.3,GitHub_write_confirmed
