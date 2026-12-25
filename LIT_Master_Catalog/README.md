@@ -760,3 +760,6 @@ G3 v0.8の研究責任者Mac機能検収4/4を維持し、共通シェルのみ�
 
 ### 最終UI用語補正：景観主題図（2026-12-25）
 研究責任者の再確認により、最終UI補遺v1.3の旧「主題図」の表示名を、曖昧な「ベースマップ」ではなく**「景観主題図」**に確定。GH50基本・GH75参考の景観主題図選択を維持し、道路地図・航空写真等の背景地図と区別。凡例の面積・％のみ非表示とし、**M01の景観面積構成およびM05の評価レポートの面積・構成比は維持**する。補遺v1.3の[MD](../reports/LIT_ES_G3_Final_Layout_Decision_v1.3/UI_LABELS_AND_CONTROLS_JA.md)と[HTML](../reports/LIT_ES_G3_Final_Layout_Decision_v1.3/UI_LABELS_AND_CONTROLS_JA.html)を修正。表示仕様のみ、Viewer実装・GIS・評価値は変更なし。
+
+## G3 地図レイヤUI補遺 v1.4（2026-12-25）
+研究責任者の判断により、左側「対象地域／評価指標／結果区分」の下に「景観主題図」（GH50基本・GH75参考）、その直下に独立した「Z03地域境界」ON/OFF、さらにその下にプルダウン式「重ねるレイヤ」を配置。ベクトル/ラスタの区別は画面上で統合。「路線価道路図」は常設項目にせず、維持する場合のみ重ねるレイヤ内の初期OFF選択肢とする。既存の路線価演算資産・GIS原本は削除しない。Z03境界OFF時には選択強調も非表示にする仕様を継承。凡例からは面積・％だけ外し、M01/M05の数値は維持。[設計MD](../reports/LIT_ES_G3_Final_Layout_Decision_v1.4/MAP_LAYER_UI_SPEC_JA.md)・[図版入りHTML](../reports/LIT_ES_G3_Final_Layout_Decision_v1.4/MAP_LAYER_UI_SPEC_JA.html)。設計決定のみで、Viewerコード変更・G4実機検収・G5正式昇格は未実施。
