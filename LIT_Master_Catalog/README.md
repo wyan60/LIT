@@ -692,3 +692,6 @@ Mac限定受入済みv0.4から非破壊派生。M01/M05/M06は全域/Z03の対�
 
 ## G3 M05・M06増分検証 v0.1（2026-12-25）
 既存G3 v0.6 Private ZIPを回読し、M05/M06の実JavaScript（M05 HTML/CSV生成・M06根拠回答）をNode VMで実行する**契約試験15/15 PASS**。全域＋32Z03・27変種、CSV 30行（header/area/27変種/M04保留）、HTMLのA〜G区分、NOT_APPROVED、M06根拠ID・回答不能・Z03-7を検査。ブラウザ自動試験は環境制限でlocalhost/file URIが遮断され未実施のため**Mac Chrome GUI未検収**。元Viewer v0.6・A05・GIS・原単位無変更。成果 `LIT-ES-G3-M05M06-AUDIT-001_v0.1_20261225_PUBLIC.zip` 5,025 bytes、SHA256 `3344ef88620450013dc34b14704c35775596f5082e7ef32116a27dba2495a54d`、Private Library `/LIT_R07_Private/G3_Validation/` 保存・再取得一致。[図版入り技術報告](../reports/LIT_ES_G3_M05M06_Audit_v0.1/TECHNICAL_REPORT_JA.html)。M05/M06のMac部分検収、G3全体、G2/G4/G5はHOLD。研究責任者指示によりM04の本格検証は最後。
+
+### G3 v0.6 M05・M06 Mac GUI検収（2026-12-25：訂正版）
+研究責任者の**最新の検収結果**は4項目中2 PASS・2未確認。①共通Z03-7 打戻からM05/M06への地域引継ぎPASS、②M05 HTML/CSV保存・再開封、A〜G区分、未承認状態保持PASS。③M06「出典と承認状態」・根拠ID表示は未確認、④M06任意質問の回答保留は未確認。加えて「質問は受け付けてくれない」とのMac操作報告あり。以前の③PASS報告より今回の訂正版を優先し、M06全体のGUI PASSは記録しない。M06原本にはtextarea#questionおよびbutton#askのイベント処理とunknown応答分岐があることをコード確認したが、実Mac入力を再現できていないため原因未確定、UI/操作不具合候補としてOPEN。元ZIP・評価値・GIS・原単位は不変。G3全体、G2/G4/G5はHOLD。
