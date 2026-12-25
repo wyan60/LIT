@@ -735,3 +735,6 @@ A1の検証結果を研究責任者が了承し次工程へ進行。A2ではAE7�
 ## G3 v0.8：M04解釈ワークベンチと施設農業特別レポート接続（2026-12-25）
 G3 v0.7（5モジュール18/18技術検査）を非破壊再利用し、既存42相関を含むM04にA1/A2由来の3関係の選択・解釈候補を追加。施設農業特別レポートv0.2へのPrivate閲覧リンク、共通EC/PR/EN→M04代表診断系列の限定同期を接続。Z03個別相関・概念stock/flowは非対応のまま明示。元M04はM04_CORE_v0.7.htmlとしてbyte不変保存、M01/M02/M03/M05/M06・MapLibre・GIS・A05評価値・原単位・42相関結果を変更しない。RAG/Knowledge Core/LLMライブ接続ではない。
 4既存Private ZIP（G3v0.7、M04試算、解釈候補、施設農業特別レポートv0.2）の入力SHA/CRCと親235 Manifestを照合。Node既存回帰13/13 PASS、JS構文、生成ZIP CRC・239ファイルManifest SHA、Private Library保存後再取得SHA一致PASS。新成果 `LIT-ES-G3-INTEGRATION-001_v0.8_20261225_PRIVATE.zip` 10,540,750 bytes SHA256 `57c99ae8c77d8fff40352e247a125da93372e3e235d4881c6a1b8b34ab545d58`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`へ正式保存。[公開図版入りHTML技術報告](../reports/LIT_ES_G3_M04_Integration_v0.8/TECHNICAL_REPORT_JA.html)。**G3統合増分の技術検査PASSのみ、研究責任者Mac6モジュール一括GUI（G4）、全体受入、科学的G2/G5はHOLD。メニュー位置は暫定。**
+
+### G3 v0.8 Mac 6モジュール機能検収 4/4 PASS（2026-12-25）
+研究責任者がMacでのG3 v0.8の4項目について全てPASSを報告。①M01/M02/M03/M05/M06の従前機能・地域連動・比較・レポート・Q&A維持、②M04の3解釈候補と散布図切替、③M04のEC/PR/EN共通選択→代表系列反映、④M04施設農業特別レポートv0.2の本文・図版閲覧。**研究責任者申告に基づくG4機能範囲の限定GUI ACCEPT（4/4）**であり、AIによる独立ブラウザ自動検査ではない。既存v0.8 ZIP・元GIS・A05・原単位・42相関・各試作を変更しない。**最終メニュー/表レイアウト・列幅/数値右寄せ・全画面サイズ・例外系を含むG4総合検収は別途、科学的G2/G5・正式版昇格はHOLD**。M06のライブRAG/Knowledge Core/LLMは未実装のまま明示する。
