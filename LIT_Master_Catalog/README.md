@@ -704,3 +704,7 @@ Mac限定受入済みv0.4から非破壊派生。M01/M05/M06は全域/Z03の対�
 
 ## G3 5モジュール横断整合性監査 v0.1（2026-12-25）
 検収済みG3 v0.6からM01/M02/M03/M05/M06を非破壊照合し**18チェック中17 PASS、1 HOLD**。32Z03×ES16 512面積、32Z03×27評価864件の値・分母・元状態、M05/M06 33空間単位・27変種、全域27変種値に不一致なし。元ZIP 230ファイルManifest SHAとCRC PASS。一方、**M05/M06の全域景観構成が16,724,500m²のうち2,689,600m²だけを計上**（差14,034,900m²）。全域で連番1〜16が使われ実ES16コードと異なることが原因候補。地域別値と計算原単位は不変。**G3はHOLD、v0.7別版で全域の景観構成のみ修正検証が必要**。M04は最後。[図版入り監査報告](../reports/LIT_ES_G3_Five_Module_Audit_v0.1/TECHNICAL_REPORT_JA.html)。成果`LIT-ES-G3-FIVE-MODULE-AUDIT-001_v0.1_20261225_PRIVATE.zip` 7,701 bytes SHA256 `405faec4bcf0c207b30b18330437d9a0a22668bbe2ae05381fe91c184f0cbfff`、Private Library `/LIT_R07_Private/G3_Validation/`へ保存・回読一致。
+
+## G3 v0.7 — M05/M06全域ES16景観構成のコード修正（2026-12-25）
+G3五モジュール横断監査の全域面積不一致を解消。旧v0.6全域レコードの連番1〜16を、既存32Z03地域のES16正規コード別集計に置換。全域景観内訳の和は268.96haから1,672.45haとなり全域面積と完全一致（差0）。**M05/M06の全域compのみ変更**、地域別面積・27評価変種・原status・GIS・係数・地図・他4モジュールは原本byte不変。Node構文、旧資産照合、ZIP CRC・Manifest235件SHA、Library再取得byte一致PASS。
+成果 `LIT-ES-G3-INTEGRATION-001_v0.7_20261225_PRIVATE.zip` 10,191,740 bytes SHA256 `6b65e26caa6dcba42b7ef63cbf42a1f52a74b2972918ca514a4cec9cf286b4e3`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`に保存。[図版入りHTML報告](../reports/LIT_ES_G3_Global_Composition_Fix_v0.7/TECHNICAL_REPORT_JA.html)。**Mac M05全域HTML/CSV・M06全域回答の再検収、G3全体、G2/G4/G5はHOLD**。M04本格分析は最後。
