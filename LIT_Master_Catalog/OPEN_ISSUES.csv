@@ -105,3 +105,5 @@ LIT-ES-M04-GEOAI-I01,LIT-ES-M04-GEOAI-TRIAL-001,既存面積算定式由来の�
 LIT-ES-M04-GEOAI-I02,LIT-ES-M04-GEOAI-TRIAL-001,分類粒度5-10-15と空間集約Z03群は別問題で後者未検証,hold,隣接Z03の地理的な妥当性と原単位演算を確認してからスケール集約に進む
 LIT-ES-M05-I01,LIT-ES-M05-BALANCE-001,M05の単独レポートは共通Viewerの地図クリック・GH75選択未連動,open,M01-M06統合時に地図イベント接続しMac一括検収
 LIT-ES-M05-I02,LIT-ES-M05-BALANCE-001,A05全指標の科学的承認とKnowledgeCore value-rule-run完全追跡未完,hold,原典・年次・適用条件の独立監査を要する
+LIT-ES-M06-I01,LIT-ES-M06-QA-001,M06はルールベース試作で生成AIとKnowledge Core実時検索未接続,hold,知識検索と厳密な引用系譜と回答監査を実装する研究計画の判断
+LIT-ES-M06-I02,LIT-ES-M06-QA-001,全6モジュール独立試作の地図イベント・共通Viewer統合とMac一括検収は未実施,open,M01-M06を段階的に統合し地図選択・原数値・表示を一括GUI検収
