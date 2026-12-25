@@ -674,3 +674,6 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## G3第三増分 v0.3 GH75ポリゴン選択→M03比較対象A（2026-12-25）
 研究責任者のv0.2 Mac GUI限定PASSから非破壊派生。GH75ポリゴンクリック選択成功時だけIDを同一originの共通G3 Contextへ送り、M03の既存ポリゴン一覧と照合して比較Aだけ更新、Bは維持。元M03独立HTMLと評価値、M01–M06原本、GIS、係数、A05は変更しない。GH50評価既定とGH75参考主題図の区別を保持。新成果 `LIT-ES-G3-INTEGRATION-001_v0.3_20261225_PRIVATE.zip` 10,145,003 bytes、SHA256 `bde2f76e3bf6830eb37a2da6b094d96aafdeb896613694ce4177eadc655221e0`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/` 保存・再取得byte一致。元v0.2 manifest照合、Node構文、ZIP CRC、221内部ファイルSHA PASS。[図版入り技術報告](../reports/LIT_ES_G3_GH75_Bridge_v0.3/TECHNICAL_REPORT_JA.html)。**Mac GUIでのGH75→M03連動検収、G3全体統合、G2・G4・G5はHOLD**。
+
+## G3第四増分 v0.4 — Z03境界OFF・GH75地図上A/B選択（2026-12-25）
+研究責任者のMacスクリーンショット指摘を反映。Z03境界OFF時は選択Z03の青い反転・強調も非表示とし、地域ID・プロフィールは維持。GH75参考ポリゴン比較は地図でA/Bを順に選び、橙・青の二つの独立レイヤで強調。M03に二つのIDを渡す。原本6モジュール・GIS・係数・A05はbyte不変。Node回帰13/13、JS構文、ZIP CRC、223件Manifest SHA、Library再取得bytes一致PASS。成果 `LIT-ES-G3-INTEGRATION-001_v0.4_20261225_PRIVATE.zip` 10,159,730 bytes、SHA256 `43a13320c66d972844c985b67eaa22443ed5bd64d4ab2ec93294a6333e8a14c2`。Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[図版入りHTML報告](../reports/LIT_ES_G3_Map_Comparison_Fix_v0.4/TECHNICAL_REPORT_JA.html)。**Mac GUIでのZ03 OFF・地図上2対象・M03反映は未検収。G3全体とG2/G4/G5はHOLD**。メニュー配置は暫定。
