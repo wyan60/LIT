@@ -775,3 +775,6 @@ v0.9をbyte保全し、左共通操作3段＋景観主題図・Z03境界ON/OFF�
 
 ## G3 v1.0-rc4：案1の幅反映修正（2026-12-25）
 研究責任者のMac画像ではrc3版名なのに幅がrc2のまま。親HTMLの固定 `shell.css` リンクによるブラウザキャッシュを原因候補とし、rc4でCSS URLを版識別子付きに変更、3カラムを左19・中央57・右24のfr比率／左右最小190/245pxで明示。**原因は未確定**。GIS・元M01〜M06・評価値・原単位不変。ZIP CRC・**253 Manifest SHA** PASS、Private Library新規保存→再取得ZIP SHA一致。`LIT-ES-G3-INTEGRATION-001_v1.0-rc4_20261225_PRIVATE.zip` 10,681,052 bytes SHA256 `9c574ce2fb5d0c7de627747efccb5865091e6d180136ef0a33eeaed378be751b`。**Mac GUI/G4/G2/G5 HOLD。** [図版入り技術報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc4/TECHNICAL_REPORT_JA.html)。
+
+## G3 v1.0-rc6 正方形地図・共通操作折畳（2026-12-25）
+研究責任者の追加指定により、親rc5の共通操作3段（対象地域／評価指標／結果区分）初期折畳を維持し、中央の地図枠を固定345pxから**縦横1:1正方形**（CSS aspect-ratio 1/1）へ変更。MapLibre iframeのリサイズをResizeObserverで連動。正方形優先のため中央列が広いと上段が高くなる。M03地図下A/B、右3列×2行メニュー・セル/折畳凡例・下段全幅結果は保持。親rc5のGIS・元M01〜M06・評価データ保全。JS構文・Z03名称32・同期契約・ZIP CRC・**258件Manifest SHA**PASS。Private Library `/LIT_R07_Private/Integrated_Viewer_G3/LIT-ES-G3-INTEGRATION-001_v1.0-rc6_20261225_PRIVATE.zip` (10,591,580 bytes) SHA256 `7ffb32b67d9829e231257b63ef73517901192cbed0685d386d9443259b639a7f` 保存再取得済み。**Mac GUI/G4/G2/G5 HOLD。** [図版入りHTML技術報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc6/TECHNICAL_REPORT_JA.html)。
