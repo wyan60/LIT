@@ -279,3 +279,5 @@ LIT-ES-M04-A1-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-
 LIT-ES-M04-A1-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_A1_Reproducibility_v1.0/TECHNICAL_REPORT_JA.html,public_technical_report,GitHub_readback_required
 LIT-ES-M04-A2-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-A2-001_v1.0_20261225_PRIVATE.zip,private_analysis_code_data_figures,sha256_0f8e15e81ce06eac9ad0208b0afa3daa42a8abbe80a2ca17beb4f42f942fa963_readback_PASS
 LIT-ES-M04-A2-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_A2_Area_Composition_v1.0/TECHNICAL_REPORT_JA.html,public_technical_report,GitHub_readback_required
+LIT-ES-M04-INTERPRET-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-INTERPRET-001_v0.1_20261225_PRIVATE.zip,private_scatter_cases_and_reports,sha256_aa4489bf6c23f931c7c5afa4756131812a66b959471f397504e4c7031c25d65c_readback_PASS
+LIT-ES-M04-INTERPRET-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_Interpretation_Candidates_v0.1/TECHNICAL_REPORT_JA.html,public_interpretation_report,GitHub_readback_required
