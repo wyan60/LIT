@@ -132,3 +132,4 @@ LIT-ES-G3-M05M06-AUDIT-001,M05_M06実JavaScript契約試験,Phase3-G3,v0.1,techn
 LIT-ES-G3-FIVE-MODULE-AUDIT-001,5モジュール横断面積評価整合監査,Phase3-G3,v0.1,17_pass_1_hold,512_area_864_metric_status_PASS_global_M05_M06_ES16_composition_HOLD
 LIT-ES-G3-INTEGRATION-001,M05M06全域ES16景観構成コード修正,Phase3-G3,v0.7,technical_pass_mac_gui_hold,global_area_16724500_m2_equals_16_codes_235_manifest_SHA_ZIP_CRC_and_Library_readback_PASS
 LIT-ES-G3-FIVE-MODULE-CLOSEOUT-001,G3v0.7五モジュール最終横断技術監査,Phase3-G3,v1.0,technical_18_18_pass_M04_pending,512_area_864_metrics_33_units_27variants_global_diff0_delta_SHA_CRC_Pass
+LIT-ES-M04-A1-001,M04既存42組Spearman相関の再現性監査,Phase3-M04-A1,v1.0,diagnostic_reproduction_pass_science_hold,42of42_rho_1022of1022_values_two_input_ZIP_manifest_CRC_PASS
