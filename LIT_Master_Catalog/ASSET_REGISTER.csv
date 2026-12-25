@@ -124,3 +124,4 @@ LIT-ES-M06-QA-001,M06 根拠付きQ&A ルールベース試作（非生成AI）,
 LIT-ES-VIEWER-DESIGN-001,LIT統合Viewer基本設計6モジュール凍結基準,Phase3-ES,v1.0,DESIGN_FROZEN_G1__M01_M06_INDEPENDENT_PROTOTYPES__G2_G5_HOLD,PUBLIC_ZIP_10607bytes_SHA_658e83deb90af6a34f3b8b1d8de495c24db01a6c4694ebad64734b2d1ff10773
 LIT-ES-G3-INTEGRATION-001,6モジュール共通Viewer第一増分,Phase3-G3,v0.1,prototype_integration_in_progress,8_parent_ZIP_CRC_6_module_SHA_output_218_manifest_PASS_library_readback_PASS
 LIT-ES-G3-INTEGRATION-001,G3共通地図Z03ブリッジ第二増分,Phase3-G3,v0.2,prototype_integration_in_progress,219_manifest_CRC_Node_PASS_Mac_GUI_HOLD
+LIT-ES-G3-INTEGRATION-001,G3 GH75ポリゴン選択M03連動第三増分,Phase3-G3,v0.3,prototype_integration_in_progress,221_manifest_CRC_Node_PASS_Mac_GUI_HOLD
