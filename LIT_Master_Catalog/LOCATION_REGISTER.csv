@@ -277,3 +277,5 @@ LIT-ES-G3-FIVE-MODULE-CLOSEOUT-001,ChatGPT_Private_Library,/LIT_R07_Private/G3_V
 LIT-ES-G3-FIVE-MODULE-CLOSEOUT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_G3_Five_Module_Closeout_v1.0/TECHNICAL_REPORT_JA.html,public_html_report,GitHub_write_confirmed
 LIT-ES-M04-A1-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-A1-001_v1.0_20261225_PRIVATE.zip,private_reproducibility_run_and_code,sha256_28ba52f53ea141ed0f2da1249d649b9e5733b105aa9b59bf62b647b44e7a2249_readback_PASS
 LIT-ES-M04-A1-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_A1_Reproducibility_v1.0/TECHNICAL_REPORT_JA.html,public_technical_report,GitHub_readback_required
+LIT-ES-M04-A2-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-A2-001_v1.0_20261225_PRIVATE.zip,private_analysis_code_data_figures,sha256_0f8e15e81ce06eac9ad0208b0afa3daa42a8abbe80a2ca17beb4f42f942fa963_readback_PASS
+LIT-ES-M04-A2-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_A2_Area_Composition_v1.0/TECHNICAL_REPORT_JA.html,public_technical_report,GitHub_readback_required
