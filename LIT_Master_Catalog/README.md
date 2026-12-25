@@ -772,3 +772,6 @@ v0.9をbyte保全し、左共通操作3段＋景観主題図・Z03境界ON/OFF�
 
 ## G3 v1.0-rc3：案1（3カラム幅配分調整、2026-12-25）
 研究責任者が案1を選択。親rc2非破壊で上段3カラム比率を左22→**19%**（min190px）、右27→**24%**（min245px）に絞り、中央地図へ幅を配分。上段余白を縮小し、地図高さ345px・右3×2モジュール・セル情報/折畳凡例・M03の中央地図直下A/B・全幅モジュール出力を維持。研究責任者の明示指示によりES評価選択とM04表示の見かけ上の不一致は本工程の修正対象外。変更した実行ファイルはCSSとindexの版表示のみ。GIS・元M01〜M06・原単位・計算値・JSブリッジは親rc2とSHA一致。ZIP CRC、Manifest**252エントリSHA**、Private Library新規保存→再取得ZIP SHA一致PASS。Private成果 `LIT-ES-G3-INTEGRATION-001_v1.0-rc3_20261225_PRIVATE.zip`（10,680,505 bytes）、SHA256 `ad9b041e68559368494960cccbc9b91ecca9bdd6f7219e4b83d39f062381d267`。**Mac GUI未検収、G4/G5/G2 HOLD**。[図版入り報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc3/TECHNICAL_REPORT_JA.html)。
+
+## G3 v1.0-rc4：案1の幅反映修正（2026-12-25）
+研究責任者のMac画像ではrc3版名なのに幅がrc2のまま。親HTMLの固定 `shell.css` リンクによるブラウザキャッシュを原因候補とし、rc4でCSS URLを版識別子付きに変更、3カラムを左19・中央57・右24のfr比率／左右最小190/245pxで明示。**原因は未確定**。GIS・元M01〜M06・評価値・原単位不変。ZIP CRC・**253 Manifest SHA** PASS、Private Library新規保存→再取得ZIP SHA一致。`LIT-ES-G3-INTEGRATION-001_v1.0-rc4_20261225_PRIVATE.zip` 10,681,052 bytes SHA256 `9c574ce2fb5d0c7de627747efccb5865091e6d180136ef0a33eeaed378be751b`。**Mac GUI/G4/G2/G5 HOLD。** [図版入り技術報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc4/TECHNICAL_REPORT_JA.html)。
