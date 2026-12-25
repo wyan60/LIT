@@ -778,3 +778,6 @@ v0.9をbyte保全し、左共通操作3段＋景観主題図・Z03境界ON/OFF�
 
 ## G3 v1.0-rc6 正方形地図・共通操作折畳（2026-12-25）
 研究責任者の追加指定により、親rc5の共通操作3段（対象地域／評価指標／結果区分）初期折畳を維持し、中央の地図枠を固定345pxから**縦横1:1正方形**（CSS aspect-ratio 1/1）へ変更。MapLibre iframeのリサイズをResizeObserverで連動。正方形優先のため中央列が広いと上段が高くなる。M03地図下A/B、右3列×2行メニュー・セル/折畳凡例・下段全幅結果は保持。親rc5のGIS・元M01〜M06・評価データ保全。JS構文・Z03名称32・同期契約・ZIP CRC・**258件Manifest SHA**PASS。Private Library `/LIT_R07_Private/Integrated_Viewer_G3/LIT-ES-G3-INTEGRATION-001_v1.0-rc6_20261225_PRIVATE.zip` (10,591,580 bytes) SHA256 `7ffb32b67d9829e231257b63ef73517901192cbed0685d386d9443259b639a7f` 保存再取得済み。**Mac GUI/G4/G2/G5 HOLD。** [図版入りHTML技術報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc6/TECHNICAL_REPORT_JA.html)。
+
+## G3 v1.0-rc7：スクロール常時メニュー・地図高さ80％（2026-12-25）
+研究責任者がrc6 Mac画像を検収し、下段スクロール時のM01〜M06メニュー消失・地図の縦占有を指摘。rc6を非破壊保管して**v1.0-rc7**で、上段右の3列×2行メニューが画面外へ出た時に上端固定のコンパクト6メニューを表示・同じswitchModuleで選択同期する処理を追加。戻ると非表示。地図横幅は維持し高さをrc6の80%（CSS横:縦=5:4）に短縮し、既存ResizeObserverでMapLibre再サイズ。元M01〜M06、GIS、ES評価値、原単位は変更なし。JS構文・静的DOM/CSS、ZIP CRC、**Manifest259ファイルSHA** PASS。Private Library保存→再取得ZIP SHA一致PASS。ZIP `LIT-ES-G3-INTEGRATION-001_v1.0-rc7_20261225_PRIVATE.zip`（10,688,400 bytes）SHA256 `47e7ff065def6fb8bece736cc6a2f9af8585f55bca07bbb0f64c74f0e26d702d`。**Macスクロール実機・地図再描画・G4/G2/G5はHOLD。** [図版入りHTML報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc7/TECHNICAL_REPORT_JA.html)。
