@@ -283,3 +283,5 @@ LIT-ES-M04-INTERPRET-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-
 LIT-ES-M04-INTERPRET-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_Interpretation_Candidates_v0.1/TECHNICAL_REPORT_JA.html,public_interpretation_report,GitHub_readback_required
 LIT-ES-M04-SPECIAL-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-SPECIAL-001_v0.1_20261225_PRIVATE.zip,private_full_report_maps_and_diagnostic_data,sha256_140b966bdf0444a8d16ff56f8ea0d87c617c9b3c1021b65a42c5eb9dedd184dc_readback_PASS
 LIT-ES-M04-SPECIAL-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_Special_Greenhouse_v0.1/TECHNICAL_REPORT_JA.html,public_methodology_figure_report,git_readback_pending
+LIT-ES-M04-SPECIAL-001,ChatGPT_Private_Library,/LIT_R07_Private/M04_Agent/LIT-ES-M04-SPECIAL-001_v0.2_20261225_PRIVATE.zip,private_complete_report_v0.2,sha256_931f273c51ac75aa7e56b46086bdf317cc4cb84654084010976948f59537c380_readback_PASS
+LIT-ES-M04-SPECIAL-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_ES_M04_Special_Greenhouse_v0.2/TECHNICAL_REPORT_JA.html,public_interpretation_addendum_v0.2,GitHub_content_readback_pending
