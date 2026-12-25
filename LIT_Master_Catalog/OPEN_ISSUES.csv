@@ -101,3 +101,5 @@ LIT-ES-M01-LAYOUT-I01,LIT-ES-M01-LAYOUT-001,M01単独HTMLのMac表示と既存Vi
 LIT-ES-M01-LAYOUT-I02,LIT-ES-M01-LAYOUT-001,人口世帯建物と同質景観ポリゴン選択は未接続,hold,原典所在空間単位と人口世帯建物データの監査により接続を判断
 LIT-ES-M03-I01,LIT-ES-M03-LAYOUT-001,M03二地域比較は独立HTMLで地図クリックとの連動未実装,open,6モジュール統合時にZ03とGH75の共通地図選択イベント契約を検証
 LIT-ES-M03-I02,LIT-ES-M03-LAYOUT-001,GH75は13診断変種でZ03のA05全27変種と同じ対象ではない,hold,適用対象と元変種の再検証まで異なる空間単位の直接比較禁止
+LIT-ES-M04-GEOAI-I01,LIT-ES-M04-GEOAI-TRIAL-001,既存面積算定式由来の自明相関と空間自己相関・共通分母の影響が未分離,hold,独立観測指標と地理的交差検証で感度評価
+LIT-ES-M04-GEOAI-I02,LIT-ES-M04-GEOAI-TRIAL-001,分類粒度5-10-15と空間集約Z03群は別問題で後者未検証,hold,隣接Z03の地理的な妥当性と原単位演算を確認してからスケール集約に進む
