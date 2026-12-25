@@ -683,3 +683,6 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## G3第五増分 v0.5 — モジュール共通条件同期の整備（2026-12-25）
 Mac限定受入済みv0.4から非破壊派生。M01/M05/M06は全域/Z03の対象のみ、M02は対象・EC/PR/EN・stock/flow、M03はZ03比較Aまたは既存GH75 A/Bと評価群/概念、M04は全域探索を保持。選択値の全域all/ALL正規化と未対応時の明示、変更時だけイベント発火を実装。旧6モジュールHTML・地図コード・GIS・A05・原単位はbyte不変。既存Viewer Node9ファイルと同期契約Node試験、JS構文・ZIP CRC・227内部ファイルSHA・Private Library回読一致PASS。`LIT-ES-G3-INTEGRATION-001_v0.5_20261225_PRIVATE.zip`（10,175,086 bytes、SHA256 `49596905e733b4693cbe18323f8f1fe2d172577e5bfc29e54e82b086acc40114`）をPrivate Library `/LIT_R07_Private/Integrated_Viewer_G3/`に保存。[公開図版入り報告](../reports/LIT_ES_G3_Module_Sync_v0.5/TECHNICAL_REPORT_JA.html)。**v0.5 Mac GUI・G3全体・G2科学監査・G4一括GUI・G5正式昇格はHOLD**。メニュー配置は暫定。
+
+### G3 v0.5 Mac GUI限定検収（2026-12-25）
+研究責任者はG3第五増分v0.5のMac実機確認に「pass」と回答。直前の検収項目（M01・M02・M05・M06のZ03地域同期、M02のEC/PR/ENとstock/flow切替、M03 GH75 A/BおよびZ03境界OFF回帰）を対象とする**利用者申告に基づく限定GUI PASS**として記録。個別試験の独立自動実行を意味しない。既存成果ZIP・A05・GIS・原単位は変更しない。**G3全体統合、G2科学的監査、G4全6モジュール一括検収、G5正式昇格はHOLD**。
