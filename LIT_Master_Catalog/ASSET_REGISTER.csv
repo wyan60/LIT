@@ -129,3 +129,4 @@ LIT-ES-G3-INTEGRATION-001,GH75地図A/B選択とZ03境界OFF修正,Phase3-G3,v0.
 LIT-ES-G3-INTEGRATION-001,M01_M02_M05_M06共通選択同期契約の修正,Phase3-G3,v0.5,prototype_mac_gui_hold,Node9_suites_and_sync_contract_PASS_CRC_227_manifest_SHA_private_readback_PASS
 LIT-ES-G3-INTEGRATION-001,Z03名称復活とM05M06コード監査,Phase3-G3,v0.6,prototype_mac_gui_hold,Node_label_test_PASS_230_manifest_SHA_CRC_Library_readback_PASS
 LIT-ES-G3-M05M06-AUDIT-001,M05_M06実JavaScript契約試験,Phase3-G3,v0.1,technical_contract_pass_mac_gui_hold,Node_VM_15_of_15_PASS_source_G3v0.6_unchanged_private_ZIP_readback_PASS
+LIT-ES-G3-FIVE-MODULE-AUDIT-001,5モジュール横断面積評価整合監査,Phase3-G3,v0.1,17_pass_1_hold,512_area_864_metric_status_PASS_global_M05_M06_ES16_composition_HOLD
