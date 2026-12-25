@@ -90,3 +90,5 @@ LIT-ES-UI-I01,LIT-ES-UI-DESIGN-001,画面モックのブラウザ描画と操作
 LIT-ES-UI-I02,LIT-ES-UI-DESIGN-001,10類型の実値比較可能性およびグラフとA05原本結果一致未検証,hold,元の時間基準単位分母欠測率Runを監査後に実データ接続
 LIT-ES-MOD-IMP01-I01,LIT-ES-MOD-IMP01-001,Mac実機の6モジュールとA05フィルタと旧地図機能の回帰検収未実施,open,研究責任者による6タブとZ03/EV02/GH75/T1のMac一括GUI検収
 LIT-ES-MOD-IMP01-I02,LIT-ES-MOD-IMP01-001,M04統計相関M05完成バランスシートM06 AI Knowledge Coreは未実装,hold,承認済み設計に基づく後続工程で各機能のデータ契約を個別実装
+LIT-DISPLAY-TERMS-I01,LIT-DISPLAY-TERMS-001,2012NID新表示と旧原典2012教材の同一性未確認,open,原単位DBの2012年森林吸収原典を照合し系譜を確認
+LIT-DISPLAY-TERMS-I02,LIT-DISPLAY-TERMS-001,K14略号の正式展開名未確認,open,K14環境評価アーカイブの原記録とREADMEを検証
