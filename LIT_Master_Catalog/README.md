@@ -671,3 +671,6 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ### G3 v0.2 Mac GUI限定検収（2026-12-25）
 研究責任者がG3第二増分のMac確認結果を「pass」と明示。直前に提示したZ03地図選択・共通欄・対応モジュール同期の確認に対する**利用者申告に基づく限定GUI PASS**として登録する。AIによる独立ブラウザ自動検査や、全6モジュールのG4一括GUI受入を意味しない。既存v0.2 ZIP・計算・GIS・係数は変更しない。**G3統合全体、GH75個別ポリゴン同期、G2科学監査、G4一括検収、G5正式昇格はHOLD**。
+
+## G3第三増分 v0.3 GH75ポリゴン選択→M03比較対象A（2026-12-25）
+研究責任者のv0.2 Mac GUI限定PASSから非破壊派生。GH75ポリゴンクリック選択成功時だけIDを同一originの共通G3 Contextへ送り、M03の既存ポリゴン一覧と照合して比較Aだけ更新、Bは維持。元M03独立HTMLと評価値、M01–M06原本、GIS、係数、A05は変更しない。GH50評価既定とGH75参考主題図の区別を保持。新成果 `LIT-ES-G3-INTEGRATION-001_v0.3_20261225_PRIVATE.zip` 10,145,003 bytes、SHA256 `bde2f76e3bf6830eb37a2da6b094d96aafdeb896613694ce4177eadc655221e0`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/` 保存・再取得byte一致。元v0.2 manifest照合、Node構文、ZIP CRC、221内部ファイルSHA PASS。[図版入り技術報告](../reports/LIT_ES_G3_GH75_Bridge_v0.3/TECHNICAL_REPORT_JA.html)。**Mac GUIでのGH75→M03連動検収、G3全体統合、G2・G4・G5はHOLD**。
