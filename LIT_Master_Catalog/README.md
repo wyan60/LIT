@@ -646,3 +646,7 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## LIT-ES M03二地域比較・GH75ポリゴン比較 v0.1（2026-12-25）
 研究責任者の6モジュール一括検収方針に沿い、M03を**2対象の横並び比較**として独立Private HTML試作。Z03 32地域のGH50景観16型の面積構成、A05 27変種、GH75同質景観ポリゴン7,264件のEV02既存13診断変種を原本から再利用。Z03分類済面積32/32一致、JS構文・ZIP CRC・内部Manifest SHA検査PASS。元`LIT-ES-MOD-IMP01`実体SHA `0acfa1a3fcadc396852339f0185fdf6089eb34ef5edfcf47b9de6af35e0b40cb`。私的成果`LIT-ES-M03-LAYOUT-001_v0.1_20261225_PRIVATE.zip`1,121,166 bytes、SHA `f39926a6cf32a146993c0d145d502920d8b8419643f5893ec69c41a01fecd38e`をPrivate Library `/LIT_R07_Private/M03_Design/`に保存。[図入りHTML報告](../reports/LIT_ES_M03_Two_Unit_Compare_v0.1/TECHNICAL_REPORT_JA.html)。**元Viewer・A05・係数不変、地図クリック連動・Mac GUI・正式組込・科学的承認はHOLD**。NULL/未適用を0とせず、GH75の表示切替はGH50科学基準の変更とはしない。
+
+## LIT-ES M04 GeoAI 景観構造×ES相関・第1試験（2026-12-25）
+研究責任者が「従来の教材にないもの、ぜひトライ」と承認。既存LIT-AEのZ03別`local_diversity`、`local_adjacency`、`local_patch_summary`（大5/中10/細15）を再利用し、7景観特徴と既存GH50 LIT-ESの6診断指標を同じZ03で結合。**7×6=42組**でn>=12のSpearman探索的相関を算定し、階層間は共通Z03標本で比較。AE32地域・ES実有効31地域。**相関は因果・相乗効果の証拠ではなく**、元ES評価式の景観面積依存、共通分母、空間自己相関、小標本、多重比較、科学的未承認を要検証。分類粒度とZ03近隣群の空間集約スケールは異なり、後者は未実装。元Viewer/A05/係数/GISを変更せず、独立Private試作として保存。
+成果`LIT-ES-M04-GEOAI-TRIAL-001_v0.1_20261225_PRIVATE.zip`51,272 bytes、SHA256 `3330e09ab97ab58538e02bd86d478591f8426845f45e401728bc46634a1162a3`、Private Library `/LIT_R07_Private/M04_Design/`。内部に原特性・相関CSV、独立HTML、図版入りPrivate技術報告、監査、SHA manifest。ZIP CRC・全原本SHA検証済。[GitHub図版入り説明](../reports/LIT_ES_M04_GeoAI_Trial_v0.1/TECHNICAL_REPORT_JA.html)。Mac GUI一括検収、科学的採否、空間集約、Viewer統合はHOLD。
