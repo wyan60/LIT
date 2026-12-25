@@ -127,3 +127,4 @@ LIT-ES-G3-INTEGRATION-001,G3共通地図Z03ブリッジ第二増分,Phase3-G3,v0
 LIT-ES-G3-INTEGRATION-001,G3 GH75ポリゴン選択M03連動第三増分,Phase3-G3,v0.3,prototype_integration_in_progress,221_manifest_CRC_Node_PASS_Mac_GUI_HOLD
 LIT-ES-G3-INTEGRATION-001,GH75地図A/B選択とZ03境界OFF修正,Phase3-G3,v0.4,prototype_mac_gui_hold,Node13_PASS_JS_ZIP_CRC_223_manifest_SHA_Library_readback_PASS
 LIT-ES-G3-INTEGRATION-001,M01_M02_M05_M06共通選択同期契約の修正,Phase3-G3,v0.5,prototype_mac_gui_hold,Node9_suites_and_sync_contract_PASS_CRC_227_manifest_SHA_private_readback_PASS
+LIT-ES-G3-INTEGRATION-001,Z03名称復活とM05M06コード監査,Phase3-G3,v0.6,prototype_mac_gui_hold,Node_label_test_PASS_230_manifest_SHA_CRC_Library_readback_PASS
