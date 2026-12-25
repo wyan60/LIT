@@ -717,3 +717,7 @@ M01/M02/M03/M05/M06のv0.7実体に対して**18/18技術検査PASS**。Z03×ES1
 
 ## M04-A1 既存42相関の診断再現性監査（2026-12-25）
 専用工程A1を実行。Private LibraryのM04-GEOAI-TRIAL/DIAGの2原本を直接取得しSHA・ZIP CRC・内部Manifestを検証。既存の7景観特徴×6ES診断系列の42組について保存散布点からSciPyでSpearmanを**独立再計算し42/42報告4桁一致**。42組の延べ**1,022点組のX/Y値**をAE特徴CSVとM04-DIAG JSONへ照合し不一致0。32Z03のうち有効31、n=16〜31。元Viewer・A05・GIS・原単位不変。**上流GIS由来特徴の独立再生成とA05→診断ESの独立再生成、旧Run完全系譜、科学的有意性/因果検証はHOLD**。成果`LIT-ES-M04-A1-001_v1.0_20261225_PRIVATE.zip` 7,938 bytes、SHA256 `28ba52f53ea141ed0f2da1249d649b9e5733b105aa9b59bf62b647b44e7a2249`、Private Library `/LIT_R07_Private/M04_Agent/`保存・再取得照合。新規Python検証コード・42組検算CSV・run JSON・図版入りHTML/MD・SHA manifest保存。[公開図版入り技術報告](../reports/LIT_ES_M04_A1_Reproducibility_v1.0/TECHNICAL_REPORT_JA.html)。**研究責任者A1検収で停止、A2未着手、G2/G3/G4/G5はHOLD**。
+
+## M04-A2 地域面積・ES16景観構成の探索的調整（2026-12-25）
+A1の検証結果を研究責任者が了承し次工程へ進行。A2ではAE7景観特徴・ES6診断系列とG3 v0.7の16型地域面積シェアを直接再利用。地域面積対数・構成シェアのPCA2軸（累積説明率49.76%）を用いた**42組の順位残差相関**について計算成立42/42、元Spearman42/42再現。面積＋構成PC調整後、12組で絶対相関が0.2以上減少、5組で0.2以上増加、10組で符号反転。13組で1地域除外感度範囲が0を跨ぐ。**これは純粋な景観構造効果や因果推定ではない**。構成残差、空間自己相関、複数検定、母数n16–31、計算式内の景観面積依存を後続工程で扱う。原GIS・A05・係数・Viewerは無変更。
+成果`LIT-ES-M04-A2-001_v1.0_20261225_PRIVATE.zip` 110,401 bytes SHA256 `0f8e15e81ce06eac9ad0208b0afa3daa42a8abbe80a2ca17beb4f42f942fa963`、Private Library `/LIT_R07_Private/M04_Agent/`保存、ZIP CRC・Manifest10メンバーSHA・保存先再取得byte一致PASS。[公開図版入りHTML](../reports/LIT_ES_M04_A2_Area_Composition_v1.0/TECHNICAL_REPORT_JA.html)。**A2研究責任者検収待ちで停止、A3未着手、G2/G3/G4/G5はHOLD**。
