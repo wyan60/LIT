@@ -92,3 +92,6 @@ LIT-ES-MOD-IMP01-I01,LIT-ES-MOD-IMP01-001,Mac実機の6モジュールとA05フ�
 LIT-ES-MOD-IMP01-I02,LIT-ES-MOD-IMP01-001,M04統計相関M05完成バランスシートM06 AI Knowledge Coreは未実装,hold,承認済み設計に基づく後続工程で各機能のデータ契約を個別実装
 LIT-DISPLAY-TERMS-I01,LIT-DISPLAY-TERMS-001,2012NID新表示と旧原典2012教材の同一性未確認,open,原単位DBの2012年森林吸収原典を照合し系譜を確認
 LIT-DISPLAY-TERMS-I02,LIT-DISPLAY-TERMS-001,K14略号の正式展開名未確認,open,K14環境評価アーカイブの原記録とREADMEを検証
+LIT-ID-ONTOLOGY-I01,LIT-ID-ONTOLOGY-001,K14の正式略号展開と元原典・2024年NIDの係数表対応未確認,open,ES-K14旧成果の原資料とEN02計算原単位をNID2024第6章の具体的表と照合
+LIT-ID-ONTOLOGY-I02,LIT-ID-ONTOLOGY-001,2012教材と2012NIDの原典同一性未確認,open,原本表示と研究者指定表示は区別し2012年度資料を照合
+LIT-ID-ONTOLOGY-I03,LIT-ID-ONTOLOGY-001,A05最終評価値の原単位IDとrule_id run_id完全系譜未確認,hold,既存R05/R06の監査を継続し科学的承認前の値表示は状態を維持
