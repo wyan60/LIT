@@ -738,3 +738,7 @@ G3 v0.7（5モジュール18/18技術検査）を非破壊再利用し、既存4
 
 ### G3 v0.8 Mac 6モジュール機能検収 4/4 PASS（2026-12-25）
 研究責任者がMacでのG3 v0.8の4項目について全てPASSを報告。①M01/M02/M03/M05/M06の従前機能・地域連動・比較・レポート・Q&A維持、②M04の3解釈候補と散布図切替、③M04のEC/PR/EN共通選択→代表系列反映、④M04施設農業特別レポートv0.2の本文・図版閲覧。**研究責任者申告に基づくG4機能範囲の限定GUI ACCEPT（4/4）**であり、AIによる独立ブラウザ自動検査ではない。既存v0.8 ZIP・元GIS・A05・原単位・42相関・各試作を変更しない。**最終メニュー/表レイアウト・列幅/数値右寄せ・全画面サイズ・例外系を含むG4総合検収は別途、科学的G2/G5・正式版昇格はHOLD**。M06のライブRAG/Knowledge Core/LLMは未実装のまま明示する。
+
+## G3 v0.9 — 共通UI・数値表の表示整備（2026-12-25）
+G3 v0.8の研究責任者Mac機能検収4/4を維持し、共通シェルのみ非破壊変更。空間対象→評価群→stock/flow→MAP/M01〜M06の操作順序、コンパクトなGH75参考比較、MAPタブ先頭、幅・高さに応じた表示領域を整備。表は表示アダプタで数値セル右寄せ・tabular-nums・列幅上限・長文折返しを適用、**元M01〜M06 HTML・GIS・A05評価値・原単位・42相関・施設農業特別レポート原本はbyte不変**。変更した親v0.8既存ファイルはindex.html、shell.css、shell.jsの3件だけ。地図とモジュールは引き続き切替表示で、同時表示への改築は未実施。
+親v0.8 SHA・CRC照合、既存Viewer Node 9テストファイル、同期契約、Z03名称32件、JS構文、出力ZIP CRC・**Manifest243ファイルSHA**、Private Libraryへの保存・再取得SHA一致PASS。成果 `LIT-ES-G3-INTEGRATION-001_v0.9_20261225_PRIVATE.zip` 10,654,191 bytes SHA256 `acd0183eab7521dfbe83aded23921b77bef595e7d597b382326e292779000c5e`、Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[公開可能な図版入りHTML報告](../reports/LIT_ES_G3_UI_Integration_v0.9/TECHNICAL_REPORT_JA.html)。**Mac実機でのv0.9レイアウト・数値表右寄せ・幅依存・操作回帰は未検収、G4完了・G5正式昇格・科学的G2はHOLD**。ライブRAG/KG/LLMも未実装。
