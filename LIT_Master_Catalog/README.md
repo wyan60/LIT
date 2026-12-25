@@ -677,3 +677,6 @@ LIT-ES-VIS-001の**12指標・27評価変種**とES-M02-EV_DM01のViewer要件�
 
 ## G3第四増分 v0.4 — Z03境界OFF・GH75地図上A/B選択（2026-12-25）
 研究責任者のMacスクリーンショット指摘を反映。Z03境界OFF時は選択Z03の青い反転・強調も非表示とし、地域ID・プロフィールは維持。GH75参考ポリゴン比較は地図でA/Bを順に選び、橙・青の二つの独立レイヤで強調。M03に二つのIDを渡す。原本6モジュール・GIS・係数・A05はbyte不変。Node回帰13/13、JS構文、ZIP CRC、223件Manifest SHA、Library再取得bytes一致PASS。成果 `LIT-ES-G3-INTEGRATION-001_v0.4_20261225_PRIVATE.zip` 10,159,730 bytes、SHA256 `43a13320c66d972844c985b67eaa22443ed5bd64d4ab2ec93294a6333e8a14c2`。Private Library `/LIT_R07_Private/Integrated_Viewer_G3/`。[図版入りHTML報告](../reports/LIT_ES_G3_Map_Comparison_Fix_v0.4/TECHNICAL_REPORT_JA.html)。**Mac GUIでのZ03 OFF・地図上2対象・M03反映は未検収。G3全体とG2/G4/G5はHOLD**。メニュー配置は暫定。
+
+### G3 v0.4 Mac GUI限定検収（2026-12-25）
+研究責任者がG3 v0.4の2修正事項（Z03境界OFF時の選択輪郭・反転非表示、GH75二対象の地図上A/B選択・二色強調・M03へのID反映）について「Pass」と明示。**利用者申告による限定Mac GUI ACCEPT**として記録。AIによる独立ブラウザ試験ではなく、6モジュールのG4一括検収完了も意味しない。既存v0.4 ZIP・GIS・A05・係数・診断評価値は無変更。**G3全体、G2科学監査、G4一括検収、G5正式昇格はHOLD**。
