@@ -763,3 +763,6 @@ G3 v0.8の研究責任者Mac機能検収4/4を維持し、共通シェルのみ�
 
 ## G3 地図レイヤUI補遺 v1.4（2026-12-25）
 研究責任者の判断により、左側「対象地域／評価指標／結果区分」の下に「景観主題図」（GH50基本・GH75参考）、その直下に独立した「Z03地域境界」ON/OFF、さらにその下にプルダウン式「重ねるレイヤ」を配置。ベクトル/ラスタの区別は画面上で統合。「路線価道路図」は常設項目にせず、維持する場合のみ重ねるレイヤ内の初期OFF選択肢とする。既存の路線価演算資産・GIS原本は削除しない。Z03境界OFF時には選択強調も非表示にする仕様を継承。凡例からは面積・％だけ外し、M01/M05の数値は維持。[設計MD](../reports/LIT_ES_G3_Final_Layout_Decision_v1.4/MAP_LAYER_UI_SPEC_JA.md)・[図版入りHTML](../reports/LIT_ES_G3_Final_Layout_Decision_v1.4/MAP_LAYER_UI_SPEC_JA.html)。設計決定のみで、Viewerコード変更・G4実機検収・G5正式昇格は未実施。
+
+## G3統合Viewer v1.0-rc1（2026-12-25、静的PASS／Mac GUI HOLD）
+v0.9をbyte保全し、左共通操作3段＋景観主題図・Z03境界ON/OFF・重ねるレイヤ・感度分析/原単位参照・凡例（面積/％除去）、中央常時MapLibre地図、右上3列×2行の短縮M01〜M06＋下のセル情報、M03時だけ中央地図直下A/B選択、全幅モジュール結果領域を独立iframe方式で実装。M04「GeoAI分析」、M05「ESバランス」、M06「AIに聞く」。旧プロフィール/A05ジャンプ非表示。元M01〜M06 HTML、GIS、評価データ、係数・科学的状態はv0.9とバイト一致。既存同期契約/Z03名称32件のNodeテスト、構文、静的DOM、ZIP CRC、**247件Manifest SHA** PASS。Private ZIP `LIT-ES-G3-INTEGRATION-001_v1.0-rc1_20261225_PRIVATE.zip` 10,675,004 bytes、SHA256 `9df3541109bb2c66c97fa9bae9edc58264d37ce77637f7f081ac8c3a1c0d166e`、`/LIT_R07_Private/Integrated_Viewer_G3/`へ新規保存し再取得SHA一致。自動Chromium localhostは管理制限 `ERR_BLOCKED_BY_ADMINISTRATOR` により実施不可。**M03選択/地図操作・MapLibre初期描画・M05/06・画面幅別Mac GUI未検収、G4/G5/G2 HOLD**。[公開HTML報告](../reports/LIT_ES_G3_UI_Integration_v1.0_rc1/TECHNICAL_REPORT_JA.html)。
