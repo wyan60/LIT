@@ -1,0 +1,29 @@
+{
+  "scope": "Design11 actual Design07 547-ID bridge bytes + synthetic execution claims; Phase3 original not accessed",
+  "tests": {
+    "real_design07_bridge_sha": true,
+    "valid_bytes_and_547_bridge_identity": true,
+    "valid_claim_never_promoted": true,
+    "no_approval_or_publish": true,
+    "actual_design07_identity_only": true,
+    "reject_missing_bridge_key": true,
+    "reject_wrong_snapshot_sha": true,
+    "reject_unapproved_table": true,
+    "reject_wrong_subject": true,
+    "reject_fake_evidence_hash": true,
+    "reject_missing_evidence_file": true,
+    "reject_evidence_escape": true,
+    "reject_absolute_evidence": true,
+    "reject_unsupported_relation": true,
+    "reject_missing_fields": true,
+    "reject_nonjson_claim": true,
+    "reject_wrong_evidence_kind": true,
+    "reject_evidence_symlink": true,
+    "bridge_unchanged_after_readback": true,
+    "reject_bridge_sha_tamper": true,
+    "originals_not_opened": true
+  },
+  "count": 21,
+  "pass": true,
+  "gate": "RESEARCH_DIRECTOR_HOLD"
+}
