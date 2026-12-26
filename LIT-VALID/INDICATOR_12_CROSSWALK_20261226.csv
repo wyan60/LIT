@@ -1,0 +1,13 @@
+indicator_id,evaluation_method,evidence_stages,denominator,temporal_scenario,purpose_decision,remaining_validation,interpretation
+EC-01,地価代理面,A01/A02,land_area,2026 road price proxy,diagnostic_no_official_price_approval,unit_and_legal_scope_HOLD,No alteration to original price assets
+EC-02,土地価値×利回り,A02,land_value,5% base;3% and 7% sensitivity,hypothetical_scenario_accepted,real_rent_rate_NOT_VALIDATED,Not actual rental income
+PR-01,県平均木材生産価値代理,A03;PR01 decision,forest_area,2024 current;2015 sensitivity,director_approved_potential_proxy,local_accuracy_HOLD,Not actual harvested value
+PR-02,市町別水田生産額/水田面積,A03;PR02 decision,paddy_area,2015 baseline;2024 sensitivity,director_approved_potential_purpose,individual_coefficient_science_HOLD,Not parcel output
+PR-03,K13-4施設推計残差/露地畑面積,K13-4;A03 correction,open_field_area,historical scenarios separate,method_fixed_area_separated_four_municipalities,residual_parameters_science_HOLD,Do not re-subtract greenhouse land or double count PR04
+PR-04,GH-A/B投影面積×用途構成比×群別原単位,K13-4;PR04 decision,greenhouse_footprint_area,mid3070;low1950;high4400 JPY/m2/y,director_approved_middle_diagnostic,crop_share_and_independent_reproduction_HOLD,Building footprint differs from cultivated area
+PR-05,卸小売販売額/純商業土地面積,A07,commercial_land_area,2015 baseline;2021 comparison,director_approved_existing_method,statistics_time_and_scale_sensitivity,Not value added
+PR-06,製造品出荷額等/工業土地面積,A07,industrial_land_area,2015 baseline;2019/2024 comparison,director_approved_existing_method,survey_population_and_temporal_sensitivity,Not value added
+EN-01,森林水田炭素蓄積,K14;A04;G2 decision,land_area,NID reference and geography,director_accepted_regional_overview,independent_truth_HOLD,Stock t-C distinct from annual flow
+EN-02,土地別年間CO2正負フロー,K14;A04,land_area,NID current vs historic,NID_method_used_for_overview,class_and_reference_year_mapping,Maintain signed flux and never sum alternatives
+EN-03,世帯数面積配分×世帯CO2原単位,A08;EN03 decision,household,2015 existing;2015/2020 125m mesh,director_approved_areal_method,mesh_comparability_and_GUI_HOLD,Households and population independent; keep old A08
+EN-04,建物用途・延床規模別GFA×DECC EUI,A04;A08;EN04 decision,gross_floor_area,median baseline;Q1/Q3 sensitivity,director_accepted_DECC_method,full_GFA_coverage_and_fuel_CO2_HOLD,H27 building first;PLATEAU supplement;not all buildings covered
