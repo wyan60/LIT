@@ -1,0 +1,27 @@
+{
+  "scope": "published_rounded_nominal_values; forest area from Kanagawa regional forest plan; volume series not interchangeable",
+  "years": {
+    "2015": {
+      "timber_gross_oku_yen": 1.9,
+      "forestry_gross_oku_yen": 5.9,
+      "forest_area_ha": 94885,
+      "timber_rate_yen_m2_year": 0.20024239869315488,
+      "kanagawa_pref_timber_volume_m3": 27441
+    },
+    "2024": {
+      "timber_gross_oku_yen": 1.0,
+      "forestry_gross_oku_yen": 3.9,
+      "forest_area_ha": 94400,
+      "timber_rate_yen_m2_year": 0.1059322033898305,
+      "kanagawa_pref_timber_volume_m3": 33597,
+      "maff_material_production_m3": 7000
+    }
+  },
+  "changes": {
+    "gross_timber_pct": -47.36842105263158,
+    "forest_area_pct": -0.5111450703483178,
+    "timber_rate_pct": -47.09801516503123,
+    "kanagawa_pref_volume_pct": 22.4335847818957
+  },
+  "status": "PROVISIONAL_SOURCE_COMPARISON_NOT_APPROVED"
+}
