@@ -17,3 +17,9 @@ AE Fine15景観区分別のSentinel-2 NDVI（2017）検証工程。景観混在�
 - 原Asset不変、CSV Exportは既定OFF。GEE Code Editor実行・数値妥当性は未検収（HOLD）。
 - 相関はNDVIとの特徴対応であって植生種類の同定・樹冠・バイオマス・炭素ストック・CO₂推定ではない。PCの意味を相関値だけで命名しない。
 - S01区分別NDVI分布とS02相関の両結果を見て、植生関連PCを選ぶ研究責任者ゲートで停止。
+
+## S02 v0.2：GEE同時集計数エラー修正（2026-12-26）
+- [v0.2 スクリプト](scripts/LIT-VALID-G2-04_AE_PC1_15_NDVI_Correlation_2017_v0.2.js)。
+- v0.1 GEE Console実行で `Too many concurrent aggregations` が発生。各区分内の複数 `reduceRegion` を地図化した実装に起因する。
+- v0.2は既存15PCとNDVIの一次・二次・交差積モーメントを、**1回の `reduceRegion` の `sum().repeat(...).group(...)`** に置き換え、全域値は区分集計の合算から求める。期待240行。
+- v0.1は失敗履歴として保存。v0.2のGitHub回読PASS、GEE実機再試験未実施（HOLD）。元アセット・原単位・既存評価は不変。
