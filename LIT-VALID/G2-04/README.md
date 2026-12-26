@@ -1,0 +1,12 @@
+# LIT-VALID / G2-04
+
+AE Fine15景観区分別のSentinel-2 NDVI（2017）検証工程。景観混在系の植生的特徴とES評価範囲の関係を研究するための**第1段階（記述統計）**。
+
+- スクリプト: [LIT-VALID-G2-04_AE15_S2_NDVI_2017_v0.1.js](scripts/LIT-VALID-G2-04_AE15_S2_NDVI_2017_v0.1.js)
+- 対象: 藤沢C10 ROI、10m、AE Fine15、S2年次合成のNDVI。
+- 出力: 15区分別のNDVI平均、標準偏差、P10/P50/P90、NDVI有効セル数、AEセル数、NDVIカバー率、GEE地図レイヤ。
+- 再利用入力: `LIT-P1-03e_Fujisawa_Landscape_5_10_15_10m_v01`、`C10_Fujisawa_S2_2017_L1C_Median10B`、表示用`C10_Fujisawa_AE2017_PCA15_LocalFit`（いずれも `projects/japan-landscape/assets/` 以下）。
+- 運用: GEE Code Editorに貼り付け実行。CSVを必要とする場合だけ `EXPORT_CSV=true` にしてDriveへのExport Taskを実行する。元Assetは書き換えない。
+- 状態: GitHubコード保存・回読済み。**GEE実行検収と実数値の科学的評価は未実施（HOLD）。**
+- 注意: NDVIは樹冠面積・バイオマス・CO₂の実測値ではない。原単位の変更、EN01/EN02再計算、未計上量の確定はしない。
+- 次工程: AE主成分とNDVIの特徴関係を調べ、混在系における森林機能の潜在的取りこぼしを評価する。研究責任者の検収ゲートで停止。
