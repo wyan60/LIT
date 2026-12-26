@@ -1,0 +1,11 @@
+{
+  "asset": "LIT-KC-DESIGN-12-001",
+  "test_count": 25,
+  "all_pass": true,
+  "actual_identity_source": "Design_07 547-ID bridge",
+  "real_coefficients_computed": 0,
+  "synthetic_evaluations": 1,
+  "a05_existing_result_rows_recomputed": 0,
+  "approval": "NOT_APPROVED",
+  "gate": "HOLD_RESEARCH_DIRECTOR"
+}
