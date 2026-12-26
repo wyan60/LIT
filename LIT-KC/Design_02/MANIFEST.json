@@ -1,0 +1,35 @@
+{
+  "asset_id": "LIT-KC-DESIGN-02-001",
+  "version": "v0.1",
+  "date": "2026-12-26",
+  "classification": "DESIGN_ONLY",
+  "synthetic_tests_pass": true,
+  "pdf_pages": 3,
+  "files": [
+    {
+      "name": "PROPOSED_SCHEMA.sql",
+      "sha256": "f1cdb6b65b0eeff41c5cb42f517aec6c4b74c2e5ff19dc22a5fc2cfb987142c5",
+      "bytes": 3134
+    },
+    {
+      "name": "SYNTHETIC_SCHEMA_TEST.json",
+      "sha256": "4689dce73f6cd5737bf77ad0a16bf2a9f0f6c514d74bd4021400ea7345ef4723",
+      "bytes": 327
+    },
+    {
+      "name": "TECHNICAL_DESIGN.html",
+      "sha256": "41c8057ab1c5570cd5c901a3f6420f33aa95bf9bcd53b3b20648a8c285480858",
+      "bytes": 9455
+    },
+    {
+      "name": "TECHNICAL_DESIGN.md",
+      "sha256": "c75505bd2130e1c8a83d855aa41ad428682dd35628056357009162cfc95ffbdd",
+      "bytes": 5819
+    },
+    {
+      "name": "TECHNICAL_DESIGN.pdf",
+      "sha256": "498e72df1d16d8ffbdbdf182c2f2615b7fd60818d904768f8239a767e0784a47",
+      "bytes": 494438
+    }
+  ]
+}
