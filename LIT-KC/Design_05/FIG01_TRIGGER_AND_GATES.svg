@@ -1,0 +1,12 @@
+<svg viewBox="0 0 900 340" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="LIT knowledge trigger, validation, impact and formal approval workflow"><defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#78939b"/></marker></defs><style>text{font-family:system-ui, sans-serif;text-anchor:middle;fill:#26434c}.ln{stroke:#78939b;stroke-width:2.3;fill:none;marker-end:url(#a)}rect{stroke:#9cbbc4;stroke-width:1.4}</style>
+<rect x="20" y="15" width="265" height="61" rx="9" fill="#e7eef5"/><text x="152" y="38" font-size="19">OWNER</text><text x="152" y="58" font-size="13">Intentional changes</text>
+<rect x="317" y="15" width="265" height="61" rx="9" fill="#e4f1e5"/><text x="450" y="38" font-size="19">EXTERNAL</text><text x="450" y="58" font-size="13">Source revisions</text>
+<rect x="614" y="15" width="265" height="61" rx="9" fill="#f6ecde"/><text x="746" y="38" font-size="19">SYSTEM</text><text x="746" y="58" font-size="13">Validation events</text>
+<path class="ln" d="M152 76 V95 H450 V119"/><path class="ln" d="M450 76 V119"/><path class="ln" d="M746 76 V95 H450 V119"/>
+<rect x="270" y="120" width="360" height="63" rx="10" fill="#f0ebf8"/><text x="450" y="143" font-size="19">Knowledge / Impact Plan</text><text x="450" y="164" font-size="13">DAG · Formula · Unit · Footprint · Evidence</text>
+<path class="ln" d="M450 183 V207"/>
+<rect x="40" y="210" width="235" height="67" rx="8" fill="#e8f2ee"/><text x="158" y="237" font-size="19">REUSE</text><text x="158" y="258" font-size="13">No change / metadata</text>
+<rect x="333" y="210" width="235" height="67" rx="8" fill="#fff0d9"/><text x="450" y="237" font-size="19">DIAGNOSTIC</text><text x="450" y="258" font-size="13">Approved sandbox only</text>
+<rect x="625" y="210" width="235" height="67" rx="8" fill="#f6e5e5"/><text x="742" y="237" font-size="19">HOLD</text><text x="742" y="258" font-size="13">Missing trust / Mac</text>
+<path class="ln" d="M450 183 V193 H158 V210"/><path class="ln" d="M450 183 V210"/><path class="ln" d="M450 193 H742 V210"/>
+<text x="450" y="312" font-size="17">Formal ADOPT / PUBLISH requires a separate verified director decision</text></svg>
