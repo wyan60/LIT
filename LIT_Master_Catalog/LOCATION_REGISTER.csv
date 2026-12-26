@@ -317,3 +317,6 @@ LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/13H339UVrfWK_N7f
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1iMLEkJNohrCQ3MsWQd6lwqoivFSZ4zXC/view?usp=drivesdk,illustrated_self_contained_HTML_report,Drive_SHA256_0f99ba42b9ec9aeb084576bc1953263872daa8331bc71f29b0b9695faca7dec1_equal_local
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/drive/folders/1CZzo6mW7VbvU1wNf3Gs-6irTByLe6I3u,archive_folder,Drive_listing_4_files_confirmed
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1Xtrt8hkL7xTnRudGgpYSbYH6aYt6Z-vK/view?usp=drivesdk,reader_friendly_illustrated_PDF_report,Drive_PDF_12pages_metadata_readback
+LIT-VALID-G2-04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_INDICATOR_SPECIFIC_TARGET_VARIABLE_POLICY_20261226.md,indicator_specific_target_policy_source_record,GitHub_readback_confirmed
+LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/12atIW3nHStjRMkDR1iEFuux8Wydqki5C/view,indicator_specific_target_policy_illustrated_html,Drive_SHA256_64c5c5996b80a9ffc600121a384ea5e6fc0cbccbe998dff89a2d6dfccb3f519c_match_local
+LIT-VALID-G2-04-001,GoogleDrive,https://docs.google.com/document/d/12mbptG6Ofbnhqgbefh6tbZcnkD6Zmf4I/edit,indicator_specific_target_policy_markdown,Drive_SHA256_7f4e732a0709cae0dbc0d0a3bae0ea7a6c89f811be54411b767a587f52b0ddea_match_local
