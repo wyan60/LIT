@@ -359,3 +359,8 @@ LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/drive/folders/1ECw-o-T
 LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1muh9AeXHBCm0rLOh28eVXyPGaq0SbY8k/view,technical_report_PDF_2page,Drive_SHA256_ca5774be71abd4ad7818bc94551464b2387cd5a0bbd8514b29424ba5ea133f2f
 LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1LOY7dr6QYMzZDJYP80yC7XHGNdXRBB0g/view,illustrated_HTML,Drive_SHA256_192c7bc1ce157fd6fbd8ec254fa88004f8e38081d17f23c4ea7d748cc217fada
 LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1eeeeyE5b_tku0Xh1xTrxbXwaCcXIQ1S9/view,read_only_audit_script,Drive_SHA256_e608616da31b130e894ab8481c14ccd98988f954bacc86b56394a22f19db7f66
+LIT-KC-DESIGN-05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_05/TECHNICAL_REPORT.md,pre_mac_technical_report,GitHub_readback
+LIT-KC-DESIGN-05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_05/pre_mac_contract.py,synthetic_contract_validator,GitHub_readback
+LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/drive/folders/144OQs3g6Db4O7UKZlYeiYG5CNPuCm5JQ,full_design05_archive,Drive_9_files_uploaded
+LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/file/d/1tk2r8G9khLE7iSGp_nFtWKCD7vV3a_4r/view,illustrated_two_page_PDF,Drive_uploaded
+LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/file/d/1teidUyiHA0_6YV03l06XIGXCVMF1CsCO/view,self_contained_illustrated_HTML,Drive_uploaded
