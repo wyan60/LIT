@@ -1,0 +1,116 @@
+{
+  "scope": "uploaded Design13 private archive and metadata; Mac original SQLite not independently opened",
+  "archive_sha256": "5094ccee1f0f218eec99086211bb323406b50528f844a58b7012f439272021a2",
+  "member_count": 18,
+  "member_checks": {
+    "FIG01_AUDIT_SCOPE.svg": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "PRIVATE_MAPPING_AND_JOIN_EVIDENCE.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "REAL_AUDIT_RUN.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "SYNTHETIC_TEST_RUN.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "TECHNICAL_REPORT_JA.html": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "TECHNICAL_REPORT_JA.md": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "TECHNICAL_REPORT_JA.pdf": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "coefficient_audit/PRIVATE_ONE_COEFFICIENT.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "coefficient_audit/PUBLIC_SUMMARY.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "coefficient_audit/SHA256SUMS.txt": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "github_inputs/AGENT_TASK.md": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "github_inputs/SYNTHETIC_TESTS.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "github_inputs/audit_one_coefficient.py": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "github_inputs/test_one_coefficient.py": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "render_check/HTML_PREVIEW.png": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "render_check/PDF_PREVIEW.png": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "render_check/RENDER_TECHNICAL_CHECK.json": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    },
+    "SHA256SUMS.txt": {
+      "size": true,
+      "sha256": true,
+      "crc32": true
+    }
+  },
+  "checks": {
+    "18_member_hash_crc_size": true,
+    "zip_sha_size_crc_names": true,
+    "internal_17_sha_list": true,
+    "one_coefficient_definition": true,
+    "two_value_candidates": true,
+    "two_rules": true,
+    "one_identified_2024_value": true,
+    "origin_before_after_same_as_expected": true,
+    "foreign_key_zero_reported": true,
+    "hold_no_A05_scientific": true
+  },
+  "all_pass": true,
+  "notes": [
+    "Mac original before-after SHA is verified as internal report consistency only; original bytes not supplied",
+    "A03 declared 2024 value is confirmed in report and extracted registry row, not necessarily a scientifically approved applied coefficient",
+    "Local R05 private crosswalk used; separately cataloged Design09 private crosswalk NOT ACCESSED",
+    "No real coefficient calculation, A05 backfill, or Viewer modification"
+  ]
+}
