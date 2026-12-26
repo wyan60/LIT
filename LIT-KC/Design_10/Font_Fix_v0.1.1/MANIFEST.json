@@ -1,0 +1,38 @@
+{
+  "asset_id": "LIT-KC-DESIGN-10-FONTFIX-001",
+  "source_asset_id": "LIT-KC-DESIGN-10-001",
+  "version": "v0.1.1",
+  "scope": "font_only",
+  "figure_font": "Noto Sans CJK JP",
+  "body_font": "HeiseiKakuGo-W5",
+  "pdf_page_count": 1,
+  "pdf_extracted_text_equal_original": true,
+  "source_artifact_modified": false,
+  "files": [
+    {
+      "name": "TECHNICAL_REPORT_FONT_FIXED_v0.1.1.pdf",
+      "sha256": "2c5113e13b4a6c4bc7e6f14ff8246824fa76aed36cdaee31ebed2766a53dca42",
+      "bytes": 90406
+    },
+    {
+      "name": "TECHNICAL_REPORT_FONT_FIXED_v0.1.1.html",
+      "sha256": "22f7bee98641c03845951cca45a9080fe6cf3621045d83d550d627aa5c146095",
+      "bytes": 4371
+    },
+    {
+      "name": "FIG01_RUN_LINEAGE_FONT_FIXED.svg",
+      "sha256": "df45b3e5573f282979ee9f72605c86bc2a5dfa23f6be506af9557ef39cd35220",
+      "bytes": 2333
+    },
+    {
+      "name": "FIG01_RUN_LINEAGE_FONT_FIXED.png",
+      "sha256": "97d793f30aac27786bff5e9379b0ffe9d74872640da23d3bc8b7764702cbdd16",
+      "bytes": 86522
+    },
+    {
+      "name": "FONT_CORRECTION_NOTES.md",
+      "sha256": "fe571a77bae64c7b2b7f11aec37ed69caacc0ba0003ba7fa4ea48cdf52a4dca3",
+      "bytes": 1161
+    }
+  ]
+}
