@@ -1,0 +1,118 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>LIT-KC Design_02 v0.1</title><style>@page{size:A4;margin:17mm 17mm 18mm}body{font-family:'Noto Sans CJK JP','Noto Sans',sans-serif;color:#223b43;line-height:1.65;font-size:11pt}h1{font-size:20pt;border-bottom:2px solid #66848d;padding-bottom:8px}h2{font-size:14pt;margin-top:22px}h3{font-size:11pt}table{border-collapse:collapse;width:100%;font-size:9pt;margin:10px 0 16px}td,th{border:1px solid #c5d2d7;padding:6px 7px;vertical-align:top}th{background:#e7eef1}pre{font-size:8pt;background:#f1f4f5;white-space:pre-wrap;padding:8px}code{font-family:monospace}figure{margin:20px 0 10px;page-break-inside:avoid}svg{width:100%;height:auto}p,li{orphans:2;widows:2}a{color:#245b78}.small{font-size:9pt;color:#667b81}</style></head><body><figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" role="img" aria-label="外部出典更新から研究責任者判断までの段階的処理"><rect x="10" y="38" width="172" height="95" rx="8" fill="#dbe9f2"/><rect x="208" y="38" width="172" height="95" rx="8" fill="#e9e6f3"/><rect x="406" y="38" width="172" height="95" rx="8" fill="#e6f0e3"/><rect x="604" y="38" width="172" height="95" rx="8" fill="#f5e9d8"/><rect x="802" y="38" width="188" height="95" rx="8" fill="#e4ebef"/><g font-family="sans-serif" fill="#23434a" text-anchor="middle"><text x="96" y="66" font-size="17">Source Watch</text><text x="96" y="91" font-size="13">出典・新旧版</text><text x="294" y="66" font-size="17">Trigger Event</text><text x="294" y="91" font-size="13">検知・証拠</text><text x="492" y="66" font-size="17">Impact Plan</text><text x="492" y="91" font-size="13">依存・空間差分</text><text x="690" y="66" font-size="17">Diagnostic Run</text><text x="690" y="91" font-size="13">必要な場合のみ</text><text x="896" y="66" font-size="17">Director Decision</text><text x="896" y="91" font-size="13">採用・保留</text></g><g stroke="#789498" stroke-width="2"><line x1="182" y1="86" x2="208" y2="86"/><line x1="380" y1="86" x2="406" y2="86"/><line x1="578" y1="86" x2="604" y2="86"/><line x1="776" y1="86" x2="802" y2="86"/></g><text x="500" y="187" text-anchor="middle" font-size="18" fill="#4c5c66" font-family="sans-serif">検知 ≠ 再計算 ≠ 正式採用 ≠ Viewer公開</text><text x="500" y="222" text-anchor="middle" font-size="14" fill="#7b6660" font-family="sans-serif">既存12指標・45登録値・249候補は変更しない</text></svg><figcaption class="small">図1：出典更新を発見してから採否判断に至る制御経路（概念図）</figcaption></figure><h1>LIT Knowledge Core Design_02 v0.1</h1>
+<h2>External Source Watch × Dependency Graph × Incremental Run：スキーマ・契約設計</h2>
+<p>2026-12-26｜研究責任者検収前の設計案｜既存原本・Viewer・原単位DB無変更</p>
+<h3>0. 結論</h3>
+<p>既存の連結関係を継承し、外部出典改訂の「発見→候補化→適用審査→影響範囲の判定→診断計算→研究責任者採否→正式反映」を、版と権限により分離する。<strong>外部情報更新では公式成果を自動再計算・置換しない。</strong> OWNER/EXTERNAL/SYSTEMという発生源と、DATA_VERSION_CHANGED等の変更種別を別列に置く。</p>
+<h3>1. 根拠と再利用</h3>
+<ul>
+<li>Design_01 v0.1：9種類の変更イベント・最小再計算／再集計／REUSE／HOLD。</li>
+<li>Design_01 v0.2：OWNER、EXTERNAL、SYSTEMの発生源と承認ゲート。</li>
+<li>ES原単位カタログ：指標12、DB登録値45、K18u候補249、地域移転プロファイル12。</li>
+<li>既存正式DBの関係：evaluation_items→coefficient_definitions→coefficient_values/calculation_rules→coefficient_lineage→source_observations→source_artifacts→data_sources、およびapplicability_rules。</li>
+<li>R06合成増分契約は再利用可能。ただしMac原SQLite現物とA05行ごとのvalue_id/rule_id/run_id及び実GIS差分・本番Viewer接続は未検証。</li>
+</ul>
+<h3>2. 新規レジストリの最小案（既存DBにはまだ作らない）</h3>
+<table>
+<thead>
+<tr>
+  <th>テーブル</th>
+  <th>役割</th>
+  <th>主キー／連結</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>external_source_watch</td>
+  <td>公式出典の監視設定。登録と有効化を分離</td>
+  <td>watch_id / source_id</td>
+</tr>
+<tr>
+  <td>source_revision_candidate</td>
+  <td>版、発行日、取得時刻、ハッシュ、変更分類、証拠</td>
+  <td>revision_id / watch_id</td>
+</tr>
+<tr>
+  <td>kc_trigger_event</td>
+  <td>発生源・変更種別・空間範囲・イベント履歴</td>
+  <td>event_id / revision_id</td>
+</tr>
+<tr>
+  <td>kc_dependency_edge</td>
+  <td>入力・式・値・セル評価・集計の有向依存</td>
+  <td>edge_id / parent/child</td>
+</tr>
+<tr>
+  <td>kc_impact_plan</td>
+  <td>差分波及、再利用範囲、診断計算可否、HOLD</td>
+  <td>plan_id / event_id</td>
+</tr>
+<tr>
+  <td>kc_decision</td>
+  <td>採用・不採用・診断承認の判断</td>
+  <td>decision_id / plan_id</td>
+</tr>
+<tr>
+  <td>kc_run_request</td>
+  <td>診断／正式Runを分け、承認IDを必要とする</td>
+  <td>run_request_id / plan_id/decision_id</td>
+</tr>
+</tbody>
+</table>
+<p>SQL全体は <code>PROPOSED_SCHEMA.sql</code>。<strong>ソース資料は <code>data_sources.source_id</code>、指標は <code>evaluation_items.item_id</code> に対する論理的リンクとし、元Mac DBとの外部キー整合は現物検査後に確定する。</strong> SQLiteを既存マスターに直接ALTERしない。</p>
+<h3>3. 外部更新例：NID改訂</h3>
+<ol>
+<li><code>external_source_watch</code>で出典を登録するが、<code>watch_enabled=0</code>を既定とする（自動巡回未開始）。</li>
+<li>公表日・旧新版・ハッシュを照合し、<code>METADATA_ONLY/NUMERIC/METHOD/SCOPE/UNKNOWN</code>に分類する。</li>
+<li>原単位の適用範囲・年次・権利を審査し、実際に依存する係数・指標だけImpact Planに含める。</li>
+<li><code>METADATA_ONLY</code>は再計算不要。<code>NUMERIC/METHOD</code>でも未承認なら候補登録・HOLD。</li>
+<li>研究責任者が診断Runを承認した場合だけ、影響領域に対して候補計算する。正式採用・Viewer反映は別判断とする。</li>
+</ol>
+<h3>4. トリガー別実行境界</h3>
+<table>
+<thead>
+<tr>
+  <th>トリガー</th>
+  <th>自動実行可能</th>
+  <th>明示承認が必要</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OWNER</td>
+  <td>権限確認・影響分析・検証済みRun再利用</td>
+  <td>原本変更、正式評価採用</td>
+</tr>
+<tr>
+  <td>EXTERNAL</td>
+  <td>監視対象が明示的に有効化された場合の取得と更新差分照合</td>
+  <td>式の切替・診断Run起動・正式採用</td>
+</tr>
+<tr>
+  <td>SYSTEM</td>
+  <td>異常検知・通知・安全な隔離・影響分析</td>
+  <td>原本の修復・公開置換</td>
+</tr>
+</tbody>
+</table>
+<h3>5. 増分実行・依存関係の規則</h3>
+<ul>
+<li>空間差分を表す <code>footprint_ref</code>、CRS、格子ID、対象景観、式/パラメータ版、入力SHA、Run/環境を計算フィンガープリントに含める。</li>
+<li><code>kc_dependency_edge</code>の有向グラフを探索して影響ノードを抽出し、計算グラフの閉路を拒否する（<strong>この閉路検査はSQLだけで保証しない。実行計画エンジン側の検証事項</strong>）。</li>
+<li>Z03境界のみ改訂：セル原単位・セル評価の再計算を避け、地域集計に限定。ただしマスク・分母変更なら再判定。</li>
+<li>EC01：路線価由来の既存相対価格面をREUSEし、地価回帰は行わない。</li>
+<li>EN01：G2-04のNDVI説明回帰を炭素原単位に転用しない。</li>
+<li>監視イベントの重複は、source_id + source_version + sha256で除去。ただし外部に版がない場合は、欠測NULLの扱いを別途設計する。</li>
+</ul>
+<h3>6. 合成契約テストと限界</h3>
+<p>実マスターとは別の<strong>メモリ内SQLiteだけ</strong>で、7テーブルの作成、外部トリガーのrevision参照必須、重複版の拒否、正式Runのdecision参照必須、メタデータ更新で再計算なし、PRAGMA integrity_checkの6点を検査した。すべてPASS。
+<strong>ただし、承認IDの存在は正式採用を意味しない。</strong> 決定状態がADOPTか、権限者が誰か、モデル適用・既存系譜の完全性、閉路検査、実地理差分、端点間のRun再現性は未実装・未検証。</p>
+<h3>7. 次の検収ゲート</h3>
+<p>設計レビューを研究責任者が行う。実マスターSQLiteの読取専用スキーマ・SHA照合後に、既存キーへ追加できるかを判定する。External Source Watchの自動巡回設定、正式係数の採用、本番計算・Viewer統合は別工程であり、<strong>現段階では起動しない</strong>。</p>
+<h3>8. 関連資料</h3>
+<ul>
+<li><a href="../Design_01/TECHNICAL_DESIGN.md">Design_01 v0.1</a></li>
+<li><a href="../Design_01/TRIGGER_GOVERNANCE_ADDENDUM_v0.2.md">Design_01 v0.2</a></li>
+<li><a href="../../LIT_Phase3_ES/evidence_catalog/README.md">原単位DB系譜</a></li>
+<li><a href="../../LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md">G2-04閉鎖記録</a></li>
+</ul>
+</body></html>
