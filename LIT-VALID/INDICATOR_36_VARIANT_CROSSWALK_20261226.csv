@@ -1,0 +1,37 @@
+metric_key,basic_indicator,A05_or_followup,source_stage,selection_in_catalog,scientific_status_in_catalog,decision_overlay_20261226,original_catalog_source
+EC01_mean,EC-01,A05_27,A01/A02,CURRENT_DIAGNOSTIC,NOT_APPROVED,路線価代理面の単位・権利・実地価適用はHOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EC01_stock,EC-01,A05_27,A01/A02,CURRENT_DIAGNOSTIC,NOT_APPROVED,路線価代理面の単位・権利・実地価適用はHOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EC02_3,EC-02,A05_27,A01/A02,SENSITIVITY,NOT_APPROVED,5%基準仮説、3%/7%感度。実地代でない,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EC02_5,EC-02,A05_27,A01/A02,CURRENT_DIAGNOSTIC,NOT_APPROVED,5%基準仮説、3%/7%感度。実地代でない,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EC02_7,EC-02,A05_27,A01/A02,SENSITIVITY,NOT_APPROVED,5%基準仮説、3%/7%感度。実地代でない,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR01_Forest2024,PR-01,A05_27,A03,CURRENT_DIAGNOSTIC,NOT_APPROVED,県平均の生産潜在性代理として用途採用。2015比較、2024現行診断,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR02_Paddy2015,PR-02,A05_27,A03,CURRENT_DIAGNOSTIC,NOT_APPROVED,市町別水田生産潜在性として用途採用、2015基準2024感度,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR02_Paddy2024,PR-02,A05_27,A03,SENSITIVITY,NOT_APPROVED,市町別水田生産潜在性として用途採用、2015基準2024感度,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR03_FieldLegacy,PR-03,A05_27,A03-correction,REFERENCE_NONADDITIVE,NOT_APPROVED,4市町の露地面積はGHと分離済み、再控除禁止。K13-4残差方法を継承、実装差と推定係数HOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR04_GH_low,PR-04,A05_27,A03,SENSITIVITY,NOT_APPROVED,中位3070円/m2/年用途採用、低1950高4400感度。建物投影面積,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR04_GH_standard,PR-04,A05_27,A03,CURRENT_DIAGNOSTIC,NOT_APPROVED,中位3070円/m2/年用途採用、低1950高4400感度。建物投影面積,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR04_GH_high,PR-04,A05_27,A03,SENSITIVITY,NOT_APPROVED,中位3070円/m2/年用途採用、低1950高4400感度。建物投影面積,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR05_CommerceLegacy,PR-05,A05_27,A03,SUPERSEDED_LEGACY,NOT_APPROVED,A07の2015市町別方式を維持、2021年統計比較は別系列,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR06_IndustryLegacy,PR-06,A05_27,A03,SUPERSEDED_LEGACY,NOT_APPROVED,A07の2015市町別方式を維持、2019/2024感度は別系列,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN01,EN-01,A05_27,A04,CURRENT_DIAGNOSTIC,NOT_APPROVED,G2条件付き地域概略評価として受入。炭素ストックt-C,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN02_NID,EN-02,A05_27,A04,CURRENT_DIAGNOSTIC,NOT_APPROVED,NID signed flux基準、旧系統別。NDVI–AE-PCAは外部候補式で直接炭素推定未承認,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN02_legacy,EN-02,A05_27,A04,SENSITIVITY,NOT_APPROVED,NID signed flux基準、旧系統別。NDVI–AE-PCAは外部候補式で直接炭素推定未承認,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN01_K14,EN-01,A05_27,A04,REFERENCE,NOT_APPROVED,G2条件付き地域概略評価として受入。炭素ストックt-C,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN02_K14,EN-02,A05_27,A04,REFERENCE,NOT_APPROVED,NID signed flux基準、旧系統別。NDVI–AE-PCAは外部候補式で直接炭素推定未承認,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN03,EN-03,A05_27,A04,SUPERSEDED_LEGACY,NOT_APPROVED,A08主世帯面積配分の既存値維持、125m派生アセット別版、定義差とGUI HOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_primary_Q1,EN-04,A05_27,A04,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_electric_Q1,EN-04,A05_27,A04,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_primary_median,EN-04,A05_27,A04,CURRENT_DIAGNOSTIC,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_electric_median,EN-04,A05_27,A04,CURRENT_DIAGNOSTIC,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_primary_Q3,EN-04,A05_27,A04,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_electric_Q3,EN-04,A05_27,A04,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_CO2,EN-04,A05_27,A04,HOLD,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR05_Municipal2015,PR-05,A07_A08_9,A07,CURRENT_DIAGNOSTIC,NOT_APPROVED,A07の2015市町別方式を維持、2021年統計比較は別系列,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR06_Municipal2015,PR-06,A07_A08_9,A07,CURRENT_DIAGNOSTIC,NOT_APPROVED,A07の2015市町別方式を維持、2019/2024感度は別系列,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN03_Households2015,EN-03,A07_A08_9,A08,AUXILIARY,NOT_APPROVED,A08主世帯面積配分の既存値維持、125m派生アセット別版、定義差とGUI HOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN03_Spatial2023Factor,EN-03,A07_A08_9,A08,CURRENT_DIAGNOSTIC,NOT_APPROVED,A08主世帯面積配分の既存値維持、125m派生アセット別版、定義差とGUI HOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_SupportedGFA,EN-04,A07_A08_9,A08,AUXILIARY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_ElectricCO2_Q1,EN-04,A07_A08_9,A08,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_ElectricCO2_median,EN-04,A07_A08_9,A08,CURRENT_DIAGNOSTIC,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+EN04_ElectricCO2_Q3,EN-04,A07_A08_9,A08,SENSITIVITY,NOT_APPROVED,DECC中央値基準Q1/Q3感度、用途規模別GFA、適用16.4%、PLATEAU補完設計,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
+PR03_NonfacilityResidual,PR-03,A07_A08_9,A08,HOLD,NOT_APPROVED,4市町の露地面積はGHと分離済み、再控除禁止。K13-4残差方法を継承、実装差と推定係数HOLD,LIT_Phase3_ES/evidence_catalog/maintenance/ES-M02_DM01_result_catalog_v2.0/METRIC_CATALOG.csv
