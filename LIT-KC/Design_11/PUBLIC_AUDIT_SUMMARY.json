@@ -1,0 +1,15 @@
+{
+  "asset_id": "LIT-KC-DESIGN-11-001",
+  "tested_source": "Design07 independently verified identity bridge from user-supplied ZIP",
+  "bridge_sha256": "564be27d3fcaa898d21db74943821f63bf613b4dd6eb85c0de01aece224bf3dc",
+  "bridge_id_count": 547,
+  "testing": "real bridge identity + synthetic evidence files, NOT real Phase3 original or A05 computation",
+  "test_count": 21,
+  "test_passed": 21,
+  "status": "TECHNICAL_PASS_RESEARCH_DIRECTOR_HOLD",
+  "scientific_approval": "NOT_APPROVED",
+  "row_verified_allowed": false,
+  "legacy_A05_modified": false,
+  "viewer_modified": false,
+  "next_gate": "read-only direct original Phase3 DB byte check + authenticated row execution evidence + authority and purpose check"
+}
