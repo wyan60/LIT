@@ -1,0 +1,12 @@
+{
+  "tests": {
+    "sqlite_integrity": true,
+    "all_7_tables": true,
+    "external_requires_revision": true,
+    "duplicate_revision_rejected": true,
+    "formal_run_requires_decision": true,
+    "metadata_only_no_recompute": true
+  },
+  "all_pass": true,
+  "scope": "in_memory_synthetic_only; no production schema checked"
+}
