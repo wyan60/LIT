@@ -1,0 +1,69 @@
+{
+  "asset_id": "LIT-KC-DESIGN-09-001",
+  "version": "v0.1",
+  "date_jst": "2026-12-26",
+  "private_source_reuse": "all 5 ZIPs read-only",
+  "scientific_adoption": "HOLD",
+  "files": [
+    {
+      "name": "TECHNICAL_REPORT.html",
+      "bytes": 6112,
+      "sha256": "e9360af223cc50f361ce43784f65654b79839c549731b025fef3cc05304b6668",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "TECHNICAL_REPORT.md",
+      "bytes": 3787,
+      "sha256": "106300f11b2509b7754a88551ff8354e5ef85df59260807a8f419cd8c63064af",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "PUBLIC_METRIC_CROSSWALK.csv",
+      "bytes": 3980,
+      "sha256": "2a879fe6cc5b2e412fc3c91ffa2c433ac5871f247d509ebc6ce1f96a2c288753",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "SYNTHETIC_TEST.json",
+      "bytes": 500,
+      "sha256": "afbac6cdb037d1e84a1cb7721f8e128fab651d5aedc92bb4e8e93b75fc9d0e7b",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "EVALUATION_LINEAGE_CONTRACT.sql",
+      "bytes": 1752,
+      "sha256": "952de8f0e6305370dededba0275d91b3fe9c2a488ae985af0e49d4163cebc240",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "PUBLIC_AUDIT_SUMMARY.json",
+      "bytes": 751,
+      "sha256": "e70ca828a7086312a1795a2907613a9a1b53b013b962b768e70708276ba50d46",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "TECHNICAL_REPORT.pdf",
+      "bytes": 53622,
+      "sha256": "8d5f4b54291c0f17a6c7a6586319344e5112d7dfe730caaab4f8f999cc71df16",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "PRIVATE_METRIC_CROSSWALK.json",
+      "bytes": 22397,
+      "sha256": "4c236061b300eb1b9eab8be5018671a18259499cd32be8ff11229c0f8cdb88d6",
+      "privacy": "PRIVATE"
+    },
+    {
+      "name": "FIG01_LINEAGE_CONTRACT.svg",
+      "bytes": 1451,
+      "sha256": "d98ba00876bb011893e18ad4f641e39fa3144f27dd4935dec986b44d68ea19d9",
+      "privacy": "PUBLIC_SUMMARY"
+    },
+    {
+      "name": "FIG01_LINEAGE_CONTRACT.png",
+      "bytes": 48478,
+      "sha256": "c32b3eba4c37092a402e1bfef35ead91c52bf4f8df76347d218c8c286ae44355",
+      "privacy": "PUBLIC_SUMMARY"
+    }
+  ]
+}
