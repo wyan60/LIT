@@ -1,0 +1,43 @@
+{
+  "asset": "LIT-KC-DESIGN-12-001",
+  "files": {
+    "FIG01_EXECUTION_BOUNDARY.png": {
+      "size": 159441,
+      "sha256": "f08ff43868ac6133d3948de322cb096fb52d89bfa66d7b7401586837ca2c197e"
+    },
+    "FIG01_EXECUTION_BOUNDARY.svg": {
+      "size": 2446,
+      "sha256": "e6f06b424c3a993ebd9975aabd29a36499c2219d9a3ccbfa80b4c149eca8fe5c"
+    },
+    "PUBLIC_AUDIT_SUMMARY.json": {
+      "size": 308,
+      "sha256": "59ef7f2e474e8eb3661c3363399778c68c11f71cdd2148b9e8a8bf41e836c35f"
+    },
+    "TECHNICAL_REPORT.html": {
+      "size": 214152,
+      "sha256": "ef60a8ed52c884a55eb3bca84e897293893210eb2018d5d8f81e6c66e0332365"
+    },
+    "TECHNICAL_REPORT.md": {
+      "size": 3582,
+      "sha256": "b433c481feaccd19133cabe113707109ea72f6e6387ec56306527eb5bacbe139"
+    },
+    "TECHNICAL_REPORT.pdf": {
+      "size": 140532,
+      "sha256": "485ef69efe0058894d63310f32ecc8a2c8c85e01eeaf559f2ae50011eee6cdee"
+    },
+    "TEST_RESULTS.json": {
+      "size": 1281,
+      "sha256": "7d3f2ecf3cfcdf405b08860bef9f80ca52df33d2925608147b8c003d1de88abf"
+    },
+    "execution_receipt.py": {
+      "size": 6990,
+      "sha256": "d46910756ae5e8b0f40c659feac46c35cc1907a2412e5c8154470bb06519b33e"
+    },
+    "test_execution_receipt.py": {
+      "size": 4845,
+      "sha256": "9de81c00f6c8a9e335cd279c1634ef9a226aee2916a4c4e3b85f1d53ba71f689"
+    }
+  },
+  "tests": 25,
+  "scope": "public report and synthetic code only"
+}
