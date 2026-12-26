@@ -1,0 +1,13 @@
+{
+  "scope": "synthetic SQLite fixture only. Formal Mac originals not accessed.",
+  "tests": {
+    "read_only_preserves_bytes": true,
+    "quick_check_ok": true,
+    "foreign_key_check_zero": true,
+    "table_count_two": true,
+    "foreign_key_discovered": true,
+    "row_count_correct": true,
+    "nonexisting_path_fails_closed": true
+  },
+  "all_pass": true
+}
