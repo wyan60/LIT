@@ -341,3 +341,9 @@ LIT-KC-DESIGN-01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desig
 LIT-KC-DESIGN-01-001,GoogleDrive,https://drive.google.com/file/d/1FHyDYi_OWbg0pREZoMHpz4RDo2aa2iaT/view,trigger_governance_illustrated_HTML,Drive_SHA256_e0d05cb54b5dde3a34994a8d6b4b5cb1d3fd93d65eb1e2329628ed5b24bb741d_equal_local
 LIT-KC-DESIGN-01-001,GoogleDrive,https://docs.google.com/document/d/1GFIk-cO1uIafyRslOiJB5LqohwTjzLTp/edit,trigger_governance_MD,Drive_SHA256_49f388ae4d53a76f01dad3587d0bcd4837928393198f98ed1e33d22140723d1f_equal_local
 LIT-KC-DESIGN-01-001,GoogleDrive,https://drive.google.com/file/d/1N0n-K6NO1Bjtk9S9AwE-k4dy6Agf_qt4/view,trigger_governance_PDF_3page,Drive_SHA256_97fa2af534aeef662ed8caf86bb086ca1a618b73416585faa10d1fb7586152dc_differs_from_local_but_readback_3page_text_equal
+LIT-KC-DESIGN-02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_02/TECHNICAL_DESIGN.md,design_report_MD,GitHub_readback
+LIT-KC-DESIGN-02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_02/PROPOSED_SCHEMA.sql,proposed_nonproduction_SQL,GitHub_readback
+LIT-KC-DESIGN-02-001,GoogleDrive,https://drive.google.com/drive/folders/1thE5n6bZPT6x8zDCfVl9x36V2S7VUumH,Design_02_6file_archive,Drive_folder_listed
+LIT-KC-DESIGN-02-001,GoogleDrive,https://drive.google.com/file/d/1b5uWAOPyHY9ddZRjfaV8ycmp-i_9Ao6Q/view,illustrated_three_page_PDF,Drive_SHA256_498e72df1d16d8ffbdbdf182c2f2615b7fd60818d904768f8239a767e0784a47_verified
+LIT-KC-DESIGN-02-001,GoogleDrive,https://drive.google.com/file/d/1saGTxGV2wy2d_U1M_-JflxW3LnMsdONW/view,self_contained_HTML,Drive_SHA256_41c8057ab1c5570cd5c901a3f6420f33aa95bf9bcd53b3b20648a8c285480858_verified
+LIT-KC-DESIGN-02-001,GoogleDrive,https://drive.google.com/file/d/13eKY7wJv9PuEHF-NfAjTFWnvKDP_3L9O/view,proposed_nonproduction_SQL,Drive_SHA256_f1cdb6b65b0eeff41c5cb42f517aec6c4b74c2e5ff19dc22a5fc2cfb987142c5_verified
