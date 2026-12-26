@@ -1,0 +1,13 @@
+{
+  "scope": "disposable in-memory SQLite; NOT actual Mac/ES master DB",
+  "tests": {
+    "seven_formula_tables_created": true,
+    "integrity_ok": true,
+    "intermediate_target_works": true,
+    "unknown_target_rejected": true,
+    "illegal_io_role_rejected": true,
+    "unapproved_applicability_stays_hold": true,
+    "bridges_are_documentary_not_live": true,
+    "all_pass": true
+  }
+}
