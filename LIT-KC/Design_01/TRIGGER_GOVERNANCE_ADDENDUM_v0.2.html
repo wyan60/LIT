@@ -1,1 +1,117 @@
-<!doctype html><html lang="ja"><meta charset="utf-8"><title>LIT-KC Design_01 Trigger Governance v0.2</title><style>body{font:16px/1.7 system-ui,sans-serif;max-width:980px;margin:35px auto;padding:20px;color:#2a4248}table{width:100%;border-collapse:collapse}th,td{border:1px solid #c5d6d8;padding:9px}th{background:#e9f0f0}figure{padding:14px;border:1px solid #cbd8d8}svg{width:100%}</style><h1>Design_01補遺 v0.2：三系統トリガーと実行権限</h1><p>2026-12-26｜研究責任者による設計原則承認｜実装HOLD</p><figure><svg viewBox="0 0 850 225" xmlns="http://www.w3.org/2000/svg"><g font-family="sans-serif" text-anchor="middle" fill="#293e43"><rect x="10" y="12" width="258" height="55" rx="8" fill="#e0eaf4"/><rect x="296" y="12" width="258" height="55" rx="8" fill="#dfeee3"/><rect x="582" y="12" width="258" height="55" rx="8" fill="#f5e7d9"/><text x="139" y="35">OWNER</text><text x="425" y="35">EXTERNAL</text><text x="711" y="35">SYSTEM</text><text x="139" y="53" font-size="11">研究責任者・Viewer操作</text><text x="425" y="53" font-size="11">原典・統計・観測の更新</text><text x="711" y="53" font-size="11">検証・障害</text><path d="M139 67 V98 H425 V113 M425 67 V113 M711 67 V98 H425" fill="none" stroke="#879b9f" stroke-width="2"/><rect x="220" y="113" width="410" height="81" rx="8" fill="#e8e5f5"/><text x="425" y="138" font-size="16">共通Impact Plan / Dependency Graph</text><text x="425" y="159" font-size="12">REUSE ・ DIAGNOSTIC ・ HOLD</text><text x="425" y="178" font-size="12">ADOPTとPUBLISHは別承認ゲート</text></g></svg><figcaption>図1：発生源の区別と実行権限を分離する。</figcaption></figure><h2>運用上の判断</h2><table><tr><th>発生源</th><th>初動</th><th>自動採用</th></tr><tr><td>OWNER</td><td>変更の権限・適用範囲・診断Run計画</td><td>別ゲート</td></tr><tr><td>EXTERNAL</td><td>出典取得・旧版との差分・適用審査</td><td>不可</td></tr><tr><td>SYSTEM</td><td>隔離・原因分析・影響確認</td><td>不可</td></tr></table><p>External Source Watch Registryは出典URL、公表日、版、SHA、用途、最終確認日、採否判断を保持し、監視登録と自動巡回の有効化を区別する。再計算は影響部分だけ、正式結果は研究責任者が承認した後にのみ採用する。</p><p>元Design_01 v0.1を保全し、既存SQLite・原単位・EN01・地価代理面・Viewerを改変しない。</p></html>
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>LIT-KC Design_01 Trigger Governance Addendum v0.2</title><style>@page{size:A4;margin:16mm}body{font-family:"Noto Sans CJK JP",sans-serif;color:#25383d;line-height:1.48;font-size:10pt;max-width:960px;margin:auto}h1{font-size:21pt;border-bottom:3px solid #607a7f}h2{font-size:13pt;margin:16pt 0 5pt;border-bottom:1px solid #b5c9c9}p{margin:5pt 0}figure{margin:11pt 0;padding:9pt;border:1px solid #cbd8d8}figure svg{width:100%}figcaption{font-size:8pt;color:#526d73}table{width:100%;border-collapse:collapse;font-size:8.5pt;margin:8pt 0;table-layout:auto}th,td{border:1px solid #cbd8d8;padding:5pt;text-align:left;vertical-align:top;overflow-wrap:anywhere}th{background:#edf3f3}tr{break-inside:avoid}code{font-size:8pt;overflow-wrap:anywhere}li{margin:3pt 0}</style></head><body><h1>LIT-KC Design_01 補遺 v0.2：Owner / External / System Trigger と権限・実行分離</h1><figure><svg viewBox="0 0 900 200" xmlns="http://www.w3.org/2000/svg"><g font-family="sans-serif" text-anchor="middle" fill="#253f47"><rect x="10" y="12" width="265" height="54" fill="#e4edf6" rx="8"/><rect x="317" y="12" width="265" height="54" fill="#e4f0e9" rx="8"/><rect x="624" y="12" width="265" height="54" fill="#f7eadb" rx="8"/><text x="142" y="35">OWNER</text><text x="450" y="35">EXTERNAL</text><text x="756" y="35">SYSTEM</text><text x="142" y="53" font-size="12">明示指示</text><text x="450" y="53" font-size="12">出典・観測・制度</text><text x="756" y="53" font-size="12">検証・障害</text><path d="M142 66 V90 H450 V117 M450 66 V117 M756 66 V90 H450" stroke="#82999e" stroke-width="2" fill="none"/><rect x="265" y="117" width="370" height="62" fill="#e9e4f6" rx="8"/><text x="450" y="141" font-size="17">共通 Impact Plan + Approval Gate</text><text x="450" y="161" font-size="12">REUSE / DIAGNOSTIC / HOLD / ADOPT / PUBLISH</text></g></svg><figcaption>図1．発生源と実行権限を分離した変更イベント体系。</figcaption></figure>
+<p>2026-12-26｜研究責任者が二系統のトリガー区別と正式設計補遺を承認｜設計案・実装HOLD</p>
+<h2>1. 研究判断</h2>
+<p>変更トリガーを、オーナーによる意図的な更新と、外界における出典・統計・観測・制度等の変化の検知に分ける。さらに内部実行結果・検証エラーをSYSTEMに分ける。<strong>イベントを検知したことは、原単位の採用や正式再計算を承認したことではない。</strong></p>
+<p>この補遺は既存 <a href="TECHNICAL_DESIGN.md">Design_01 v0.1</a> の変更イベントと増分再計算規則を廃棄せず、イベントの発生主体・信頼性検証・権限・採用ゲートを追加する。</p>
+<h2>2. トリガーの発生源</h2>
+<table>
+<thead>
+<tr>
+  <th>source</th>
+  <th>具体例</th>
+  <th>初動</th>
+  <th>許可する自動化</th>
+  <th>停止条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>OWNER</td>
+  <td>原単位式・パラメータ改訂、適用景観の指定、研究目的とシナリオ変更</td>
+  <td>指示範囲と権限確認</td>
+  <td>影響分析・承認された契約内の診断Run</td>
+  <td>正式値反映、非可逆変更は別ゲート</td>
+</tr>
+<tr>
+  <td>EXTERNAL</td>
+  <td>NID原典改訂、国勢調査・農業統計公表、衛星観測更新、制度改正</td>
+  <td>取得元・版・公表日・変更内容の検証</td>
+  <td>発見・差分解析・候補登録・影響の予測</td>
+  <td>未検証情報の自動採用・正式結果置換</td>
+</tr>
+<tr>
+  <td>SYSTEM</td>
+  <td>依存先SHA差異、入力形式不整合、計算失敗、品質検査の不合格</td>
+  <td>失敗や不整合を隔離し原因特定</td>
+  <td>警告・変更影響解析・安全な再試行案</td>
+  <td>自動で既存結果を書き換えない</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 検知後の共通アクションと権限</h2>
+<ol>
+<li><code>DETECT</code>：新イベントを記録。外界トリガーは原典・観測の取得方法、公開日、版・チェックサムを記録。</li>
+<li><code>REVIEW</code>：旧版との差、出典の信頼性、適用条件（地域・時点・単位・分母）、指標と式の依存関係を分析。</li>
+<li><code>PLAN</code>：影響モデル・対象空間・再計算必要部分、REUSE、HOLD、計算コスト、再現可能性を計画。</li>
+<li><code>RECOMPUTE_DIAGNOSTIC</code>：条件を満たした場合にのみ別Runで診断的差分計算。外界検知だけでは強制起動しない。</li>
+<li><code>ADOPT</code>：研究責任者の明示承認で正式モデル・係数・結果に採用。旧版を保存。</li>
+<li><code>PUBLISH</code>：権利・科学的承認・Viewer回帰検証を経て公開版へ反映。</li>
+</ol>
+<p><code>TRIGGER_SOURCE</code> は「誰／何が変化を発生させたか」、<code>ACTION_PERMISSION</code> は「何を実行してよいか」を表す独立軸とする。監視Agent・出典更新は判断主体に昇格しない。</p>
+<h2>4. 外部監視レジストリ案</h2>
+<p><code>source_watch_id, source_id, official_url, data_family, relevant_indicator_ids, expected_frequency, checked_at, published_at, source_version, evidence_sha256, terms_status, change_type, candidate_status, reviewer_decision_id</code></p>
+<p>監視対象の登録と定期巡回の起動は別に管理する。出典更新が値・式に影響せず、単に書誌情報が変わる場合は<strong>メタデータのみ更新</strong>する。対象データ自体が変わっても、有効期間や地域が現行用途に一致しない場合は数値再計算をHOLDにできる。</p>
+<h2>5. 既存v0.1トリガーとの対応</h2>
+<table>
+<thead>
+<tr>
+  <th>Design_01 v0.1 の例</th>
+  <th>source</th>
+  <th>通常の動作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>式・パラメータ改訂</td>
+  <td>OWNER</td>
+  <td>影響解析 → 承認済み条件で限定診断</td>
+</tr>
+<tr>
+  <td>Viewerシナリオ操作</td>
+  <td>OWNER</td>
+  <td>一時Runのみ；正式値不変</td>
+</tr>
+<tr>
+  <td>NID・外部統計の新版</td>
+  <td>EXTERNAL</td>
+  <td>更新候補登録 → 適用審査 → 採否判断</td>
+</tr>
+<tr>
+  <td>NDVI観測データの新規公表</td>
+  <td>EXTERNAL または OWNER</td>
+  <td>取得・整合確認 → 影響部分のみ再計算計画</td>
+</tr>
+<tr>
+  <td>SHA不一致・計算失敗</td>
+  <td>SYSTEM</td>
+  <td>HOLD・警告・原因記録</td>
+</tr>
+<tr>
+  <td>科学的な採用・棄却</td>
+  <td>OWNER</td>
+  <td>Decision Record更新、必要時に限定再計算</td>
+</tr>
+<tr>
+  <td>境界やZ03の改訂</td>
+  <td>OWNER または EXTERNAL</td>
+  <td>変更した空間単位だけ再集計を検討</td>
+</tr>
+</tbody>
+</table>
+<p><strong>sourceとevent kindは別列</strong>とする。例えば新しいNDVIをOwnerが登録するケースと、外部公開をAgentが検知するケースは、データ内容が同じでも承認経路が異なる。</p>
+<h2>6. イベントから正式結果までの系譜</h2>
+<p><code>SourceWatch / OwnerRequest / SystemAlert → TriggerEvent → EvidenceReview → ImpactPlan → DiagnosticRun (optional) → DirectorDecision → ApprovedRun → ViewerPublication</code></p>
+<p>各矢印は<code>source_event_id</code>, <code>evidence_id</code>, <code>plan_id</code>, <code>run_id</code>, <code>decision_id</code> で追跡。改訂の「研究循環」は履歴として保存し、一回の数値計算の依存グラフは原則非循環とする。</p>
+<h2>7. 次の実装契約・検証例</h2>
+<ul>
+<li>同じ外部ソースの重複通知をidempotentに処理し、差がない場合は再計算しない。</li>
+<li>元の出典とのチェックサム・版・利用許諾を確認できなければHOLD。</li>
+<li>新しいNID出典を検知しても現行EN01の値を変更しない。</li>
+<li>Ownerのシナリオ操作では、対象領域と指標だけ一時Runを生成し、元の値・式・データを維持する。</li>
+<li>SYSTEMの異常は自動的な正式採用や公開を引き起こさない。</li>
+<li>すべてのトリガーについて、影響対象外セルと既存検証済み計算をREUSEする。</li>
+</ul>
+<h2>8. 範囲・検収状態</h2>
+<p>設計方針の承認：<strong>Owner / External / System の分類と実行権限分離の原則を採用</strong>。具体スキーマ・定期巡検の設置・外部API接続・実データ再計算・科学的係数採用は<strong>未実装／HOLD</strong>。既存Knowledge CoreのSQLite、EN01、地価代理面、Viewerはいずれも変更しない。</p>
+<p>参照：LIT Master Catalog、Design_01 v0.1、R06合成増分再計算契約、G2-04閉鎖記録。</p>
+</body></html>
