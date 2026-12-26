@@ -1,0 +1,24 @@
+{
+  "stage": "Design_07",
+  "scope": "pre-Mac synthetic test and Mac execution handoff",
+  "result": "11/11 PASS",
+  "original_mac_db_read_here": false,
+  "a05": "HOLD",
+  "files": [
+    {
+      "file": "verify_real_bridge.py",
+      "bytes": 7377,
+      "sha256": "13bcafec0368d7e386fd5cf4e0182c7f761cbbfc868f3c51d9770adf94546e2d"
+    },
+    {
+      "file": "test_real_bridge.py",
+      "bytes": 2397,
+      "sha256": "f2e91fca147350186b7446a616c23a7c681de76abd7bfedc3edeeb5590de6d7b"
+    },
+    {
+      "file": "AGENT_TASK.md",
+      "bytes": 2891,
+      "sha256": "c1cd290a91c0587e28c4164b1222ec01245f4e63442bc2d1eeb04417ae8e415b"
+    }
+  ]
+}
