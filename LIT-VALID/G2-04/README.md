@@ -45,3 +45,6 @@ AE Fine15景観区分別のSentinel-2 NDVI（2017）検証工程。景観混在�
 - モデルは**M2a（NDVIの説明）**。観測NDVIや原単位は置換しない。炭素密度の推計精度・PCの物理的意味・植物相の識別力を保証するものではない。
 - 農業施設の地上部作物バイオマスは今回のストックに算入せず、土壌炭素評価を別管理。GHコード160は本回帰から除外。
 - GEE実機実行、係数数値、空間分割による外部的な予測検証は未実施（HOLD）。15区分の係数・有効セル・R²/RMSE・条件不良を確認後に研究責任者ゲート。
+
+## G2-04工程終了・Knowledge Core設計への引継ぎ（2026-12-26）
+研究責任者判断により、AE-PCA-NDVIのS01〜S08探索的検証と条件依存・関数型原単位の基本思想は今回で一区切りとした。閲覧用[正式閉鎖PDF](https://drive.google.com/file/d/1yVCqrCJ4CmGBLlsVkVUXa3g56SV1Sa39/view)、[Markdown判断原本](G2-04_CLOSEOUT_DECISION_v1.0_20261226.md)、[図版付きHTML](G2-04_CLOSEOUT_DECISION_v1.0_20261226.html)を参照。EC01は路線価による既存相対価格面をREUSEし新規地価回帰は実施しない。交通立地由来モビリティCO2は今回の調整区域主体の評価に適用しない。既存原単位DB・EN01・Viewerは変更せず、Knowledge CoreのVariable/Formula/Dependency/Run系譜設計を次の独立工程とする。炭素較正・科学的式採用はHOLD。
