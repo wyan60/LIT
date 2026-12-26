@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>LIT KC 原本監査レビュー 独立検収</title><style>body{font:16px/1.7 system-ui,sans-serif;max-width:1020px;margin:2rem auto;padding:1.3rem;color:#263a40}h1{font-size:27px}h2{border-bottom:1px solid #ccd4d8;margin-top:1.5rem}table{border-collapse:collapse;width:100%}td,th{border:1px solid #b9c7ca;padding:9px;text-align:left}th{background:#ebf1f1}figure{border:1px solid #c7d3d8;padding:13px}figure svg{max-width:100%;height:auto}</style></head><body><h1>LIT Knowledge Core — Codex原本監査レビュー 独立検収 v0.1</h1><p>2026-12-26 / LIT-KC-REVIEW-001</p><p><b>梱包証拠PASS / 研究責任者の採用HOLD</b>。このHTMLは検収用公開範囲の要約です。</p><figure><svg xmlns="http://www.w3.org/2000/svg" width="718" height="392" viewBox="0 0 718 392" role="img" aria-labelledby="lineage-title lineage-desc">
+<title id="lineage-title">Phase3の版と原単位系譜の確認範囲</title>
+<desc id="lineage-desc">旧版からK15直前へ109行、現行へ127行が追加された。取込結果と封印セットから原単位値を参照できる。A05原評価行との接続は未検証。</desc>
+<defs><marker id="lineage-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#507079"/></marker></defs>
+<rect width="718" height="392" rx="12" fill="#eef4f4"/>
+<g fill="#12353e" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', sans-serif">
+<text x="22" y="41" font-size="17" font-weight="700">スナップショットの版差</text>
+<text x="22" y="174" font-size="17" font-weight="700">現行DB内の結合とA05の未検証箇所</text>
+<g fill="none" stroke="#507079" stroke-width="1.5" marker-end="url(#lineage-arrow)">
+<path d="M192 103H269"/><path d="M444 103H521"/><path d="M192 241H269"/><path d="M526 241H449"/>
+<path d="M611 310V278" stroke-dasharray="4 4"/></g>
+<g text-anchor="middle" font-size="12" fill="#334e58">
+<text x="233" y="93">+109行</text><text x="485" y="93">+127行</text><text x="484" y="329">実系譜は保留</text></g>
+<g><rect x="22" y="62" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="107" y="91" text-anchor="middle" font-size="15" font-weight="700">Phase3-1 旧版</text><text x="107" y="112" text-anchor="middle" font-size="13">a0dc51193d8f</text></g>
+<g><rect x="274" y="62" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="359" y="91" text-anchor="middle" font-size="15" font-weight="700">ES-K15 直前</text><text x="359" y="112" text-anchor="middle" font-size="13">e93ac30d732d</text></g>
+<g><rect x="526" y="62" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="611" y="91" text-anchor="middle" font-size="15" font-weight="700">現行 v1.0-rc1</text><text x="611" y="112" text-anchor="middle" font-size="13">a9c5c3e22788</text></g>
+<g><rect x="22" y="200" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="107" y="229" text-anchor="middle" font-size="15" font-weight="700">更新Run・結果</text><text x="107" y="250" text-anchor="middle" font-size="13">候補の取込履歴</text></g>
+<g><rect x="274" y="200" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="359" y="229" text-anchor="middle" font-size="15" font-weight="700">原単位の値・規則</text><text x="359" y="250" text-anchor="middle" font-size="13">観測・資料まで照合</text></g>
+<g><rect x="526" y="200" width="170" height="70" rx="8" fill="#ffffff" stroke="#92aaae"/><text x="611" y="229" text-anchor="middle" font-size="15" font-weight="700">係数セット</text><text x="611" y="250" text-anchor="middle" font-size="13">封印済みの選択値</text></g>
+<g><rect x="526" y="310" width="170" height="70" rx="8" fill="#fff3d9" stroke="#9d6929"/><text x="611" y="339" text-anchor="middle" font-size="15" font-weight="700">A05の元評価行</text><text x="611" y="360" text-anchor="middle" font-size="13">HOLD / not accessed</text></g>
+</g></svg>
+<figcaption>Codexレビュー収録の知識・Run系譜概念図（原図は非公開保存）。</figcaption></figure><h2>原本監査の主な記録</h2><table><tr><th>系統</th><th>確認された数</th><th>境界</th></tr><tr><td>Phase2景観Knowledge</td><td>6表</td><td>Mac原本照合はCodex実行報告に基づく</td></tr><tr><td>Phase3原単位</td><td>17表、45原単位値</td><td>312系譜行、全45値にrule参照</td></tr><tr><td>取込更新</td><td>update_runs 12、update_results 248</td><td>評価Runを意味しない</td></tr></table><h2>設計判断</h2><p>既存計算規則・出典・適用規則を再利用する。最小追加として版付きIDブリッジを検証し、既存DB移行は行わない。出典外界変化と正式採否は別ゲートにする。</p><h2>保留</h2><p>A05原本はCodexから未アクセス。行単位のvalue_id・rule_id・run_id・set_id、正式版指定、科研上の採否、実Viewerの動作はHOLD。原本変更なし。</p></body></html>
