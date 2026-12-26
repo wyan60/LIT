@@ -1,0 +1,26 @@
+{
+  "artifact": "LIT-KC-DESIGN-09-001",
+  "A05_SHA256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+  "metric_variants": 27,
+  "rows_total": 392877,
+  "numeric_rows": 103352,
+  "stage_counts": {
+    "A02": 5,
+    "A03": 8,
+    "PR03 v0.1.1": 1,
+    "A04": 10,
+    "K14 archive": 3
+  },
+  "evidence_tiers": {
+    "STAGE_ONLY": 12,
+    "UPSTREAM_BASELINE_LITERAL_REFERENCE": 1,
+    "UPSTREAM_SCENARIO_CONFIG": 8,
+    "UPSTREAM_CORRECTION_CONFIG": 1,
+    "UPSTREAM_K14_VALUE_REFS_AS_CANDIDATES": 5
+  },
+  "all_row_value_id_hold": true,
+  "all_row_rule_id_hold": true,
+  "all_row_eval_run_hold": true,
+  "scientific_approval": "NOT_APPROVED",
+  "source_access": "A05 A02 A03 PR03 A04 zip bytes SHA compared to A05 input manifest"
+}
