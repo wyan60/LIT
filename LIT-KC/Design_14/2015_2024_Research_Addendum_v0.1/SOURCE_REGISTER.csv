@@ -1,0 +1,17 @@
+source_id,url,evidence_role,status
+S01,https://www.rinya.maff.go.jp/j/kikaku/toukei/attach/pdf/youran_mokuzi2017-4.pdf,2015 MAFF timber gross output 19 units of 10m JPY,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S02,https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-14.pdf,2024 MAFF timber gross output 1.0oku JPY and 7k m3 official material output,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S03,https://www.pref.kanagawa.jp/documents/74311/r2_ikkatu_new.pdf,2015 forest area 94885ha same regional plan series,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S04,https://www.pref.kanagawa.jp/documents/33601/summary_0_8_map_2024_20250423_3.pdf,2024 forest area 94400ha and forest composition,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S05,https://www.klnet.pref.kanagawa.jp/g_archives/rest/media?cls=med02&pkey=00004682,2015 Kanagawa prefectural harvested wood 27441m3,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S06,https://www.pref.kanagawa.jp/documents/108256/2025_all_1.pdf,2024 fiscal prefectural wood production 33597m3,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S07,https://www.maff.go.jp/j/tokei/kouhyou/ringyou_sansyutu/gaiyou/index.html,production definition and price times quantity,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S08,https://www.pref.kanagawa.jp/docs/xp8/kanagawatiikisinrinkeikaku.html,forestry GIS limitations/accuracy,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S09,https://www.ffpri.go.jp/research/saizensen/2024/20240229.html,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S10,https://www.ffpri.go.jp/pubs/seikasenshu/1994/p10.html,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S11,https://www.jstage.jst.go.jp/article/jjfs/103/6/103_416/_article/-char/ja,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S12,https://www.pref.kanagawa.jp/docs/xp8/kanirinbunsyukakuyosouhyounituite.html,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S13,https://www.pref.kanagawa.jp/documents/33601/summary_0_8_map_2024_20250423_3.pdf,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S14,https://www.pref.kanagawa.jp/documents/37365/kihonnkeikaku4.pdf,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S15,https://www.mdpi.com/1999-4907/9/4/169,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
+S16,https://www.pref.kanagawa.jp/docs/f4y/03shinrin/seibi/keneirin.html,methodological corroboration,DIRECT_WEB_SOURCE; PRIMARY_OR_RESEARCH
