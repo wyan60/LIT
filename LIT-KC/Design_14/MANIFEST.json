@@ -1,0 +1,36 @@
+{
+  "asset_id": "LIT-KC-DESIGN-14-001",
+  "date": "2026-12-26",
+  "gate": "HOLD_RESEARCH_DIRECTOR",
+  "originals_modified": false,
+  "files": {
+    "TECHNICAL_REPORT.html": {
+      "size": 7723,
+      "sha256": "45b8d344038b27736b77e78d5d60246661cb587de1002c7946ae5ea03ce01e0a"
+    },
+    "TECHNICAL_REPORT.md": {
+      "size": 4508,
+      "sha256": "49e08eec4c91fb4703d036c3ef2c99e1f087f5d81f83d49e0acd5835dfa64b24"
+    },
+    "FIG01_APPLICABILITY.png": {
+      "size": 161591,
+      "sha256": "408ac703ff6ee9a0a4e3a911d9df892c696d45672e78fa590c9901daedcaae5e"
+    },
+    "FIG01_APPLICABILITY.svg": {
+      "size": 2363,
+      "sha256": "9baa1ffba2073363ef9d769c448cd8863b03ff1c2c29801815634906a949b813"
+    },
+    "TECHNICAL_REPORT.pdf": {
+      "size": 154331,
+      "sha256": "1bb5d84f135844b694c0424c4d5660483fef800a2b3d55ec98ccd1f5fce24c8a"
+    },
+    "APPLICABILITY_DECISION_MATRIX.csv": {
+      "size": 1270,
+      "sha256": "90564213fbeae88cc15eb4427a4f7355bf7a99c303fe60c05173de8bddfdec40"
+    },
+    "PUBLIC_TEST_RESULTS.json": {
+      "size": 832,
+      "sha256": "ff14f5e57f2b797b8faecfac5bb54b74a7aebdd707f4e74b212e26ef94c72474"
+    }
+  }
+}
