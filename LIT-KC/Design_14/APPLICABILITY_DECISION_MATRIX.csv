@@ -1,0 +1,9 @@
+dimension,evidence,judgment,next_evidence
+Arithmetic,2024 timber output ~1e8 JPY; 2024 forest 94400ha,PASS_ARITHMETIC,Published source rounding and original data precision
+Numerator semantics,"Timber production, not total forestry or forestry income",PASS_DEFINITION_BUT_SCOPE_LIMITED,Official definition and original released table review
+Denominator semantics,All-forest area; nonproduction forests included,HOLD_LOCAL_PRODUCTIVITY,"Managed, harvestable forest area and location crosswalk"
+Time transfer,2024 numerator & denominator; 2015 H27 land-use,HOLD_TEMPORAL_TRANSFER,Temporal sensitivity and 2015 forest references
+Spatial transfer,Kanagawa prefecture average to local H27 codes 10300/10400,HOLD_SPATIAL_TRANSFER,"Tree species, management type, harvest accessibility"
+Actual code pathway,A03 applies one coefficient to two forest codes and subtracts GH footprint,DOCUMENTED_IMPLEMENTATION,One controlled replay on original A03 input and output
+Row-level evidence,A05 value_id/rule_id/evaluation_run_id absent,HOLD_ROW_LINEAGE,New trusted execution receipt and spatial dependency trace
+Scientific validity,No independent observations or local production output verification,HOLD_FORMAL_ACCEPTANCE,Fitness-for-purpose protocol and independent reference
