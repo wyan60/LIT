@@ -364,3 +364,8 @@ LIT-KC-DESIGN-05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desig
 LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/drive/folders/144OQs3g6Db4O7UKZlYeiYG5CNPuCm5JQ,full_design05_archive,Drive_9_files_uploaded
 LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/file/d/1tk2r8G9khLE7iSGp_nFtWKCD7vV3a_4r/view,illustrated_two_page_PDF,Drive_uploaded
 LIT-KC-DESIGN-05-001,GoogleDrive,https://drive.google.com/file/d/1teidUyiHA0_6YV03l06XIGXCVMF1CsCO/view,self_contained_illustrated_HTML,Drive_uploaded
+LIT-KC-REVIEW-001,GoogleDrive,https://drive.google.com/drive/folders/1nf_VCG6tU9eyqbvWXyBbOpItgIWDl4T1,review_archive_source_and_public_derivatives,Drive_10file_upload_readback
+LIT-KC-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/10jQxiBmPOgaEiXufv_kWqYpM03LvbyMy/view,original_four_review_files_ZIP,Drive_SHA256_69e5608dee5a1aec089c9dd80af05f24d8be50452c2a49cec571a2be3ed9c11b_equal_user_manifest
+LIT-KC-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/1R-v8YjcDm-vcbR45Z3YgPCxibje6G8xL/view,one_page_gate_review_PDF,Drive_SHA256_965c84bda49db49c9274d037259beafe5a3162800557b474134c696e858a6f77
+LIT-KC-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/Codex_Review_20261226/PUBLIC_REVIEW_GATE.md,public_safe_review_with_HOLD,GitHub_readback
+LIT-KC-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/Codex_Review_20261226/PUBLIC_REVIEW_GATE.html,illustrated_public_safe_review_with_HOLD,GitHub_readback
