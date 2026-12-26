@@ -378,3 +378,9 @@ LIT-KC-DESIGN-07-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desig
 LIT-KC-DESIGN-07-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_07/AGENT_TASK.md,Mac_Codex_execution_handoff,GitHub_readback
 LIT-KC-DESIGN-07-001,GoogleDrive,https://drive.google.com/drive/folders/1NNB6CvHRbrrOYpTtseG95bXIjjwl1Iwe,Design_07_7file_archive,Drive_upload_success
 LIT-KC-DESIGN-07-001,GoogleDrive,https://drive.google.com/file/d/1ecq4_PMMXzpPBdmzCJPqZox07mehmKdj/view,technical_report_PDF,Drive_upload_success
+LIT-KC-DESIGN-07-REVIEW-001,GoogleDrive,https://drive.google.com/drive/folders/1SVtw45kLZokDpeMjlPFK2usxLFuOWhUN,independent_review_archive_PRIVATE_and_public_reports,Drive_8file_upload_success
+LIT-KC-DESIGN-07-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/1SglWVSriN0tRdfxbaZGKY0AgyfoRKvyF/view,PRIVATE_12file_Codex_evidence_ZIP,57116byte_SHA256_8613e26a2f3ece8081968524fe3451ba7a92c79fdffa2fc6a59804ac599af9d7_matched_manifest
+LIT-KC-DESIGN-07-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/1tWncqRU935fFeQL1N_5afpKJNAFSAcX-/view,illustrated_independent_review_PDF,Drive_SHA256_63af7705f21baf2413d5643d3bccc9a3922770816281e26ec58f469bda6c68fc_reencoded
+LIT-KC-DESIGN-07-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/18KYryQScjGaDiNZpW_MEcyMNZHdFJN7x/view,illustrated_review_HTML,Drive_SHA256_39383779765e601cd3446723b8720db1a78f367f83b2229adaab2722ad722486
+LIT-KC-DESIGN-07-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_07/Independent_Review_20261226/PUBLIC_REVIEW_GATE.md,public_safe_independent_review,GitHub_readback
+LIT-KC-DESIGN-07-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_07/Independent_Review_20261226/INDEPENDENT_VERIFICATION.json,public_safe_30_checks,GitHub_readback
