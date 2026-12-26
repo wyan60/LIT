@@ -1,0 +1,26 @@
+{
+  "scope": "synthetic_only",
+  "tests": {
+    "fresh_standalone_db": true,
+    "no_overwrite": true,
+    "only_four_contract_tables": true,
+    "27_synthetic_variants": true,
+    "row_keys_unique": true,
+    "dependencies_emitted": true,
+    "null_not_zero": true,
+    "all_diagnostic_unapproved": true,
+    "no_production_tables": true,
+    "integrity_ok": true,
+    "repeated_run_id_rejected": true,
+    "reject_duplicate_result": true,
+    "reject_undocumented_dependency": true,
+    "reject_nonrow_evidence": true,
+    "reject_missing_input": true,
+    "reject_missing_producer": true,
+    "reject_bad_sha": true,
+    "failed_runs_do_not_leak": true,
+    "readback_unmodified": true
+  },
+  "all_pass": true,
+  "count": 19
+}
