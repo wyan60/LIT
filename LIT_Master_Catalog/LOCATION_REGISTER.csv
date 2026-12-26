@@ -404,3 +404,7 @@ LIT-KC-DESIGN-10-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desig
 LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/drive/folders/1BIdoN1RF1ILJIJTxzI78akUpue3CCQMT,Design_10_archive_9_files,Drive_upload_verified
 LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/file/d/1ip1yM2ftSwrGmb3s6WaUCB-iK58JQqJc/view,illustrated_PDF_report,Drive_upload_verified
 LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/file/d/1IZX1anSnv0zImIcuFero6sWGGXR59yzI/view,self_contained_HTML_report,Drive_upload_verified
+LIT-KC-DESIGN-10-FONTFIX-001,GoogleDrive,https://drive.google.com/file/d/11FmLl64WuYN98FD_RpbBj1c3D0wxSbRv/view,font_fixed_PDF_1page,90406bytes_SHA256_2c5113e13b4a6c4bc7e6f14ff8246824fa76aed36cdaee31ebed2766a53dca42_byte_equal
+LIT-KC-DESIGN-10-FONTFIX-001,GoogleDrive,https://drive.google.com/drive/folders/1sur8CW7kDDqlF6wFKeeYzP0LBCx_-jRk,font_fixed_SVG_PNG_HTML_notes_manifest,Drive_6file_upload_readback
+LIT-KC-DESIGN-10-FONTFIX-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_10/Font_Fix_v0.1.1/FONT_CORRECTION_NOTES.md,explicit_Japanese_font_and_regression_report,GitHub_readback
+LIT-KC-DESIGN-10-FONTFIX-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_10/Font_Fix_v0.1.1/FIG01_RUN_LINEAGE_FONT_FIXED.svg,corrected_figure_SVG_Noto_Sans_CJK_JP,GitHub_readback
