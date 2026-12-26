@@ -369,3 +369,8 @@ LIT-KC-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/10jQxiBmPOgaEiXufv
 LIT-KC-REVIEW-001,GoogleDrive,https://drive.google.com/file/d/1R-v8YjcDm-vcbR45Z3YgPCxibje6G8xL/view,one_page_gate_review_PDF,Drive_SHA256_965c84bda49db49c9274d037259beafe5a3162800557b474134c696e858a6f77
 LIT-KC-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/Codex_Review_20261226/PUBLIC_REVIEW_GATE.md,public_safe_review_with_HOLD,GitHub_readback
 LIT-KC-REVIEW-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/Codex_Review_20261226/PUBLIC_REVIEW_GATE.html,illustrated_public_safe_review_with_HOLD,GitHub_readback
+LIT-KC-DESIGN-06-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_06/TECHNICAL_REPORT.md,design_report_and_gate,GitHub_readback
+LIT-KC-DESIGN-06-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_06/id_bridge.py,independent_id_bridge_prototype,GitHub_readback
+LIT-KC-DESIGN-06-001,GoogleDrive,https://drive.google.com/drive/folders/1CfEyMOebXoXWIuLc-5cYIB9CQWEcPkW2,Design06_9file_archive,Drive_9_uploads
+LIT-KC-DESIGN-06-001,GoogleDrive,https://drive.google.com/file/d/1dQmi9xpN6SKCD-hfkreRGZFG7vGHzFdQ/view,illustrated_design_report_PDF,Drive_uploaded
+LIT-KC-DESIGN-06-001,GoogleDrive,https://drive.google.com/file/d/1nes0QcHQSIYUGPRtdVlmbYEXc2FJDlpq/view,illustrated_HTML_report,Drive_uploaded
