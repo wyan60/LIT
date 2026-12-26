@@ -1,0 +1,44 @@
+{
+  "asset_id": "LIT-KC-DESIGN-04-001",
+  "date": "2026-12-26",
+  "stage": "design_gate",
+  "actual_mac_original_db_available": false,
+  "synthetic_tests": "7/7 PASS",
+  "files": [
+    {
+      "name": "read_only_schema_audit.py",
+      "sha256": "e608616da31b130e894ab8481c14ccd98988f954bacc86b56394a22f19db7f66",
+      "bytes": 2296
+    },
+    {
+      "name": "test_read_only_schema_audit.py",
+      "sha256": "08210657ef44d863442c90aa358a6236d16994cd6cd097a38e96cf5b0fd2d94c",
+      "bytes": 1644
+    },
+    {
+      "name": "SYNTHETIC_AUDIT_TEST.json",
+      "sha256": "611cd749f14484d9ab838d5ced6d3fd4009da00c5449ad6297fff99ec9e0930e",
+      "bytes": 361
+    },
+    {
+      "name": "TECHNICAL_REPORT.md",
+      "sha256": "7db7874a038ea07181835f97c1fba2572d78aaf5f36c9ec9b6aee8f2b56e2671",
+      "bytes": 5209
+    },
+    {
+      "name": "TECHNICAL_REPORT.html",
+      "sha256": "192c7bc1ce157fd6fbd8ec254fa88004f8e38081d17f23c4ea7d748cc217fada",
+      "bytes": 3910
+    },
+    {
+      "name": "TECHNICAL_REPORT.pdf",
+      "sha256": "0dd866f30bde25f280074e16b342a3d5f3d5e212e8e53111dba293f04e8ed84b",
+      "bytes": 67547
+    },
+    {
+      "name": "FIG01_ARCHITECTURE.png",
+      "sha256": "ce918f1f8c5d2161509b1155cb3b999575eafa8d935f5f110f8fa9b80def6acd",
+      "bytes": 62251
+    }
+  ]
+}
