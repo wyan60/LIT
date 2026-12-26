@@ -1,0 +1,53 @@
+{
+  "asset_id": "LIT-KC-DESIGN-05-001",
+  "date_jst": "2026-12-26",
+  "version": "v0.1",
+  "classification": "SYNTHETIC_CONTRACT_AND_PRE_MAC_STOP",
+  "synthetic_tests": {
+    "passed": 27,
+    "total": 27
+  },
+  "mac_original_verified": false,
+  "files": [
+    {
+      "name": "pre_mac_contract.py",
+      "size": 4469,
+      "sha256": "da447117f83b323827ce5ed7c57b61b0b1d7fe6bae4a267727fe5fd974ebcaeb"
+    },
+    {
+      "name": "test_pre_mac_contract.py",
+      "size": 4686,
+      "sha256": "5eb9de43bd31589cc715457ee9850a74b0594705fb176d1d25fd3d4d46fa06ae"
+    },
+    {
+      "name": "SYNTHETIC_CONTRACT_RESULTS.json",
+      "size": 1173,
+      "sha256": "d3e2dd5e1b2a43004216d6fc49c4f6d85819cf14da2ddc3403b0439d88a6c112"
+    },
+    {
+      "name": "FIG01_TRIGGER_AND_GATES.svg",
+      "size": 2212,
+      "sha256": "3648400066cf197700c284411b21bb8876aa5e75c567e9da09eafc946e03851b"
+    },
+    {
+      "name": "FIG01_TRIGGER_AND_GATES.png",
+      "size": 54114,
+      "sha256": "780397333ebb41577803381892e3f0969f8adf0f16c831d00065c5f5b7bf1742"
+    },
+    {
+      "name": "TECHNICAL_REPORT.md",
+      "size": 6351,
+      "sha256": "976d6bca080b947f070f24f46d9f2bf902221c4a6062b570d250bf9866c95e83"
+    },
+    {
+      "name": "TECHNICAL_REPORT.html",
+      "size": 9862,
+      "sha256": "1f9d720eac5f65c8a80e4ca1dc4868f8b7a999e467ae60c32dcd6530fbd4edb3"
+    },
+    {
+      "name": "TECHNICAL_REPORT.pdf",
+      "size": 63844,
+      "sha256": "8a46afbc66ea949f36c5abfc1ce01bda982382102c8f7d9884722804e6b3a9dc"
+    }
+  ]
+}
