@@ -1,0 +1,16 @@
+{
+  "phase": "Design14_followup",
+  "version": "0.1",
+  "private_data": "none",
+  "source_data_status": "published_rounded_values_with_unit_caveats",
+  "files": {
+    "TECHNICAL_REPORT.md": "12951b9885fd5671be59d930a6df516efbbe1d00cf25f29109df9b1f6cca6c54",
+    "TECHNICAL_REPORT.html": "926e0cf2f6874cd9fd50dc1e357b01ac6e189f97fd890205a9ab08b7f1ca29c6",
+    "TECHNICAL_REPORT.pdf": "d33795acf1fabd9dd3f54f035ab385ca38e9299dfd5ee66867dae413ded5fc62",
+    "YEAR_COMPARISON.json": "eda6046e0e7ed7098aa65307333b214952d159c7e609685534215d940d53b18b",
+    "SOURCE_REGISTER.csv": "fb35e8b61ea9f908f5ba05b817817bac63a01803bd7d03025fa28b66681ba4b8",
+    "FIG01_YEAR_COMPARISON.svg": "0bf9676d78854be6c9e80206d17bd133dc68a8028e7d034af37f5e0195754460",
+    "FIG01_YEAR_COMPARISON.png": "180fde4399f6b1735385f17a4d717f6f5467824ebe143f14d2943e01e2c43736"
+  },
+  "scientific_gate": "HOLD_RESEARCH_DIRECTOR"
+}
