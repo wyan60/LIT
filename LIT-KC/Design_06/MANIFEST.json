@@ -1,0 +1,49 @@
+{
+  "asset_id": "LIT-KC-DESIGN-06-001",
+  "date": "2026-12-26",
+  "scope": "independent_synthetic_only",
+  "test_count": 12,
+  "all_pass": true,
+  "files": [
+    {
+      "name": "id_bridge.py",
+      "bytes": 2935,
+      "sha256": "883659466d7849c9bfbd610fcaad5c0aeee071448c51ea75d2e8b63b6ab0b881"
+    },
+    {
+      "name": "test_id_bridge.py",
+      "bytes": 3416,
+      "sha256": "c23526018ccf39893f4d7a00bc6dc511be8807716f623d5225b7bc22225fe10c"
+    },
+    {
+      "name": "SYNTHETIC_RESULTS.json",
+      "bytes": 513,
+      "sha256": "e61b3e200a51d8fe9b05692b47fdc52bd1a2e789b289e13b307184a9b0c6d112"
+    },
+    {
+      "name": "FIG01_ID_BRIDGE.svg",
+      "bytes": 1409,
+      "sha256": "3886b57b111e4f914c7b9242c8948cbc0c6dffe3d2b77c551e612d6b4e62379f"
+    },
+    {
+      "name": "FIG01_ID_BRIDGE.png",
+      "bytes": 44171,
+      "sha256": "12c070e01252e74622df8b60eb558975ca356e04eea834cddac536328449b512"
+    },
+    {
+      "name": "TECHNICAL_REPORT.md",
+      "bytes": 3612,
+      "sha256": "94935e7c4e336e78a3dacdfd83bd09c931d666d76c188d6a3c1a4cb910cfe799"
+    },
+    {
+      "name": "TECHNICAL_REPORT.html",
+      "bytes": 4995,
+      "sha256": "6ca4d10fc10224c2a632a633f0829f217de42d5160188db10311678f98c4a6d4"
+    },
+    {
+      "name": "TECHNICAL_REPORT.pdf",
+      "bytes": 48194,
+      "sha256": "ee9490b0a417356987015a55372910d3bc1d73bfe94b216e0f4484dbbb058de9"
+    }
+  ]
+}
