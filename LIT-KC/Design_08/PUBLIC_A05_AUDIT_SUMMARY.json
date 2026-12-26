@@ -1,0 +1,87 @@
+{
+  "asset_id": "LIT-KC-A05-LINEAGE-001",
+  "date": "2026-12-26",
+  "origin": {
+    "name": "ES-M02-A05_PRIVATE_integrated_validation_v0.1.zip",
+    "sha256": "79c3ff76d4809dd1c600a8cd7d8d28e67744f756653e6effaec2453b2390199f",
+    "size_bytes": 16727397,
+    "members": 39,
+    "manifest_members_verified": 38,
+    "zip_crc": "PASS",
+    "source_location": "Private Library, verified actual bytes"
+  },
+  "integrate_script": {
+    "sha256": "97d24d29ba065557ff5650ceb571000e05c311d9a533dedf9e5deaaa9de352ea",
+    "explicit_id_field_mentions": {
+      "value_id": 0,
+      "rule_id": 0,
+      "run_id": 0,
+      "set_id": 0
+    }
+  },
+  "judgement": {
+    "archive_integrity": "PASS",
+    "a05_row_provenance_to_coefficient_id_rule_id_set_id_and_evaluation_run": "HOLD_NO_EXPLICIT_ROW_KEYS",
+    "scientific_acceptance": "HOLD",
+    "phase3_sqlite_real_join": "NOT_RUN_PRIVATE_ORIGIN_ONLY",
+    "effect_on_existing_db": "NONE"
+  },
+  "data_redaction": "Only schema/counts/statuses/sha; no private row data or coordinate details exported",
+  "a05_sqlite": {
+    "sha256": "d5064cdf555a15f7e74b31efb7d7e4520cd947d8135ff2c37807d55fcfd09231",
+    "integrity": "ok",
+    "foreign_key_violations": 0,
+    "key": [
+      "series",
+      "unit_id",
+      "metric_key"
+    ],
+    "duplicate_key_count": 0,
+    "missing_provenance_columns": [
+      "value_id",
+      "rule_id",
+      "run_id",
+      "set_id"
+    ],
+    "rows_by_series": {
+      "GH50_polygon": 195885,
+      "GH75_polygon": 196128,
+      "Z03": 864
+    },
+    "rows_by_workflow_source": {
+      "A02": 72755,
+      "A03": 116408,
+      "A04": 145510,
+      "K14 archive": 43653,
+      "PR03 v0.1.1": 14551
+    },
+    "rows_by_status": {
+      "DIAGNOSTIC": 90674,
+      "HISTORICAL_DIAGNOSTIC": 47,
+      "HOLD_MISSING": 86920,
+      "HOLD_NUMERIC": 9465,
+      "HOLD_NUMERIC_PARTIAL": 94,
+      "NOT_APPLICABLE": 202578,
+      "NO_CELLS": 27,
+      "PARTIAL_DIAGNOSTIC": 3072
+    },
+    "scientific_approval": {
+      "NOT_APPROVED": 392877
+    },
+    "null_values": 289525,
+    "non_null_values": 103352,
+    "metric_count": 27,
+    "unit_counts": {
+      "GH50_polygon": 7255,
+      "GH75_polygon": 7264,
+      "Z03": 32
+    },
+    "table_sizes": {
+      "units": 14551,
+      "metrics": 27,
+      "values_long": 392877,
+      "parallel_totals": 81,
+      "review_samples": 20
+    }
+  }
+}
