@@ -1,0 +1,18 @@
+{
+  "test_count": 11,
+  "passed": 11,
+  "scope": "memory-only synthetic; not actual A05 lineage",
+  "tests": {
+    "schema_four_tables": true,
+    "integrity_ok": true,
+    "fks_ok": true,
+    "candidate_not_verified": true,
+    "default_not_approved": true,
+    "duplicate_natural_key_rejected": true,
+    "orphan_result_rejected": true,
+    "update_run_namespace_rejected": true,
+    "many_to_many_supported": true,
+    "result_count_unchanged": true,
+    "metadata_only_no_numeric_run": true
+  }
+}
