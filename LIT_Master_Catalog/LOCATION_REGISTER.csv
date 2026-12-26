@@ -332,3 +332,8 @@ LIT-VALID-G2-04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1yVCqrCJ4CmGBLlsVkVUXa3g56SV1Sa39/view,formal_closeout_viewer_pdf,Drive_SHA256_16b17f9a5218528779d2ab761657e587e50ec487beeb5ba5650f0b7b110374fe_PDF_1page_text_equal_local_bytes_reencoded
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1DXTVJ7zyJL0iomkHgxBRRiUAm6BxHZa5/view,formal_closeout_html,Drive_SHA256_46e24bad5073ea655200e2f3a062c0fe7704287055f9dcf27666458c2b071596_equal_local
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/10Ftl4uY1WWoTQ8sV-LvabOqIeWOICqHK/view,formal_closeout_md,Drive_SHA256_2aee9124d3a5af4cdbe581840d0584d2b9ea9873c99fbfa132a7532d65fdaed4_equal_local
+LIT-KC-DESIGN-01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_01/TECHNICAL_DESIGN.md,design_text_public,GitHub_content_readback
+LIT-KC-DESIGN-01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_01/TECHNICAL_DESIGN.html,illustrated_design_HTML_public,GitHub_content_readback
+LIT-KC-DESIGN-01-001,GoogleDrive,https://drive.google.com/drive/folders/1pDHzMse4LwqvlaXKB00YMTCTkiS7GkK3,design_01_archive_folder,Drive_folder_files_uploaded
+LIT-KC-DESIGN-01-001,GoogleDrive,https://drive.google.com/file/d/1ajhAlhzgVMWsGfGzvUna6sEaZ_DvMMHK/view,illustrated_HTML_report,Drive_SHA256_9fba27e9396b8bd96846ed3dcf77594bbf1b8a64eba0095dc277007633630864_equal_local
+LIT-KC-DESIGN-01-001,GoogleDrive,https://drive.google.com/file/d/13gNX9gqKk8vMrkt5_Qc4PW97YpZPDmJw/view,viewable_4page_PDF_report,Drive_SHA256_514290704f4361aa4ce1c8b3b58ff18f0323360cca5a475ab826259f11dcaf9d_reencoded_4page_text_equal_local
