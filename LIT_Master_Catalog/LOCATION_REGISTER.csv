@@ -398,3 +398,9 @@ LIT-KC-DESIGN-09-001,GoogleDrive,https://drive.google.com/file/d/1v_axr2Z2yYv19p
 LIT-KC-DESIGN-09-001,GoogleDrive,https://drive.google.com/file/d/1PGYvoOBGAj-71gCeQHFUePY1bCsEU_D9/view,illustrated_self_contained_HTML,Drive_saved
 LIT-KC-DESIGN-09-001,Private_Library,/LIT_R05_Private/Knowledge_Core/Design_09/PRIVATE_METRIC_CROSSWALK.json,private_value_ID_candidate_detail_not_public,Library_saved
 LIT-KC-DESIGN-09-001,Private_Library,/LIT_R05_Private/Knowledge_Core/Design_09/build_design09.py,private_reproducible_extraction_script,Library_saved
+LIT-KC-DESIGN-10-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_10/TECHNICAL_REPORT.md,public_report_and_contract,GitHub_readback
+LIT-KC-DESIGN-10-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_10/diagnostic_runner.py,synthetic_diagnostic_runner_only,GitHub_readback
+LIT-KC-DESIGN-10-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_10/test_diagnostic_runner.py,synthetic_contract_tests,GitHub_readback
+LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/drive/folders/1BIdoN1RF1ILJIJTxzI78akUpue3CCQMT,Design_10_archive_9_files,Drive_upload_verified
+LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/file/d/1ip1yM2ftSwrGmb3s6WaUCB-iK58JQqJc/view,illustrated_PDF_report,Drive_upload_verified
+LIT-KC-DESIGN-10-001,GoogleDrive,https://drive.google.com/file/d/1IZX1anSnv0zImIcuFero6sWGGXR59yzI/view,self_contained_HTML_report,Drive_upload_verified
