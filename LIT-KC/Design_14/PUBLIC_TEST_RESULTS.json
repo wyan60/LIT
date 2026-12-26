@@ -1,0 +1,23 @@
+{
+  "scope": "Design14 research applicability screening; imported Design13 evidence and public government PDFs",
+  "tests": {
+    "private_evidence_present": true,
+    "2024_year_matched": true,
+    "kanagawa_region_matched": true,
+    "coefficient_unit_JPY_m2_year": true,
+    "public_numerator_100_million_JPY": true,
+    "public_denominator_94400ha": true,
+    "formula_arithmetic": true,
+    "applicability_two_H27_codes": true,
+    "applicability_year_2015": true,
+    "applicability_is_implementation_not_science": true,
+    "candidate_not_approved": true,
+    "local_A05_row_link_unverified": true,
+    "original_unchanged_in_Codex_report": true,
+    "base_original_integrity_in_Codex_report": true,
+    "private_design09_crosswalk_not_accessed": true
+  },
+  "pass": true,
+  "count": 15,
+  "gate": "HOLD_RESEARCH_DIRECTOR"
+}
