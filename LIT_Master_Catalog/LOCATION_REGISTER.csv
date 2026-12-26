@@ -435,3 +435,9 @@ LIT-KC-DESIGN14-ADD01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desi
 LIT-KC-DESIGN14-ADD01,GoogleDrive,https://drive.google.com/drive/folders/1zgNCZ8usA3fom7qXPNS2biZHxtpejXPg,public_addendum_MD_HTML_PDF_SVG_PNG_SOURCES_JSON,8files_uploaded
 LIT-KC-DESIGN14-ADD01,GoogleDrive,https://drive.google.com/file/d/1I6ixAMDJzwAEEDxWmr8En1EfFVmRHm-I/view,three_page_CJK_figure_checked_pdf,Drive_upload
 LIT-KC-DESIGN14-ADD01,GoogleDrive,https://drive.google.com/file/d/1dMW9Er1alQC9bPL2jYfx-qm25xedt9qL/view,illustrated_HTML_report,Drive_upload
+LIT-DATA-EN03-MESH125-001,GitHub,reports/EN03_125M_Spatial_Asset_v0.1/TECHNICAL_REPORT_JA.html,public_illustrated_method_only,no_private_geometry
+LIT-DATA-EN03-MESH125-001,Private Library,/LIT_R07_Private/EN03_Mesh125/LIT-DATA-EN03-MESH125-001_v0.1_20261226_PRIVATE.zip,spatial_original_derived_gpkg_geojson,sha256_ac8fc1f18aab46b0395fbca29e18789db8c38b00e492a9fea2b70fa18da66eb7_readback_CRC_PASS
+LIT-DATA-EN03-MESH125-001,Google Drive,https://drive.google.com/file/d/19k-PWlpjpXwpiESL33m_-Birlysdtg8G/view,spatial_asset_private_archive,sha256_ac8fc1f18aab46b0395fbca29e18789db8c38b00e492a9fea2b70fa18da66eb7_readback_CRC_PASS
+LIT-ES-G3-MESH125-001,Private Library,/LIT_R07_Private/EN03_Mesh125/LIT-ES-G3-INTEGRATION-001_v1.0-rc7-mesh125-v0.1_20261226_PRIVATE.zip,viewer_derived_candidate_not_active_release,sha256_3793c390ef07dac3ad85ab91d3c167b2345e39f9668df7856b3b647d5557ca95_readback_CRC_PASS
+LIT-ES-G3-MESH125-001,Google Drive,https://drive.google.com/file/d/16H0ZOAz7gfFZcPKb1G00RbUQ8-nljRMf/view,viewer_derived_candidate_not_active_release,sha256_3793c390ef07dac3ad85ab91d3c167b2345e39f9668df7856b3b647d5557ca95_readback_CRC_PASS
+LIT-DATA-EN03-MESH125-001,Google Drive,https://drive.google.com/file/d/1CCx905Y4JGHrCvMwaJprzkFLsPeafGGH/view,report_pdf_full_figures,uploaded_pdf_render_preview_checked
