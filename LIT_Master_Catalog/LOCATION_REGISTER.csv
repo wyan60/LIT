@@ -353,3 +353,9 @@ LIT-KC-DESIGN-03-001,GoogleDrive,https://drive.google.com/drive/folders/160ubMIP
 LIT-KC-DESIGN-03-001,GoogleDrive,https://drive.google.com/file/d/1w40BEnmYWdz5DEYXy0U_hY7UDiWhDpXK/view,readable_design_PDF_2pages,Drive_SHA256_d4b7aa415073b26fbb6feebc1589a608127dc96495925da663b8f13b00b84d43_verified
 LIT-KC-DESIGN-03-001,GoogleDrive,https://drive.google.com/file/d/1t-bPL-daKalCvC8z-lk82TFavb07qndH/view,illustrated_HTML,Drive_SHA256_5ec1508b96a5660f1338c563fb8c3ea885259c2f8e4eae634613703ef57af62b_verified
 LIT-KC-DESIGN-03-001,GoogleDrive,https://drive.google.com/file/d/1OuRL_3OVQMA7tSiHT8E9mjFbTh4O845t/view,proposed_schema_SQL,Drive_SHA256_e3366c839a04a656a9314460b8dfcb1e121db20e49a26b308609e0785d6604ed_verified
+LIT-KC-DESIGN-04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/TECHNICAL_REPORT.md,technical_report_MD,GitHub_readback
+LIT-KC-DESIGN-04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_04/read_only_schema_audit.py,read_only_audit_script,GitHub_readback
+LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/drive/folders/1ECw-o-Tx1GIrKRyAGcQkcIJGgYOsKto1,Design_04_archive_8_files,Drive_upload_success
+LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1muh9AeXHBCm0rLOh28eVXyPGaq0SbY8k/view,technical_report_PDF_2page,Drive_SHA256_ca5774be71abd4ad7818bc94551464b2387cd5a0bbd8514b29424ba5ea133f2f
+LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1LOY7dr6QYMzZDJYP80yC7XHGNdXRBB0g/view,illustrated_HTML,Drive_SHA256_192c7bc1ce157fd6fbd8ec254fa88004f8e38081d17f23c4ea7d748cc217fada
+LIT-KC-DESIGN-04-001,GoogleDrive,https://drive.google.com/file/d/1eeeeyE5b_tku0Xh1xTrxbXwaCcXIQ1S9/view,read_only_audit_script,Drive_SHA256_e608616da31b130e894ab8481c14ccd98988f954bacc86b56394a22f19db7f66
