@@ -390,3 +390,11 @@ LIT-KC-A05-LINEAGE-001,GoogleDrive,https://drive.google.com/file/d/1joSJJnocQlmC
 LIT-KC-A05-LINEAGE-001,GoogleDrive,https://drive.google.com/file/d/1AEMUvL-KzRJJtbBnTo6m-aCl0syxYqiE/view,self_contained_audit_HTML,SHA256_c1ef67bf1f9c4e9bc5949652b815b4c686027ce36d89fc68d38322dcf8fc3676_bytes_equal_local
 LIT-KC-A05-LINEAGE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_08/TECHNICAL_REPORT.md,aggregate_public_audit_MD,GitHub_readback
 LIT-KC-A05-LINEAGE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_08/PUBLIC_A05_AUDIT_SUMMARY.json,aggregate_only_technical_evidence,GitHub_readback
+LIT-KC-DESIGN-09-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_09/TECHNICAL_REPORT.md,public_report_MD,GitHub_readback
+LIT-KC-DESIGN-09-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_09/PUBLIC_METRIC_CROSSWALK.csv,public_27_metric_evidence_tier_table_without_private_IDs,GitHub_readback
+LIT-KC-DESIGN-09-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_09/EVALUATION_LINEAGE_CONTRACT.sql,standalone_lineage_contract_proposal,GitHub_readback
+LIT-KC-DESIGN-09-001,GoogleDrive,https://drive.google.com/drive/folders/1aWnSxr1NeDDfcYdcwO6mGIvR15uE1Maq,design09_public_report_and_proof,10_file_archive
+LIT-KC-DESIGN-09-001,GoogleDrive,https://drive.google.com/file/d/1v_axr2Z2yYv19pgIaPiF5WrQKze93Bza/view,illustrated_PDF_design_report,Drive_saved
+LIT-KC-DESIGN-09-001,GoogleDrive,https://drive.google.com/file/d/1PGYvoOBGAj-71gCeQHFUePY1bCsEU_D9/view,illustrated_self_contained_HTML,Drive_saved
+LIT-KC-DESIGN-09-001,Private_Library,/LIT_R05_Private/Knowledge_Core/Design_09/PRIVATE_METRIC_CROSSWALK.json,private_value_ID_candidate_detail_not_public,Library_saved
+LIT-KC-DESIGN-09-001,Private_Library,/LIT_R05_Private/Knowledge_Core/Design_09/build_design09.py,private_reproducible_extraction_script,Library_saved
