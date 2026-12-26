@@ -1,0 +1,19 @@
+{
+  "scope": "synthetic_only",
+  "test_count": 12,
+  "all_pass": true,
+  "tests": {
+    "no_overwrite": true,
+    "only_three_new_tables": true,
+    "documented_origin_is_hold": true,
+    "documented_bridge_is_hold": true,
+    "verified_unique_resolves": true,
+    "ambiguous_mapping_is_hold": true,
+    "missing_key_is_hold": true,
+    "orphan_fk_rejected": true,
+    "duplicated_origin_hash_rejected": true,
+    "integrity_check_ok": true,
+    "bad_sha_rejected": true,
+    "readback_hash_unchanged": true
+  }
+}
