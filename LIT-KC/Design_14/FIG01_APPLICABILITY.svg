@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380"><style>text{font-family:'Noto Sans CJK JP','Noto Sans CJK',sans-serif} .h{font-size:22px;font-weight:700;fill:#203047}.sub{font-size:15px;fill:#526376}.b{font-size:17px;font-weight:700;fill:#234} .s{font-size:14px;fill:#455} .box{fill:#f3f7fb;stroke:#8ba4b3;stroke-width:2} .hold{fill:#fff1dc;stroke:#d18f37;stroke-width:2} .good{fill:#e3f2e7;stroke:#5a9b70;stroke-width:2} </style>
+<text class="h" x="40" y="39">Design_14：登録原単位から景観評価までの適用条件</text>
+<rect class="good" x="35" y="70" width="308" height="96" rx="12"/><text class="b" x="55" y="102">2024年 神奈川県の木材生産</text><text class="s" x="55" y="128">木材生産額：約1.0億円</text><text class="s" x="55" y="149">森林面積：94,400 ha</text>
+<path d="M343 118H393" stroke="#8193a8" stroke-width="3"/><path d="M393 118l-10 -7v14z" fill="#8193a8"/>
+<rect class="good" x="394" y="70" width="330" height="96" rx="12"/><text class="b" x="414" y="102">県平均の配分係数</text><text class="s" x="414" y="127">約0.106 円 / m² / 年</text><text class="s" x="414" y="149">算術と登録値の照合：PASS</text>
+<path d="M724 118H772" stroke="#8193a8" stroke-width="3"/><path d="M772 118l-10 -7v14z" fill="#8193a8"/>
+<rect class="hold" x="774" y="70" width="310" height="96" rx="12"/><text class="b" x="794" y="102">2015年 H27森林2区分</text><text class="s" x="794" y="127">空間・時間の移転はHOLD</text><text class="s" x="794" y="149">地点別生産額ではない</text>
+<rect class="hold" x="35" y="208" width="505" height="110" rx="12"/><text class="b" x="55" y="243">A03評価の意味</text><text class="s" x="55" y="271">森林対象面積 × 県平均配分係数</text><text class="s" x="55" y="292">GH被覆等を除いた条件付き診断代理値</text>
+<rect class="hold" x="563" y="208" width="521" height="110" rx="12"/><text class="b" x="583" y="243">科学的・系譜的に未確定</text><text class="s" x="583" y="271">非生産林、森林管理、2015→2024年次差</text><text class="s" x="583" y="292">A05行単位係数・Run対応、独立外部検証</text>
+<text class="sub" x="36" y="355">判定：診断代理値としてのみ説明可能。科学的な正式適用・Viewerへの昇格はHOLD。</text></svg>
