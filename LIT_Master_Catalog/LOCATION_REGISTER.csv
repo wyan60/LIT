@@ -313,3 +313,6 @@ LIT-G2-PILOT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_0
 LIT-G2-PILOT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_03_EN01_Purpose_Scoped_Decision_v0.1_20261225/DECISION_ADDENDUM_JA.html,purpose_scoped_EN01_director_decision_html,GitHub_readback_pending
 LIT-G2-PILOT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_Two_Purpose_Scoped_Decisions_v1.0_20261225/DECISION_RECORD_JA.html,G2_purpose_scoped_AE_EN_decision_illustrated_HTML,GitHub_readback_PASS
 LIT-G2-PILOT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_Two_Purpose_Scoped_Decisions_v1.0_20261225/DECISIONS.json,G2_director_two_decisions_structured_record,GitHub_json_readback_PASS
+LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/13H339UVrfWK_N7fiqxz-B1KthmM29-I2/view?usp=drivesdk,private_23file_evidence_package,Drive_SHA256_94d5f45d24fffc45ec21cf7ea3fd12b39cda19aecbf3ef3f7edf196cdad4e77f_equal_local
+LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1iMLEkJNohrCQ3MsWQd6lwqoivFSZ4zXC/view?usp=drivesdk,illustrated_self_contained_HTML_report,Drive_SHA256_0f99ba42b9ec9aeb084576bc1953263872daa8331bc71f29b0b9695faca7dec1_equal_local
+LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/drive/folders/1CZzo6mW7VbvU1wNf3Gs-6irTByLe6I3u,archive_folder,Drive_listing_4_files_confirmed
