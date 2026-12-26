@@ -316,3 +316,4 @@ LIT-G2-PILOT-001,GitHub,https://github.com/wyan60/LIT/blob/main/reports/LIT_G2_T
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/13H339UVrfWK_N7fiqxz-B1KthmM29-I2/view?usp=drivesdk,private_23file_evidence_package,Drive_SHA256_94d5f45d24fffc45ec21cf7ea3fd12b39cda19aecbf3ef3f7edf196cdad4e77f_equal_local
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1iMLEkJNohrCQ3MsWQd6lwqoivFSZ4zXC/view?usp=drivesdk,illustrated_self_contained_HTML_report,Drive_SHA256_0f99ba42b9ec9aeb084576bc1953263872daa8331bc71f29b0b9695faca7dec1_equal_local
 LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/drive/folders/1CZzo6mW7VbvU1wNf3Gs-6irTByLe6I3u,archive_folder,Drive_listing_4_files_confirmed
+LIT-VALID-G2-04-001,GoogleDrive,https://drive.google.com/file/d/1Xtrt8hkL7xTnRudGgpYSbYH6aYt6Z-vK/view?usp=drivesdk,reader_friendly_illustrated_PDF_report,Drive_PDF_12pages_metadata_readback
