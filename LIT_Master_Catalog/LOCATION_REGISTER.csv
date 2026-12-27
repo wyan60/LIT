@@ -702,3 +702,7 @@ LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1QtTnjJsk
 LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1mXkQAM12APzSvcj1g9AeGUcgZkH5YTet/view,report_html,metadata_sha_verified
 LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1kffjGMcYbG9xqKOOM2Eoj_HTFOio8OTu/view,contract_csv,metadata_sha_verified
 LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1CdCM-MlU668Z_5gIEqVbMiCe_HhI6_U1/view,block_design_csv,metadata_sha_verified
+LIT-KC-K3-01-EXPORT-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_01/Export_Audit_v0.1/TECHNICAL_AUDIT_JA.md,public_summary,readback_pass
+LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1V_ylyRm8Eo4Gxbq6KFu6zWj4RTAn30A1/view,PRIVATE_AUDIT_ZIP,sha256_7cadb93307d4ab9c94ef113541600df5c1d8b08269fbe41b96f2231e6b032357
+LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1gYTl_M7Cs7k518Duh9XfytRTMRbKpaQ4/view,PRIVATE_DERIVED_1440_ROWS,sha256_a866575a509a328c819b8b5ec0b1178d618cd6519678df5c19730932714d75a1
+LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1sBTJMcpC2L0NpXaKaYjhKcx5StGIwpKo/view,PRIVATE_AUDIT_JSON,metadata_sha_verified
