@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-27",
+  "asset_id": "LIT-KC-K1K2-CONSOLIDATION-002",
+  "version": "v0.2",
+  "rows": 36,
+  "indicators": 12,
+  "group_count": {
+    "A05_27": 27,
+    "A07_A08_9": 9
+  },
+  "unit_saved": 35,
+  "a04_series": 10,
+  "a04_rows_matched": 145510,
+  "source_conflicts": [],
+  "validation_pass": 18,
+  "validation_total": 18,
+  "scientific_gate": "HOLD",
+  "legacy_run_gate": "HOLD",
+  "k3k4": "NOT_STARTED",
+  "shadow": "NO_GO",
+  "scope": "read-only evidence consolidation"
+}
