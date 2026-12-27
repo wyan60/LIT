@@ -1,0 +1,19 @@
+﻿test_id,name,result,detail
+T01,"36 rows, exact existing keys, unique",PASS,36
+T02,12 indicators,PASS,12
+T03,27 A05 plus 9 A07/A08,PASS,"{'A05_27': 27, 'A07_A08_9': 9}"
+T04,all 4 source tables same 36 keys,PASS,K1K2/units/temporal/formula
+T05,"35/36 saved result units, 1 unresolved",PASS,35
+T06,A04 10 series verified delta,PASS,10
+T07,"A04 145510 row matches, 0 discrepancy",PASS,145510 matched rows
+T08,EN04_CO2 remains zero numeric and all NULL,PASS,EN04_CO2
+T09,all 108 old Value Rule Run identifiers unresolved,PASS,108/108 HOLD
+T10,36 evaluation years remain unresolved,PASS,36 of 36
+T11,PPP deferred from current ES,PASS,3/3 concept rows deferred
+T12,no original NULL→0 imputation,PASS,no substituted numeric values
+T13,EC 5 hypothetical units not promoted,PASS,5/5 flagged
+T14,stock vs flow,PASS,EN01 vs EN02
+T15,G2-04 NDVI intermediate target protected,PASS,G2-04 not promoted to EN01
+T16,K3/K4 and shadow not deployed,PASS,design only
+T17,archive CRC passed,PASS,5/5 archives
+T18,no conflicting exact result units,PASS,[]
