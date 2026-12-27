@@ -461,3 +461,8 @@ LIT-KC-DESIGN-15-T3-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/De
 LIT-KC-DESIGN-15-T3-001,Google Drive,https://drive.google.com/file/d/125McTu9cdOByuNda2u-DWXoZQv1Fi3r3/view,T3_contract_code_report_package,sha256_f7161942cdb2098eecfdaf5e74e9ad11fba256ccaa9f0089a668c28702cf6ab4_readback_PASS
 LIT-KC-DESIGN-15-T3-001,Google Drive,https://drive.google.com/file/d/1Jb0ytmUNBnX0KqirFHQoN5-Zuco7Bhkt/view,PDF_two_page_technical_report,sha256_ba7935b8997b7a15e96bea1b706f9cb7742021cd6a5f6a20dd0e99daa2e2e975_readback_PASS
 LIT-KC-DESIGN-15-T3-001,Google Drive,https://drive.google.com/file/d/1HMmXXMZjkIE28wtD1UIsMkgWrqy2QgbG/view,illustrated_HTML,sha256_fc0aaae536453da0d9b64f54fc25e09680ebc4a2a23db2ef8257ea300ed57461_readback_PASS
+LIT-KC-PROVENANCE-T4-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T4_PR01_PROVENANCE_DIAGNOSTIC_PUBLIC_20261227.md,public_technical_report,GitHub_readback
+LIT-KC-PROVENANCE-T4-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T4_PR01_PROVENANCE_DIAGNOSTIC_PUBLIC_20261227.html,public_illustrated_HTML,GitHub_readback
+LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1thZdo3C_e1MO9ccHBV4zOKAyAKf7llZo/view,private_execution_receipt_and_tests_ZIP,sha256_ba095ecf6b8cb6321082836a6aeb75d28d2a28ae2e99226f5c1874c1072b76ba_readback_CRC_PASS
+LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1aOGxAx24u6PTMKZAas7pGHQOJgJYNpjP/view,technical_report_PDF,sha256_b3cb8d7551754dba5c0cb81b2329db99ed80cdc8738b91048b6a07fc5e712c37_readback_PASS
+LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1LiTopoXVt9VrwwMrGhTWudLusOVC6oi1/view,technical_report_HTML,sha256_6993549929a4ccaa700c116539bb347435fba516ff04a91871a5970e46cd1076_readback_PASS
