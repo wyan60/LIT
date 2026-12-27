@@ -725,3 +725,7 @@ LIT-KC-K3-04B-B1-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04
 LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1UVgKRaRMnRWbm0GZEzFqpon8hILyLQxQ/view,private_zip_SHA256_c8a52771760aba3deeccfa47b1fc32a685287e0048a895e4a51e7afa9abdda43,metadata_sha_size_verified
 LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1oG1ANVTGoyu4SmwEmtiZrTHLdfTKR0lJ/view,report_pdf,metadata_sha_verified
 LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1fSZTayVQUv-x9ZqkjnTAYSyIR-MeUOjB/view,inline_figures_html,metadata_sha_verified
+LIT-KC-K3-04B-B2-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04B/B2_Boundary_Sensitivity_v0.1/TECHNICAL_REPORT_JA.md,public_summary,readback_pass
+LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1OyhNnslNBBzUQXQPZ497_gF5JSoHRW5n/view,private_zip_sha256_3041b5074f74277122a410b3e795c942162479501b6a15680cc4e22632fa25b7,metadata_sha_verified
+LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1M8joVJIdrvYkxBY0Q_aN1H8uLJWJwUL7/view,report_pdf_2pages,metadata_sha_verified
+LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1HkeI_wgfazbUNSIkYiS16V5Bial1SNDf/view,figures_embedded_html,metadata_sha_verified
