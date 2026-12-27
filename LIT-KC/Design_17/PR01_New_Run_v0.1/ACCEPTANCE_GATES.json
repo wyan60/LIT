@@ -1,0 +1,33 @@
+{
+  "asset_id": "LIT-KC-PR01-REAL-RUN-001",
+  "run_id": "RUN-NEW-PR01-GH50-16-20261227-01",
+  "assessment": "NONPRODUCTION_REAL_DATA_DOWNSTREAM_DIAGNOSTIC_PASS",
+  "checks": {
+    "A02A03_ZIP_CRC": "PASS",
+    "REAL_INPUT_ID_SHA": "PASS",
+    "PRE_RUN_REQUEST_SEAL": "PASS",
+    "ACTUAL_RASTER_COMPUTE": "PASS",
+    "NEW_ROW_LINKAGE_34of34": "PASS",
+    "NULL_REASON_19of19": "PASS",
+    "INDEPENDENT_RECOMPUTE_34of34": "PASS",
+    "NEGATIVE_MUTATION_TESTS_16of16": "PASS",
+    "A03_ARCHIVED_AGGREGATE_MATCH": "PASS",
+    "ACTOR_CRYPTOGRAPHIC_ATTESTATION": "HOLD",
+    "FORMAL_SCIENCE": "HOLD",
+    "SHADOW_MODE": "NO_GO",
+    "OLD_A05_ROW_VERIFIED": "ZERO_UNCHANGED"
+  },
+  "scope": {
+    "covered_m2": 1500.0,
+    "null_cells": 19,
+    "numeric_cells": 15,
+    "polygon_id": 16,
+    "total_cells": 34,
+    "value_JPY_year": 158.89830508474574
+  },
+  "limitations": [
+    "A03-derived raster is reused: upstream land-use/GH preprocessing not rerun",
+    "No trusted external actor signature or immutable timestamp",
+    "Coefficient candidate and legacy A05 untouched"
+  ]
+}
