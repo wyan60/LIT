@@ -593,3 +593,9 @@ LIT-KC-TIER1-PR01-RULE-RUN-001,Google Drive,https://drive.google.com/file/d/1p70
 LIT-KC-TIER1-PR01-RULE-RUN-001,Google Drive,https://drive.google.com/file/d/1O2hhGyWsLUwlF5CFpeveZ9n9Ao3LQdXE/view,full_illustrated_HTML,sha256_b569b816115f50c0df3103b5ff65e25d154d418bd686d641edb75ed9d8491166
 LIT-KC-TIER1-PR01-RULE-RUN-001,Google Drive,https://drive.google.com/file/d/1V2KX1Up_lD-x7gDspt0JF7y_nH2KO44d/view,private_evidence_ZIP,sha256_07c309ff84e4a10c93db43d380bee4620d6f7e9c6ecbc1b28a7956d0fb569de7
 LIT-KC-TIER1-PR01-RULE-RUN-001,Google Drive,https://drive.google.com/file/d/1EgdTswfxV5JWRGhpW3enDUmAz-AfxPHv/view,rule_run_audit_JSON,drive_stored
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_SourceAccess_v0.1/PUBLIC_TECHNICAL_REPORT_JA.md,public_report_MD,GitHub_readback_pending
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_SourceAccess_v0.1/PUBLIC_TECHNICAL_REPORT_JA.html,public_illustrated_HTML,GitHub_readback_pending
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/1NPtEaJSq332UqtiuprJ7ZkT0sIuqNRy9/view,technical_pdf,sha256_70b6a190baca5489eccae75e35c90a43d25f2f43280261d134ff9c59af3000ee
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/1s_wDBjxiozDs95kdt6poDi3giwAVm1NW/view,illustrated_original_HTML,Drive_stored
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/17jZqotCKdMQiMcjwT_N0EWh7nOj7rESO/view,private_evidence_ZIP,sha256_83853053c34af15e26e8a79029e9cef284cd48027e67a5eae63c5fcc0c2f1b15
+LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/1ORVpB7BrMmMBCU_WAL7ehv2SUQo0evDI/view,search_ledger_CSV,sha256_027196c78b40d7f6c8a165d0bcd6a1929591aa0f59dd043111f21b730f93a86d
