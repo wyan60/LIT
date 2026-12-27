@@ -1,0 +1,6 @@
+﻿role,asset_id_or_contract,required_bands,evidence,current_status,limitation
+AE15_CLASS,projects/japan-landscape/assets/LIT-P1-03e_Fujisawa_Landscape_5_10_15_10m_v01,Fine15,Phase1 registered/final audit; G2-04 S06,GEE_ID_CONFIRMED_LIVE_NOT_ACCESSED,7-band landscape GEE image; baseline Fine15 167245 historical audit
+AE_PCA15,projects/japan-landscape/assets/C10_Fujisawa_AE2017_PCA15_LocalFit,PC2;PC5;PC10;PC1-15,C10 historical Asset register; G2-04 S06/S03,GEE_ID_CONFIRMED_LIVE_NOT_ACCESSED,S06 PC2/5/10; S03 PC1-15 common mask; source PC grid not independently checked
+S2_2017,projects/japan-landscape/assets/C10_Fujisawa_S2_2017_L1C_Median10B,B8;B4,C10 historical Asset register; G2-04 S06/S03,GEE_ID_CONFIRMED_LIVE_NOT_ACCESSED,"NDVI = normalizedDifference(B8,B4); source raster not independently checked"
+COMMON_GRID,utm54n_10m_v01,"EPSG:32654; [10,0,354260,0,-10,3919300]",LIT-P1-08a Backup Plan; G2-04 S06,DOCUMENTED_CONTRACT,431x402=173262 cells; expected AE valid167245; actual GEE image alignment untested
+OPTIONAL_H27,projects/japan-landscape/assets/C11_H27_LandUse_Reference10m,LUSEH27,LIT-P1-04a previous phase audit; G2-04 S04,DOCUMENTED_NOT_LIVE_ACCESSED,Past LUSEH27 valid167114 may explain cross table; verify mask on exact 2017 grid
