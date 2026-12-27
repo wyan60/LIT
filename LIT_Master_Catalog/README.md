@@ -865,3 +865,6 @@ S06/S03/S01保存GEEコードとwyan60/noteの既存C10 GEE Asset台帳、LIT-P1
 
 ## K3-P0 GEE実機QA Agent依頼 v0.1（2026-12-27）
 G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機で読取検収するAgent指示を別版登録。スクリプト原本`GEE_CELL_SAMPLE_PREFLIGHT_v0.1.js`を再利用し、PC2/5/10とPC1–15の有効マスク差35セル、H27交差差131セル、EPSG:32654・431×402のgrid_id実体を検査する。**CSV Export初期false**、検収後に研究責任者ゲートで停止。GEE実機へアクセスできなければ`NOT_ACCESSED`、旧A05/DB/Viewer・K3推定は変更禁止。`HANDOFF_READY／LIVE_GEE_EXECUTION_NOT_STARTED`。[指示書](https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/K3P0_GEE_LIVE_AGENT_HANDOFF_v0.1_20261227.md)・[Issue #58](https://github.com/wyan60/LIT/issues/58)。
+
+## K3-P0 GEE空間整合性検収（2026-12-27）
+資産 `LIT-KC-K3P0-CLOSEOUT-001`：G2-04 S03/S06の35セル差は経緯度/UTM ROI差を固定格子・共通マスクで再現、S04の131セル差はH27土地利用有効マスクおよび元コードの0/65535/-9999条件で再現、S06共通マスク167245セルの非NULL格子ID一意性をGEE Consoleで検収。**証拠レベルは研究責任者のGEE実機Console転記**であり、Agent独立実行ログ・歴史的Row/Run・科学的精度ではない。[GitHub公開報告](../LIT-KC/K3P0/Closeout_v1.0/TECHNICAL_REPORT_JA.md)、[Drive正式成果ZIP](https://drive.google.com/file/d/1DXwBWwAgtjKMqdSpWUO0wGbB6BcnDNKb/view)、[PDF](https://drive.google.com/file/d/1HOhC3dbrJCK267T2sQMUlv62KBa2ZJn8/view)。ZIP 112776 bytes SHA256 `1eed92f972d41077bb47c0acc38bcd24d6b0470c6791b5c32971b0957a7fd1b9`。ASSET/LOCATION/AUDIT登録。K3回帰・空間CV・Formula正式採用、DB/Viewer/shadowは研究責任者ゲートHOLD。
