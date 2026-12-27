@@ -1,0 +1,5 @@
+indicator_example,O_observation,C_model_or_coefficient,R_output,R_unit,status
+EC-01,roadside price proxy upstream source,A02 landscape price surface / proxy,EC01_mean (mean proxy) vs EC01_stock (conditional stock),raw 値/m² 仮定 vs JPY 仮定,SOURCE_CONFIRMED_UNAPPROVED_UNIT
+PR-01,2024 Kanagawa timber output and forest area,A02 candidate 0.1059322033898305 JPY/m²/year,PR01_Forest2024,JPY/year,SOURCE_CONFIRMED_CANDIDATE
+EN-01,K14/A04 carbon stock input proxy,A04 carbon density by forest/paddy,EN01 stock,t-C,SOURCE_CONFIRMED_PURPOSE_SCOPED
+EN-04,DECC energy usage / floor area,A04 primary MJ or electric kWh; A08 supplier factor for electric CO2,EN04_primary_Q1 vs EN04_electric_Q1 vs EN04_ElectricCO2_Q1,MJ/year vs kWh/year vs t-CO2/year,SOURCE_CONFIRMED_NOT_INTERCHANGEABLE
