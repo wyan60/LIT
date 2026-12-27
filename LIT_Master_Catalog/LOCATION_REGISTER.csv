@@ -606,3 +606,13 @@ LIT-KC-FUTURE-RUN-RECEIPT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT
 LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/1zVosrwP-W8L_HOP0HiAYfWc6yfId8hi2/view,illustrated_3page_PDF,sha256_e5701298e7147feaf64b9a29a622529ea4c339cbf1e50ae52f60c23005a0ab07
 LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/1ajLFFsq1RgrjRnnH13aIvRlGi6xIntXQ/view,illustrated_HTML,sha256_6f4657dad5506bc66b2cfd2d015205d8c14e8fc2197c1e727fb0f2e533061c82
 LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/12mxoHVIw-OSZX6jQaLlePKqpVxPoNK9Y/view,public_ZIP_code_report_manifest,sha256_cc6a9ae78363d2d36f1fcb5105c29ff1e1627745f1cffabf7ddca0564def9acb
+LIT-KC-PR01-REAL-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_17/PR01_New_Run_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,GitHub_readback
+LIT-KC-PR01-REAL-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_17/PR01_New_Run_v0.1/TECHNICAL_REPORT_JA.html,public_illustrated_report,GitHub_readback
+LIT-KC-PR01-REAL-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_17/PR01_New_Run_v0.1/engine_pr01.py,producer_script,SHA256_b943d79fe07e9585d0b0b40e970f4667007758e05d257e1262d78cc24072505b
+LIT-KC-PR01-REAL-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_17/PR01_New_Run_v0.1/verify_real_run.py,independent_verifier,SHA256_f5d4811e4e5c5bce4724c768ea2d7cc21307d06fbdefd7e7217e3c571a14ba70
+LIT-KC-PR01-REAL-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_17/PR01_New_Run_v0.1/test_negative.py,negative_tests,SHA256_9e365af99e36ccfd7279bed138603d674ac7f697dea6eb36388d34a3e9ba2de1
+LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/12Hfmif3eg67d3s7DEnVeN6NNWczvQC_p/view,illustrated_3page_PDF,SHA256_686a5918fa21527a60fa851360fcf89657cbca4907efe7025dbb95bd2d5d2294
+LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1AEnM3WL1ZEEL5ekkOj41IrtxTNYWyh1k/view,illustrated_HTML,SHA256_dd4d476f29470c7c72300e1bc3463105913311d42ee9788bf5574d62967bde84
+LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1JFs5i5yfF9O_zkOzUwGOEJlK5lx5UOZT/view,private_actual_run_receipts_complete_19member_ZIP,SHA256_ba26ecdec89af11e8c5ed0b8c0cd0cd32204397bf5f89f3c4d76827e3a0a92bd_CRC19_PASS
+LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1az60Z9pCulnr_cmHf-XpXp_asU9rmsN3/view,pre_run_sealed_request,SHA256_0c3a04fd8b1a11ab58082be632b7a2a969a9d8c3c4b2339adb906416e64baa2e
+LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/155M6n6cuG_MXZr61FnZiE4q5AppY_MKk/view,post_run_receipt,SHA256_18bd825551385798f47af654c66edcd253195ecdd2dc166d981eff2fbf12c005
