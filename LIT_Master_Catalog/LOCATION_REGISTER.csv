@@ -670,3 +670,9 @@ LIT-KC-K1K2-CONSOLIDATION-002,Google Drive,https://drive.google.com/file/d/1pifW
 LIT-KC-K1K2-CONSOLIDATION-002,Google Drive,https://drive.google.com/file/d/1glneKnRqMqiD89L6NbG98yBUobzO3Af4/view,36series_Matrix_CSV,sha256_ed433c42f9699a36ad52d1c33520cb91528d06df9496ff03b2759a4749fea11c
 LIT-KC-K1K2-CONSOLIDATION-002,Google Drive,https://drive.google.com/file/d/1RBfh6Rla4DzKtME2qEETKdWo2rj49vFv/view,complete_21member_evidence_ZIP,sha256_66633c58675d6d9c0c8e5e6b8c499e7df7869196d7d0412837304b3b4e81a85b_CRC21_PASS_manifest19_PASS
 LIT-KC-K1K2-CONSOLIDATION-002,Google Drive,https://drive.google.com/file/d/1I9iwQ_FVqZ_IJ-Pm6TjHncO0xlPQEyxD/view,18_structural_validation_results,SHA_equal_with_package
+LIT-KC-K1K2-REVIEW-K3P0-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Review_K3P0_v0.1/TECHNICAL_REPORT_JA.md,technical_review_report,GitHub_source_readback
+LIT-KC-K1K2-REVIEW-K3P0-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Review_K3P0_v0.1/TECHNICAL_REPORT_JA.html,illustrated_review_report,GitHub_source_readback
+LIT-KC-K1K2-REVIEW-K3P0-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Review_K3P0_v0.1/K3_12_INDICATOR_PREFLIGHT.csv,K3_12_indicator_target_preflight,GitHub_source_readback
+LIT-KC-K1K2-REVIEW-K3P0-001,Google Drive,https://drive.google.com/file/d/1aYQZ01H6EYZNYKUO7L4QyCXCqPFOeOxT/view,three_page_pdf,sha256_2c105c9a3b53ebefe263d8529ba50b7092a97993ec8691d58a08d837a5587c93
+LIT-KC-K1K2-REVIEW-K3P0-001,Google Drive,https://drive.google.com/file/d/1t4ZEzE1fWkFxBOy1sFBJ_e6zpHkHK-oy/view,illustrated_HTML,sha256_d90704d39261288808bb0c0343b919880d09c12ffdf775010380d84b83a7f001
+LIT-KC-K1K2-REVIEW-K3P0-001,Google Drive,https://drive.google.com/file/d/1X3I-q6xcxQdLfKq8DRiLy3AbxrdPvIvt/view,complete_source_review_package_ZIP,sha256_fcdd93013db41e8570e7f83d20a5fe4bbc024e66ac330ed347dde3d0a36ae4eb
