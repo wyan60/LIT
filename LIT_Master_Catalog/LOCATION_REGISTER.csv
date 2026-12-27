@@ -681,3 +681,12 @@ LIT-KC-K3P0-G204-DATA-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/
 LIT-KC-K3P0-G204-DATA-001,Google Drive,https://drive.google.com/file/d/1ch63IyaSQSeo9JglV6kYp5T90y2a0EEU/view,Japanese_PDF,Drive_metadata_SHA
 LIT-KC-K3P0-G204-DATA-001,Google Drive,https://drive.google.com/file/d/1ke_rRPu4QV-jZN2uimgtIsh22VX4K0VR/view,private_output_package,SHA256_18ebf533fd4a9a565d094172fc64a46b51f83d840c9de21c5908bc0b50ec26f1
 LIT-KC-K3P0-G204-DATA-001,Google Drive,https://drive.google.com/file/d/1n9FpxVs0n5l6eI2cTP7cW4JZnsaBJuMh/view,gate_results_CSV,stored
+LIT-KC-K3P0-CELL-LOCATOR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/CellLocator_v0.1/TECHNICAL_REPORT_JA.md,technical_source_access_MD,bytes_4639_sha_3ef9875431f633e8dba104841acf1424c3b86538d1d1a3f90eb8787cd0011895
+LIT-KC-K3P0-CELL-LOCATOR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/CellLocator_v0.1/TECHNICAL_REPORT_JA.html,illustrated_source_access_HTML,bytes_11238_sha_c4ec5960e579145b9c57881d8bcb569745e35db849a8e29fed4be1f745d97809
+LIT-KC-K3P0-CELL-LOCATOR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/CellLocator_v0.1/GEE_CELL_SAMPLE_PREFLIGHT_v0.1.js,read_only_GEE_asset_mask_and_cell_source_QA_script_UNEXECUTED,bytes_3920_sha_a5d29b891d3f40372b146fb31e61451b81fe31790deada068548e0c75aaf8bd1
+LIT-KC-K3P0-CELL-LOCATOR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/CellLocator_v0.1/SOURCE_ASSET_LOCATOR.csv,3source_Asset_IDs_grid_reference,GitHub_readback
+LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1hR0BkqagY93U5bc9AkQFOdi6t19qmpMW/view,illustrated_japanese_2page_pdf,bytes_6248_sha_7f7408b4b441dd1ef968791c073957c3d467a539e3abd65b5d2441079560415d
+LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1ylaFje6VLvxuahLCMGnpRktpTMmW-3TH/view,illustrated_HTML,bytes_11238_sha_c4ec5960e579145b9c57881d8bcb569745e35db849a8e29fed4be1f745d97809
+LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1QE1HAp_SgjceYCvlVEp7MuNWluhlUqG4/view,evidence_ZIP_report_JS_manifest_SHAs,bytes_19418_sha_381021c611e1c8b092c3b0eeb393e21c8dc342a8210e56ef7759f99cfa5ea24d_CRC10_PASS_SHA9_PASS
+LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/12PP7ivYXFmABE1QjQsPuPt6VXz8UCRGb/view,10_gate_matrix,GDrive_stored
+LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1e_cgoUNuV2FMhF1GOLjTwqzj8lanqt02/view,optional_GEE_QA_script_export_false,GDrive_source_3920bytes
