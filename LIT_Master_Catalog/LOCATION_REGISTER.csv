@@ -507,3 +507,7 @@ LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1n4jY_X9U4
 LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1z_v6ta5XHYlcfWMthnBx6dhlTtYgO6x4/view,Japanese_onepage_pdf,sha256_b74709db1f0ea0997e0893aef1a88aa90cc2067fbc7dca3ad96d646493032869_readback_equal
 LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/149qke54uI8lS_GQuMQsY7GEo8OpEP6gp/view,illustrated_HTML,sha256_fafcef21e46d441efd4bda6bda0461e53e212ef44ff7cfe42b3645feb09853ac_readback_equal
 LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1YILo5qXhV88lqHQBujJRy3N6xJmrVRrc/view,17table_old_new_diff_csv,created_readback_pending
+LIT-KC-PROVENANCE-G1B-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/G1B_PHASE2_ORIGINAL_ACCESS_AUDIT_20261227.md,public_source_access_report,GitHub_readback
+LIT-KC-PROVENANCE-G1B-001,Google Drive,https://drive.google.com/file/d/1d2W31IW_5G1eYvVnuzX3vJVmG35tb2sb/view,private_search_audit_and_readonly_verifier_zip,sha256_8aa980e4bf00594b4c6501d1754a4121c8fb0b59426b51bc7a9517aced2b2569_byte_equal_CRC6of6
+LIT-KC-PROVENANCE-G1B-001,Google Drive,https://drive.google.com/file/d/1Yi2HRl8oRCN8_axZV9_6aisLz6WGJJzf/view,illustrated_PDF,sha256_0af5557c40b6b2f2ccd320a37e70ffa18af0383e0e0bac60d8e81c5d62616127_byte_equal
+LIT-KC-PROVENANCE-G1B-001,Google Drive,https://drive.google.com/file/d/1-2-4ABu2GdA7AojAsRLQOs-pLcmR6_hF/view,illustrated_HTML,sha256_878ede1356edfa1e2098c33eb6e53320400812c3e4e5d1979245f8e1e81ecdb3_byte_equal
