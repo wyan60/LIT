@@ -466,3 +466,8 @@ LIT-KC-PROVENANCE-T4-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/D
 LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1thZdo3C_e1MO9ccHBV4zOKAyAKf7llZo/view,private_execution_receipt_and_tests_ZIP,sha256_ba095ecf6b8cb6321082836a6aeb75d28d2a28ae2e99226f5c1874c1072b76ba_readback_CRC_PASS
 LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1aOGxAx24u6PTMKZAas7pGHQOJgJYNpjP/view,technical_report_PDF,sha256_b3cb8d7551754dba5c0cb81b2329db99ed80cdc8738b91048b6a07fc5e712c37_readback_PASS
 LIT-KC-PROVENANCE-T4-001,Google Drive,https://drive.google.com/file/d/1LiTopoXVt9VrwwMrGhTWudLusOVC6oi1/view,technical_report_HTML,sha256_6993549929a4ccaa700c116539bb347435fba516ff04a91871a5970e46cd1076_readback_PASS
+LIT-KC-PROVENANCE-T5-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T5_PROVENANCE_BRIDGE_PUBLIC_20261227.md,public_method_and_gate,GitHub_readback_pending
+LIT-KC-PROVENANCE-T5-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T5_PROVENANCE_BRIDGE_PUBLIC_20261227.html,illustrated_public_method,GitHub_readback_pending
+LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1pj4iZuoPKnsBFMV9Bd-BYE7UY2fzerWz/view,private_detached_registry_and_code,sha256_5f6681a9f943d5341286718b0befa83c48eb73b6ecce833b0b1898b3da35f0c4_byte_equal_ZIP_CRC_PASS
+LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1jlf4E52HWsTJEXeFp57L5U52tEHqVcy4/view,one_page_technical_pdf,PDF_reencoded_distinct_SHA_text_extract_equal_no_byte_equality_claim
+LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1OmreIk2qLxXixutxY5YBXDp5oHuu9BUv/view,illustrated_HTML,sha256_bb3d8cc4d6d3d135c81dab9d35955109161ea3c8082bbbc851df48ef11b38965_byte_equal
