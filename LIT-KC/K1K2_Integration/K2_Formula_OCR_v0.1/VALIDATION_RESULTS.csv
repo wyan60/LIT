@@ -1,0 +1,17 @@
+check,result
+36 exact keys preserved,PASS
+all 12 indicators,PASS
+27 A05 + 9 A07A08,PASS
+source zip hashes measured,PASS
+code SHA measured,PASS
+7 Design03 proposed tables,PASS
+candidate-only binding,PASS
+legacy run hold,PASS
+science not approved,PASS
+EN01 upstream unverified,PASS
+EN04 CO2 null,PASS
+PR03 residual hold,PASS
+EN04 electricity vs primary distinct,PASS
+EC assumed scientific units,PASS
+no PPP,PASS
+O/C/R fields populated,PASS
