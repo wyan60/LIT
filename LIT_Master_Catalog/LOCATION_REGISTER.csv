@@ -691,3 +691,8 @@ LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1QE1HA
 LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/12PP7ivYXFmABE1QjQsPuPt6VXz8UCRGb/view,10_gate_matrix,GDrive_stored
 LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1e_cgoUNuV2FMhF1GOLjTwqzj8lanqt02/view,optional_GEE_QA_script_export_false,GDrive_source_3920bytes
 LIT-KC-K3P0-GEE-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/K3P0_GEE_LIVE_AGENT_HANDOFF_v0.1_20261227.md,read_only_GEE_Agent_handoff_spec,GitHub_document_registered
+LIT-KC-K3P0-CLOSEOUT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/Closeout_v1.0/TECHNICAL_REPORT_JA.md,public_report,readback_pass
+LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1DXwBWwAgtjKMqdSpWUO0wGbB6BcnDNKb/view,archive_zip_SHA256_1eed92f972d41077bb47c0acc38bcd24d6b0470c6791b5c32971b0957a7fd1b9,metadata_SHA_size_verified
+LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1HOhC3dbrJCK267T2sQMUlv62KBa2ZJn8/view,report_pdf_3pages,metadata_sha_verified
+LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1Dn-Gx3ZX7b-QZ9M6VS0_fuY0H72CuFVp/view,report_html,metadata_sha_verified
+LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1amkMZ8fRjyISL-sN9_V9cYgTBc1Y3kxv/view,console_audit_csv,metadata_sha_verified
