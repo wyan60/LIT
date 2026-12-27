@@ -1,0 +1,19 @@
+valid_synthetic,PASS
+missing_run_id,PASS
+missing_actor_ref,PASS
+missing_environment_sha256,PASS
+missing_code_sha256,PASS
+missing_config_sha256,PASS
+missing_input_fingerprint,PASS
+input_tamper,PASS
+legacy_mislabel,PASS
+row_missing_value_id,PASS
+row_missing_rule_id,PASS
+row_missing_run_id,PASS
+row_missing_unit,PASS
+row_missing_denominator,PASS
+wrong_run,PASS
+null_zero,PASS
+duplicate_key,PASS
+missing_output,PASS
+TESTS 18 PASS
