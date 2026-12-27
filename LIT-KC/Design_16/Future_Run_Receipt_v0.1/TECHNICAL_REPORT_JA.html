@@ -1,0 +1,63 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>@page{size:A4;margin:16mm} body{font-family:"Noto Sans CJK JP",sans-serif;color:#21364a;line-height:1.48;font-size:10.5pt}h1{font-size:20pt;color:#1e5265}h2{font-size:13pt;margin-top:17pt;color:#245b70;border-bottom:1px solid #bbcbd3}table{border-collapse:collapse;width:100%;font-size:9pt;table-layout:fixed}th,td{border-bottom:1px solid #d8e0e5;padding:5px;overflow-wrap:anywhere}th{background:#edf5f7;text-align:left}code{font-family:monospace;font-size:8.5pt;word-break:break-all}tr{break-inside:avoid}.figure{margin:12pt 0}p{margin:7pt 0}</style></head><body><h1>LIT Knowledge Core / Computation Core — 新規Runの行単位証拠契約 v0.1</h1>
+<p><strong>2026年12月27日｜設計・独立スキーマ試験｜正式運用前・研究責任者ゲート</strong></p>
+<h2>1. 目的と既存の科学的・技術的状態</h2>
+<p>旧PR01のA02 Value・Rule保存系譜、A03→A05の数値2,622行対応は確認済み。ただし元A03のRun記録には行別の実行レシートがなく、歴史的 <code>ROW_VERIFIED=0</code> を維持する。元係数SQLiteの直接SHA照合も <code>NOT_ACCESSED</code>。この新設計は<strong>旧Runを修復・後付け認証しない</strong>。将来の新規Runのみを対象とする。</p>
+<p><code>LIT_Master_Catalog/DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv</code> の IC05・IC07・IC08・IC09 と <code>GATE_REGISTER_v0.1.csv</code> の G01–G10 を拡張実装する薄い契約とする。既存Data／Knowledge／原単位DB／Computation／Viewerを置き換えない。</p>
+<h2>2. 新規Runの三段階証拠</h2><div class="figure"><svg viewBox="0 0 900 152" xmlns="http://www.w3.org/2000/svg" width="100%"><rect x="5" y="16" width="270" height="100" rx="12" fill="#e7f2f7"/><text x="140" y="48" text-anchor="middle" font-size="20">Before Run</text><text x="140" y="79" text-anchor="middle" font-size="16">Inputs / Code / Rules SHA</text><path d="M277 65 H310" stroke="#58798b" stroke-width="4"/><rect x="315" y="16" width="260" height="100" rx="12" fill="#e9f4ee"/><text x="445" y="48" text-anchor="middle" font-size="20">During / After</text><text x="445" y="79" text-anchor="middle" font-size="16">Receipt + Every Row</text><path d="M577 65 H610" stroke="#58798b" stroke-width="4"/><rect x="615" y="16" width="280" height="100" rx="12" fill="#fff0dd"/><text x="755" y="48" text-anchor="middle" font-size="20">Independent Gate</text><text x="755" y="79" text-anchor="middle" font-size="16">Readback / HOLD if missing</text></svg><p>図1　将来の新規Runに限定した三段階証拠契約。旧A05の認証ではない。</p></div>
+<p><strong>実行前（封印）</strong>：<code>run_id</code>、実行主体参照・開始日時・環境、版付きコードとconfigのSHA256、全入力ID・版・SHA256と入力fingerprint、選択した<code>value_id/value_version</code>、<code>rule_id/rule_version</code>、<code>formula_id/formula_version</code>（関数型の場合）、適用時空間単位・年・分母、候補・承認状態を固定する。</p>
+<p><strong>実行後（採録）</strong>：開始・終了時刻、終了状態、環境とツール、ログ、出力実体SHA、評価行の安定キー、各行のValue/Rule/Run参照・status・NULL reason・単位・分母、検証結果・実行失敗を保存する。後続署名を導入する場合は署名鍵・検証可能性を別契約にする。</p>
+<p><strong>検収後（証拠保存）</strong>：計算エンジンが直接生成した元の行別レシートと結果ファイルの一致を第三者が検査し、Master CatalogのScript/Run/Workflow/Computation/Asset/Location/Auditの関連レコードを更新。保存先から再取得したバイトSHAと、元の実行前指紋を照合する。これがない場合 <code>ROW_VERIFIED</code> と呼ばない。</p>
+<h2>3. 最小データ契約</h2>
+<table>
+<thead>
+<tr>
+  <th>オブジェクト</th>
+  <th>必須キーの例</th>
+  <th>独立検証条件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><code>RunRequest</code></td>
+  <td>run_id, actor_ref, code_sha256, config_sha256, input list/fingerprint, environment_sha256</td>
+  <td>実行前封印・重複禁止</td>
+</tr>
+<tr>
+  <td><code>ValueRuleSelection</code></td>
+  <td>indicator_id, value_id, value_version, rule_id, rule_version, formula_id*, temporal/spatial applicability, unit, denominator, approval</td>
+  <td>版・条件・状態を参照先と一致</td>
+</tr>
+<tr>
+  <td><code>RunReceipt</code></td>
+  <td>run_id, timestamps, engine identity, input/output SHA, status, log hashes</td>
+  <td>実行後の実体から直接作成</td>
+</tr>
+<tr>
+  <td><code>RowReceipt</code></td>
+  <td>row_key, run_id, value_id, rule_id, output_asset_id, status, value/NULL, null_reason*, unit, denominator, input_refs</td>
+  <td>キー一意・出力実体一致・適用根拠あり</td>
+</tr>
+<tr>
+  <td><code>AcceptanceDecision</code></td>
+  <td>receipt_id, reviewer, timestamp, checks, failure, decision</td>
+  <td>科学採否と技術検収を分離</td>
+</tr>
+</tbody>
+</table>
+<p><code>*</code> は該当する場合に必須。関数型原単位には説明変数の資産ID・式・パラメータ版・適用景観・時点を追加し、G2-04のNDVI中間モデルを他の最終指標式として自動採用しない。ストック・フロー、統計観測単位と評価適用単位、観測年と評価年を必ず区別する。</p>
+<h2>4. 監査状態と停止条件</h2>
+<p><code>BYTE_VERIFIED</code>（原本の同一性）、<code>STAGE_VERIFIED</code>（工程来歴）、<code>ROW_TRACE_CANDIDATE</code>（数値・参照候補）、<code>ROW_VERIFIED</code>（実行時の真正な行別対応）を別状態とする。<code>NOT_ACCESSED</code>、<code>MISMATCH</code>、<code>HOLD</code>は原因を区別する。結果一致だけで履歴的Run認証へ昇格させない。</p>
+<p>工程内のゲート：<strong>G01</strong>入力ID版・環境、<strong>G02</strong>空間・時間、<strong>G03</strong>単位と分母、<strong>G04</strong>Value/Rule/Formula参照、<strong>G05</strong>出力行主キー、<strong>G06</strong>実行前指紋、<strong>G07</strong>実行後の出力SHA、<strong>G08</strong>完全な行別レシート、<strong>G09</strong>再取得/SHA・台帳回読、<strong>G10</strong>候補と承認・本番分離。1件でも必要証拠不足なら <code>HOLD</code> または <code>NO_GO</code>。</p>
+<h2>5. 今回の検証と限界</h2>
+<p><code>receipt_validator.py</code> と <code>test_receipt.py</code> を実装し、<strong>合成fixture 18/18 PASS</strong>。正常合成Run、必須フィールドの欠落、入力fingerprint不一致、レガシー偽装、Value/Rule/Run欄欠落、NULLゼロ化、重複キー、出力未登録を拒否する。コードは<strong>簡易データ契約のpreflight</strong>であって、実行エンジンからの実レシート発行、成果バイト再読、署名、認証済み実行環境、原単位DB接続、実際のGIS計算、正式shadowは未実装・未検証。数値やIDは全て合成fixture。仕様を満たすだけで <code>ROW_VERIFIED</code> にすることは禁止。</p>
+<h2>6. 次の工程の受入計画</h2>
+<ol>
+<li>PR01に限定した<strong>新規の非本番診断Run</strong>で、実際の計算エンジンが <code>RunRequest</code> を実行前に保存し <code>RunReceipt/RowReceipt</code> を実行時に出力できるかテストする。旧A05の行とは別ID・別保存物。</li>
+<li>出力CSV/SQLiteとの2方向全行照合、成果物SHA・入力fingerprint・Value/Rule原本の実体参照、NULL reasonを検査する。</li>
+<li>欠落・改ざん・中断・誤版・異年度・不整合CRS/分母の負試験を実行する。</li>
+<li>GitHubと正式Driveの原本保全・再取得SHA・Master Catalogの該当レコードへの登録・回読を行う。</li>
+<li><strong>研究責任者検収で停止</strong>。旧A05には遡及適用せず、全36系列・正式DB・Viewer・shadow modeへの展開は別承認とする。</li>
+</ol>
+<h2>7. 設計上の判定</h2>
+<p>今回：<strong>契約設計・合成単体試験PASS / 実地Run認証HOLD / 科学正式採用HOLD / shadow NO-GO</strong>。既存A02/A03/A05、原単位DB、Knowledge Core正本、Viewerは無変更。</p>
+</body></html>
