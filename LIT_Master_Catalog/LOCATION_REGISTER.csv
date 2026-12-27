@@ -696,3 +696,9 @@ LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1DXwBWwAgtj
 LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1HOhC3dbrJCK267T2sQMUlv62KBa2ZJn8/view,report_pdf_3pages,metadata_sha_verified
 LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1Dn-Gx3ZX7b-QZ9M6VS0_fuY0H72CuFVp/view,report_html,metadata_sha_verified
 LIT-KC-K3P0-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1amkMZ8fRjyISL-sN9_V9cYgTBc1Y3kxv/view,console_audit_csv,metadata_sha_verified
+LIT-KC-K3-01-PREFLIGHT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_01/Execution_v0.1/TECHNICAL_REPORT_JA.md,public_report,readback_pass
+LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1Qf69dH8mM3jLgxA2ZhnLUSlCR8hjOBA7/view,archive_zip_SHA256_14ac52190a4f32e062b022150dcef29679c56e6fc7ff52afbbcefd6264a4ad4f,metadata_sha_size_verified
+LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1QtTnjJskhMy3SbaQNvpONSQgwEDbXfD3/view,report_pdf_3pages,metadata_sha_verified
+LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1mXkQAM12APzSvcj1g9AeGUcgZkH5YTet/view,report_html,metadata_sha_verified
+LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1kffjGMcYbG9xqKOOM2Eoj_HTFOio8OTu/view,contract_csv,metadata_sha_verified
+LIT-KC-K3-01-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1CdCM-MlU668Z_5gIEqVbMiCe_HhI6_U1/view,block_design_csv,metadata_sha_verified
