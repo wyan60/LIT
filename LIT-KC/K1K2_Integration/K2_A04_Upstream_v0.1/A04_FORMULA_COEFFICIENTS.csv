@@ -1,0 +1,5 @@
+source_role,coefficient_value,unit,year_role,provenance,status
+forest_carbon_stock,0.01463,t-C/m2,2012 reference,A02 baseline; A04 code line 29,candidate
+paddy_carbon_stock,0.007137999999999999,t-C/m2,UNRESOLVED,A02 baseline; A04 code line 29,candidate
+forest_annual_sink_legacy,-0.0003110640768922707,t-CO2/m2/year,2012 workbook,A02 baseline; A04 code line 30,candidate
+forest_annual_sink_nid,-0.00022844897807498116,t-CO2/m2/year,2024 NID reference,A02 baseline; A04 code line 30,candidate
