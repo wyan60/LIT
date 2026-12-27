@@ -531,3 +531,9 @@ LIT-KC-PROVENANCE-G4-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/D
 LIT-KC-PROVENANCE-G4-001,Google Drive,https://drive.google.com/file/d/112Kfcuu1Xi8Ef9drVhk7Jwk3oqLCdhiN/view,private_8gate_matrix_reports_readonly_verifier_ZIP,sha256_f89f509ff6a2bd36b396d9bf37725ab272fa65402c4c0e6b777255d85977d93f_readback_equal_CRC8of8
 LIT-KC-PROVENANCE-G4-001,Google Drive,https://drive.google.com/file/d/1cyZl8s1hOmt3JEVXbHIKo044nMZYzkiA/view,illustrated_PDF,sha256_0f36829df33b356d9486d88aa72e7eba59a7a4c629f446f3a2bee75b15f84feb_readback_equal
 LIT-KC-PROVENANCE-G4-001,Google Drive,https://drive.google.com/file/d/1VjbtUqbKiSCWRO6kWiFLTeIG8yfhNJK1/view,illustrated_HTML,sha256_4eb64441f4f4b2dbbc60a05e52383e80713164d3b8e650cbe1e999718b6c2f42_readback_equal
+LIT-KC-TIER0-36-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/TIER0_36_VARIANT_EVIDENCE_GATE_20261227.csv,public_36variant_lineage_status,GitHub_readback_pending
+LIT-KC-TIER0-36-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/TIER0_36_VARIANT_EVIDENCE_REVIEW_20261227.md,public_readonly_report,GitHub_readback_pending
+LIT-KC-TIER0-36-001,Google Drive,https://drive.google.com/file/d/16vurWR7CS19tc_2Hhz4ZFIgc_JAuzZ-w/view,complete_evidence_gate_package,sha256_47aabed96c7ac448e96303b75006b99117fa08afd5ad9a1a7a91f0f163c11681_readback_equal_CRC7of7
+LIT-KC-TIER0-36-001,Google Drive,https://drive.google.com/file/d/16vsjl4Im5bdhBGfoQU8giX62lpr07iNA/view,Japanese_PDF,sha256_35d3eec3f5da4933ee2861441ed7cda34f97a7e290749739c687d8cacd96b10a_readback_equal
+LIT-KC-TIER0-36-001,Google Drive,https://drive.google.com/file/d/17y8Is27wrmC0EGzZriC9AIbujyfr207i/view,illustrated_HTML,sha256_733d770a38e62cd3d8d994eb2de3c4db0e3d6c75cec303c47f68f546ce7e14dd_readback_equal
+LIT-KC-TIER0-36-001,Google Drive,https://drive.google.com/file/d/1-2IPb1GbRsttlQM2cEmwVbkTZhdEuQ1F/view,36row_CSV,sha256_cb2fd543e19f7f87745c8c01658456d48fd47579b1ed77166d90ee47ff35bc47_readback_equal
