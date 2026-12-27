@@ -599,3 +599,10 @@ LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d
 LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/1s_wDBjxiozDs95kdt6poDi3giwAVm1NW/view,illustrated_original_HTML,Drive_stored
 LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/17jZqotCKdMQiMcjwT_N0EWh7nOj7rESO/view,private_evidence_ZIP,sha256_83853053c34af15e26e8a79029e9cef284cd48027e67a5eae63c5fcc0c2f1b15
 LIT-KC-TIER1-PR01-SOURCE-ACCESS-001,Google Drive,https://drive.google.com/file/d/1ORVpB7BrMmMBCU_WAL7ehv2SUQo0evDI/view,search_ledger_CSV,sha256_027196c78b40d7f6c8a165d0bcd6a1929591aa0f59dd043111f21b730f93a86d
+LIT-KC-FUTURE-RUN-RECEIPT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Future_Run_Receipt_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,GitHub_exact_text_readback_pending
+LIT-KC-FUTURE-RUN-RECEIPT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Future_Run_Receipt_v0.1/TECHNICAL_REPORT_JA.html,illustrated_HTML,GitHub_exact_text_readback_pending
+LIT-KC-FUTURE-RUN-RECEIPT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Future_Run_Receipt_v0.1/receipt_validator.py,standalone_synthetic_contract_validator,GitHub_readback_pending
+LIT-KC-FUTURE-RUN-RECEIPT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Future_Run_Receipt_v0.1/TEST_RESULTS.csv,18_synthetic_tests,GitHub_readback_pending
+LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/1zVosrwP-W8L_HOP0HiAYfWc6yfId8hi2/view,illustrated_3page_PDF,sha256_e5701298e7147feaf64b9a29a622529ea4c339cbf1e50ae52f60c23005a0ab07
+LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/1ajLFFsq1RgrjRnnH13aIvRlGi6xIntXQ/view,illustrated_HTML,sha256_6f4657dad5506bc66b2cfd2d015205d8c14e8fc2197c1e727fb0f2e533061c82
+LIT-KC-FUTURE-RUN-RECEIPT-001,Google Drive,https://drive.google.com/file/d/12mxoHVIw-OSZX6jQaLlePKqpVxPoNK9Y/view,public_ZIP_code_report_manifest,sha256_cc6a9ae78363d2d36f1fcb5105c29ff1e1627745f1cffabf7ddca0564def9acb
