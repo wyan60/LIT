@@ -716,3 +716,8 @@ LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1mdDlE
 LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1J7kQymeO8hdkUMQIfC2vCde5Iq07CokG/view,report_pdf_2pages,metadata_sha_verified
 LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1rastzOdJT6M8rAZfzZJUOd2MqPygRYH4/view,embedded_figure_html,metadata_sha_verified
 LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1ngNLI_nRU-nrThX67FxNv2oOrAgHPffM/view,public_summary_csv,metadata_sha_verified
+LIT-KC-K3-04-AUTOCORR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04/Autocorrelation_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pass
+LIT-KC-K3-04-AUTOCORR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04/Autocorrelation_v0.1/K3_04_GEE_POPULATION_STATS_READONLY_v0.1_20261227.js,GEE_population_readonly_code_NOT_EXECUTED,readback_pass
+LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1wwFN642AXjQnIx-BnknGB5TkDF803LzV/view,archive_zip,sha256_7ab2986ffdc998e556d959dc20b5627527c9e266ae6278f5c8a8f2ee81923858
+LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1BgxcmuVLyETjmCH5VwfaRMwBF6IfoaIv/view,report_pdf_3pages,sha256_070b5b5bb126afed7cd4cbd2e98dbb20803e0c049b8fa051e2e6ae2b7e0eccfb
+LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1aHKTGwcsiW67N54sRB4auUbSK5LqRLOd/view,embedded_figure_HTML,metadata_sha_verified
