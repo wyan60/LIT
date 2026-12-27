@@ -9,7 +9,7 @@ var grid=[10,0,354260,0,-10,3919300];
 var proj=ee.Projection('EPSG:32654',grid);
 var roi=ee.Geometry.Rectangle([354260,3915280,358570,3919300],'EPSG:32654',false);
 var codes=[1,2,11,12,21,22,30,40,50,60,71,72,80,91,92];
-var valid=ae.mask().and(ae.remap(codes,codes.map(function(){return 1;}),0).eq(1)))
+var valid=ae.mask().and(ae.remap(codes,codes.map(function(){return 1;}),0).eq(1))
   .and(pc.mask().reduce(ee.Reducer.min()))
   .and(s2.normalizedDifference(['B8','B4']).mask()).unmask(0).gt(0);
 var xy=ee.Image.pixelCoordinates(proj);
