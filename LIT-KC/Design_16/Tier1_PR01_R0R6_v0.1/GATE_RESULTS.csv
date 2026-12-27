@@ -1,0 +1,8 @@
+gate,requirement,result,evidence
+R0,Original ZIP SQLite and member integrity,PASS,17MB ZIP SHA/CRC and read-only SQLite integrity verified
+R1,Row structure original primary key counts and NULL,PASS,"14,551 PR01 rows; 2,622 numeric; 11,929 NULL; unique composite key"
+R2,Historically used Value/Rule evidence,HOLD,No original row-specific IDs; stage code and source metadata are insufficient
+R3,Historical evaluation Run receipt,HOLD,"Archive code/config/integrate.log consistent, but no certified row execution identity"
+R4,Row unique joins Value Rule Run,HOLD,0 verified; 14551 rows held (including 2622 numeric)
+R5,NULL status classification,PARTIAL,"11928 NOT_APPLICABLE, 1 NO_CELLS in original; underlying causal validity not independently attested"
+R6,Evidence packaging and archive,LOCAL_PASS_EXTERNAL_PENDING,Audit CSV/MD/HTML/PDF/ZIP and manifest generated; external readback pending
