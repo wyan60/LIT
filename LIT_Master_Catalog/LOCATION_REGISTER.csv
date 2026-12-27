@@ -650,3 +650,10 @@ LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1h_FvmshG
 LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1nIL4Zz5K0gu7xcbAJYGlx_nVeufUkJXI/view,HTML_illustrated,readback_sha_pending
 LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1Xf8CT8kAWMf53sGSJ70p5XC7APoslAcG/view,36_series_CSV,sha256_7dab6302226d6ab4d287ce4c9a2d75117c36fbecfdf23e1fe21b555d442a0a68
 LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1H2OBmpB5S1mNQWeGFjpTpay2uETN0f_-/view,complete_evidence_ZIP,sha256_a629331af8e306dc836de54c1f8bc59fc1c581fb2bb6af700178f436a27459f6_CRC_PASS
+LIT-KC-K2-A04-UPSTREAM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_A04_Upstream_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,GitHub_readback_pending
+LIT-KC-K2-A04-UPSTREAM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_A04_Upstream_v0.1/TECHNICAL_REPORT_JA.html,public_diagram_HTML,GitHub_readback_pending
+LIT-KC-K2-A04-UPSTREAM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_A04_Upstream_v0.1/A04_A05_TEN_SERIES_RECONCILIATION.csv,ten_series_matching_145510_rows,public_no_private_rows
+LIT-KC-K2-A04-UPSTREAM-001,Google Drive,https://drive.google.com/file/d/19-XvQxQe5I7MeDnrR_zg7-jTcDS7cdWM/view,three_page_private_PDF_with_A04_maps,sha256_562c47a201184d9a6e38a53fe02bd5f8e85a1ec577e1b3b6622bc97e94ef3439
+LIT-KC-K2-A04-UPSTREAM-001,Google Drive,https://drive.google.com/file/d/123e6rZw6FPK9UCAWp75IxpJnRAX35DYa/view,complete_private_HTML_embedded_maps,sha256_8d6d45ac6c9e2d482db60f5217d67be93abcea4a5f67daa5db94cac46f5ffda5
+LIT-KC-K2-A04-UPSTREAM-001,Google Drive,https://drive.google.com/file/d/1P9OZ_Fej96a2RFcqUV5iZcYdzByEqEMV/view,10_series_publicable_reconciliation,Drive_raw_byte
+LIT-KC-K2-A04-UPSTREAM-001,Google Drive,https://drive.google.com/file/d/1muj-N0uOh1Hjmd8PybEKTfzL8IFF9tAd/view,complete_report_code_figures_manifest_zip,sha256_0fa6a2159426f06c9ea1aec838a7d03fcb86a47c4034316809b9ad6818eca0bf_crc_PASS
