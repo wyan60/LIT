@@ -1,0 +1,12 @@
+﻿entity_type,existing_id,source_ref,source_version,scope,observed_fields,design_use,verification,decision
+indicator,12_INDICATORS,ES-M02-A02 ZIP::workflow/inputs/indicators_snapshot.csv,A02_v0.1,ES12,item_id;coefficient_id;unit;denominator;scientific_approval,K2 indicator dictionary,PARSED_12_RECORDS_EQUAL_BYTES_DIFFER,REUSE
+coefficient_baseline,BASELINE_SNAPSHOT,ES-M02-A02 ZIP::workflow/inputs/baseline_snapshot.csv,A02_v0.1,45 baseline records expected,value_id;rule_id;value;reference_year;region,K2 value/rule evidence,SOURCE_FILE_BYTE_READ_APPROVAL_NOT_INFERRED,REUSE
+evaluation_series,36_SERIES,GitHub Design_16/TIER0_36_VARIANT_EVIDENCE_GATE_20261227.csv;Drive stored CSV,Tier0_20261227,A05_27+A07A08_9,metric_key;indicator_id;row_value_id;row_rule_id;row_evaluation_run_id,K2 exact keys,36_UNIQUE_12_INDICATOR_108_HOLD,REUSE
+formula_policy,G2-04_INDICATOR_POLICY,LIT-VALID/G2-04/G2-04_INDICATOR_SPECIFIC_TARGET_VARIABLE_POLICY_20261226.md,2026-12-26,indicator-specific,target_role;target_variable;explanatory_variable_refs,K2 semantic guardrail,GITHUB_SOURCE_READ,REUSE
+interface,DM02_IC01_IC13,LIT_Master_Catalog/DM02_Interface_Contracts_v0.1/INTERFACE_MATRIX_v0.1.csv,v0.1,DM02,IC03;IC04;IC05;IC06;IC07;IC08;IC09;IC10;IC11,K1K2 interface crosswalk,GITHUB_SOURCE_READ,REUSE
+gates,DM02_G01_G10,LIT_Master_Catalog/DM02_Interface_Contracts_v0.1/GATE_REGISTER_v0.1.csv,v0.1,DM02,G01-G10,validation scope,GITHUB_SOURCE_READ,REUSE
+model_graph,PLACE_PROGRAM_PEOPLE,Prior approved model noted in K1K2 handoff,existing research concept,semantic,precise Program definition,K1 concept candidate alignment,ORIGINAL_DEFINITION_NOT_INSPECTED,HOLD
+KC_Design03,FORMULA_REGISTRY_7TABLE,LIT-KC Design_03 / Design_15 T7,existing draft,proposed seven tables,exact DDL and field IDs,K1K2 schema mapping,ORIGINAL_DDL_NOT_DIRECTLY_REVIEWED,HOLD
+G2_04,NDVI_PC2_PC5_PC10,G2-04 indicator-specific policy,2026-12-26,AE intermediate observational model,NDVI as response;PC2;PC5;PC10,K3 future explanation-only model,POLICY_VERIFIED_NOT_EN01_CARBON_FORMULA,REUSE
+prior_run,PR01_A03_A05,GitHub Issue #54 and Tier1 audit reports,2026-12-27,PR01_Forest2024,2622 saved numeric matches;OLD ROW_VERIFIED=0,K1K2 attestation boundary,PREVIOUS_AUDIT_ONLY_NOT_REEXECUTED,REUSE
+new_run,GH50_16_PR01,GitHub Issue #55/Design17,2026-12-27,34 10m cells,34/34 local receipt checks;scientific approval HOLD,K2 future-run proof of contract,PREVIOUS_NONPRODUCTION_RUN,REUSE
