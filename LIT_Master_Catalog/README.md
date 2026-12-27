@@ -889,3 +889,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-04B B2 ABC代表地区の境界感度（2026-12-28）
 新資産 `LIT-KC-K3-04B-B2-001`：既存C11 ABC代表地区の原境界と内側50/100mを比較し、K3-01限定1440セルでNDVI/PC2/PC5/PC10の8近傍Moran Iを再計算。PC5はC南部谷戸0.531→0.492→0.499、B北東部台地0.053→−0.012→−0.013、A西部台地0.175→0.215→0.166。CとBの探索的差は維持、ただし地区間正式差・地形因果はHOLD。内側100m時の標本はA134/B69/C77。原境界・DB・Viewerは無変更。[GitHub監査](../LIT-KC/K3_04B/B2_Boundary_Sensitivity_v0.1/TECHNICAL_REPORT_JA.md)、[Drive PDF](https://drive.google.com/file/d/1M8joVJIdrvYkxBY0Q_aN1H8uLJWJwUL7/view)、[Private ZIP](https://drive.google.com/file/d/1OyhNnslNBBzUQXQPZ497_gF5JSoHRW5n/view)（443988 bytes, SHA256 `3041b5074f74277122a410b3e795c942162479501b6a15680cc4e22632fa25b7`）。研究責任者ゲート停止、B3客観的全域地形区分は未着手。
+
+## K3-05 NDVI–AE-PCA–C11地形の多尺度相関：実行準備（2026-12-28）
+資産 `LIT-KC-K3-05-PREFLIGHT-001`。研究責任者がABC探索の結論を受け新規B3分類を保留し、既存C11地形32変数アセットと2017年NDVI・PC2/5/10を10m共通格子で直接相関検証する方針を承認。全域・NDVI0.4–0.6条件の2水準、44組（PCA/NDVI×地形11）+6組（NDVI/PC相互）=100行Pearson集計を行うGEE v0.2を用意。**JavaScript構文PASS・実GEE実行未済・相関数値HOLD**。個別セルのExportなし。[GitHub実行コード](../LIT-KC/K3_05/K3_05_GEE_NDVI_AEPCA_TERRAIN_CORR_v0.2.js)、[実行記録](../LIT-KC/K3_05/K3_05_EXECUTION_PROTOCOL_v0.1_20261228.md)、[Drive JS v0.2](https://drive.google.com/file/d/1qdT337NEUHNUXBhuTuytVrjEI3NZ2avV/view)。科学的Formulaの採用・旧KC/原単位DB/Viewer改変はHOLD。
