@@ -721,3 +721,7 @@ LIT-KC-K3-04-AUTOCORR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/
 LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1wwFN642AXjQnIx-BnknGB5TkDF803LzV/view,archive_zip,sha256_7ab2986ffdc998e556d959dc20b5627527c9e266ae6278f5c8a8f2ee81923858
 LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1BgxcmuVLyETjmCH5VwfaRMwBF6IfoaIv/view,report_pdf_3pages,sha256_070b5b5bb126afed7cd4cbd2e98dbb20803e0c049b8fa051e2e6ae2b7e0eccfb
 LIT-KC-K3-04-AUTOCORR-001,GoogleDrive,https://drive.google.com/file/d/1aHKTGwcsiW67N54sRB4auUbSK5LqRLOd/view,embedded_figure_HTML,metadata_sha_verified
+LIT-KC-K3-04B-B1-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04B/B1_ABC_Exploratory_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pass
+LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1UVgKRaRMnRWbm0GZEzFqpon8hILyLQxQ/view,private_zip_SHA256_c8a52771760aba3deeccfa47b1fc32a685287e0048a895e4a51e7afa9abdda43,metadata_sha_size_verified
+LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1oG1ANVTGoyu4SmwEmtiZrTHLdfTKR0lJ/view,report_pdf,metadata_sha_verified
+LIT-KC-K3-04B-B1-001,GoogleDrive,https://drive.google.com/file/d/1fSZTayVQUv-x9ZqkjnTAYSyIR-MeUOjB/view,inline_figures_html,metadata_sha_verified
