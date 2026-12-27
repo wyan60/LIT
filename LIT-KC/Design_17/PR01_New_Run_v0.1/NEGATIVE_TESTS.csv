@@ -1,0 +1,17 @@
+test,outcome,detected_checks
+pre_run_seal_altered,PASS,pre_run_seal;run_identity
+input_sha_incorrect,PASS,fingerprint;pre_run_seal;source_identity
+wrong_reference_year,PASS,config_sha;temporal_versions
+wrong_crs,PASS,config_sha;crs_resolution
+wrong_denominator,PASS,config_sha;receipt_units_approval;units_denominator
+non_candidate_promotion,PASS,config_sha;no_promotion
+wrong_rule_id,PASS,config_sha;receipt_value_rule;value_rule_ref
+new_run_mislabeled_legacy,PASS,run_identity
+output_sha_tamper,PASS,output_sha
+missing_one_row,PASS,bidirectional_complete;output_sha;row_count;summary_aggregate
+missing_receipt,PASS,receipt_full_coverage;receipts_sha;row_count;summary_aggregate
+duplicate_row,PASS,duplicate_key;output_sha;row_count;summary_aggregate
+tampered_output_numeric,PASS,output_sha;row_value
+falsified_run_actor,PASS,run_identity
+config_fingerprint_modified,PASS,config_sha
+NULL_changed_to_zero,PASS,output_sha;receipt_content;row_status;row_value
