@@ -23,8 +23,8 @@ var maskedOne=ee.Image.constant(1).rename('one').updateMask(valid);
 var args={geometry:roi,crs:'EPSG:32654',crsTransform:grid,maxPixels:1e8,tileScale:8};
 var nAll=maskedOne.reduceRegion(Object.assign({reducer:ee.Reducer.count()},args)).get('one');
 var unique=maskedId.reduceRegion(Object.assign({reducer:ee.Reducer.countDistinct()},args)).get('grid_id');
-var nOut=maskedOne.updateMask(inBounds.not()).reduceRegion(
-    Object.assign({reducer:ee.Reducer.count()},args)).get('one');
+var nOut=maskedOne.multiply(inBounds.not()).rename('bad').reduceRegion(
+    Object.assign({reducer:ee.Reducer.sum().unweighted()},args)).get('bad');
 var minmax=ee.Image.cat([row,col,id]).updateMask(valid).reduceRegion(
     Object.assign({reducer:ee.Reducer.minMax()},args));
 print('valid_pixel_count_EXPECT_167245',nAll);
