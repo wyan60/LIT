@@ -563,3 +563,12 @@ LIT-KC-TIER1-PR01-PREFLIGHT-001,Google Drive,https://drive.google.com/file/d/1Ps
 LIT-KC-TIER1-PR01-PREFLIGHT-001,Google Drive,https://drive.google.com/file/d/1gxNACj4X4gXFIL5xK3rqOCyMZWFdkGeg/view,gate_CSV,sha256_08c80aad06b6f48b54bf0d62ac2b30f517e155c9d3f2d0fcdcb50d08ce636444_329bytes
 LIT-KC-TIER1-PR01-PREFLIGHT-001,Google Drive,https://drive.google.com/file/d/1JfEuQdSDXCR72nkez0y6WC_OhmmhesDY/view,preflight_ZIP_4_members,sha256_24fcfdeb35f46c811e87f32bf94d3fe07554deb44fd6a8f666c43d454e6c3618_10638bytes
 LIT-KC-TIER1-PR01-PREFLIGHT-001,Google Drive,https://drive.google.com/file/d/1Lv4LCBMI9oIM8ZRrzWzgI41RoXygyh4X/view,SHA256_manifest_json,sha256_7d7914b174fff8d082b03239ad7c02a79776fa5db754503dd0e21d3e3c934f79
+LIT-KC-TIER1-PR01-R0R6-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_R0R6_v0.1/TECHNICAL_REPORT_JA.md,public_technical_MD,raw_4303bytes_readback
+LIT-KC-TIER1-PR01-R0R6-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_R0R6_v0.1/TECHNICAL_REPORT_JA.html,public_illustrated_HTML,raw_3661bytes_readback
+LIT-KC-TIER1-PR01-R0R6-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_R0R6_v0.1/GATE_RESULTS.csv,public_gate_csv,github_readback_pending
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1HbimGBUqXF1GRIpKVCnlQZipsoRtGTx-/view,technical_pdf_2pages,sha_0ca8b05dd1727fa2e21aa978f76576b0b40b84d5c8621807a5a9214ed9da4342
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1RIcMTuEirCLmrApV_O3eLl9ul3wkGnXx/view,technical_HTML,sha_39f968e20b27344655ca87e832504b9207436be47c81515ba73fa3f9987a4daf
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1c72Jxm0grZC314HTDDvVm0y6R6pBT4ok/view,private_evidence_ZIP_8members,sha_316505f24bef9b52d2515bfec9fe2680fffb1f8922a0f656d9012a5c5ed84e32
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1nRXTB5tGj4izK5FNtr4iPc9M7XLEEWlB/view,PRIVATE_14551_original_rows_and_HOLD,sha_ccb3cb234e3c22f572cd8201c51970f8221195ce4cab1c151a61bb6cd5a692cc
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1zv3ICZCqTnUC_Vhfo4y7VI5KQM2IjjIa/view,gate_results_csv,sha_38554917670499fbef9164922669f80547545b4415a48e0d040cc339f42a6b07
+LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1WosERRnRzudWa-FXxOELPFnxuE-boDXG/view,audit_result_json,sha_80c7855f5d06663c1e8c90e0ff2dd2bb8b14865bd01a9c2dbabc0223695a2cf6
