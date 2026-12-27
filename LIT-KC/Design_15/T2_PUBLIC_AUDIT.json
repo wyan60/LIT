@@ -1,0 +1,19 @@
+{
+  "stage": "T2",
+  "date": "2026-12-27",
+  "a05": {
+    "metrics": 27,
+    "units": 14551,
+    "values": 392877,
+    "numeric": 103352,
+    "null": 289525,
+    "quick_check": "ok",
+    "foreign_key_errors": 0,
+    "scientific_approval": "NOT_APPROVED",
+    "value_rule_set_run_columns_present": false
+  },
+  "mac_original_coefficient_db": "NOT_ACCESSED",
+  "row_lineage": "HOLD",
+  "g2_04": "NDVI intermediary model only",
+  "changes_to_originals": false
+}
