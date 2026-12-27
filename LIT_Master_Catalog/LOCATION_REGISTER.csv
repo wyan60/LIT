@@ -690,3 +690,4 @@ LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1ylaFj
 LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1QE1HAp_SgjceYCvlVEp7MuNWluhlUqG4/view,evidence_ZIP_report_JS_manifest_SHAs,bytes_19418_sha_381021c611e1c8b092c3b0eeb393e21c8dc342a8210e56ef7759f99cfa5ea24d_CRC10_PASS_SHA9_PASS
 LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/12PP7ivYXFmABE1QjQsPuPt6VXz8UCRGb/view,10_gate_matrix,GDrive_stored
 LIT-KC-K3P0-CELL-LOCATOR-001,Google Drive,https://drive.google.com/file/d/1e_cgoUNuV2FMhF1GOLjTwqzj8lanqt02/view,optional_GEE_QA_script_export_false,GDrive_source_3920bytes
+LIT-KC-K3P0-GEE-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3P0/K3P0_GEE_LIVE_AGENT_HANDOFF_v0.1_20261227.md,read_only_GEE_Agent_handoff_spec,GitHub_document_registered
