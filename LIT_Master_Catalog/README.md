@@ -871,3 +871,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-01 設計・合成技術検査（2026-12-27）
 新資産 `LIT-KC-K3-01-PREFLIGHT-001` v0.1。K3-P0（35 ROI差・131 H27マスク差・167245格子ID）の既往証拠をREUSEし、10mセルの15項目研究データ契約、100/250/500m空間ブロックCV候補、16/16の**合成格子構造試験PASS**を実施。GEE独立認証接続なし・全件セルExport未承認につき実データ抽出・fold実割当・CVモデルfit **NOT_STARTED/HOLD**。科学的採用・正式DB/Viewer/shadowはNO-GO。[技術報告](../LIT-KC/K3_01/Execution_v0.1/TECHNICAL_REPORT_JA.md)・[Drive PDF](https://drive.google.com/file/d/1QtTnjJskhMy3SbaQNvpONSQgwEDbXfD3/view)・[完全ZIP](https://drive.google.com/file/d/1Qf69dH8mM3jLgxA2ZhnLUSlCR8hjOBA7/view) (35964 bytes, SHA256 `14ac52190a4f32e062b022150dcef29679c56e6fc7ff52afbbcefd6264a4ad4f`)。研究責任者ゲート停止。
+
+## K3-01 限定GEE実CSV監査（2026-12-27）
+`LIT-KC-K3-01-EXPORT-AUDIT-001`：ユーザー提出の実CSV（641178 bytes、SHA256 `b4f9c13ed6766c9e06a89cd3bfb0923dd7521a0d0e19260fb8dc53a1893d81c1`）は1444行19列、grid/座標・欠損・値域技術PASS。ただし固有格子ID1440件で同一行4組の重複を検出。原本CSVは不変、1440件派生を非公開Driveへ保存。現実のGEE Taskログと標本代表性・空間CV・科学採用はHOLD。[監査MD](../LIT-KC/K3_01/Export_Audit_v0.1/TECHNICAL_AUDIT_JA.md)、[Private監査ZIP](https://drive.google.com/file/d/1V_ylyRm8Eo4Gxbq6KFu6zWj4RTAn30A1/view)（SHA `7cadb93307d4ab9c94ef113541600df5c1d8b08269fbe41b96f2231e6b032357`）。
