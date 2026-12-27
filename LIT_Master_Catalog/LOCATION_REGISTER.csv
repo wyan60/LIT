@@ -706,3 +706,8 @@ LIT-KC-K3-01-EXPORT-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT
 LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1V_ylyRm8Eo4Gxbq6KFu6zWj4RTAn30A1/view,PRIVATE_AUDIT_ZIP,sha256_7cadb93307d4ab9c94ef113541600df5c1d8b08269fbe41b96f2231e6b032357
 LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1gYTl_M7Cs7k518Duh9XfytRTMRbKpaQ4/view,PRIVATE_DERIVED_1440_ROWS,sha256_a866575a509a328c819b8b5ec0b1178d618cd6519678df5c19730932714d75a1
 LIT-KC-K3-01-EXPORT-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1sBTJMcpC2L0NpXaKaYjhKcx5StGIwpKo/view,PRIVATE_AUDIT_JSON,metadata_sha_verified
+LIT-KC-K3-02-SPATIAL-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_02/Spatial_Audit_v0.1/TECHNICAL_REPORT_JA.md,public_aggregate_report,readback_pass
+LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1xl5fjR3FmrP7Y4uhCy8QkYw5jVupkxKx/view,PRIVATE_complete_zip,sha256_ca14f0152e49155138e4c0d4c2ed8d64fbca548cbff485e4afc30e733aa95203
+LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/18m3FtLSu1xZgpUdrxJZ2NBZ0a6vnvEWj/view,report_pdf_3pages,metadata_sha_verified
+LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1vyAkgxl6eD-QGvG4M6uLSQnFN-nekLI3/view,embedded_figures_html,metadata_sha_verified
+LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/19qmOmHWbPNTHd8KI3KTUDcbW-OIdWFU3/view,results_json,metadata_sha_verified
