@@ -618,3 +618,13 @@ LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1az60Z9pCu
 LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/155M6n6cuG_MXZr61FnZiE4q5AppY_MKk/view,post_run_receipt,SHA256_18bd825551385798f47af654c66edcd253195ecdd2dc166d981eff2fbf12c005
 LIT-KC-K1K2-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K1K2_AGENT_HANDOFF_v0.1_20261227.md,agent_handoff_work_contract,GitHub_readback_pending
 LIT-KC-K1K2-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/issues/56,agent_task_acceptance_issue,Issue_created
+LIT-KC-K1K2-INTEGRATED-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Agent_v0.1/TECHNICAL_REPORT_JA.md,public_agent_report,GitHub_readback
+LIT-KC-K1K2-INTEGRATED-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Agent_v0.1/TECHNICAL_REPORT_JA.html,illustrated_HTML,GitHub_readback
+LIT-KC-K1K2-INTEGRATED-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Agent_v0.1/K2_36_SERIES_MODEL_MATRIX.csv,36series_provisional_contract,GitHub_readback
+LIT-KC-K1K2-INTEGRATED-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Agent_v0.1/K1_CONCEPT_RELATION_CROSSWALK.csv,19_candidate_concepts,GitHub_readback
+LIT-KC-K1K2-INTEGRATED-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/Agent_v0.1/SEMANTIC_CONTEXT_ADDENDUM_v0.1.1.md,PPP_prior_acceptance_and_KC_schema_evidence_addendum,GitHub_readback
+LIT-KC-K1K2-INTEGRATED-001,Google Drive,https://drive.google.com/file/d/1B7GWJKA6KKD2nImXod1vJTSvqoMi025D/view,technical_PDF_3pages,sha256_d202a6794bc29b36ce7e1ff7cf790561016ff4ca7c96359760f18c042ece32d7
+LIT-KC-K1K2-INTEGRATED-001,Google Drive,https://drive.google.com/file/d/1BvdaRf_TfDZt6MHy3eg_dd7Jz-57vmkC/view,illustrated_HTML,sha256_ae45a66770aa53dc6ad6c3cb3b91a1a566943369cbee2082d93bb65853999c52
+LIT-KC-K1K2-INTEGRATED-001,Google Drive,https://drive.google.com/file/d/1XErW_CdHPQf8fi-03R1ywL1sxGp9aMbS/view,private_36series_matrix,sha256_d8e4c608ce5f605e139e289e5b0569fdfa14633685bd9245761561df374a1068
+LIT-KC-K1K2-INTEGRATED-001,Google Drive,https://drive.google.com/file/d/1fn2ne6wivT9D3uikbzYKhHouZ_Gm87f5/view,complete_v0.1_package,sha256_2161b0cdfc3fa2b18002dd692dc315a84fa539b979fae5988e97dc1417977726_crc12_PASS
+LIT-KC-K1K2-INTEGRATED-001,Google Drive,https://drive.google.com/file/d/1y9OjXCWzSQVfkReGQQNoSTE9CS7eXjoJ/view,PPP_and_Design03_evidence_addendum_v0.1.1,sha256_60b3f9b341aacc8940913819ed2262f60bad74382bd021cfb6771955bbb997e0
