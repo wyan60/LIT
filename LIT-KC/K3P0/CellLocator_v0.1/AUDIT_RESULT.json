@@ -1,0 +1,47 @@
+{
+  "asset_id": "LIT-KC-K3P0-CELL-LOCATOR-001",
+  "date": "2026-12-27",
+  "status": "GEE_SOURCE_ID_LOCATED_LIVE_RASTER_NOT_ACCESSED",
+  "S06_grid": {
+    "crs": "EPSG:32654",
+    "transform": [
+      10,
+      0,
+      354260,
+      0,
+      -10,
+      3919300
+    ],
+    "bounds": [
+      354260,
+      3915280,
+      358570,
+      3919300
+    ],
+    "width": 431,
+    "height": 402,
+    "nominal_cells": 173262,
+    "documented_class_valid": 167245,
+    "id_formula": "row*431+col"
+  },
+  "sources": [
+    "projects/japan-landscape/assets/LIT-P1-03e_Fujisawa_Landscape_5_10_15_10m_v01",
+    "projects/japan-landscape/assets/C10_Fujisawa_AE2017_PCA15_LocalFit",
+    "projects/japan-landscape/assets/C10_Fujisawa_S2_2017_L1C_Median10B"
+  ],
+  "prior_csv_counts": {
+    "S06": 167245,
+    "S03": 167210,
+    "S04": 167114
+  },
+  "hypotheses": [
+    "S03 PC1-15 vs S06 PC2/5/10 masks may explain difference 35",
+    "H27 valid mask vs S06 mask may explain difference 131"
+  ],
+  "real_data_verified": false,
+  "pixel_sampling_executed": false,
+  "model_refit": false,
+  "spatial_cv": "HOLD",
+  "science_approval": "HOLD",
+  "database_viewer_unchanged": true
+}
