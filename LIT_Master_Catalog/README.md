@@ -874,3 +874,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-01 限定GEE実CSV監査（2026-12-27）
 `LIT-KC-K3-01-EXPORT-AUDIT-001`：ユーザー提出の実CSV（641178 bytes、SHA256 `b4f9c13ed6766c9e06a89cd3bfb0923dd7521a0d0e19260fb8dc53a1893d81c1`）は1444行19列、grid/座標・欠損・値域技術PASS。ただし固有格子ID1440件で同一行4組の重複を検出。原本CSVは不変、1440件派生を非公開Driveへ保存。現実のGEE Taskログと標本代表性・空間CV・科学採用はHOLD。[監査MD](../LIT-KC/K3_01/Export_Audit_v0.1/TECHNICAL_AUDIT_JA.md)、[Private監査ZIP](https://drive.google.com/file/d/1V_ylyRm8Eo4Gxbq6KFu6zWj4RTAn30A1/view)（SHA `7cadb93307d4ab9c94ef113541600df5c1d8b08269fbe41b96f2231e6b032357`）。
+
+## K3-02 1,440セル空間分布・CV事前監査（2026-12-27）
+資産 `LIT-KC-K3-02-SPATIAL-AUDIT-001`。K3-01の重複除外Private 1440セルから、景観15区分および100/250/500m空間ブロックの5fold割当可能性を監査。100m 968占有ブロック（単独617）、250m 280（単独14）、500m 72（単独0）。3案とも全foldに15景観が出現。**250mは比較中心候補**、100m/500m感度試験。100m bufferは抽出サンプル点のみの感度で空間独立性や全母集団の代表性は未検証。CV fit/係数・科学的採用/正式DB・Viewer・shadow NO-GO。[公開報告](../LIT-KC/K3_02/Spatial_Audit_v0.1/TECHNICAL_REPORT_JA.md)、[図版PDF](https://drive.google.com/file/d/18m3FtLSu1xZgpUdrxJZ2NBZ0a6vnvEWj/view)、[Private ZIP](https://drive.google.com/file/d/1xl5fjR3FmrP7Y4uhCy8QkYw5jVupkxKx/view) SHA256 `ca14f0152e49155138e4c0d4c2ed8d64fbca548cbff485e4afc30e733aa95203`。研究責任者ゲート停止。
