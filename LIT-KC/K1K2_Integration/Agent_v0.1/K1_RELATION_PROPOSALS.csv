@@ -1,0 +1,12 @@
+﻿source_class,relation,target_class,edge_constraints,verification,semantic_approval
+SpatialUnit,classified_as,LandscapeClass,classification_version;source_ref,PROPOSED_REFERENCE_BINDING,HOLD
+Facility,located_in,SpatialUnit,time;geometry_ref,PROPOSED_NOT_IMPLEMENTED,HOLD
+Observation,observed_at,SpatialUnit,observation_year;observed_unit,PROPOSED_NOT_IMPLEMENTED,HOLD
+Result,evaluated_by,Indicator,metric_key;unit;denominator,EXISTING_KEY_BINDING,HOLD
+Result,uses_value,Value,value_id;value_version;applicability,OLD_A05_ROW_HOLD,HOLD
+Result,uses_rule,Rule,rule_id;version;formula_ref,OLD_A05_ROW_HOLD,HOLD
+Result,produced_by_run,ExecutionRun,run_id;code_sha;input_sha;row_receipt,OLD_A05_ROW_HOLD,HOLD
+Claim,supported_by,Evidence,evidence_id;method;independence,PROPOSED,HOLD
+Decision,validated_for_purpose,Claim,purpose;scope;confidence;conditions,PROPOSED,HOLD
+Program,operates_in,Place,program_definition;time,CONCEPT_REVIEW_HOLD,HOLD
+Result,explained_by,Claim,model_id;validation_status,PROPOSED,HOLD
