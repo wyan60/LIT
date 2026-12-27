@@ -877,3 +877,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-02 1,440セル空間分布・CV事前監査（2026-12-27）
 資産 `LIT-KC-K3-02-SPATIAL-AUDIT-001`。K3-01の重複除外Private 1440セルから、景観15区分および100/250/500m空間ブロックの5fold割当可能性を監査。100m 968占有ブロック（単独617）、250m 280（単独14）、500m 72（単独0）。3案とも全foldに15景観が出現。**250mは比較中心候補**、100m/500m感度試験。100m bufferは抽出サンプル点のみの感度で空間独立性や全母集団の代表性は未検証。CV fit/係数・科学的採用/正式DB・Viewer・shadow NO-GO。[公開報告](../LIT-KC/K3_02/Spatial_Audit_v0.1/TECHNICAL_REPORT_JA.md)、[図版PDF](https://drive.google.com/file/d/18m3FtLSu1xZgpUdrxJZ2NBZ0a6vnvEWj/view)、[Private ZIP](https://drive.google.com/file/d/1xl5fjR3FmrP7Y4uhCy8QkYw5jVupkxKx/view) SHA256 `ca14f0152e49155138e4c0d4c2ed8d64fbca548cbff485e4afc30e733aa95203`。研究責任者ゲート停止。
+
+## K3-03 空間CV距離分離検収（2026-12-27）
+資産 `LIT-KC-K3-03-INDEPENDENCE-001`：K3-02私有1,440セルの決定論的5foldにおいて100/250/500m block分割の未緩衝最近接距離は最小14.14m、100m以内に他fold学習セルを持つ検証点は各1067/582/295。**ブロック分割単独では空間独立ではない**。100m Chebyshev buffer適用で最短距離110m、学習15景観区分維持（250mなら各fold958–988件）。250mは中心の比較候補。空間自己相関・母集団代表性・CVモデル精度は未検証、K3推定/K4/Viewer/ShadowはHOLD。[公開監査MD](../LIT-KC/K3_03/Independence_v0.1/TECHNICAL_REPORT_JA.md)、[図版PDF](https://drive.google.com/file/d/1J7kQymeO8hdkUMQIfC2vCde5Iq07CokG/view)、[Private SHA ZIP](https://drive.google.com/file/d/1mdDlEQOw99dgVvj-wv8vprdOh9tRHpwA/view) SHA256 `017a2d23d841ec21f1cdd7d9b761b2ac364771017080ca956ae9b80e466fb26c`。研究責任者判断ゲート停止。
