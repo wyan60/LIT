@@ -1,0 +1,17 @@
+﻿test_id,test_name,status
+P01,36 source rows unchanged,PASS
+P02,12 indicator families,PASS
+P03,19 concepts,PASS
+P04,16 current ES concept candidates,PASS
+P05,3 PPP concepts deferred,PASS
+P06,11 candidate relations,PASS
+P07,10 current ES relations,PASS
+P08,1 future nexus relation,PASS
+P09,10 existing open decisions,PASS
+P10,108 legacy ids remain unresolved,PASS
+P11,36 legacy evaluation years unresolved,PASS
+P12,all 12 indicators scientific hold,PASS
+P13,NDVI intermediate pilot not final carbon,PASS
+P14,no K3 fitting authorized,PASS
+P15,PR03 nonfacility remains hold,PASS
+P16,K4 remains excluded,PASS
