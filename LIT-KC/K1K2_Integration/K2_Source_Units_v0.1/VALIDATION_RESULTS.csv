@@ -1,0 +1,16 @@
+test,result
+36_exact_original_keys,PASS
+36_unique,PASS
+12_indicator_ids,PASS
+A05_27,PASS
+A07_A08_9,PASS
+A05_meta_all_distinct_consistent,PASS
+A05_rows_392877,PASS
+A07_two_outputs,PASS
+A08_seven_including_residual_hold,PASS
+A08_emitted_columns_six,PASS
+no_legacy_row_approval,PASS
+all_scientific_not_approved,PASS
+no_null_as_zero,PASS
+A05_unapproved_price_labels_preserved,PASS
+EN04_variant_units_distinct,PASS
