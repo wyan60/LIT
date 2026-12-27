@@ -1,0 +1,14 @@
+﻿check,status,scope,evidence
+36 exact original metric keys,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+12 indicators,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+27 original A05,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+9 original A07/A08,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+No old row ID promotion,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+Original science unchanged,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+Coefficient unit exact catalog lookup,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+Coefficient denominator exact catalog lookup,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+All model candidates flagged proposed,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+Output units do not silently inherit coefficient units,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+No NDVI as final carbon formula,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+K1 classes uniquely named,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
+Place Program People director gate,PASS,STRUCTURAL_SOURCE_BASED,A02 indicator snapshot + Tier0 36 + policy
