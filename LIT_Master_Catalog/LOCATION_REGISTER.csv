@@ -572,3 +572,10 @@ LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1c72Jxm0
 LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1nRXTB5tGj4izK5FNtr4iPc9M7XLEEWlB/view,PRIVATE_14551_original_rows_and_HOLD,sha_ccb3cb234e3c22f572cd8201c51970f8221195ce4cab1c151a61bb6cd5a692cc
 LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1zv3ICZCqTnUC_Vhfo4y7VI5KQM2IjjIa/view,gate_results_csv,sha_38554917670499fbef9164922669f80547545b4415a48e0d040cc339f42a6b07
 LIT-KC-TIER1-PR01-R0R6-001,Google Drive,https://drive.google.com/file/d/1WosERRnRzudWa-FXxOELPFnxuE-boDXG/view,audit_result_json,sha_80c7855f5d06663c1e8c90e0ff2dd2bb8b14865bd01a9c2dbabc0223695a2cf6
+LIT-KC-TIER1-A03-A05-PR01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_A03_A05_PR01_v0.1/TECHNICAL_REPORT_JA.md,public_research_report,stored_readback
+LIT-KC-TIER1-A03-A05-PR01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_A03_A05_PR01_v0.1/TECHNICAL_REPORT_JA.html,public_illustrated_HTML,stored_readback
+LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1yJZd9USMVayVNoy2msmpS5FdjMIj3BnK/view,technical_PDF,sha256_58aef383656b1177155d8fed256712a3eb8a309adef2e721c0a44d03828e8f3c
+LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/12l_wKxApCcm1c6dZj1wvQKib7_HmcqcL/view,technical_illustrated_HTML,sha256_d8f65c14f37a586f0c897be6d490fd4689bd22add2e3688dc0dbd97720c4fe7c
+LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1wTOvxGxWgQYT2nXYgJ73KR2TIc7_Rd9g/view,private_evidence_zip,sha256_44ab1e9b090599af45f4cd6c021cc08c09f73f622c4fcfbf2e1a518074850a21
+LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1EhWzKcDWJ0XMxHgUvaWlZT5k_6g5kt_0/view,private_2622_row_match_CSV,sha256_640be78797a9086836c8599ac95090ed3e2efd54d3bef923a00420e694d65f0d
+LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1-pl4NjCHplb5Ba-r2DQhz-aiRXIHXqI5/view,public_summary_CSV,sha256_f93ba73457b2920c536c59da219e61f9646daffadb3ad25334f94bd466a2f4c9
