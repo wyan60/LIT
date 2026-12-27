@@ -1,0 +1,9 @@
+level,source,evidence,verification,limits
+original data,A02 ZIP,baseline snapshot SHA e830b5b8f327fd62bf990e4ed9bf1c19b1c759323de40be869b94cd5ddc95462,BYTE_VERIFIED,A02 baseline is captured snapshot not independently approved regional applicability
+value,A02 baseline_snapshot.csv,Value ID VAL-11808141b5e4b03e3991803205efee8cf9da0b230a29bcdd652c4a4107ad1843,RECORD_VERIFIED,status candidate; geographic applicability not scientifically accepted
+rule,A02 baseline_snapshot.csv,RULE-PR-TIMBER-KANAGAWA-V01,RULE_REFERENCE_VERIFIED,Rule definition/version execution receipt not independently evidenced
+configuration,A03 workflow/config.json,"PR01 single Value ID, year 2024",CONFIG_VERIFIED,not row-level execution attestation
+code,A03 workflow/evaluate_productivity.py,dictionary lookup and PR-01 scalar; area*coef,CODE_VERIFIED,"code is retained implementation, not signed historical execution proof"
+output,A03 scenario_summary_PRIVATE.csv,eligible_m2 1598879.877789447; JPY/year 169372.86840989903,ARITHMETIC_MATCH,not independent external science
+A03 to A05,previous Tier1 audit,2622/2622 numeric rows and areas,ROW_TRACE_CANDIDATE,historical ROW_VERIFIED 0
+run,A03 RUN_MANIFEST.json,scripts/exit/log references,STAGE_LOG_VERIFIED,no unique old execution receipt bound to each output row
