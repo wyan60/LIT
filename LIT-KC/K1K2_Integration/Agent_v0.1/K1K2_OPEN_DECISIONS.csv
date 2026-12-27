@@ -1,0 +1,9 @@
+﻿decision_id,question,evidence_gap,status,decision_owner,next_gate
+K1-01,Program meaning in Place-Program-People,Original research definition was not found in inspected assets,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K1-02,Knowledge Graph edge semantics vs current SQL schemas,Need original Design03/T7 DDL and existing ID constraints,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K2-01,"36 metrics result unit, denominator and explicit output definitions","Indicator catalog defines COEFFICIENT units, not every evaluation variant output",HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K2-02,"Per-series observation and evaluation year, spatial observation/application units",No individual original-run record for all 36 series in inspected sources,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K2-03,Which target variables are true final coefficients vs intermediates,G2-04 principle accepted; indicator-specific scientific decision is pending,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K2-04,Old A05 row Value/Rule/Run attestation,36 series remain HOLD; PR01 2622 only trace candidates,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K3-01,Landscape-dependent formula families and explanatory variables,No new model coefficients to be estimated at K1-K2 stage,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
+K4-01,Viewer Knowledge/Claim explanation binding,G3 Viewer frozen; only future interface contract now,HOLD,RESEARCH_DIRECTOR,K1K2_DIRECTOR_GATE
