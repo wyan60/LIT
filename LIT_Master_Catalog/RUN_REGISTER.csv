@@ -195,3 +195,4 @@ LIT-P3-R07-P1-R-REPLAY,LIT-P3-R07-P1-S-BUILD,0.1,Private Library:/LIT_R07_Privat
 LIT-R07-P11-R01,LIT-R07-P11-S01,0.1,/LIT_R07_Private/Prototypes/LIT-P3-R07-P11-001_v0.1_20261224_PRIVATE.zip::RUN_MANIFEST_P11.json,R07-P11,0,real_A02_python12_post200_node6_pass_mac_gui_hold
 LIT-R07-UX01-R01,LIT-R07-UX01-S03,0.1,/LIT_R07_Private/Prototypes/LIT-P3-R07-UX01-001_v0.1_20261224_PRIVATE.zip::VALIDATION_UX01.json,R07-UX01,0,node_and_JS_syntax_22_commands_PASS_GUI_HOLD
 RUN-NEW-PR01-GH50-16-20261227-01,LIT-KC-PR01-REAL-RUN-S01,0.1,https://drive.google.com/file/d/155M6n6cuG_MXZr61FnZiE4q5AppY_MKk/view,KC-PR01-NEW,0,34of34_rowlinks_16of16_negative_tests_pass_external_actor_attestation_hold
+RUN-K1K2-CONSOLIDATION-002-20261227,LIT-KC-K1K2-CONSOLIDATE-S01,0.2,https://drive.google.com/file/d/1RBfh6Rla4DzKtME2qEETKdWo2rj49vFv/view,KC-K1K2-CONSOLIDATE,0,36of36_18of18_5sourceZIP_CRC_A04_prior_audit_reused_director_gate_HOLD
