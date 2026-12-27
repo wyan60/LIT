@@ -711,3 +711,8 @@ LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1xl5f
 LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/18m3FtLSu1xZgpUdrxJZ2NBZ0a6vnvEWj/view,report_pdf_3pages,metadata_sha_verified
 LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1vyAkgxl6eD-QGvG4M6uLSQnFN-nekLI3/view,embedded_figures_html,metadata_sha_verified
 LIT-KC-K3-02-SPATIAL-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/19qmOmHWbPNTHd8KI3KTUDcbW-OIdWFU3/view,results_json,metadata_sha_verified
+LIT-KC-K3-03-INDEPENDENCE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_03/Independence_v0.1/TECHNICAL_REPORT_JA.md,public_aggregate_report,readback_pass
+LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1mdDlEQOw99dgVvj-wv8vprdOh9tRHpwA/view,private_archive_zip,sha256_017a2d23d841ec21f1cdd7d9b761b2ac364771017080ca956ae9b80e466fb26c
+LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1J7kQymeO8hdkUMQIfC2vCde5Iq07CokG/view,report_pdf_2pages,metadata_sha_verified
+LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1rastzOdJT6M8rAZfzZJUOd2MqPygRYH4/view,embedded_figure_html,metadata_sha_verified
+LIT-KC-K3-03-INDEPENDENCE-001,GoogleDrive,https://drive.google.com/file/d/1ngNLI_nRU-nrThX67FxNv2oOrAgHPffM/view,public_summary_csv,metadata_sha_verified
