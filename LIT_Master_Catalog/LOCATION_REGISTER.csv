@@ -579,3 +579,10 @@ LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/12l_w
 LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1wTOvxGxWgQYT2nXYgJ73KR2TIc7_Rd9g/view,private_evidence_zip,sha256_44ab1e9b090599af45f4cd6c021cc08c09f73f622c4fcfbf2e1a518074850a21
 LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1EhWzKcDWJ0XMxHgUvaWlZT5k_6g5kt_0/view,private_2622_row_match_CSV,sha256_640be78797a9086836c8599ac95090ed3e2efd54d3bef923a00420e694d65f0d
 LIT-KC-TIER1-A03-A05-PR01-001,Google Drive,https://drive.google.com/file/d/1-pl4NjCHplb5Ba-r2DQhz-aiRXIHXqI5/view,public_summary_CSV,sha256_f93ba73457b2920c536c59da219e61f9646daffadb3ad25334f94bd466a2f4c9
+LIT-KC-TIER1-PR01-VALUE-RULE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_ValueRule_v0.1/TECHNICAL_REPORT_JA.md,report_MD,source_byte_exact_GDrive_4770
+LIT-KC-TIER1-PR01-VALUE-RULE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_ValueRule_v0.1/TECHNICAL_REPORT_JA.html,illustrated_report_HTML,source_byte_exact_GDrive_7103
+LIT-KC-TIER1-PR01-VALUE-RULE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/Tier1_PR01_ValueRule_v0.1/EVIDENCE_MATRIX.csv,public_evidence_matrix,readback_required
+LIT-KC-TIER1-PR01-VALUE-RULE-001,Google Drive,https://drive.google.com/file/d/1_gQRPBtat2fBfIr98pwcQdgi2mrjhqi0/view,report_PDF,sha256_bc48a8371afd3957acbcca4f1bc14a6662fd0c10230d163e97de46e82606a0f6
+LIT-KC-TIER1-PR01-VALUE-RULE-001,Google Drive,https://drive.google.com/file/d/1QGs8qDRTyJOSV-xX3CWu-_VJA9K-0jZ5/view,illustrated_HTML,sha256_8ac4d3edb1cbf835bb82716f33bba69c0d1799bf989047a4479c1510ee018a65
+LIT-KC-TIER1-PR01-VALUE-RULE-001,Google Drive,https://drive.google.com/file/d/1o-QW_9FDvaY5iOqcyGlRu2JXPVMEpWeV/view,evidence_ZIP_7members,sha256_73196412d16390660d8c084de53fe5cce1cdfee6a13ad51aced9b1d3a3c251ab
+LIT-KC-TIER1-PR01-VALUE-RULE-001,Google Drive,https://drive.google.com/file/d/1m1H9iLR0k7yKfghCYyIufvWa5pbI2xyL/view,evidence_matrix_CSV,sha256_709a00b8eb1967e6316c7ebcfbc0787618cb22fce4bf7e40a80e26013054a3e9
