@@ -1,0 +1,8 @@
+gate,evidence,current_status,allow_promote_to_ROW_VERIFIED
+R0,Archive integrity,EXISTING_PASS / RECHECK,NO
+R1,Row keys / NULL semantics,HOLD,NO
+R2,Historical Value/Rule,HOLD,NO
+R3,Historical execution receipt,HOLD,NO
+R4,Row-by-row match,HOLD,NO
+R5,NULL reason evidence,HOLD,NO
+R6,Separate evidence archive,DESIGN_ONLY,NO
