@@ -1,0 +1,16 @@
+test,result
+36_keys,PASS
+36_unique,PASS
+12_indicators,PASS
+no_eval_year_invented,PASS
+no_legacy_promotion,PASS
+science_unapproved,PASS
+PR01_scenario_year_not_eval,PASS
+EN03_2015_2023_split,PASS
+EN04_FY2015_supplier_not_eval,PASS
+PR03_not_final,PASS
+PPP_excluded,PASS
+all_sources_real_SHA,PASS
+EC_unapproved_assumptions,PASS
+A05_27,PASS
+A07A08_9,PASS
