@@ -1,0 +1,11 @@
+gate,evidence,status,limitation
+K12_ARCHIVE,ES-K12 ZIP CRC and JSON,PASS,"derived snapshot, not current original SQLite"
+RULE_DEFINITION,calculation_rules.rule_id + version + formula,SNAPSHOT_VERIFIED,underlying Mac SQLite direct SHA not checked
+OBS_NUMERATOR,timber_gross_output 1.0 hundred-million JPY 2024,SNAPSHOT_VERIFIED,"observational candidate, external truth not independently inspected"
+OBS_DENOMINATOR,forest_area 94400 ha 2024,SNAPSHOT_VERIFIED,includes nonproductive forest
+VALUE_RECOMPUTED,1e8/944000000=0.1059322033898305,PASS,arithmetic only
+A02_A03_REFERENCE,A02 baseline SHA matches A03 INPUT_MANIFEST,PASS,archived reference
+A03_RUN_MANIFEST,"Script, exit, log listing",STAGE_VERIFIED,no per-row signed run identity
+HISTORIC_RUN_RECEIPT,authenticated timestamp actor code output row join,HOLD,not present in audited original archive
+A03_A05_CORRESPONDENCE,2622 prior matched rows,PRIOR_PASS,not rerun in this stage
+ROW_VERIFIED,0/2622,HOLD,historical Run not authenticated
