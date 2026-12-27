@@ -1,0 +1,17 @@
+﻿test,status,evidence
+Four data assets exist,PASS,"['S06_OLS', 'MATCHED_BINS', 'H27_CROSSTAB', 'PC_CORRELATION']"
+All years 2017,PASS,H27 landuse is 2015
+OLS 15 distinct fine classes,PASS,15
+OLS complete PC2 PC5 PC10 and diagnostics,PASS,coefficients stored in source
+OLS cell total 167245,PASS,167245.0
+Matched group 15 classes,PASS,15
+Matched group counts vs OLS,HOLD,167210.0 vs 167245.0
+H27 cross group counts vs OLS,HOLD,167114.0 vs 167245.0
+Correlation PC1-15 for all fine classes plus area,PASS,16
+Raw per-cell coordinates or stable cell IDs exist,HOLD,grouped summaries / .geo empty multipoints
+Spatial blocks or fold assignments present,HOLD,none detected
+Independent field/target reference available,HOLD,no independent source or withheld observations in four CSVs
+Out-of-sample metrics published,HOLD,only in_sample_R2 / RMSE
+No model re-fitting performed,PASS,read-only structural inspection
+NDVI designated intermediate variable,PASS,not final carbon density
+Original AE class cover consistent,PASS,15 class IDs
