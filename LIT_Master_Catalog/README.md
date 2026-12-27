@@ -868,3 +868,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-P0 GEE空間整合性検収（2026-12-27）
 資産 `LIT-KC-K3P0-CLOSEOUT-001`：G2-04 S03/S06の35セル差は経緯度/UTM ROI差を固定格子・共通マスクで再現、S04の131セル差はH27土地利用有効マスクおよび元コードの0/65535/-9999条件で再現、S06共通マスク167245セルの非NULL格子ID一意性をGEE Consoleで検収。**証拠レベルは研究責任者のGEE実機Console転記**であり、Agent独立実行ログ・歴史的Row/Run・科学的精度ではない。[GitHub公開報告](../LIT-KC/K3P0/Closeout_v1.0/TECHNICAL_REPORT_JA.md)、[Drive正式成果ZIP](https://drive.google.com/file/d/1DXwBWwAgtjKMqdSpWUO0wGbB6BcnDNKb/view)、[PDF](https://drive.google.com/file/d/1HOhC3dbrJCK267T2sQMUlv62KBa2ZJn8/view)。ZIP 112776 bytes SHA256 `1eed92f972d41077bb47c0acc38bcd24d6b0470c6791b5c32971b0957a7fd1b9`。ASSET/LOCATION/AUDIT登録。K3回帰・空間CV・Formula正式採用、DB/Viewer/shadowは研究責任者ゲートHOLD。
+
+## K3-01 設計・合成技術検査（2026-12-27）
+新資産 `LIT-KC-K3-01-PREFLIGHT-001` v0.1。K3-P0（35 ROI差・131 H27マスク差・167245格子ID）の既往証拠をREUSEし、10mセルの15項目研究データ契約、100/250/500m空間ブロックCV候補、16/16の**合成格子構造試験PASS**を実施。GEE独立認証接続なし・全件セルExport未承認につき実データ抽出・fold実割当・CVモデルfit **NOT_STARTED/HOLD**。科学的採用・正式DB/Viewer/shadowはNO-GO。[技術報告](../LIT-KC/K3_01/Execution_v0.1/TECHNICAL_REPORT_JA.md)・[Drive PDF](https://drive.google.com/file/d/1QtTnjJskhMy3SbaQNvpONSQgwEDbXfD3/view)・[完全ZIP](https://drive.google.com/file/d/1Qf69dH8mM3jLgxA2ZhnLUSlCR8hjOBA7/view) (35964 bytes, SHA256 `14ac52190a4f32e062b022150dcef29679c56e6fc7ff52afbbcefd6264a4ad4f`)。研究責任者ゲート停止。
