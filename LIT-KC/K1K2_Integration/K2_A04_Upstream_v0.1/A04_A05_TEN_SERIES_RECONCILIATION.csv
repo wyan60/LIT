@@ -1,0 +1,11 @@
+﻿metric_key,a04_band,result_unit,formula_from_original_code,a04_source_lines,matched_rows,a05_rows,a05_numeric_rows,a05_null_rows,a05_extra_empty_z03,difference_count,state,scientific_approval,historical_row_receipt
+EN01,EN01_t_C,t-C,forest_m2 × cf + paddy_m2 × cp,A04:87; A05:123-126,14551,14551,4312,10239,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN02_NID,EN02_NID2024_t_CO2_year,t-CO2/year,forest_m2 × NID2024 coefficient,A04:87; A05:123-126,14551,14551,3717,10834,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN02_legacy,EN02_legacy_t_CO2_year,t-CO2/year,forest_m2 × 2012 workbook coefficient,A04:87; A05:123-126,14551,14551,3717,10834,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_primary_Q1,EN04_primary_Q1_MJ_year,MJ/year,eligible allocated GFA × K18u Q1 primary,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_primary_median,EN04_primary_median_MJ_year,MJ/year,eligible allocated GFA × K18u median primary,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_primary_Q3,EN04_primary_Q3_MJ_year,MJ/year,eligible allocated GFA × K18u Q3 primary,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_electric_Q1,EN04_electric_Q1_kWh_year,kWh/year,eligible allocated GFA × K18u Q1 electric,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_electric_median,EN04_electric_median_kWh_year,kWh/year,eligible allocated GFA × K18u median electric,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_electric_Q3,EN04_electric_Q3_kWh_year,kWh/year,eligible allocated GFA × K18u Q3 electric,A04:93-120; A05:127-135,14551,14551,919,13632,1,0,A04_AND_A05_NUMERIC_AND_NULL_MATCH,NOT_APPROVED,HOLD
+EN04_CO2,NO_BAND,t-CO2/year,not evaluated; no fuel-by-fuel coefficients,A04 config:19; A05 metadata,14551,14551,0,14551,1,0,A05_ALL_NULL_CONSISTENT_WITH_A04_NOT_COMPUTED,NOT_APPROVED,HOLD
