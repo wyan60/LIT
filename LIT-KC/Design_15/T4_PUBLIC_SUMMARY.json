@@ -1,0 +1,18 @@
+{
+  "stage": "T4",
+  "date": "2026-12-27",
+  "asset": "LIT-KC-PROVENANCE-T4-001",
+  "indicator": "PR-01",
+  "region": "Z03 4",
+  "area_m2": 45600,
+  "coefficient_2024": 0.1059322033898305,
+  "result_JPY_year": 4830.508474576271,
+  "a03_result_JPY_year": 4830.508474576245,
+  "tests_pass": 11,
+  "tests_total": 11,
+  "db_sha256": "a9c5c3e2278859d9ecb6aa5ee634205aef9749fd4947ea624eb6784fcbd9dc85",
+  "execution_status": "REPLAY_VERIFIED_DIAGNOSTIC",
+  "attestation": "NOT_ATTESTED",
+  "scientific_status": "HOLD",
+  "originals_modified": false
+}
