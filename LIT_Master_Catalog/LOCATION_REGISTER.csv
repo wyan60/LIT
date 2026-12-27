@@ -501,3 +501,9 @@ LIT-KC-PROVENANCE-T11-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/
 LIT-KC-PROVENANCE-T11-001,Google Drive,https://drive.google.com/file/d/1_8RGSFCxeocllbbjUO2a1r9s35tB2-t_/view,cross_stage_review_data_and_reports_ZIP,sha256_928cd4be1a29a29955ec3bbff8b3bd7abb3fba67b16304c0fb9860f992d835d8_readback_equal_CRC7of7
 LIT-KC-PROVENANCE-T11-001,Google Drive,https://drive.google.com/file/d/1HjtHd6sVROdQznc-BPNnSbsXllOa5xrG/view,one_page_Japanese_review_pdf,sha256_764056d858efb636064e10186bc9736fc8aea18dfeaa4ccd67093fdaaab4248b_readback_equal
 LIT-KC-PROVENANCE-T11-001,Google Drive,https://drive.google.com/file/d/1nv14_KQXGooL75X4WMq9wR46LInIVYyz/view,self_contained_illustrated_review_html,sha256_c5d9347e40c29fb4c5987ac75a1b3d13669ae77dc98534bed0e5c8bc4d4ddcf6_readback_equal
+LIT-KC-PROVENANCE-G1-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/G1_PHASE2_PHASE3_SNAPSHOT_AUDIT_20261227.md,public_technical_report,GitHub_readback
+LIT-KC-PROVENANCE-G1-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_16/G1_PHASE2_PHASE3_SNAPSHOT_AUDIT_20261227.html,public_illustrated_HTML,GitHub_readback
+LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1n4jY_X9U43YOPouBZBgryVY4kXwejU2_/view,private_audit_package,sha256_9ca1be18389ab774bc95cc3cea163aa2918dc955ea790c08450f38a2f3676ec5_readback_equal_ZIPCRC_6of6
+LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1z_v6ta5XHYlcfWMthnBx6dhlTtYgO6x4/view,Japanese_onepage_pdf,sha256_b74709db1f0ea0997e0893aef1a88aa90cc2067fbc7dca3ad96d646493032869_readback_equal
+LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/149qke54uI8lS_GQuMQsY7GEo8OpEP6gp/view,illustrated_HTML,sha256_fafcef21e46d441efd4bda6bda0461e53e212ef44ff7cfe42b3645feb09853ac_readback_equal
+LIT-KC-PROVENANCE-G1-001,Google Drive,https://drive.google.com/file/d/1YILo5qXhV88lqHQBujJRy3N6xJmrVRrc/view,17table_old_new_diff_csv,created_readback_pending
