@@ -1,0 +1,5 @@
+metric_key,O,C,R_unit,source_boundary
+EC01_mean,A02 raw roadside price proxy; area,weighted mean,raw 値/m² 仮定,A02/A05 lines; unapproved
+PR01_Forest2024,2024 Kanagawa timber output and H27 forest area,eligible_area × candidate_coef,JPY/year,A03 + A05; old Run HOLD
+EN01,A04 carbon-density candidates,A04 upstream formula not directly inspected; A05 imports EN01_t_C,t-C,A05 import only
+EN04_ElectricCO2_Q1,A04 electricity kWh and supplier FY2015,electric kWh × 0.500 kg/kWh / 1000,t-CO2/year,A08 actual downstream code; A04 upstream HOLD
