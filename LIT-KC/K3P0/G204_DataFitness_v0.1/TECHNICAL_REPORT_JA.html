@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>K3-P0 G2-04適合性監査</title><style>body{max-width:900px;margin:30px auto;padding:20px;font-family:"Noto Sans CJK JP",sans-serif;color:#1c3547;line-height:1.7}h1{font-size:25px}h2{border-bottom:1px solid #c6d4db;padding-top:18px}table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}td,th{padding:8px;border-bottom:1px solid #d4dee3;overflow-wrap:anywhere;text-align:left}.num{text-align:right}.wrap{white-space:pre-wrap;font-size:13px}</style></head><body><h1>K3-P0：G2-04 NDVI–AE-PCA原データ適合性監査</h1><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 160"><style>text{font-family:sans-serif;fill:#213c4c}.a{fill:#e8f3f5;stroke:#7199aa}.b{fill:#fff3e1;stroke:#b38a4c}</style><rect class="a" x="5" y="24" width="220" height="90" rx="12"/><text x="115" y="54" text-anchor="middle" font-size="17">G2-04 保存CSV</text><text x="115" y="85" text-anchor="middle" font-size="15">S06 15区分係数 PASS</text><path stroke="#768d98" stroke-width="3" d="M225 69 H292"/><rect class="b" x="295" y="24" width="235" height="90" rx="12"/><text x="413" y="54" text-anchor="middle" font-size="17">個別セルと共通マスク</text><text x="413" y="85" text-anchor="middle" font-size="15">未アクセス / HOLD</text><path stroke="#768d98" stroke-width="3" d="M530 69 H590"/><rect class="b" x="593" y="24" width="222" height="90" rx="12"/><text x="704" y="54" text-anchor="middle" font-size="17">空間ブロックCV</text><text x="704" y="85" text-anchor="middle" font-size="15">未実施 / HOLD</text></svg><p><b>判定：保存CSV実体・係数確認PASS／空間CV・独立検証HOLD／モデル推定未実施</b></p><h2>現物照合</h2><table><tr><th>CSV</th><th>行数</th><th>SHA256先頭</th></tr><tr><td>S06_OLS</td><td class="num">15</td><td>c559cef5ee3d75a4…</td></tr><tr><td>MATCHED_BINS</td><td class="num">65</td><td>442081fefcec3062…</td></tr><tr><td>H27_CROSSTAB</td><td class="num">1024</td><td>34ead13350f56907…</td></tr><tr><td>PC_CORRELATION</td><td class="num">240</td><td>444fd81cc00ac11f…</td></tr></table><h2>研究記録</h2><div class="wrap"># LIT K3-P0 G2-04：NDVI–AE-PCAデータ適合性の直接監査
+
+2026-12-27｜資産ID LIT-KC-K3P0-G204-DATA-001｜**READ-ONLY、推定未実施、研究責任者判断HOLD**
+
+## 目的と結論
+G2-04の既存2017年NDVIとAE-PCA資料を直接取得し、景観別回帰を科学的に検証するための入力粒度・空間対応・独立性を調査した。**既存S06の15景観区分OLS係数とin-sample指標は確認できる**が、4表は集計出力であり、セル座標・安定セルID・空間CVブロックを含まない。したがって現資料のみでは空間ブロック交差検証も個別セル回帰の独立再現もできない。
+
+## 実データの表別結果
+| ファイル | 行数 | 内容 | 集計対象セル等 |
+|---|---:|---|---:|
+| S06 OLS | 15 | 各AE15景観別NDVI~PC2+PC5+PC10の保存係数・in-sample R²/RMSE | 167,245 |
+| NDVI×AE-PCA bins | 65 | 15区分×NDVI階級集計、PC1-15の平均/SD | 167,210 |
+| H27土地利用×AE×NDVI | 1024 | H27(2015)土地利用を含む階級集計 | 167,114 |
+| PC1-15 correlation | 240 | 全域+15区分のPearson相関。pair_valid_cellsは重み付き実数 | 全域 167,044.43 |
+
+保存された15区分OLSのin-sample R²は最小 0.220、中央値 0.336、最大 0.491。これらは**外部検証スコアではない**。
+
+## 重要な適合性問題
+- S06有効セル合計167,245に対してNDVI階級×AE表167,210（差-35）、H27クロス表167,114（差-131）。4表の抽出条件・マスク・有効値の境界が同一と未確認であり、同一母集団とみなさない。集計不一致は科学的誤りの直接証拠ではない。
+- `.geo`は空のMultiPointで、セル中心座標や10m格子IDは含まない。CSVは集計表であり、ペア観測167,245行の生データではない。
+- 独立観測NDVI検証用のheld-outサンプル、fold/block assignment、対象ラスタの同一投影系・grid alignment検査のための現物画像は今回未照合。
+- PC相関表のpair_valid_cellsは小数の面積重み付きセル換算値。整数の独立サンプル数とみなさない。
+- H27土地利用2015、AE/Sentinel2 2017を分ける。NDVIは中間目的変数であり炭素密度や原単位ではない。
+
+## Gate
+**原本CSV実体・スキーマ確認PASS / 説明的な保存S06係数確認PASS / 全CSV共通の母集団の同一性HOLD / 個別セル結合HOLD / 空間ブロックCV HOLD / 独立科学検証HOLD / 新規モデル推定NOT_STARTED。**
+
+## 次の限定Agent作業候補
+Master Catalogを起点に、S06で実際に使用したNDVI・AE-PCA・AE15分類の2017年10mラスタまたは2017年のセル別サンプル（座標・grid_id・分類・NDVI・PC2/5/10）とmask/CRS/ROIを既存保存先から限定探索する。対象年・投影・サンプル・同一セルペアの実体を照合。空間CVのブロック分割・空間リーク対策を**設計するのみ**。得られない場合NOT_ACCESSEDとして停止し、新しい集計表から偽のセルサンプルを復元しない。
+
+正式原単位DB、A05、Viewer、Knowledge Coreを変更せず、K3関数推定・科学採用・K4・shadow modeへ進まない。
+</div></body></html>
