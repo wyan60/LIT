@@ -1,0 +1,11 @@
+﻿gate,check,status,explanation
+P0-A,S06/Phase1 archived script and grid contract,PASS,"3 asset IDs, ROI, transform identified from code; do not claim live image inspection"
+P0-B,"Class, PC2/5/10 and S2 image metadata live read",NOT_ACCESSED,No connected Earth Engine asset inspection action
+P0-C,ROI/CRS affine & 431x402 native grid alignment,HOLD,"Code contracts agree, native metadata not independently read"
+P0-D,167245 valid cell mask reproduce S06,HOLD,Requires live image mask intersection
+P0-E,S03 167210 versus S06 167245 differential mask,HYPOTHESIS,"S03 uses all PC1-15; S06 only 2/5/10; count difference=35, verify directly"
+P0-F,S04 H27 167114 versus S06 167245 differential mask,HYPOTHESIS,"Prior Phase1 H27 LUSEH27 valid count=167114, difference=131; verify exact spatial intersection"
+P0-G,Stable row/col/grid ID and cell center coordinates,DESIGN_READY,"width431, origin354260/3919300, cell10m; GEE pixelCoordinates requires runtime sanity checks"
+P0-H,Cellwise sample export and row counts,NOT_EXECUTED,Read-only script supplied; optional export false; no fabricated samples
+P0-I,Spatial blocks and leakage-safe CV,HOLD,"No actual cell rows; define block size/folds only after mask, spatial dependence and sample range review"
+P0-J,Independent scientific target/EN01 carbon density,HOLD,NDVI remains intermediate target; no K3 fitting or scientific adoption
