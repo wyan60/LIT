@@ -451,3 +451,8 @@ LIT-KC-DESIGN-15-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Desig
 LIT-KC-DESIGN-15-001,Google Drive,https://drive.google.com/file/d/1W3kpdXjZ57kxByjMaxmT_NGGCSBjGEP9/view,private_evidence_package,sha256_efb3556e04c039ad77dff1e21cebb51807ea609d67fbafc3db5b74724475545f_readback_PASS
 LIT-KC-DESIGN-15-001,Google Drive,https://drive.google.com/file/d/1A2QmEvDUjibIOUdZK0tDikIybP6YkvXY/view,2page_viewable_PDF,sha256_2aa0815fe1f2dea2bd183b3d9f1c4c89e85bd76668237c2a100a1352a405ad68_readback_PASS
 LIT-KC-DESIGN-15-001,Google Drive,https://drive.google.com/file/d/1d5Y_xTsNNOmMynYQLaHGEu92Bnp_o7-p/view,private_HTML_illustrated,sha256_9de26df73fd45b6d02950cb40d2669aad433636e21f7e4bb6aee8ebb2abb9c26_readback_PASS
+LIT-KC-DESIGN-15-T2-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T2_PUBLIC_A05_SOURCE_GATE_20261227.md,read_only_technical_report,GitHub_readback_pending
+LIT-KC-DESIGN-15-T2-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T2_PUBLIC_A05_SOURCE_GATE_20261227.html,illustrated_public_report,GitHub_readback_pending
+LIT-KC-DESIGN-15-T2-001,Google Drive,https://drive.google.com/file/d/1VgiNqvl0ZoLpPlHWTQ8T9qcpAj-h5y9I/view,private_T2_evidence_package,sha256_292718762c3ab1d2e9ab38dde915a045efce246ec2c34fbdacbae22b29d2a430_readback_PASS
+LIT-KC-DESIGN-15-T2-001,Google Drive,https://drive.google.com/file/d/1EifQYR1IqSAxdUSmjcDwEbc_jiW7XqDV/view,illustrated_report_pdf,sha256_ee7c0172674cc473606c90c00d176238762235bdb7bd5f067878ae2b2d865fba_readback_PASS
+LIT-KC-DESIGN-15-T2-001,Google Drive,https://drive.google.com/file/d/1gzjmYMdCc3YOMdEMurfFYh5jkdX0Qu7r/view,illustrated_report_html,sha256_2f6a670b71b53fcb42b816bdbbcda3f3577af83a9e444c79b272600982d9f478_readback_PASS
