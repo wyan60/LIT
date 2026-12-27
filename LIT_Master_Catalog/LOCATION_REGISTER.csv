@@ -642,3 +642,11 @@ LIT-KC-K2-TEMPORAL-SPATIAL-001,GitHub,https://github.com/wyan60/LIT/blob/main/LI
 LIT-KC-K2-TEMPORAL-SPATIAL-001,Google Drive,https://drive.google.com/file/d/1lq1HAPclvJjl1-z2udOLCCYv57XOHrJH/view,PDF,SHA256_9553ddfc7de81b551fd25d5ef6542ae907ae6cea6aeb4000866ed07cdeed73c9
 LIT-KC-K2-TEMPORAL-SPATIAL-001,Google Drive,https://drive.google.com/file/d/1OOr9F0y2ci-q7A23Jucq2gJrnMFDW3vu/view,complete_artifact_ZIP,SHA256_43af13bfac071ff0dc1194bbc3d521b1092b9922b5633081d15ee9e6dedf7486_CRC_PASS
 LIT-KC-K2-TEMPORAL-SPATIAL-001,Google Drive,https://drive.google.com/file/d/1DjLYO9M1HfR84u3moAw1jAyISMThZj52/view,36_series_evidence,SHA256_264521e652445fbaeecf2d895576da6836bbb93a4a5d8f138b444c2417ed328b
+LIT-KC-K2-FORMULA-OCR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_Formula_OCR_v0.1/TECHNICAL_REPORT_JA.md,technical_report,GitHub_original_readback_pending
+LIT-KC-K2-FORMULA-OCR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_Formula_OCR_v0.1/TECHNICAL_REPORT_JA.html,illustrated_HTML,GitHub_original_readback_pending
+LIT-KC-K2-FORMULA-OCR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_Formula_OCR_v0.1/K2_36_FORMULA_OCR_CROSSWALK.csv,36_series_code_evidence_matrix,raw_SHA_in_Drive_manifest
+LIT-KC-K2-FORMULA-OCR-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K2_Formula_OCR_v0.1/EC_PR_EN_EXPLANATION_WALKTHROUGH.csv,4_examples,GitHub_original_readback_pending
+LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1h_FvmshG3oNu-maTSfTzeM-Q9PJiITsG/view,PDF_3pages,sha256_c2768e01bae20cfd267d842ecd5bb5987342e8e63e14793185ecd7522bb70dc9
+LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1nIL4Zz5K0gu7xcbAJYGlx_nVeufUkJXI/view,HTML_illustrated,readback_sha_pending
+LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1Xf8CT8kAWMf53sGSJ70p5XC7APoslAcG/view,36_series_CSV,sha256_7dab6302226d6ab4d287ce4c9a2d75117c36fbecfdf23e1fe21b555d442a0a68
+LIT-KC-K2-FORMULA-OCR-001,Google Drive,https://drive.google.com/file/d/1H2OBmpB5S1mNQWeGFjpTpay2uETN0f_-/view,complete_evidence_ZIP,sha256_a629331af8e306dc836de54c1f8bc59fc1c581fb2bb6af700178f436a27459f6_CRC_PASS
