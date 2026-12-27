@@ -1,0 +1,1 @@
+Source code paths and line ranges reference members of original A02/A03/PR03/A05/A07/A08 ZIPs. Hashes in CSV are measured from ZIP bytes; these originals are intentionally not bundled. Design03 SQL is a proposal only. Formula source proof level deliberately distinguishes source import from complete upstream arithmetic.
