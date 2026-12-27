@@ -616,3 +616,5 @@ LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1AEnM3WL1Z
 LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1JFs5i5yfF9O_zkOzUwGOEJlK5lx5UOZT/view,private_actual_run_receipts_complete_19member_ZIP,SHA256_ba26ecdec89af11e8c5ed0b8c0cd0cd32204397bf5f89f3c4d76827e3a0a92bd_CRC19_PASS
 LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/1az60Z9pCulnr_cmHf-XpXp_asU9rmsN3/view,pre_run_sealed_request,SHA256_0c3a04fd8b1a11ab58082be632b7a2a969a9d8c3c4b2339adb906416e64baa2e
 LIT-KC-PR01-REAL-RUN-001,Google Drive,https://drive.google.com/file/d/155M6n6cuG_MXZr61FnZiE4q5AppY_MKk/view,post_run_receipt,SHA256_18bd825551385798f47af654c66edcd253195ecdd2dc166d981eff2fbf12c005
+LIT-KC-K1K2-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K1K2_Integration/K1K2_AGENT_HANDOFF_v0.1_20261227.md,agent_handoff_work_contract,GitHub_readback_pending
+LIT-KC-K1K2-HANDOFF-001,GitHub,https://github.com/wyan60/LIT/issues/56,agent_task_acceptance_issue,Issue_created
