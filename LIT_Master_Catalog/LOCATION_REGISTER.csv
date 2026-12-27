@@ -471,3 +471,8 @@ LIT-KC-PROVENANCE-T5-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/D
 LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1pj4iZuoPKnsBFMV9Bd-BYE7UY2fzerWz/view,private_detached_registry_and_code,sha256_5f6681a9f943d5341286718b0befa83c48eb73b6ecce833b0b1898b3da35f0c4_byte_equal_ZIP_CRC_PASS
 LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1jlf4E52HWsTJEXeFp57L5U52tEHqVcy4/view,one_page_technical_pdf,PDF_reencoded_distinct_SHA_text_extract_equal_no_byte_equality_claim
 LIT-KC-PROVENANCE-T5-001,Google Drive,https://drive.google.com/file/d/1OmreIk2qLxXixutxY5YBXDp5oHuu9BUv/view,illustrated_HTML,sha256_bb3d8cc4d6d3d135c81dab9d35955109161ea3c8082bbbc851df48ef11b38965_byte_equal
+LIT-KC-PROVENANCE-T6-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T6_PROVENANCE_KC_COMPATIBILITY_20261227.md,public_scope_and_director_gate,GitHub_readback
+LIT-KC-PROVENANCE-T6-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Design_15/T6_PROVENANCE_KC_COMPATIBILITY_20261227.html,public_illustrated_report,GitHub_readback
+LIT-KC-PROVENANCE-T6-001,Google Drive,https://drive.google.com/file/d/18qVu1e5Yjmb7ELhdaOyzxNM-3EDbTTBC/view,private_audit_code_and_csv_package,sha256_e46f0ad5f13537d00635cacc76632d9ce6d8b7aa404c1ca5e145204f987a73e2_byte_equal_CRC_PASS
+LIT-KC-PROVENANCE-T6-001,Google Drive,https://drive.google.com/file/d/1rD4aBavqRUY97eLVq9lbkCVPIgCx2orW/view,technical_report_pdf,Drive_pdf_reencoded_SHA83d7df809f559161b50bf7bda3393c7084743d7de8891044291148d4b414db3e_text_equal_only
+LIT-KC-PROVENANCE-T6-001,Google Drive,https://drive.google.com/file/d/1nwHNKxHaKF_Rvv17C1a7gGWFHiLEQoYV/view,technical_report_html,sha256_18009c94d43814939e2d6a1ef55514d5c834ef45b7ccd9d96442ca63c1b232cd_byte_equal
