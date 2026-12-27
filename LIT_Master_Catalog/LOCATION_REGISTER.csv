@@ -729,3 +729,7 @@ LIT-KC-K3-04B-B2-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_04
 LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1OyhNnslNBBzUQXQPZ497_gF5JSoHRW5n/view,private_zip_sha256_3041b5074f74277122a410b3e795c942162479501b6a15680cc4e22632fa25b7,metadata_sha_verified
 LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1M8joVJIdrvYkxBY0Q_aN1H8uLJWJwUL7/view,report_pdf_2pages,metadata_sha_verified
 LIT-KC-K3-04B-B2-001,GoogleDrive,https://drive.google.com/file/d/1HkeI_wgfazbUNSIkYiS16V5Bial1SNDf/view,figures_embedded_html,metadata_sha_verified
+LIT-KC-K3-05-PREFLIGHT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_05/K3_05_GEE_NDVI_AEPCA_TERRAIN_CORR_v0.2.js,read_only_GEE_JS,JS_SYNTAX_CHECK_ONLY
+LIT-KC-K3-05-PREFLIGHT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_05/K3_05_EXECUTION_PROTOCOL_v0.1_20261228.md,execution_protocol,readback_pass
+LIT-KC-K3-05-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1qdT337NEUHNUXBhuTuytVrjEI3NZ2avV/view,JS_v0p2_sha256_6edeb12769345816178b0daac7e1e27134812ece924c1b848127939485a17c08,metadata_verify_pending
+LIT-KC-K3-05-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1WcHfPDOJkXzF1hUZsQ7yZbSOWSzp1LJU/view,preflight_note,metadata_verify_pending
