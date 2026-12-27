@@ -1,0 +1,11 @@
+﻿decision_id,topic,status,decision_owner,evidence_or_required_review
+KC2-01,K1 current ES concept/edge semantics,REVIEW_REQUIRED,RESEARCH_DIRECTOR,Accept/revise current-ES graph against existing KC tables; PPP deferred
+KC2-02,K2 result units vs coefficient units,REVIEW_REQUIRED,RESEARCH_DIRECTOR,35 source unit presentations; EC assumed JPY not certified
+KC2-03,PR03_NonfacilityResidual emitted result,HOLD,RESEARCH_DIRECTOR,No final emitted value; no inference from audit column
+KC2-04,Temporal / spatial observation vs application,REVIEW_REQUIRED,RESEARCH_DIRECTOR,36 legacy evaluation_year fields remain UNRESOLVED
+KC2-05,A04 updated formula-proof for ten environmental variants,EVIDENCE_VERIFIED_DESIGN_REVIEW,RESEARCH_DIRECTOR,A04 direct code and A05 145510 stored row matches; exclude scientific adoption
+KC2-06,Legacy row historical Value Rule Run,HOLD,RESEARCH_DIRECTOR,108 legacy fields unverified; cannot retrofit real new Run
+KC2-07,G2 scientific application per indicator,HOLD,RESEARCH_DIRECTOR,External validity and landscape-specific Formula choice separate
+KC2-08,K3 formula family and downstream interface,NOT_STARTED,RESEARCH_DIRECTOR,G2-04 NDVI middle target not final carbon formula
+KC2-09,K4 viewer integration and shadow,NO_GO,RESEARCH_DIRECTOR,No DB migration or viewer changes
+KC2-10,PPP in current ES,DECIDED_DEFER_TO_NEXUS,RESEARCH_DIRECTOR,Do not create missing People-Program edge as current ES defect
