@@ -862,3 +862,7 @@ LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/15JF2eetf9NzH
 LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1y9xXsqhu-mIW0FG8P_yrhZxxGKNQFvE5/view,embedded_figure_html,actual_byte_SHA_pass
 LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1-Y767h9hPRC1Bmpcvod3ILEzznIHinwC/view,technical_md,actual_byte_SHA_pass
 LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1kHf6Kz8pIPo8ueO9zZxQYqN95_MRmkdR/view,mac_acceptance_instructions,actual_byte_SHA_pass
+LIT-P3-ISSUE65-RUN2-EVIDENCE-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Agent_Run2_G1G2_20261228,public_code_gate_status_and_readonly_audit_report,readback_required
+LIT-P3-ISSUE65-RUN2-EVIDENCE-001,GoogleDrive,https://drive.google.com/file/d/1FePfP_KSAjKoaV99nCcSSswLfePZc5N7/view,private_illustrated_evidence_zip_SHA256_b02afd3735524b38d887fb02e66bf9043393deeaa54990becacda14c9b5f9bda,drive_byte_equal_zip_crc_pass
+LIT-P3-ISSUE65-RUN2-EVIDENCE-001,GoogleDrive,https://drive.google.com/file/d/1VRWDVgCIAyYmsDr85khHESsuZUNTZ5XP/view,illustrated_pdf_origin_sha256_bf5910c9d8eb9736d85dcaaf7ed999c7cd3f34b99a26142fc4d62bb65748960c,provider_reencoded_source_pdf_inside_zip_sha_pass_2pages_content_equal
+LIT-P3-ISSUE65-RUN2-EVIDENCE-001,GoogleDrive,https://drive.google.com/file/d/1XS_x_TiNIjU1hbndqSFUIEuOW--rvB2G/view,figure_embedded_html_SHA256_43e4612be5ec92a8a89cacaf91b15a8fa71344b95dfa96b93f03bce8bdbce0ea,drive_byte_equal
