@@ -1000,3 +1000,12 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 **AE/ES統合起動画面**は `viewer/launch/index.html` として任意の試用入口を追加し、2つの独立Viewerへリンク。技術的利用可、ただし**既定起動の変更は未承認HOLD**。当初の起動モック現物との完全な比較は今回未完了（忠実な再現とは断定しない）。研究責任者がMacで入口2リンクを確認した後、採用/調整/不採用を判断。既存 `viewer/index.html` とMac起動スクリプトは無変更。
 
 [新Private統合Viewer rc3](https://drive.google.com/file/d/17kJeQ6MY5aF2e7-htwcxrRoJAMc5Y72r/view) SHA256 `2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e`、[2頁図版PDF](https://drive.google.com/file/d/1FM_URrHbvgUunWExYxI-5eN35NihSYEW/view)、[技術報告・ビルドコード](Phase3_Closeout_20261228/Issue65_UX_Launch_RC3/TECHNICAL_REPORT_JA.md)、[ランチャ使用判断](Phase3_Closeout_20261228/Issue65_UX_Launch_RC3/LAUNCH_DECISION.md)。正式G3技術凍結と科学的採用は保留。G4-B元AEのUTM/ROI35セル差原因も独立研究HOLD（凍結非阻害）。
+
+
+## 2026-12-28 Issue #65 rc4表示辞書・最終凍結前レビュー（最新）
+
+研究責任者指示：G3最終凍結前に **専門用語・メニュー項目・固定メッセージ**を辞書化し一通り審査。rc3の実コードと既存UX03 DISPLAY_TERMS v0.2（93件）を再利用して、専門用語108件（既存93＋追加提案15）、メニュー・見出し249件、固定メッセージ179件、合計536件を抽出。現行語/提案語/出典/審査状態のExcel・3CSVとHTMLレビュー画面を作成。すべてREVIEW、正式科学的採用ではない。動的生成文言の全件捕捉は未保証。
+
+rc3（SHA256 `2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e`）から派生する**完全Viewer rc4**では、M06の左欄「授業H・I・Jに対応する問い」を6件のFAQへ置換し、右欄重複を削除。親327ファイルの変更はM06.htmlの1件のみ、レビューページ/CSV4件追加、親のAE/ES分類・C9・評価・旧Run・統合起動画面は無変更。ZIP339件CRC PASS、NodeインラインJS・辞書構造・M06イベント配線静的PASS。Mac rc4新表示GUI、辞書536件、G3正式凍結はHOLD。G4-B元AE UTM/ROI問題は別研究HOLD・非阻害。
+
+[Private完全Viewer rc4](https://drive.google.com/file/d/1MUk8wIZbllFLMXC7dJqARDGgVIhgSrdh/view) SHA256 `b32a39760bf0367cf280b53c11b98954f81cad0b62c6bd9ed6daea3c9448d71a`、[Excel編集用辞書](https://drive.google.com/file/d/1vdv-KlQBRuJx8uXpkHD4AfuL7PGBpobo/view)、[図入りHTML技術報告](https://drive.google.com/file/d/1PnkUjU3uYcj36db5CIFNPxuisctjeZOA/view)、[再現コード/回読ガイド](Phase3_Closeout_20261228/Issue65_Dictionary_RC4/REVIEW_GUIDE.md)。ZIP・XLSX・HTML・MDのDrive実バイトSHA一致、PDF単体のみDrive再符号化、原PDFはZIP内にSHA一致保存。Master Catalog上の資産/所在/監査/OPEN_ISSUES/残課題へ登録済み。
