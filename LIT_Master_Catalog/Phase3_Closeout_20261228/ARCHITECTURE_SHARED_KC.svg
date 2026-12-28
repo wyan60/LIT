@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 415" role="img" aria-label="LIT Phase3 AE ES と共有Knowledge Coreのアーキテクチャ">
+<style>text{font-family:"Noto Sans CJK JP",sans-serif;fill:#243941} .title{font-size:20px;font-weight:700}.sub{font-size:14px}.small{font-size:12px}.thin{stroke:#8fa4ae;stroke-width:2;fill:none}.dash{stroke:#d49350;stroke-width:2.5;stroke-dasharray:8 6;fill:none}</style>
+<rect width="1120" height="415" rx="18" fill="#f7faf9"/>
+<text x="28" y="38" class="title">LIT — 2つのViewer、1つの論理Knowledge Core</text>
+<rect x="28" y="73" width="460" height="105" rx="12" fill="#e8f2ee" stroke="#82b2a2"/>
+<text x="45" y="102" class="title">LIT-AE Viewer</text><text x="45" y="127" class="sub">景観認識・分類5/10/15・GeoFM/PCA・検証</text><text x="45" y="151" class="small">AE Knowledge領域：本格整備は次期計画</text>
+<rect x="631" y="73" width="460" height="105" rx="12" fill="#e9f0f9" stroke="#8da8c6"/>
+<text x="648" y="102" class="title">LIT-ES Viewer</text><text x="648" y="127" class="sub">ES16・M01〜M06・原単位・評価・解釈</text><text x="648" y="151" class="small">Knowledge Explorer/原単位管理：実装済み</text>
+<path d="M488 123 H631" stroke="#6d8797" stroke-width="2.5" fill="none"/><path d="M620 116 L631 123 L620 130" stroke="#6d8797" stroke-width="2.5" fill="none"/><text x="560" y="106" text-anchor="middle" class="small">AE→ES応用</text>
+<rect x="28" y="225" width="1063" height="116" rx="12" fill="#fff" stroke="#7c9da3" stroke-width="2"/>
+<text x="46" y="254" class="title">共有 Knowledge Core（論理基盤 / L2）</text><text x="46" y="280" class="sub">共通知識：空間ID・分類概念・根拠・検証・出典・版・計算来歴</text>
+<text x="46" y="309" class="sub">AE固有知識 ＋ ES固有知識 ＋ AE–ES関係知識（混同せず相互参照）</text>
+<path d="M255 178 V225" class="thin"/><path d="M855 178 V225" class="thin"/>
+<path d="M490 356 H630" class="dash"/><text x="560" y="380" class="small" text-anchor="middle">AE15×ES16交差・科学的意味は今後の検証（未認定）</text>
+<text x="28" y="401" class="small">RC = 技術候補。Mac正式DB接続・AE–ES新GUI・最終凍結は未検収。</text>
+</svg>
