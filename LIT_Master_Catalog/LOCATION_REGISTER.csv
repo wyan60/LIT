@@ -785,3 +785,8 @@ LIT-KC-D1E-SEMANTIC-BRIDGE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LI
 LIT-KC-D1E-SEMANTIC-BRIDGE-001,GoogleDrive,https://drive.google.com/file/d/19ptwVqI9f6C_qQav3AATBn1ZTfoMXyo7/view,figure_pdf,Drive_metadata_verified
 LIT-KC-D1E-SEMANTIC-BRIDGE-001,GoogleDrive,https://drive.google.com/file/d/1SMpGCAyhKHzKV4j_T5hLjDl3JPqOgHii/view,inline_SVG_html,Drive_metadata_sha_verified
 LIT-KC-D1E-SEMANTIC-BRIDGE-001,GoogleDrive,https://drive.google.com/file/d/1f-XLhzPFofsEVIitykb74qSL2obiASjF/view,public_results_zip_sha256_fb19239dc635aeba8fdaa8dccb5205efea6f744c3802f0e950312c9d731fa518,byte_sha_crc_pass
+LIT-KC-D1F-CONTEXT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/D1f_Dictionary_Review_v0.1/PHASE2_CONTEXT_CANDIDATES.csv,76_context_candidate_pairs,readback_pending
+LIT-KC-D1F-CONTEXT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/D1f_Dictionary_Review_v0.1/TECHNICAL_REPORT_JA.md,public_report,readback_pending
+LIT-KC-D1F-CONTEXT-001,GoogleDrive,https://drive.google.com/file/d/12ctVyIU-_sgNpnwfD0ddEBNazXNm8PCd/view,PDF2pages,sha256_0c8102ec27668c6643d5c2d22e610d0e42a3d77e72fc6c196e9ad3817468778d
+LIT-KC-D1F-CONTEXT-001,GoogleDrive,https://drive.google.com/file/d/14HYccmH15yaO7l_2aDjlntQfd0Fs3uIt/view,inline_figure_HTML,sha256_8a1bca8515b06ce243acc8d4067ad0aeb0690821b977d04b488be41d3f5e45c8
+LIT-KC-D1F-CONTEXT-001,GoogleDrive,https://drive.google.com/file/d/1w5jOosYWPdjeekDsuxrDjb3cDAQmxCmY/view,public_zip_SHA256_f0535faf5d464d8a407e94a6e70d3e1022e52fbbb54cd2713b4448b1d9cc7cc9,CRC_PASS
