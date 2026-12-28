@@ -991,3 +991,12 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 新ZIP 12,481,040 bytes・323 members・SHA256 `f5fcdc32b8b66207686069e7db6ae29dee54503557022112e4d7b52a5308a8b5`。全内部manifest322件のSHA一致、ZIP CRC PASS、実行テスト23/23 PASS、HTTP主要11/11 PASS。Chromium localhostはTimeoutExpiredで実GUI検収として未採用。Google Driveから再取得したZIP・図版PDF/HTML/MD・ビルド結果5/5が同一バイト。**G1 Mac正式DBの実JOIN、G2このrc2のAE×ES GUI、G3正式凍結はいずれもHOLD**。G4-A地図表示Mac USER_PASSを継承し、G4-B元AE UTM/ROI35セルの原因は非阻害研究HOLD。
 
 [Private完全Viewer rc2](https://drive.google.com/file/d/19MN62g4KGtWDA4jQsGicLLmownhywwV_/view)、[図版PDF](https://drive.google.com/file/d/1cVLp1Y7lMwZMkA8bsxnMnGlENeAifdCE/view)、[図版HTML](https://drive.google.com/file/d/13SsHwQ1HXXiLHz1pKt8JvxmZT9u8-Hy7/view)、[GitHub報告・コード](Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc2/TECHNICAL_REPORT_JA.md)、[Mac一括検収](Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc2/MAC_ACCEPTANCE.md)。rc1とv0.4も歴史的派生として保持し削除しない。Issue #65に実行実体を記録。
+
+
+## 2026-12-28 Issue #65 rc3：GUI4点修正・AE/ES統合起動画面の条件付き試用
+
+研究責任者はrc2の予定実機検収項目を**USER_REPORTED_PASS**と報告。rc2の実C9 PRIVATEレシートをAssistantが直接取得・回読したわけではない。既存正常動作rc2を親とし、**M02 Z03表示名／M05 ES16実景観名／原単位管理36系列とグラフの日本語名／M06 FAQ6質問＋既存回答**の4つを表示のみ派生修正。元A05・AE/ES分類・原DB・C9・G4-A境界・既存地図/モジュール原本を保存。新しい完全Viewer rc3はZIP327件CRC PASS、内部manifest302件SHA一致、試験19/19 PASS、Driveから再取得したZIP/PDF/HTML/MD/ビルド結果5/5同一バイト。localhostへの外部ツールアクセスは拒否されMac rc3 GUI検収はHOLD。
+
+**AE/ES統合起動画面**は `viewer/launch/index.html` として任意の試用入口を追加し、2つの独立Viewerへリンク。技術的利用可、ただし**既定起動の変更は未承認HOLD**。当初の起動モック現物との完全な比較は今回未完了（忠実な再現とは断定しない）。研究責任者がMacで入口2リンクを確認した後、採用/調整/不採用を判断。既存 `viewer/index.html` とMac起動スクリプトは無変更。
+
+[新Private統合Viewer rc3](https://drive.google.com/file/d/17kJeQ6MY5aF2e7-htwcxrRoJAMc5Y72r/view) SHA256 `2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e`、[2頁図版PDF](https://drive.google.com/file/d/1FM_URrHbvgUunWExYxI-5eN35NihSYEW/view)、[技術報告・ビルドコード](Phase3_Closeout_20261228/Issue65_UX_Launch_RC3/TECHNICAL_REPORT_JA.md)、[ランチャ使用判断](Phase3_Closeout_20261228/Issue65_UX_Launch_RC3/LAUNCH_DECISION.md)。正式G3技術凍結と科学的採用は保留。G4-B元AEのUTM/ROI35セル差原因も独立研究HOLD（凍結非阻害）。
