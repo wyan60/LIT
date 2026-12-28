@@ -1,0 +1,25 @@
+{
+  "run_id": "LIT-P3-I65-DICTIONARY-RC4-20261228",
+  "parent": "LIT-P3-ISSUE65-UX-LAUNCH-v1.0-rc3_20261228_PRIVATE.zip",
+  "parent_sha256": "2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e",
+  "records": {
+    "technical": 108,
+    "menu": 249,
+    "message": 179
+  },
+  "m06_left_panel_replaced": true,
+  "right_duplicate_removed": true,
+  "new_default_launcher": false,
+  "review_status": "DRAFT_REVIEW_REQUIRED",
+  "scientific_adoption": "HOLD",
+  "changed": [
+    "viewer/modules/M06.html"
+  ],
+  "added": [
+    "viewer/review_dictionary/index.html",
+    "viewer/review_dictionary/FIXED_MESSAGES.csv",
+    "viewer/review_dictionary/MENU_ITEMS.csv",
+    "viewer/review_dictionary/TECHNICAL_TERMS.csv"
+  ],
+  "removed": []
+}
