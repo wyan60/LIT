@@ -8,5 +8,5 @@ P4-B2,NextPhase,AE15-ES16の実測15x16対応マトリックス/ダイアグラ�
 P4-B3,NextPhase,トップ画面と地域名・ES16実名称・系列名称・M06 FAQのUX整理,PLAN_ONLY,2026-12-28修正意見4頁とトップ設計を一括検収,post_Phase3
 P4-B4,NextPhase,関数型原単位・GeoFM研究高度化・Nexus/Agentic拡張,PLAN_ONLY,目的変数・適用条件と科学的採用ゲートを設定して別プロジェクト化,post_Phase3
 P4-B5,NextPhase,元AEの原Z03ポリゴンとUTM格子およびS03とS06のROI35セル差の関係は未解明,RESEARCH_DIAGNOSTIC_HOLD_NOT_PHASE3_BLOCKER,元ポリゴン_10m500m格子_双方ROIを同一座標基準で重畳し原点_端点_セル差_生成手順を監査,post_Phase3
-P3-UX1,Phase3,以前の細部GUI4項目の修正,RC3_STATIC_PASS_MAC_UX_HOLD,新rc3のM02_M05_U01_M06を一括Mac確認,UX_acceptance
-P3-UX2,Phase3,AE_ES統合起動画面の使用可否,OPTIONAL_LAUNCH_AVAILABLE_DEFAULT_HOLD,launch入口2リンクMac検証後に既定化の要否を判断,UX_decision
+P3-UX1,Phase3,以前の細部GUI4項目の修正,RC3_LAUNCH_AE_PASS_M06_PLACEMENT_REVISION_HOLD,M06 FAQ should REPLACE left frame 授業H・I・Jに対応する問い and remove duplicate FAQ; do together with next GUI corrections; M02 M05 U01 not individually accepted,UX_acceptance
+P3-UX2,Phase3,AE_ES統合起動画面の使用可否,LAUNCH_SCREEN_USER_PASS_DEFAULT_ENTRY_HOLD,Mac user OK for optional AE_ES launch screen; do not switch viewer/index.html default without explicit director decision,UX_decision
