@@ -1,0 +1,10 @@
+{
+  "base": "http://127.0.0.1:39515",
+  "tests": {},
+  "errors": [
+    "AE:Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39515/base/LIT-AE/index.html\\nCall log:\\n  - navigating to \"http://127.0.0.1:39515/base/LIT-AE/index.html\", waiting until \"domcontentloaded\"\\n')",
+    "BRIDGE:Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39515/ae_es_bridge/index.html\\nCall log:\\n  - navigating to \"http://127.0.0.1:39515/ae_es_bridge/index.html\", waiting until \"domcontentloaded\"\\n')",
+    "SHELL:Error('Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:39515/index.html\\nCall log:\\n  - navigating to \"http://127.0.0.1:39515/index.html\", waiting until \"domcontentloaded\"\\n')"
+  ],
+  "requests_4xx": []
+}
