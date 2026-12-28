@@ -799,3 +799,5 @@ LIT-KC-C3-M04-SYNC-001,PrivateLibrary,/LIT_R07_Private/Integrated_Viewer_G3/LIT-
 LIT-KC-C3-M04-SYNC-001,PrivateLibrary,/LIT_R07_Private/Integrated_Viewer_G3/LIT_KC_C3_M04_U01U03_Technical_Report_v0.1.pdf,one_page_pdf_sha256_3e52567b025f6673539eacfa999f9d3c00206f84c2f7c166dd9a110e26d3f13a,byte_sha_verified
 LIT-KC-C3-M04-SYNC-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C3_M04_U01U03_Integrated_v0.1/TECHNICAL_REPORT_JA.html,public_figure_report,readback_pending
 LIT-KC-U01U03-READONLY-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/U01_U03_Readonly_Integrated_v0.1/index.html,standalone_readonly_html,readback_pass
+LIT-KC-C3-M04-SYNC-001,GoogleDrive,https://drive.google.com/file/d/1GTZfDIKe7gFoENOeInMKDdn6NglV0FA3/view,private_derived_zip_sha256_88bbf0a4a9c7b73c59da9842ca6ce7bad7b2a86067484f07aa998ce16709a70c,drive_actual_bytes_equal_crc_pass
+LIT-KC-C3-M04-SYNC-001,GoogleDrive,https://drive.google.com/file/d/1hUUefpsmsxZE3Xye1MvjSX5s9Xm7-SNz/view,technical_pdf_sha256_3e52567b025f6673539eacfa999f9d3c00206f84c2f7c166dd9a110e26d3f13a,drive_actual_bytes_equal
