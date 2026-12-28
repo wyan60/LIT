@@ -1,0 +1,1731 @@
+{
+  "schema": "LIT-C8-PUBLIC-CATALOG-1",
+  "generated_at": "2026-12-28",
+  "scope": "PUBLIC_CATALOG_REFERENCE_NOT_PHYSICAL_SQLITE",
+  "source_records": {
+    "values": {
+      "path": "LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv",
+      "git_blob_sha1": "fdd0af0b3f4f2afcaeedb627dc4d1ce91a8b301c"
+    },
+    "indicators": {
+      "path": "LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv",
+      "git_blob_sha1": "9fae420944baa119236071a277bdfc8d22c931cb"
+    },
+    "sources": {
+      "path": "LIT_Phase3_ES/evidence_catalog/catalog/SOURCE_REGISTER_BASELINE.csv",
+      "git_blob_sha1": "b708aff962714bd17c4f7a190cc30e8134b49129"
+    },
+    "series": {
+      "path": "LIT-KC/Coefficient_Management_Design_v1.0/D1g_Code_Input_v0.1/D1G_36_CODE_EVIDENCE_VS_CONTEXT.csv",
+      "git_blob_sha1": "fc9d78dea7b742f2858c7c25fac9b2244fb908bc"
+    },
+    "context": {
+      "path": "LIT-KC/Coefficient_Management_Design_v1.0/D1f_Dictionary_Review_v0.1/PHASE2_CONTEXT_CANDIDATES.csv",
+      "git_blob_sha1": "7f3dd26b7530cbf6b5dd8623ef1ca9625b00ae8e"
+    }
+  },
+  "items": [
+    {
+      "id": "EC-01",
+      "coefficient_id": "EC-LAND-PRICE",
+      "name": "土地単価",
+      "unit": "JPY/m2",
+      "denominator": "land_area",
+      "scope": "local",
+      "warning": "土地用途・制度別代表性、2015/2026比較条件を検証",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L2"
+    },
+    {
+      "id": "EC-02",
+      "coefficient_id": "EC-RENT-RATE",
+      "name": "期待地代利回り",
+      "unit": "1/year",
+      "denominator": "land_value",
+      "scope": "scenario",
+      "warning": "5%は研究シナリオ、3–7%感度分析。実測地代ではない",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L3"
+    },
+    {
+      "id": "EN-01",
+      "coefficient_id": "EN-C-STOCK",
+      "name": "炭素ストック原単位",
+      "unit": "t-C/m2",
+      "denominator": "land_area",
+      "scope": "class_specific",
+      "warning": "炭素ストックとCO2吸収フローを混同しない",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L4"
+    },
+    {
+      "id": "EN-02",
+      "coefficient_id": "EN-CO2-SINK",
+      "name": "CO2吸収原単位",
+      "unit": "t-CO2/m2/year",
+      "denominator": "land_area",
+      "scope": "class_specific",
+      "warning": "土地被覆別の吸収・放出、原単位の年次・適用区分検証",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L5"
+    },
+    {
+      "id": "EN-03",
+      "coefficient_id": "EN-HOUSEHOLD",
+      "name": "住宅CO2排出原単位",
+      "unit": "t-CO2/household/year",
+      "denominator": "household",
+      "scope": "regional",
+      "warning": "世帯数を建物数から推測しない、2023年係数とH27ストック年度差",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L6"
+    },
+    {
+      "id": "EN-04",
+      "coefficient_id": "EN-DECC-ENERGY",
+      "name": "非住宅エネルギー原単位",
+      "unit": "MJ/m2/year",
+      "denominator": "gross_floor_area",
+      "scope": "usage_specific",
+      "warning": "K18i–uで原単位候補を拡充。用途照合・年代・燃料/専有共用・非公開元個票を管理",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L7"
+    },
+    {
+      "id": "PR-01",
+      "coefficient_id": "PR-FOREST",
+      "name": "森林生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "forest_area",
+      "scope": "regional",
+      "warning": "県平均と森林区画の生産実態、分子/分母対応を要検証",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L8"
+    },
+    {
+      "id": "PR-02",
+      "coefficient_id": "PR-PADDY",
+      "name": "水田生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "paddy_area",
+      "scope": "municipal",
+      "warning": "市町村・年・面積分母の対応を維持、2015条件を要検証",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L9"
+    },
+    {
+      "id": "PR-03",
+      "coefficient_id": "PR-FIELD",
+      "name": "露地畑生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "open_field_area",
+      "scope": "municipal",
+      "warning": "露地と施設の生産額・面積の二重計上回避",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L10"
+    },
+    {
+      "id": "PR-04",
+      "coefficient_id": "PR-GH",
+      "name": "施設農業生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "greenhouse_area",
+      "scope": "regional",
+      "warning": "GH-A/B面積と栽培実面積は異なる、5940は授業プロキシ",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L11"
+    },
+    {
+      "id": "PR-05",
+      "coefficient_id": "PR-COMMERCE",
+      "name": "商業生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "commercial_land_area",
+      "scope": "municipal",
+      "warning": "年間販売額と商業敷地面積の整合性・付加価値との区別",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L12"
+    },
+    {
+      "id": "PR-06",
+      "coefficient_id": "PR-INDUSTRY",
+      "name": "工業生産原単位",
+      "unit": "JPY/m2/year",
+      "denominator": "industrial_land_area",
+      "scope": "municipal",
+      "warning": "製造品出荷額と工業敷地面積、工程CO2との分離",
+      "science": "not_established",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/INDICATOR_CATALOG.csv#L13"
+    }
+  ],
+  "values": [
+    {
+      "source_row": 2,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 200000.0,
+      "year": "2026",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L2"
+    },
+    {
+      "source_row": 3,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 150000.0,
+      "year": "2026",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": "industrial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L3"
+    },
+    {
+      "source_row": 4,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 199000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L4"
+    },
+    {
+      "source_row": 5,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 436000.0,
+      "year": "2026",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": "commercial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L5"
+    },
+    {
+      "source_row": 6,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 115000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "industrial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L6"
+    },
+    {
+      "source_row": 7,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 149000.0,
+      "year": "2026",
+      "region": "14215",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L7"
+    },
+    {
+      "source_row": 8,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 132000.0,
+      "year": "2026",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L8"
+    },
+    {
+      "source_row": 9,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 436000.0,
+      "year": "2026",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": "commercial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L9"
+    },
+    {
+      "source_row": 10,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 200000.0,
+      "year": "2026",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L10"
+    },
+    {
+      "source_row": 11,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 132000.0,
+      "year": "2026",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L11"
+    },
+    {
+      "source_row": 12,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 149000.0,
+      "year": "2026",
+      "region": "14215",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L12"
+    },
+    {
+      "source_row": 13,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 199000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "residential:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L13"
+    },
+    {
+      "source_row": 14,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 150000.0,
+      "year": "2026",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": "industrial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L14"
+    },
+    {
+      "source_row": 15,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 417000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "commercial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L15"
+    },
+    {
+      "source_row": 16,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 417000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "commercial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L16"
+    },
+    {
+      "source_row": 17,
+      "coefficient_id": "EC-LAND-PRICE",
+      "value": 115000.0,
+      "year": "2026",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "industrial:urbanization",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L17"
+    },
+    {
+      "source_row": 18,
+      "coefficient_id": "EC-RENT-RATE",
+      "value": 0.05,
+      "year": null,
+      "region": "シナリオ設定",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L18"
+    },
+    {
+      "source_row": 19,
+      "coefficient_id": "EN-C-STOCK",
+      "value": 0.007138,
+      "year": null,
+      "region": "全国",
+      "status": "candidate",
+      "applicability": "paddy",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L19"
+    },
+    {
+      "source_row": 20,
+      "coefficient_id": "EN-C-STOCK",
+      "value": 0.01463,
+      "year": "2012",
+      "region": "全国",
+      "status": "candidate",
+      "applicability": "forest",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L20"
+    },
+    {
+      "source_row": 21,
+      "coefficient_id": "EN-CO2-SINK",
+      "value": -0.0003110640768922707,
+      "year": "2012",
+      "region": "全国",
+      "status": "candidate",
+      "applicability": "forest",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L21"
+    },
+    {
+      "source_row": 22,
+      "coefficient_id": "EN-CO2-SINK",
+      "value": -0.0003110640768922707,
+      "year": "2012",
+      "region": "全国",
+      "status": "candidate",
+      "applicability": "forest",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L22"
+    },
+    {
+      "source_row": 23,
+      "coefficient_id": "EN-CO2-SINK",
+      "value": -0.00022844897807498116,
+      "year": "2024",
+      "region": "全国",
+      "status": "candidate",
+      "applicability": "forest",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L23"
+    },
+    {
+      "source_row": 24,
+      "coefficient_id": "EN-HOUSEHOLD",
+      "value": 2.38,
+      "year": "2023",
+      "region": "14",
+      "status": "candidate",
+      "applicability": "main_household",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L24"
+    },
+    {
+      "source_row": 25,
+      "coefficient_id": "PR-COMMERCE",
+      "value": 287539.80299448385,
+      "year": null,
+      "region": "藤沢市",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L25"
+    },
+    {
+      "source_row": 26,
+      "coefficient_id": "PR-FIELD",
+      "value": 320.1530612244898,
+      "year": null,
+      "region": "藤沢市",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L26"
+    },
+    {
+      "source_row": 27,
+      "coefficient_id": "PR-FOREST",
+      "value": 0.1059322033898305,
+      "year": "2024",
+      "region": "14",
+      "status": "candidate",
+      "applicability": "forest",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L27"
+    },
+    {
+      "source_row": 28,
+      "coefficient_id": "PR-FOREST",
+      "value": 0.23608768971332209,
+      "year": null,
+      "region": "神奈川県",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L28"
+    },
+    {
+      "source_row": 29,
+      "coefficient_id": "PR-GH",
+      "value": 4400.0,
+      "year": null,
+      "region": "Fujisawa GH-A/B",
+      "status": "candidate",
+      "applicability": "GH-A/B candidate footprint only",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L29"
+    },
+    {
+      "source_row": 30,
+      "coefficient_id": "PR-GH",
+      "value": 1950.0,
+      "year": null,
+      "region": "Fujisawa GH-A/B",
+      "status": "candidate",
+      "applicability": "GH-A/B candidate footprint only",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L30"
+    },
+    {
+      "source_row": 31,
+      "coefficient_id": "PR-GH",
+      "value": 3070.0,
+      "year": null,
+      "region": "Fujisawa GH-A/B",
+      "status": "candidate",
+      "applicability": "GH-A/B candidate footprint only",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L31"
+    },
+    {
+      "source_row": 32,
+      "coefficient_id": "PR-GH",
+      "value": 5940.0,
+      "year": null,
+      "region": "全国",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L32"
+    },
+    {
+      "source_row": 33,
+      "coefficient_id": "PR-INDUSTRY",
+      "value": 291628.88343844895,
+      "year": null,
+      "region": "藤沢市",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L33"
+    },
+    {
+      "source_row": 34,
+      "coefficient_id": "PR-PADDY",
+      "value": 93.02325581395348,
+      "year": "2015",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L34"
+    },
+    {
+      "source_row": 35,
+      "coefficient_id": "PR-PADDY",
+      "value": 73.52941176470588,
+      "year": "2015",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L35"
+    },
+    {
+      "source_row": 36,
+      "coefficient_id": "PR-PADDY",
+      "value": 83.33333333333333,
+      "year": "2015",
+      "region": "14215",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L36"
+    },
+    {
+      "source_row": 37,
+      "coefficient_id": "PR-PADDY",
+      "value": 73.52941176470588,
+      "year": "2015",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L37"
+    },
+    {
+      "source_row": 38,
+      "coefficient_id": "PR-PADDY",
+      "value": 83.33333333333333,
+      "year": "2015",
+      "region": "14215",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L38"
+    },
+    {
+      "source_row": 39,
+      "coefficient_id": "PR-PADDY",
+      "value": 70.4225352112676,
+      "year": "2015",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L39"
+    },
+    {
+      "source_row": 40,
+      "coefficient_id": "PR-PADDY",
+      "value": 93.02325581395348,
+      "year": "2015",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L40"
+    },
+    {
+      "source_row": 41,
+      "coefficient_id": "PR-PADDY",
+      "value": 102.18978102189782,
+      "year": null,
+      "region": "藤沢市",
+      "status": "legacy",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L41"
+    },
+    {
+      "source_row": 42,
+      "coefficient_id": "PR-PADDY",
+      "value": 125.0,
+      "year": "2024",
+      "region": "14205",
+      "status": "candidate",
+      "applicability": "Municipal average per paddy land area",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L42"
+    },
+    {
+      "source_row": 43,
+      "coefficient_id": "PR-PADDY",
+      "value": 142.85714285714286,
+      "year": "2024",
+      "region": "14207",
+      "status": "candidate",
+      "applicability": "Municipal average per paddy land area",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L43"
+    },
+    {
+      "source_row": 44,
+      "coefficient_id": "PR-PADDY",
+      "value": 142.22222222222223,
+      "year": "2024",
+      "region": "14215",
+      "status": "candidate",
+      "applicability": "Municipal average per paddy land area",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L44"
+    },
+    {
+      "source_row": 45,
+      "coefficient_id": "PR-PADDY",
+      "value": 136.36363636363637,
+      "year": "2024",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": "Municipal average per paddy land area",
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L45"
+    },
+    {
+      "source_row": 46,
+      "coefficient_id": "PR-PADDY",
+      "value": 70.4225352112676,
+      "year": "2015",
+      "region": "14321",
+      "status": "candidate",
+      "applicability": null,
+      "source_url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase3_ES/evidence_catalog/catalog/COEFFICIENT_VALUE_REGISTER_BASELINE.csv#L46"
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-ES-K15-C12",
+      "title": "C12 GH-A/B 施設候補フットプリントとZ03配分",
+      "publisher": "LIT-ES",
+      "url": "https://drive.google.com/drive/folders/1184UeFEYBMkNA7nzXdBC0vpCNmJPuY06",
+      "source_row": 2
+    },
+    {
+      "id": "SRC-ES-K15-DECISION",
+      "title": "ES-K15 研究評価の暫定採用条件",
+      "publisher": "LIT-ES研究指示",
+      "url": "",
+      "source_row": 3
+    },
+    {
+      "id": "SRC-ESTAT-CENSUS2015-HOUSING",
+      "title": "平成27年国勢調査 小地域集計 第8表",
+      "publisher": "総務省統計局",
+      "url": "https://www.e-stat.go.jp/stat-search/file-download?fileKind=1&statInfId=000031522052",
+      "source_row": 4
+    },
+    {
+      "id": "SRC-KANAGAWA-FOREST",
+      "title": "森林面積と森林資源",
+      "publisher": "神奈川県",
+      "url": "https://www.pref.kanagawa.jp/documents/33601/summary_0_8_map_2024_20250423_3.pdf",
+      "source_row": 5
+    },
+    {
+      "id": "SRC-LEGACY-PRODUCTIVITY",
+      "title": "配布資料8-1 生産性参考資料",
+      "publisher": "",
+      "url": "",
+      "source_row": 6
+    },
+    {
+      "id": "SRC-LEGACY-SHEET",
+      "title": "エコシステム評価シート2024 ver.2.1",
+      "publisher": "",
+      "url": "",
+      "source_row": 7
+    },
+    {
+      "id": "SRC-LIT-K14-ALLOCATION",
+      "title": "LIT-ES 国勢調査主世帯Z03配分 v1",
+      "publisher": "LIT",
+      "url": "https://www.e-stat.go.jp/help/data-definition-information/download",
+      "source_row": 8
+    },
+    {
+      "id": "SRC-MAFF-CULTIVATED-AREA",
+      "title": "神奈川県市町村別耕地面積の推移",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/kanto/chiikinet/kanagawa/chiiki_date/attach/xls/chiiki_date-3.xlsx",
+      "source_row": 9
+    },
+    {
+      "id": "SRC-MAFF-MUNICIPAL-AGRICULTURAL-OUTPUT",
+      "title": "令和6年市町村別農業産出額（詳細品目別）",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/j/tokei/kouhyou/sityoson_sansyutu/attach/xls/index-25.xlsx",
+      "source_row": 10
+    },
+    {
+      "id": "SRC-MAFF-RICE-AREA",
+      "title": "神奈川県市町村別水稲統計",
+      "publisher": "農林水産省",
+      "url": "https://www.maff.go.jp/kanto/chiikinet/kanagawa/chiiki_date/attach/xls/chiiki_date-4.xlsx",
+      "source_row": 11
+    },
+    {
+      "id": "SRC-MLIT-L01",
+      "title": "国土数値情報 地価公示",
+      "publisher": "国土交通省",
+      "url": "https://nlftp.mlit.go.jp/ksj/",
+      "source_row": 12
+    },
+    {
+      "id": "SRC-MLIT-L02",
+      "title": "国土数値情報 都道府県地価調査",
+      "publisher": "国土交通省",
+      "url": "https://nlftp.mlit.go.jp/ksj/",
+      "source_row": 13
+    },
+    {
+      "id": "SRC-MOE-HOUSEHOLD-FY2023",
+      "title": "家庭部門のCO₂排出実態統計調査 令和5年度確報",
+      "publisher": "環境省",
+      "url": "https://www.env.go.jp/earth/ondanka/kateico2tokei/co2/detail/02/",
+      "source_row": 14
+    },
+    {
+      "id": "SRC-NIES-NID2026-LULUCF",
+      "title": "日本国温室効果ガスインベントリ報告書2026 第6章時系列",
+      "publisher": "国立環境研究所",
+      "url": "https://www.nies.go.jp/gio/archive/nirdata/qu9bd600001b3pi9-att/L5-NID-Ch6-LULUCF-2026_web.xlsx",
+      "source_row": 15
+    },
+    {
+      "id": "SRC-NIES-NIR-2014",
+      "title": "日本国温室効果ガスインベントリ報告書 2014",
+      "publisher": "国立環境研究所",
+      "url": "https://www.nies.go.jp/gio/archive/nir/jqjm1000000j89ca-att/NIR-JPN-2014-v3.0_J.pdf",
+      "source_row": 16
+    },
+    {
+      "id": "SRC-RINYA-TIMBER",
+      "title": "林業産出額及び生産林業所得",
+      "publisher": "林野庁",
+      "url": "https://www.rinya.maff.go.jp/j/kikaku/toukei/attach/pdf/youran_mokuzi2026-5.pdf",
+      "source_row": 17
+    }
+  ],
+  "series": [
+    {
+      "series": "EC01_mean",
+      "indicator": "EC-01",
+      "label": "路線価代理単価",
+      "source": "A02",
+      "source_family": "A05_27",
+      "unit": "raw 値/m² 仮定",
+      "denominator": "land_area_m2",
+      "rule": "weighted_mean",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "単位・用途適用未承認。公式線/画像由来別の面積比と距離を別表示。"
+    },
+    {
+      "series": "EC01_stock",
+      "indicator": "EC-01",
+      "label": "条件付き土地資産額",
+      "source": "A02",
+      "source_family": "A05_27",
+      "unit": "JPY 仮定",
+      "denominator": "land_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "rawを円/m²と仮定する面積積。市場価格ではない。"
+    },
+    {
+      "series": "EC02_3",
+      "indicator": "EC-02",
+      "label": "期待地代 3%仮説",
+      "source": "A02",
+      "source_family": "A05_27",
+      "unit": "JPY/year 仮定",
+      "denominator": "land_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "感度シナリオ。実測地代ではない。"
+    },
+    {
+      "series": "EC02_5",
+      "indicator": "EC-02",
+      "label": "期待地代 5%仮説",
+      "source": "A02",
+      "source_family": "A05_27",
+      "unit": "JPY/year 仮定",
+      "denominator": "land_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "5%の仮説はユーザー了承済。実測地代ではない。"
+    },
+    {
+      "series": "EC02_7",
+      "indicator": "EC-02",
+      "label": "期待地代 7%仮説",
+      "source": "A02",
+      "source_family": "A05_27",
+      "unit": "JPY/year 仮定",
+      "denominator": "land_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "感度シナリオ。実測地代ではない。"
+    },
+    {
+      "series": "PR01_Forest2024",
+      "indicator": "PR-01",
+      "label": "森林生産 2024候補",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "regional_candidate"
+    },
+    {
+      "series": "PR02_Paddy2015",
+      "indicator": "PR-02",
+      "label": "水田生産 2015基準",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "municipal_candidate"
+    },
+    {
+      "series": "PR02_Paddy2024",
+      "indicator": "PR-02",
+      "label": "水田生産 2024感度",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "mixed_vintage_sensitivity"
+    },
+    {
+      "series": "PR03_FieldLegacy",
+      "indicator": "PR-03",
+      "label": "露地畑 旧藤沢係数",
+      "source": "PR03 v0.1.1",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "PR03 v0.1.1 H27露地面積再控除禁止。旧係数の分子は未解決、施設推計と合算禁止。"
+    },
+    {
+      "series": "PR04_GH_low",
+      "indicator": "PR-04",
+      "label": "施設農業 低仮説",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "explicit_AB_hypothesis_K19_HOLD_formal。AB屋根面積のみ。K19保留、C増分未評価。"
+    },
+    {
+      "series": "PR04_GH_standard",
+      "indicator": "PR-04",
+      "label": "施設農業 中仮説",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "explicit_AB_hypothesis_K19_HOLD_formal。AB屋根面積のみ。K19保留、C増分未評価。"
+    },
+    {
+      "series": "PR04_GH_high",
+      "indicator": "PR-04",
+      "label": "施設農業 高仮説",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "explicit_AB_hypothesis_K19_HOLD_formal。AB屋根面積のみ。K19保留、C増分未評価。"
+    },
+    {
+      "series": "PR05_CommerceLegacy",
+      "indicator": "PR-05",
+      "label": "商業 旧藤沢係数",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "Fujisawa_only_legacy_denominator_HOLD。他市町欠測、産出/売上/敷地分母は未承認。"
+    },
+    {
+      "series": "PR06_IndustryLegacy",
+      "indicator": "PR-06",
+      "label": "工業 旧藤沢係数",
+      "source": "A03",
+      "source_family": "A05_27",
+      "unit": "JPY/year",
+      "denominator": "eligible_function_area_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "Fujisawa_only_legacy_denominator_HOLD。他市町欠測、産出/売上/敷地分母は未承認。"
+    },
+    {
+      "series": "EN01",
+      "indicator": "EN-01",
+      "label": "炭素ストック",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "t-C",
+      "denominator": "forest_paddy_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "森林・水田のみ。全国転用候補。"
+    },
+    {
+      "series": "EN02_NID",
+      "indicator": "EN-02",
+      "label": "森林年間吸収 2024 NID",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "t-CO2/year",
+      "denominator": "forest_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "負値は純吸収、全国代理。地域時系列変化ではない。"
+    },
+    {
+      "series": "EN02_legacy",
+      "indicator": "EN-02",
+      "label": "森林年間吸収 2012教材",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "t-CO2/year",
+      "denominator": "forest_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "旧教材感度。負値は純吸収。"
+    },
+    {
+      "series": "EN01_K14",
+      "indicator": "EN-01",
+      "label": "K14参照 炭素ストック",
+      "source": "K14 archive",
+      "source_family": "A05_27",
+      "unit": "t-C",
+      "denominator": "forest_paddy_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "既存Z03結果のみ。A04別系列。"
+    },
+    {
+      "series": "EN02_K14",
+      "indicator": "EN-02",
+      "label": "K14参照 2024 NID",
+      "source": "K14 archive",
+      "source_family": "A05_27",
+      "unit": "t-CO2/year",
+      "denominator": "forest_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "既存Z03結果のみ。A04別系列。"
+    },
+    {
+      "series": "EN03",
+      "indicator": "EN-03",
+      "label": "住宅年間CO2（K14）",
+      "source": "K14 archive",
+      "source_family": "A05_27",
+      "unit": "t-CO2/year",
+      "denominator": "household",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "2015主世帯×2023候補。K19保留。ポリゴン未配分。"
+    },
+    {
+      "series": "EN04_primary_Q1",
+      "indicator": "EN-04",
+      "label": "非住宅一次エネルギー Q1",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "MJ/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "専用住宅除外延床・混合含む分母。用途規模対応候補のみ。四分位シナリオ、信頼区間ではない。"
+    },
+    {
+      "series": "EN04_electric_Q1",
+      "indicator": "EN-04",
+      "label": "非住宅電力 Q1",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "kWh/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "一次エネルギーと加算禁止。燃料・供給者係数未確定。"
+    },
+    {
+      "series": "EN04_primary_median",
+      "indicator": "EN-04",
+      "label": "非住宅一次エネルギー median",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "MJ/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "専用住宅除外延床・混合含む分母。用途規模対応候補のみ。四分位シナリオ、信頼区間ではない。"
+    },
+    {
+      "series": "EN04_electric_median",
+      "indicator": "EN-04",
+      "label": "非住宅電力 median",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "kWh/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "一次エネルギーと加算禁止。燃料・供給者係数未確定。"
+    },
+    {
+      "series": "EN04_primary_Q3",
+      "indicator": "EN-04",
+      "label": "非住宅一次エネルギー Q3",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "MJ/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "専用住宅除外延床・混合含む分母。用途規模対応候補のみ。四分位シナリオ、信頼区間ではない。"
+    },
+    {
+      "series": "EN04_electric_Q3",
+      "indicator": "EN-04",
+      "label": "非住宅電力 Q3",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "kWh/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "一次エネルギーと加算禁止。燃料・供給者係数未確定。"
+    },
+    {
+      "series": "EN04_CO2",
+      "indicator": "EN-04",
+      "label": "非住宅全燃料CO2",
+      "source": "A04",
+      "source_family": "A05_27",
+      "unit": "t-CO2/year",
+      "denominator": "nonpure_res_excluded_GFA_m2",
+      "rule": "sum",
+      "input_names": "not_proven_from_this_snapshot",
+      "evidence": "RECORDED_SERIES_METADATA",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "全燃料・係数対応不足、欠測。"
+    },
+    {
+      "series": "PR05_Municipal2015",
+      "indicator": "PR-05",
+      "label": "PR05_Municipal2015",
+      "source": "A07",
+      "source_family": "A07_A08_9",
+      "unit": "JPY/year",
+      "denominator": "eligible_m2 (quantity; not coefficient denominator)",
+      "rule": "municipal_area_x_coefficient",
+      "input_names": "eligible_m2,municipal_2015_coefficient",
+      "evidence": "CODE_PATH_CONFIRMED",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "PR06_Municipal2015",
+      "indicator": "PR-06",
+      "label": "PR06_Municipal2015",
+      "source": "A07",
+      "source_family": "A07_A08_9",
+      "unit": "JPY/year",
+      "denominator": "eligible_m2 (quantity; not coefficient denominator)",
+      "rule": "municipal_area_x_coefficient",
+      "input_names": "eligible_m2,municipal_2015_coefficient",
+      "evidence": "CODE_PATH_CONFIRMED",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN03_Households2015",
+      "indicator": "EN-03",
+      "label": "EN03_Households2015",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "households (area-weighted; nominal count)",
+      "denominator": "UNRESOLVED",
+      "rule": "spatial_household_allocation",
+      "input_names": "2015 household census,area overlap",
+      "evidence": "CODE_PATH_CONFIRMED",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN03_Spatial2023Factor",
+      "indicator": "EN-03",
+      "label": "EN03_Spatial2023Factor",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "t-CO2/year",
+      "denominator": "UNRESOLVED",
+      "rule": "households_x_emission_factor",
+      "input_names": "allocated_households,2023_tonne_factor",
+      "evidence": "CODE_PATH_CONFIRMED",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN04_SupportedGFA",
+      "indicator": "EN-04",
+      "label": "EN04_SupportedGFA",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "m² (eligible GFA)",
+      "denominator": "UNRESOLVED",
+      "rule": "conditioned_GFA",
+      "input_names": "A04 GFA band 8",
+      "evidence": "DOWNSTREAM_CONFIRMED_UPSTREAM_HOLD",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN04_ElectricCO2_Q1",
+      "indicator": "EN-04",
+      "label": "EN04_ElectricCO2_Q1",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "t-CO2/year",
+      "denominator": "UNRESOLVED",
+      "rule": "electricity_x_emission_factor",
+      "input_names": "A04 electricity raster bands 12/13/14,FY2015_kg_CO2_per_kWh",
+      "evidence": "DOWNSTREAM_CONFIRMED_UPSTREAM_HOLD",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN04_ElectricCO2_median",
+      "indicator": "EN-04",
+      "label": "EN04_ElectricCO2_median",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "t-CO2/year",
+      "denominator": "UNRESOLVED",
+      "rule": "electricity_x_emission_factor",
+      "input_names": "A04 electricity raster bands 12/13/14,FY2015_kg_CO2_per_kWh",
+      "evidence": "DOWNSTREAM_CONFIRMED_UPSTREAM_HOLD",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "EN04_ElectricCO2_Q3",
+      "indicator": "EN-04",
+      "label": "EN04_ElectricCO2_Q3",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "t-CO2/year",
+      "denominator": "UNRESOLVED",
+      "rule": "electricity_x_emission_factor",
+      "input_names": "A04 electricity raster bands 12/13/14,FY2015_kg_CO2_per_kWh",
+      "evidence": "DOWNSTREAM_CONFIRMED_UPSTREAM_HOLD",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    },
+    {
+      "series": "PR03_NonfacilityResidual",
+      "indicator": "PR-03",
+      "label": "PR03_NonfacilityResidual",
+      "source": "A08",
+      "source_family": "A07_A08_9",
+      "unit": "UNRESOLVED",
+      "denominator": "UNRESOLVED",
+      "rule": "PR03_residual_hold",
+      "input_names": "PR03 residual source audit, ceiling candidate",
+      "evidence": "NO_EMITTED_RESULT",
+      "science": "NOT_APPROVED",
+      "run": "HOLD",
+      "note": "D1g 36系列既存コード証拠から転記した参照候補。実Runの直接認証ではない。"
+    }
+  ],
+  "phase2_context_candidates": [
+    {
+      "series": "EC01_mean",
+      "phase2_metric_id": "urban",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC01_mean",
+      "phase2_metric_id": "residential_zoning",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC01_stock",
+      "phase2_metric_id": "urban",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC01_stock",
+      "phase2_metric_id": "residential_zoning",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_3",
+      "phase2_metric_id": "urban",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_3",
+      "phase2_metric_id": "residential_zoning",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_5",
+      "phase2_metric_id": "urban",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_5",
+      "phase2_metric_id": "residential_zoning",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_7",
+      "phase2_metric_id": "urban",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EC02_7",
+      "phase2_metric_id": "residential_zoning",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR01_Forest2024",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR01_Forest2024",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR02_Paddy2015",
+      "phase2_metric_id": "LU_101",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR02_Paddy2015",
+      "phase2_metric_id": "paddy_parcel_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR02_Paddy2024",
+      "phase2_metric_id": "LU_101",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR02_Paddy2024",
+      "phase2_metric_id": "paddy_parcel_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR03_FieldLegacy",
+      "phase2_metric_id": "LU_102",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR03_FieldLegacy",
+      "phase2_metric_id": "LU_107",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_low",
+      "phase2_metric_id": "LU_220",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_low",
+      "phase2_metric_id": "building_large_share_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_standard",
+      "phase2_metric_id": "LU_220",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_standard",
+      "phase2_metric_id": "building_large_share_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_high",
+      "phase2_metric_id": "LU_220",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR04_GH_high",
+      "phase2_metric_id": "building_large_share_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR05_CommerceLegacy",
+      "phase2_metric_id": "LU_207",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR05_CommerceLegacy",
+      "phase2_metric_id": "LU_206",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR06_IndustryLegacy",
+      "phase2_metric_id": "LU_215",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR06_IndustryLegacy",
+      "phase2_metric_id": "LU_216",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01",
+      "phase2_metric_id": "LU_101",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01",
+      "phase2_metric_id": "LU_102",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_NID",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_NID",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_legacy",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_legacy",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01_K14",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01_K14",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01_K14",
+      "phase2_metric_id": "LU_101",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN01_K14",
+      "phase2_metric_id": "LU_102",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_K14",
+      "phase2_metric_id": "LU_103",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN02_K14",
+      "phase2_metric_id": "LU_104",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03",
+      "phase2_metric_id": "building_density_ha_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_Q1",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_Q1",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_Q1",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_Q1",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_median",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_median",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_median",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_median",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_Q3",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_primary_Q3",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_Q3",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_electric_Q3",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_CO2",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_CO2",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR05_Municipal2015",
+      "phase2_metric_id": "LU_207",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR05_Municipal2015",
+      "phase2_metric_id": "LU_206",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR06_Municipal2015",
+      "phase2_metric_id": "LU_215",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR06_Municipal2015",
+      "phase2_metric_id": "LU_216",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03_Households2015",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03_Households2015",
+      "phase2_metric_id": "building_density_ha_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03_Spatial2023Factor",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN03_Spatial2023Factor",
+      "phase2_metric_id": "building_density_ha_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_SupportedGFA",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_SupportedGFA",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_Q1",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_Q1",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_median",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_median",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_Q3",
+      "phase2_metric_id": "building_cover_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "EN04_ElectricCO2_Q3",
+      "phase2_metric_id": "building_mean_floors_50",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR03_NonfacilityResidual",
+      "phase2_metric_id": "LU_102",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    },
+    {
+      "series": "PR03_NonfacilityResidual",
+      "phase2_metric_id": "LU_107",
+      "relation": "RELATED_CONTEXT_CANDIDATE",
+      "verified_computational_binding": false
+    }
+  ],
+  "scientific_approval": "NOT_ESTABLISHED",
+  "historical_a05_value_rule_run": "HOLD",
+  "cross_db_binding_count": 0,
+  "important": "These are catalog records only. Source-to-value joins, scientific adoption and historic Run are NOT implied."
+}
