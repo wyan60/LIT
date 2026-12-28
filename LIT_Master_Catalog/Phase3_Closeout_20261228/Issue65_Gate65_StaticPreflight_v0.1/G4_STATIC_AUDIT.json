@@ -1,0 +1,51 @@
+{
+  "schema": "LIT-P3-G4-STATIC-AUDIT-1",
+  "source": "AE metadata vs ES map_contract",
+  "metadata_version": "utm54n_10m_v01",
+  "ae_image_dimensions": [
+    1073,
+    1007
+  ],
+  "es_image_dimensions": [
+    1073,
+    1007
+  ],
+  "identical_wgs84_corners": true,
+  "identical_webmercator_bounds": true,
+  "same_pixel_image_dimensions": true,
+  "observed_utm_horizontal_grid_tilt_deg_approx": 0.91761,
+  "utm_grid_bounds_m": [
+    354260,
+    3915280,
+    358570,
+    3919300
+  ],
+  "utm_grid_corners_in_display_pixels": {
+    "utm_tl": [
+      0.432,
+      17.46
+    ],
+    "utm_tr": [
+      1056.854,
+      0.487
+    ],
+    "utm_br": [
+      1072.364,
+      990.035
+    ],
+    "utm_bl": [
+      16.414,
+      1006.977
+    ]
+  },
+  "g4_display_shift_proven": false,
+  "warning": "Graticule tilt from UTM projection is not proof of visual UI offset. Compare actual features on Mac; never modify source classification.",
+  "G1_physical_sqlite": "MAC_NOT_ACCESSIBLE",
+  "G2_mac_gui": "PENDING",
+  "G3_formal_freeze": "HOLD",
+  "baseline_verify_minimum_pass": true,
+  "AE_ES_alpha_equal_every_pixel": true,
+  "AE_ES_opaque_footprint_xor_pixels": 0,
+  "opaque_pixel_count": 1009114,
+  "comparison_limit": "alpha footprint exact; class colors and landscape semantic content intentionally distinct"
+}
