@@ -1,0 +1,6 @@
+﻿relationship_type,source,required_evidence,result,safety
+ACTUAL_CODE_INPUT,K2 formula/line provenance,named input and preserved original code member/lines and SHA,18 series code path; upstream limits explicit,code verification is not old historical Run or science approval
+DOWNSTREAM_IMPORTED_RESULT,K2 A04/K14 and A08 code path,downstream read or aggregation verified; upstream rule separately inspect,17 series; upstream not fully inspected,do not attribute imported result to Phase2 metric IDs
+NO_EMITTED_RESULT,K2 PR03 residual,original output code absent,1 series,do not manufacture final evaluation or Run
+RELATED_CONTEXT_CANDIDATE,D1f 76 rows using Phase2 85 metric definitions,landscape meaning only; not proved as computation input,76 reference-pairs; all unverified as actual inputs,do not automatically JOIN Phase2 and Phase3
+SEMANTIC_CROSS_DB_BRIDGE,D1d identity / D1e criteria,"verified definitions, scale, years, source, usage and research director decision",0 verified,fail-closed on unknown IDs
