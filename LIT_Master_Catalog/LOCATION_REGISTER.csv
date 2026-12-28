@@ -768,3 +768,7 @@ LIT-KC-D1-READONLY-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1enAbUJ
 LIT-KC-D1-READONLY-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1ytlvp_CswTw_61wBu3DSWPEsFkQVtkr_/view,private_audit_zip_sha256_3a438de4a2a9cc7e6922adec8bf053d962eb5d7f1c262bfadd92c211cb0865a1,byte_equal_crc_pass
 LIT-KC-D1-READONLY-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1WteeaGuLyar9kqYykkhYjuZK3H4xqrQ8/view,3page_pdf,drive_reencoded_distinct_byte_SHA
 LIT-KC-D1-READONLY-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1iC5xgDBiZSYWKQSLQu3oaia53j1wXY0t/view,selfcontained_HTML_figures,sha256_2defe3cabe251b8da1f840d9f0d4dddcc470336a75838dafb0d56341b47d254d
+LIT-KC-D1B-ORIGINAL-ACCESS-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/D1b_Original_Access_v0.1/TECHNICAL_REPORT_JA.md,public_MD,readback_pass
+LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1zZ1Ohs3MOPsqWEtcF7PUQFosFAQ5dzeG/view,evidence_ZIP_SHA256_93c9413dea6729f805d568dbfa3c45d5fc72b8354f95958503d93a6fd7683020,crc_sha_verified
+LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1Tq-OufbFz6XGOk6-eNYpSi1hf3Fho-YZ/view,report_PDF,metadata_sha_verified
+LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1A0iuWkTro0HqYzDOsFvZT3aI_BQE9LJ0/view,embedded_SVG_HTML,metadata_sha_verified
