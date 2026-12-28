@@ -965,3 +965,7 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 **派生版v0.3のみ実装（Mac GUI HOLD）**。AEの原Z03ポリゴン32件とESの格子由来Z03境界43フィーチャを区別し、後者をAEの32地域IDへグループ化した表示専用GeoJSONを導入。AE地図のZ03ライン・地域選択ハイライトのみES格子に整合。Z03-3は空、地域カルテ・AE元分類・grid_attributes.i32・元Z03・ES評価・C9 SQLite・M01〜M06は無変更。親既存296件のうち変更2ファイル、表示境界データ1件追加。AE–ES格子のIDが重なる1,009,113画素で1,009,112画素一致。Node構文・差分SHA・派生ZIP CRC PASS。**Mac GUI表示・G1正式SQLite・G2連携・G3凍結はHOLDのまま**。
 
 [図版技術報告](Phase3_Closeout_20261228/Issue65_G4_DisplayFix_v0.3/TECHNICAL_REPORT_JA.md)、[再現修正コード](Phase3_Closeout_20261228/Issue65_G4_DisplayFix_v0.3/apply_g4_display_fix.py)、[Drive Private修正版ZIP](https://drive.google.com/file/d/1c3hsr8Rawd7C16RcuYG4exRIbPEBfDPG/view) SHA256 `af4d482bf88b95fcd7daeb8f348e03572c66155ac6830fcd187738f42c52cc1b`、[図版PDF](https://drive.google.com/file/d/1_6wL6IjYSfJDl99VCtiYcmMjKYKOVbiT/view)、[Issue #65](https://github.com/wyan60/LIT/issues/65)。
+
+
+## 2026-12-28 G4-A表示改善PASSとG4-B原AE空間原因HOLDの分離
+研究責任者判断として、**G4-A：ES格子由来Z03境界をAEへ表示専用に導入しMac地図表示一致＝USER_PASS**、ただしZ03地域選択・ハイライト・カルテの回帰はG2にてHOLD。**G4-B：元AEの原Z03ポリゴン、UTM500m格子の同方向傾き、上端のはみ出し、S03経緯度矩形/ S06 UTM矩形の35セル差の原因関係は未解明＝独立研究HOLD**。元原本の空間的精度を今回の表示改善から承認しない。G4-BはPhase3最小統合版凍結の阻害条件とせず、原本・仮説・追跡可能性を維持。詳細は[判断・今後の検証方針](Phase3_Closeout_20261228/G4_A_B_DISPLAY_FIX_VS_ORIGINAL_ALIGNMENT_20261228.md)。G1/G2/G3は別ゲートのまま。
