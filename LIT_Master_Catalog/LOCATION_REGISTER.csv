@@ -879,3 +879,7 @@ LIT-P3-ISSUE65-FINAL-INTEGRATED-RC2-001,GoogleDrive,https://drive.google.com/fil
 LIT-P3-ISSUE65-FINAL-INTEGRATED-RC2-001,GoogleDrive,https://drive.google.com/file/d/13SsHwQ1HXXiLHz1pKt8JvxmZT9u8-Hy7/view,embedded_figure_html_report,drive_readback_byte_sha_equal
 LIT-P3-ISSUE65-FINAL-INTEGRATED-RC2-001,GoogleDrive,https://drive.google.com/file/d/1hJ8ARvUB7rkwDWVD00az51ltpZ4qXLz8/view,technical_markdown_report,drive_readback_byte_sha_equal
 LIT-P3-ISSUE65-FINAL-INTEGRATED-RC2-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc2,public_build_scripts_tests_mac_manual_technical_report,readback_required
+LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/17kJeQ6MY5aF2e7-htwcxrRoJAMc5Y72r/view,private_full_viewer_rc3_sha256_2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e,drive_byte_sha_equal_crc327_pass
+LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/1FM_URrHbvgUunWExYxI-5eN35NihSYEW/view,illustrated_pdf_2pages_sha_equal,drive_readback_equal_render_checked
+LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/1YhSrBJnRUQpJnr0xNmueSsfCj5DwPUcn/view,figure_embedded_html,drive_sha_equal
+LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_UX_Launch_RC3,public_build_test_report_launch_decision,readback_required
