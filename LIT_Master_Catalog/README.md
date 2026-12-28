@@ -931,3 +931,6 @@ K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 N
 
 ## D1d Mac正式原本ID・適用条件の読取専用照合キット（2026-12-28）
 資産 `LIT-KC-D1D-ID-BRIDGE-KIT-001`。D1cのユーザーMac実機原本SHA/SQLite PASSを再利用し、Phase2/3の**同名ID列の厳密文字列重複数、PRAGMA schema/FK/行数、年次・地域・分母・単位・承認フィールドの非NULL件数**を、既存Mac原本へ非破壊で照合するキットを作成。合成DB2本でread-only/事前事後SHA/登録SHA差異拒否/非空WAL拒否を検査PASS。正式Mac原本へのD1d実行は**未実施**。ID文字列一致は候補であって意味的連結・科学的採用ではない。[D1d報告](../LIT-KC/Coefficient_Management_Design_v1.0/D1d_ID_Bridge_v0.1/TECHNICAL_REPORT_JA.md)、[Mac実行キットZIP](https://drive.google.com/file/d/1eN76DmFoA8bCQpMKQHWaL8s-jdXxVZkT/view) SHA256 `f2cc8a67e19810ce123594513bf5b34f66ee43f75c0593389fd446169eb616e8`、[図入りPDF](https://drive.google.com/file/d/10pIb9FwXN9h7zWfA_zf5f0MuuNLkzOgq/view)、[HTML](https://drive.google.com/file/d/1hQRDp9x1NHvePPZt4wJ77kByVcVClgnO/view)。D2 Viewer接続・正本変更はHOLD。
+
+## D1d Mac正式DBのID照合実機結果（2026-12-28）
+研究責任者のMac実行PUBLIC receipt（2026-12-28 10:57 JST）によりPhase2 KC・Phase3原単位DBは双方 `PASS_READONLY`、既往SHA・検査前後SHA一致、`quick_check=ok`、FK0、表数6/17。`exact_string_join_candidates=2`は**同名ID列ペアの比較数**（スクリプトの `len(cross)`）であり、実際に一致したID件数や意味的同一性を示さない。`semantic_cross_database_links_verified=0`、旧A05・科学的ADOPTED・D2本番接続はHOLD。[Mac実機受入追補](../LIT-KC/Coefficient_Management_Design_v1.0/D1d_ID_Bridge_v0.1/MAC_RECEIPT_ACCEPTANCE_20261228.md)。PRIVATEの原ID・スキーマはMacに保留し、公開集計資料と分離。
