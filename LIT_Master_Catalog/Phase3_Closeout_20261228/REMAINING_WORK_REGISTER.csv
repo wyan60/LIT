@@ -1,0 +1,8 @@
+work_id,stage,issue,status,next_action,gate
+P3-G1,Phase3,Mac正式SQLite C9接続レシートと実値・Rule・Observation・Sourceの実原本JOIN未検収,HOLD_PHYSICAL_MAC_GATE,RC viewer/START_LIT_VIEWER.shからの原本SHA/FK/QuickCheck before-afterと実ID参照を検収,Phase3_minimum_required
+P3-G2,Phase3,AE-ES RCの新しい統合画面のMac GUI横断検収未実施,HOLD_MAC_GUI,Z03選択/空地区/AE5-10-15/ES評価/既存6モジュールの実機確認,Phase3_minimum_required
+P3-G3,Phase3,Phase3最小統合RC正式技術凍結判断が未承認,HOLD_FORMAL_FREEZE,G1 G2後に根拠・配布・原本保全・マニュアルを検収し研究責任者が凍結判断,Phase3_minimum_required
+P4-B1,NextPhase,AE Knowledge Coreの本格整備は未完了,PLAN_ONLY,単一論理KCのAE領域へ既存C11/C12/GeoFM/PCA/NDVI/地形/制度/検証を参照・整理,post_Phase3
+P4-B2,NextPhase,AE15-ES16の実測15x16対応マトリックス/ダイアグラム未実装,PLAN_ONLY,実名と重なりセル・面積・比率を計測し意味対応・ES評価影響を別検証,post_Phase3
+P4-B3,NextPhase,トップ画面と地域名・ES16実名称・系列名称・M06 FAQのUX整理,PLAN_ONLY,2026-12-28修正意見4頁とトップ設計を一括検収,post_Phase3
+P4-B4,NextPhase,関数型原単位・GeoFM研究高度化・Nexus/Agentic拡張,PLAN_ONLY,目的変数・適用条件と科学的採用ゲートを設定して別プロジェクト化,post_Phase3
