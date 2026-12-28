@@ -1,0 +1,13 @@
+phase3_indicator,phase2_related_context,phase2_metric_ids,interpretation,verified_cross_db_link
+EC-01,都市化・住居系土地利用,urban;residential_zoning,背景条件候補,NO
+EC-02,都市化・住居系土地利用,urban;residential_zoning,背景条件候補,NO
+PR-01,平坦地山林・傾斜地山林,LU_103;LU_104,対象土地利用の参照候補,NO
+PR-02,田・水田筆面積率,LU_101;paddy_parcel_cover_50,対象土地利用の参照候補,NO
+PR-03,畑・耕作放棄地,LU_102;LU_107,対象土地利用の参照候補,NO
+PR-04,農業施設用地・大規模建物,LU_220;building_large_share_50,施設代理候補・同一視不可,NO
+PR-05,商業用地・業務施設用地,LU_207;LU_206,背景／対象候補,NO
+PR-06,重化学・軽工業用地,LU_215;LU_216,背景／対象候補,NO
+EN-01,森林・田・畑,LU_103;LU_104;LU_101;LU_102,土地被覆の参照候補・炭素式不変,NO
+EN-02,森林区分,LU_103;LU_104,土地利用参照候補・炭素式不変,NO
+EN-03,建物被覆・棟数密度,building_cover_50;building_density_ha_50,人口世帯の直接観測ではない,NO
+EN-04,建物被覆・平均階数,building_cover_50;building_mean_floors_50,延床面積・電力実測ではない,NO
