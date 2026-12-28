@@ -950,3 +950,7 @@ K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 N
 **[Phase3到達点・残課題・設計判断](Phase3_Closeout_20261228/PHASE3_STATUS_AND_DECISIONS.md)** を現況の入口とする。LIT-AEとLIT-ESは2つのViewerを維持し、ESはAEの評価応用として位置付ける。Knowledge CoreはL2の**単一の論理共有基盤**（共通知識＋AE固有知識＋ES固有知識＋AE–ES関係知識）とする。**AE Knowledge Coreの本格整備は未完了**。C8.1/C9 Explorerの実装をAE KC完成と誤認しない。AE15–ES16の15×16実測マトリックス・ダイアグラム、統合トップ画面、2026-12-28のGUI修正意見は後続計画とする。
 
 最小統合RC LIT-P3-MINIMUM-AEES-RC-001 はAE/ES Z03 32/32のID・セル・面積照合、ZIP/SHA/CRC・保全まで技術PASS。ただし **G1 Mac正式SQLite C9物理原本結合、G2 AE–ES新GUI横断実機、G3研究責任者の正式凍結の3ゲートはHOLD**。正式完成や科学的採用とは表現しない。[ゲート・後続作業7件](Phase3_Closeout_20261228/REMAINING_WORK_REGISTER.csv)、[共通知識アーキテクチャ図](Phase3_Closeout_20261228/ARCHITECTURE_SHARED_KC.svg)。現行正本DB・既存Viewer/原本は無変更.
+
+
+## 2026-12-28 Phase3最終一括ゲート（G4追加）
+研究責任者はG1正式SQLite、G2 AE–ES GUI、**G4 AE画面の位置ずれ診断・非破壊修正**、G3技術版凍結までの実行を優先・一括委任。詳細は[最終ゲート一括実行計画 v1.0](Phase3_Closeout_20261228/FINAL_GATE_G1_G2_AE_ALIGN_G3_EXECUTION_PLAN_v1.0.md)、[Issue #65](https://github.com/wyan60/LIT/issues/65)。G1/G4探索は並列可、G2/G4検収の完了後にG3正式凍結判断。AE画面ずれとS03/S06 ROI 35セル差の同一原因は未認定。既存データ/rc7/AE正式原本は不変、ユーザーMac検収は一度に集約。この計画の登録をAgent独立起動と扱わない。
