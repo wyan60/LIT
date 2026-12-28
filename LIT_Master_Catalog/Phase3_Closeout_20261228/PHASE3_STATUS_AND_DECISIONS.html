@@ -1,0 +1,102 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>LIT Phase3総括</title><style>@page{size:A4;margin:16mm 15mm 17mm;}body{font-family:"Noto Sans CJK JP","Noto Sans",sans-serif;color:#263b44;font-size:10pt;line-height:1.58}h1{font-size:21pt;border-bottom:3px solid #527b80;padding-bottom:9pt}h2{font-size:13.6pt;margin-top:16pt;color:#315e65;break-after:avoid}h3{font-size:11pt;margin-top:10pt;break-after:avoid}table{border-collapse:collapse;width:100%;table-layout:fixed;margin:10pt 0;font-size:8pt}th,td{border-bottom:1px solid #cfd9dc;text-align:left;padding:4pt 5pt;overflow-wrap:anywhere}th{background:#edf3f4}td:nth-child(1){width:18%}td:nth-child(2){width:27%}p,li{overflow-wrap:anywhere}figure{margin:10pt 0;break-inside:avoid}figure svg{width:100%;height:auto}figcaption{font-size:8pt;color:#667b83}a{color:#176476;text-decoration:none}strong{color:#263b44}li{margin:3pt 0}</style></head><body><h1>LIT Phase3 到達点・残課題・Knowledge Core共有設計の整理</h1>
+<p><strong>2026-12-28｜研究責任者確認事項の集約｜管理上の判断記録（科学的正式採用や最終リリースではない）</strong></p>
+<figure><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 415" role="img" aria-label="LIT Phase3 AE ES と共有Knowledge Coreのアーキテクチャ">
+<style>text{font-family:"Noto Sans CJK JP",sans-serif;fill:#243941} .title{font-size:20px;font-weight:700}.sub{font-size:14px}.small{font-size:12px}.thin{stroke:#8fa4ae;stroke-width:2;fill:none}.dash{stroke:#d49350;stroke-width:2.5;stroke-dasharray:8 6;fill:none}</style>
+<rect width="1120" height="415" rx="18" fill="#f7faf9"/>
+<text x="28" y="38" class="title">LIT — 2つのViewer、1つの論理Knowledge Core</text>
+<rect x="28" y="73" width="460" height="105" rx="12" fill="#e8f2ee" stroke="#82b2a2"/>
+<text x="45" y="102" class="title">LIT-AE Viewer</text><text x="45" y="127" class="sub">景観認識・分類5/10/15・GeoFM/PCA・検証</text><text x="45" y="151" class="small">AE Knowledge領域：本格整備は次期計画</text>
+<rect x="631" y="73" width="460" height="105" rx="12" fill="#e9f0f9" stroke="#8da8c6"/>
+<text x="648" y="102" class="title">LIT-ES Viewer</text><text x="648" y="127" class="sub">ES16・M01〜M06・原単位・評価・解釈</text><text x="648" y="151" class="small">Knowledge Explorer/原単位管理：実装済み</text>
+<path d="M488 123 H631" stroke="#6d8797" stroke-width="2.5" fill="none"/><path d="M620 116 L631 123 L620 130" stroke="#6d8797" stroke-width="2.5" fill="none"/><text x="560" y="106" text-anchor="middle" class="small">AE→ES応用</text>
+<rect x="28" y="225" width="1063" height="116" rx="12" fill="#fff" stroke="#7c9da3" stroke-width="2"/>
+<text x="46" y="254" class="title">共有 Knowledge Core（論理基盤 / L2）</text><text x="46" y="280" class="sub">共通知識：空間ID・分類概念・根拠・検証・出典・版・計算来歴</text>
+<text x="46" y="309" class="sub">AE固有知識 ＋ ES固有知識 ＋ AE–ES関係知識（混同せず相互参照）</text>
+<path d="M255 178 V225" class="thin"/><path d="M855 178 V225" class="thin"/>
+<path d="M490 356 H630" class="dash"/><text x="560" y="380" class="small" text-anchor="middle">AE15×ES16交差・科学的意味は今後の検証（未認定）</text>
+<text x="28" y="401" class="small">RC = 技術候補。Mac正式DB接続・AE–ES新GUI・最終凍結は未検収。</text>
+</svg><figcaption>論理アーキテクチャと未検証の境界（概念図。実測のAE15–ES16対応線ではない）。</figcaption></figure><h2>1. 今回の確定方針</h2>
+<ol>
+<li><strong>LIT-AEとLIT-ESは、独立した2つのViewerのままでよい。</strong> ESはAEの景観認識・分類とその検証成果を利用する評価応用であり、最終的なトップ画面一本化をPhase3最小統合版の必須条件としない。</li>
+<li><strong>Knowledge CoreはL2の単一の論理共有基盤</strong>とする。AE固有の景観認識・GeoFM・PCA・分類解釈と、ES固有の評価指標・原単位・計算・検証判断を区別する。分類IDや景観変数の説明・出典・版・検証根拠などの共有知識は複製せず、共通IDと来歴で参照する。両Viewerで実体DBを強制的に単一化するという意味ではない。</li>
+<li><strong>AE Knowledge Coreの本格整備は未着手・未完了である。</strong> C8.1/C9のKnowledge ExplorerやD1fの76候補は、AE Knowledge Coreの完成を意味しない。将来のAE知識拡充は同じ論理Knowledge CoreのAE領域を充実させる計画とする。</li>
+<li><strong>AE知識→ES知識への影響を構造的に追跡する。</strong> AE区分・地形・土地利用・GeoFM/PCA・検証が、ES16の区分・適用条件・説明変数・原単位・結果解釈へどう影響するかを表現し、ESの結果でAE区分のfitness for purposeを再検証できるようにする。ES結果はAEだけで決まらない。</li>
+<li><strong>AE15–ES16の対応ダイアグラムと15×16マトリックスは有用だが後日</strong>。表には両区分の実名称、共通空間単位、セル/面積重なり、行列比率、未対応を付け、面積対応と意味・評価への因果影響を区別する。交差集計をまだ実測していない段階で、実線の1対1対応や係数的な関係を捏造しない。</li>
+<li>2026-12-28に提供された4ページのGUI修正意見（地域名、ES16実名称、選択候補/グラフ名称、M06 FAQ）およびAE/ESトップ画面の整理は、<strong>後続UXバックログ</strong>として保持し、現行RCの検収に影響しない限り後回しとする。</li>
+<li><strong>次期研究開発は計画のみ</strong>。景観別関数型原単位の新規推定、AE Knowledge Core本格整備、GeoFM意味解釈の高度化、Nexus、Agentic Spatial Intelligence、科学的精度拡張はPhase3最小統合版の完成条件にしない。</li>
+</ol>
+<h2>2. 実装と検証の現在位置</h2>
+<table>
+<thead>
+<tr>
+  <th>構成</th>
+  <th>現在の状態</th>
+  <th>証拠と境界</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>LIT-AE Viewer</td>
+  <td>既存の景観分類・5/10/15階層・2017研究成果を再利用</td>
+  <td>AE原本の32地域JSON SHA照合済み。AE Knowledge Coreの整備とは別。</td>
+</tr>
+<tr>
+  <td>LIT-ES Viewer M01〜M06</td>
+  <td>既存6モジュール・ES16・GH50と評価系列を維持</td>
+  <td>C7/8.1のMac GUI検収と既往評価監査を再利用。新RC全モジュールの新規Mac一括検収は未確認。</td>
+</tr>
+<tr>
+  <td>原単位管理</td>
+  <td>12指標、基準登録45値（候補38・歴史参照7）、出典16を表示</td>
+  <td>旧値・候補値を科学的ADOPTEDとはしない。</td>
+</tr>
+<tr>
+  <td>Knowledge Explorer</td>
+  <td>36評価系列・Phase2景観参考76組・動的グラフを表示</td>
+  <td>C8.1動的グラフはMacでユーザー確認。76組の実計算依存・正式Cross-DBリンクは0件認定。</td>
+</tr>
+<tr>
+  <td>C9 SQLite Adapter</td>
+  <td>指標→定義→登録値・Rule・適用条件→観測・出典を読取専用接続するコード</td>
+  <td>合成DB/Chromium 9/9 PASS。<strong>C9のMac正式原本での起動Receiptは未提示／実JOIN検収HOLD。</strong></td>
+</tr>
+<tr>
+  <td>AE–ES 統合RC</td>
+  <td>同じZ03のAE分類とES診断・評価を並列参照する機能を実装</td>
+  <td>32/32 Z03 ID・セル数・面積整合、AE32ファイルSHA PASS。新しいAE×ES GUIのMac検収HOLD。<strong>AE15→ES16の区分交差・意味的対応を認定したわけではない。</strong></td>
+</tr>
+<tr>
+  <td>保存・系譜</td>
+  <td>RC ZIP・図版入りPDF/HTMLと公開コードをGitHub/Drive保全</td>
+  <td>RC実体SHA/CRCとDrive再取得回読PASS。正本Viewer・正式係数DBは変更していない。</td>
+</tr>
+</tbody>
+</table>
+<h2>3. 残課題の優先順位と終了条件</h2>
+<h3>Phase3最小統合版に必要な最終ゲート（順序付き）</h3>
+<p><strong>G1 — Mac正式SQLiteの実原本照合（最優先）</strong>：最小統合RCの <code>viewer/START_LIT_VIEWER.sh</code> からC9接続レシートを確認。原本2種の登録SHA、before/after一致、quick_check/FK、WAL/SHM拒否、正式Phase3 DB内Value–Rule–Observation–Source関係を少数の実レコードで画面と突合する。接続できなければACCESS_HOLDのまま。旧A05歴史的行別RunやPhase2→Phase3の意味的DBリンクを推測しない。</p>
+<p><strong>G2 — MacのAE–ES横断GUI確認</strong>：Z03選択・空地区・AE5/10/15構成・ES16診断・評価結果・原単位/Knowledge Explorer導線を実画面で確認。既存M01〜M06や地図はC8.1/C9と同等であることを必要箇所だけ回帰検査。AE分類とES16区分の実際の15×16重なり行列の構築は現段階の必須ゲートではない。</p>
+<p><strong>G3 — 最小統合版の凍結判断</strong>：G1・G2検収記録、出典・公開区分、起動・配布マニュアル、SHA/CRC、登録台帳をまとめ、研究責任者が「技術的最小統合版」の正式凍結を別途判断する。研究成果や係数の科学的正式採用とは別ゲート。</p>
+<h3>後続バックログ（Phase3完了を妨げない）</h3>
+<p><strong>B1：AE Knowledge領域の本格整備</strong>：C11/C12/G2、GeoFM、PC2/5/10、NDVI、地形、土地利用、制度、分類根拠、科学的説明と検証の接続を共通Knowledge Coreに追加。重複登録を避ける。</p>
+<p><strong>B2：AE15–ES16対応の実測マトリックス／ダイアグラム</strong>：同一10mグリッドまたは妥当性を確認した空間交差に基づく15×16セル・面積共起、正規化方法・対象時点・区域/欠測の明示。「重なり」と「科学的機能影響」を区別。AE区分が原単位とES評価へ影響する経路は個別に検証。</p>
+<p><strong>B3：GUI/UX整理</strong>：別Viewer維持を既定とし、トップ画面は必要時に改善。地域名、ES分類名称、原単位の実名、Knowledge Graphの実名・説明、M06 FAQ。</p>
+<p><strong>B4：研究拡張</strong>：関数型原単位、新しい推定/校正、外部データ精度検証、Nexus、Agentic Spatial Intelligence。計画のみ。</p>
+<h2>4. 不変とする科学的・管理上の境界</h2>
+<ul>
+<li>AEの景観区分がESの評価区分・適用条件・結果に影響し得ることを前提にするが、AEだけでESを一意決定すると主張しない。区分の面積重なりと科学的解釈を区別する。</li>
+<li>G2-04 <code>NDVI ~ PC2 + PC5 + PC10</code> はNDVIの中間説明モデルであり、EN01炭素密度の正式原単位・評価式ではない。</li>
+<li>旧A05（27系列）を含む36評価系列の歴史的Value/Rule/Runの真性認定、76のPhase2関連候補の正式Cross-DB計算依存、科学的係数採用は未承認/HOLD。欠測/NULLを0に置換しない。</li>
+<li>既存正式DB・rc7/C9/AE/ES原本・評価結果を変更・削除しない。新規成果は派生版で保全する。</li>
+</ul>
+<h2>5. 資産・参照入口</h2>
+<ul>
+<li><a href="https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog">Master Catalog</a> — 所在・版・承認・検証・依存の横断索引。</li>
+<li><a href="https://drive.google.com/file/d/1Iv5_eZDbRapwHKKilfK8k7upUbGtGp5q/view">Phase3最小統合RC</a> — Private 派生 ZIP、既存検査記録を再利用。</li>
+<li><a href="https://github.com/wyan60/LIT/blob/main/LIT-KC/Phase3_Minimum_AE_ES_Integrated_RC_v0.1/PHASE3_MINIMUM_TECHNICAL_REPORT.md">AE–ES統合RC技術報告</a>。</li>
+<li><a href="https://github.com/wyan60/LIT/blob/main/LIT-KC/Knowledge_Integration_Decision_20261228.md">Knowledge Core共有設計判断</a>。</li>
+<li><a href="https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/C9_Physical_SQLite_Readonly_v0.1/TECHNICAL_REPORT_JA.md">C9原本接続技術報告</a>。</li>
+<li><a href="https://github.com/wyan60/LIT/issues/64">Phase3 Issue #64</a>。</li>
+</ul>
+<p><strong>結論：Phase3最小統合版の機能構成・資産保存は成立。最終完成（formal freeze）はG1–G3ゲート未通過のためHOLD。AE Knowledge領域の本格構築とAE15–ES16科学的対応の新規推定は次期計画へ分離する。</strong></p>
+</body></html>
