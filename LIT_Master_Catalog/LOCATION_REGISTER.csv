@@ -738,3 +738,7 @@ LIT-KC-K3-05-CORRELATION-001,GoogleDrive,https://drive.google.com/file/d/1G8JOwS
 LIT-KC-K3-05-CORRELATION-001,GoogleDrive,https://drive.google.com/file/d/1L16tSg1Hia2tOOkRZ9uFO6N-JmGkk6Cg/view,report_pdf_4pages,render_sha_verified
 LIT-KC-K3-05-CORRELATION-001,GoogleDrive,https://drive.google.com/file/d/1Mgo9dkpmMgKE3gX3UPcBNoDuC185evZA/view,figures_embedded_html,metadata_sha_verified
 LIT-KC-K3-05-CORRELATION-001,GoogleDrive,https://drive.google.com/file/d/12Jp0noV7EKszaXQloXFshFYgaLaJAIX-/view,original_GEE_100row_csv,sha256_6c9d6beddf35b5464a087463f4f8964b48ced599bc460ecde5f336722b5f7de2
+LIT-KC-K3-05-PARTIAL-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_05/Correlation_v0.1/PARTIAL_CORRELATION_ADDENDUM_20261228.md,public_technical_addendum,readback_pass
+LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1lIjaXjL_oKdMKLPTW37Cn1seKs1SMBhB/view,complete_zip_sha256_f61d33234d8b4761ffa704cc287505161e515b8736355cab0b154dd4fd486b74,metadata_verified
+LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1zrOxFf9ivcHJFH5skWV1HKFNW8JMXbut/view,onepage_pdf,render_verified
+LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1XhUS8ApiyHrrUYy95dFwQ0aErIo5bubu/view,embedded_figure_html,uploaded
