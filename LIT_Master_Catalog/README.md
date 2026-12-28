@@ -904,3 +904,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## Phase3-C0 既存Viewer GUI統合検収（2026-12-28）
 K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 Node4件/機械146項目PASS、G3 v1.0-rc3 DOM/CSS/ZIP SHA PASSを原報告から回読。**いずれも現在のrc3 Mac GUI PASSではない。** [C0証拠・未検収マトリクス](../LIT-KC/C_Viewer_GUI_Audit/C0_EXISTING_EVIDENCE_AND_GATE_v0.1_20261228.md)、[Issue #61](https://github.com/wyan60/LIT/issues/61)。C1 GUI実機検査未実施、M04結果不一致・正式リリース等HOLD。K3-05の景観解釈はNDVI炭素評価に一切影響させない。
+
+## K3-05最終報告の表分析図版追補 v1.1（2026-12-28）
+資産 `LIT-KC-K3-05-INTERPRETATION-EXCEL-FIGURES-001`。研究責任者の指示によりExcelで閲覧できるGEE実測相関100行CSVと偏相関24行CSVを、相関マトリクス、PC5/PC10地形比較、偏相関、および数値一覧として**既存4頁の末尾に3頁追加した7頁報告**へ編入。別のネイティブxlsxは今回未確認で、CSV値からの図化として記録。v1.0原本は保持。**NDVI炭素評価・EN01・正式KC・Viewerは変更しない。** [追加図版報告](../LIT-KC/K3_05/Final_Interpretation_v1.1/EXCEL_TABLE_FIGURES_ADDENDUM_20261228.md)、[7頁PDF](https://drive.google.com/file/d/1zvDIj_f-UUwQWnNa-A7XDdbtgi1-inI0/view)、[図版HTML](https://drive.google.com/file/d/1nOvjRP6xoYHOsNA2pUO03mvAoa6l3Ims/view)、[CRC/SHA検収済みZIP](https://drive.google.com/file/d/1fJ77iJ477NBq8P2IO1xGF8yqB7K-zTox/view) SHA256 `83bc96310d579e2b02dc99fcfb11edb8ccfa679c10d55cce545dbcd465d15917`。
