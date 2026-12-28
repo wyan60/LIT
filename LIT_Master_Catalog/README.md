@@ -958,3 +958,10 @@ K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 N
 
 ## 2026-12-28 Issue #65 第1次実測・一括Mac検収キット
 AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、alpha不一致0（全1,080,511px）、元UTM東西線の約0.918°表示方向傾きを実物から測定。位置ずれの地物対応・S03/S06 ROI35セルとの因果関係は未判定、AE/ES原分類は未変更。C9原本欠落に対するfail-closed負試験PASS。診断画面・一括Mac起動とZIP/図版PDF/HTMLは[Issue #65 第1次成果](Phase3_Closeout_20261228/Issue65_Gate65_StaticPreflight_v0.1/TECHNICAL_REPORT_JA.md)を参照。[Private派生ZIP](https://drive.google.com/file/d/17BY8vP-8dxHw7oHoO1K_MNYhUPXoNiR1/view)はSHA/CRC・Drive実バイト再取得検証済み。G1正式SQLite/G2 Mac GUI/G4地物合わせ/G3正式凍結は引き続きHOLD。
+
+
+## 2026-12-28 G4 AE Z03地図境界の非破壊的修正（Issue #65）
+
+**派生版v0.3のみ実装（Mac GUI HOLD）**。AEの原Z03ポリゴン32件とESの格子由来Z03境界43フィーチャを区別し、後者をAEの32地域IDへグループ化した表示専用GeoJSONを導入。AE地図のZ03ライン・地域選択ハイライトのみES格子に整合。Z03-3は空、地域カルテ・AE元分類・grid_attributes.i32・元Z03・ES評価・C9 SQLite・M01〜M06は無変更。親既存296件のうち変更2ファイル、表示境界データ1件追加。AE–ES格子のIDが重なる1,009,113画素で1,009,112画素一致。Node構文・差分SHA・派生ZIP CRC PASS。**Mac GUI表示・G1正式SQLite・G2連携・G3凍結はHOLDのまま**。
+
+[図版技術報告](Phase3_Closeout_20261228/Issue65_G4_DisplayFix_v0.3/TECHNICAL_REPORT_JA.md)、[再現修正コード](Phase3_Closeout_20261228/Issue65_G4_DisplayFix_v0.3/apply_g4_display_fix.py)、[Drive Private修正版ZIP](https://drive.google.com/file/d/1c3hsr8Rawd7C16RcuYG4exRIbPEBfDPG/view) SHA256 `af4d482bf88b95fcd7daeb8f348e03572c66155ac6830fcd187738f42c52cc1b`、[図版PDF](https://drive.google.com/file/d/1_6wL6IjYSfJDl99VCtiYcmMjKYKOVbiT/view)、[Issue #65](https://github.com/wyan60/LIT/issues/65)。
