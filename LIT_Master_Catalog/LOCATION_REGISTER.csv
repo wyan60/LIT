@@ -847,3 +847,7 @@ LIT-P3-CLOSEOUT-DECISION-20261228-001,GoogleDrive,https://drive.google.com/file/
 LIT-P3-CLOSEOUT-DECISION-20261228-001,GoogleDrive,https://drive.google.com/file/d/1gsogKxthUmg9resU2Z2nEDxy0r7e-gTC/view,selfcontained_html_SHA256_5aa60cad547e9f193011ae87492dc9636cefcf4b5d436be401b559872d8a9840,drive_sha_equal
 LIT-P3-FINAL-GATES-PLAN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/FINAL_GATE_G1_G2_AE_ALIGN_G3_EXECUTION_PLAN_v1.0.md,execution_plan_and_agent_contract,readback_required
 LIT-P3-FINAL-GATES-PLAN-001,GitHub,https://github.com/wyan60/LIT/issues/65,final_gate_execution_tracking,created
+LIT-P3-GATES65-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/17BY8vP-8dxHw7oHoO1K_MNYhUPXoNiR1/view,private_derived_viewer_gate_kit_zip_SHA256_a1997238bd09cb69e0a9bcafb4933dfe09db6f4dc463b2ed4635081de82727d7,Drive_byte_equal_ZIP_CRC_PASS_293_members
+LIT-P3-GATES65-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/1M2mgqExBb3fGNM8G8aMfvex7TH2ggex2/view,figure_report_pdf_SHA256_eec512e99f76fbf77c3bf75d78655a0a72080b5e0421c28e029bc15913d12a0c,Drive_byte_equal_render_checked
+LIT-P3-GATES65-PREFLIGHT-001,GoogleDrive,https://drive.google.com/file/d/14SBt9RDitcYM1t37FJ3dup8sD27AEDk9/view,inline_figure_html_SHA256_19cd369666522dc764a0de2dcdb9565a8bf18cbcfa2737d706e2f40f53a8d7ae,Drive_byte_equal
+LIT-P3-GATES65-PREFLIGHT-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Gate65_StaticPreflight_v0.1,public_code_and_readonly_georef_audit,readback_required
