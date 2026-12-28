@@ -973,3 +973,8 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 
 ## 2026-12-28 Issue65 v0.4 差分検収・最終Macパケット
 資産 `LIT-P3-ISSUE65-V04-001`。v0.3実データで隔離DOM実行しES16上位12表示打切り（14地域計48行）と全域復帰URL残留を再現し非破壊修正。14/14 DOM・9/9 fixture・11/11 HTTP PASS。AE/ES全データ・M01〜M06・C9 adapter SHA不変。実Mac正式SQLite未アクセス・ブラウザ管理制限HOLD。G4-A地図PASS継承、選択HOLD、G4-B非阻害研究HOLD。G3未凍結。[報告](Phase3_Closeout_20261228/Issue65_v04_FinalMacGate/TECHNICAL_REPORT_JA.md)、[Private v0.4 ZIP](https://drive.google.com/file/d/1HQBPQKsyTO9dJFM-9_QOW92Vx0kIDQ4C/view) SHA256 `7cb3b058aa2ce7b0b285847e73acc93617fdf4872be4707847d0dc5fe008800a`、[3頁PDF](https://drive.google.com/file/d/15JF2eetf9NzHIZ8aovfW3crfP04DmTaK/view)、[HTML](https://drive.google.com/file/d/1y9xXsqhu-mIW0FG8P_yrhZxxGKNQFvE5/view)。5ファイルDrive実体再取得SHA一致。Mac残検収は一回の起動パケットに集約。
+
+
+## 2026-12-28 Issue #65 G1/G2 Agent直接実行・追加監査（Run2）
+既存のG4-A派生Viewer v0.3原本をSHA `af4d482bf88b95fcd7daeb8f348e03572c66155ac6830fcd187738f42c52cc1b` で再検査・ZIP304件CRC PASS。G2はZ03/AE/ES/27系列・未承認・空区域の新規データ契約19/19 PASS、既存ES Nodeテスト9スイートすべてPASS、同期30件以上・Z03名称32件・コード構文PASS。G1は原本欠如・誤SHAをfail-closed拒否する5/5負試験PASS。**Mac正式SQLiteの実Value/Rule/Observation/Source JOINは原本未アクセス、G1 HOLD**。本実行環境でChromium localhost 3画面は `ERR_BLOCKED_BY_ADMINISTRATOR`、**G2実ブラウザ/Mac GUIはHOLD**。G4-A地図表示の既往Mac USER_PASSを維持し、Z03選択・カルテ回帰HOLD。G4-B元AE ROI35セル原因は非阻害研究HOLD。G3正式凍結は研究責任者未判断HOLD。
+[Run2監査報告・公開テストコード](Phase3_Closeout_20261228/Issue65_Agent_Run2_G1G2_20261228/TECHNICAL_REPORT_JA.md)、[PRIVATEの図版入り証拠ZIP](https://drive.google.com/file/d/1FePfP_KSAjKoaV99nCcSSswLfePZc5N7/view) SHA256 `b02afd3735524b38d887fb02e66bf9043393deeaa54990becacda14c9b5f9bda`、[閲覧PDF](https://drive.google.com/file/d/1VRWDVgCIAyYmsDr85khHESsuZUNTZ5XP/view)（Drive単体PDFは再符号化、ZIP内に元PDFのSHA一致版を保存）。Driveから再取得したZIP/HTML/MD/JSON/CSV 6/7バイト一致。原本DB/Viewer/評価結果は変更なし。
