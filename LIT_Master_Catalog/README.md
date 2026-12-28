@@ -969,3 +969,7 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 
 ## 2026-12-28 G4-A表示改善PASSとG4-B原AE空間原因HOLDの分離
 研究責任者判断として、**G4-A：ES格子由来Z03境界をAEへ表示専用に導入しMac地図表示一致＝USER_PASS**、ただしZ03地域選択・ハイライト・カルテの回帰はG2にてHOLD。**G4-B：元AEの原Z03ポリゴン、UTM500m格子の同方向傾き、上端のはみ出し、S03経緯度矩形/ S06 UTM矩形の35セル差の原因関係は未解明＝独立研究HOLD**。元原本の空間的精度を今回の表示改善から承認しない。G4-BはPhase3最小統合版凍結の阻害条件とせず、原本・仮説・追跡可能性を維持。詳細は[判断・今後の検証方針](Phase3_Closeout_20261228/G4_A_B_DISPLAY_FIX_VS_ORIGINAL_ALIGNMENT_20261228.md)。G1/G2/G3は別ゲートのまま。
+
+
+## 2026-12-28 Issue65 v0.4 差分検収・最終Macパケット
+資産 `LIT-P3-ISSUE65-V04-001`。v0.3実データで隔離DOM実行しES16上位12表示打切り（14地域計48行）と全域復帰URL残留を再現し非破壊修正。14/14 DOM・9/9 fixture・11/11 HTTP PASS。AE/ES全データ・M01〜M06・C9 adapter SHA不変。実Mac正式SQLite未アクセス・ブラウザ管理制限HOLD。G4-A地図PASS継承、選択HOLD、G4-B非阻害研究HOLD。G3未凍結。[報告](Phase3_Closeout_20261228/Issue65_v04_FinalMacGate/TECHNICAL_REPORT_JA.md)、[Private v0.4 ZIP](https://drive.google.com/file/d/1HQBPQKsyTO9dJFM-9_QOW92Vx0kIDQ4C/view) SHA256 `7cb3b058aa2ce7b0b285847e73acc93617fdf4872be4707847d0dc5fe008800a`、[3頁PDF](https://drive.google.com/file/d/15JF2eetf9NzHIZ8aovfW3crfP04DmTaK/view)、[HTML](https://drive.google.com/file/d/1y9xXsqhu-mIW0FG8P_yrhZxxGKNQFvE5/view)。5ファイルDrive実体再取得SHA一致。Mac残検収は一回の起動パケットに集約。
