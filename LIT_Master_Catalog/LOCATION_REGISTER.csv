@@ -810,3 +810,7 @@ LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1EDICLTdk2os
 LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1ODT4pUyb8IPQnfA1o0wpykIQ4argzEb1/view,illustrated_html_SHA256_b10bcedaaeec5b7a0a70a8f7f8cd50dd2db31d07c503d9dcd2e3b22dd168eb90,drive_byte_equal
 LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1BQewnY9vae6NP_8NTh4tJBhm9BMSDf_i/view,technical_pdf_SHA256_9b0f56ecadce776c9992f75614913bfdc03ab8c14d37c920a07530b714883480,drive_byte_equal
 LIT-KC-C4-EMBED-MAP-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C4_Embedded_Map_v0.3/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pending
+LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/1epfs2NjJaE3i2x5FNAQ92PQkbxd8PYyk/view,final_Private_derived_zip_SHA256_7c6d7225cedc79f26ab0fafe2ebf049e21e885991413a758871b78604a7b693c,drive_byte_crc_manifest_pass
+LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/1ZninNyWleOaA-MR61iUQ5KkDi6IwoSWM/view,illustrated_html_sha256_7a57de9b8aaca8b12f32b2aa0deea884ab2d4caae337d83fd77f14c72996609f,drive_byte_equal
+LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/16s5hnS6wePRMLWhYQIbzhiakEp82a4_Z/view,report_pdf_sha256_c537ba806b6f9c14037603f41e392501d3b90cb56506efe71de48c3ccd4a4b4c,drive_byte_equal
+LIT-KC-C5-EXPLORER-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C5_Knowledge_UI_v0.1/TECHNICAL_REPORT_JA.md,public_tech_report,readback_pending
