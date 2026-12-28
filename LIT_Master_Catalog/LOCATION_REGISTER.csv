@@ -772,3 +772,7 @@ LIT-KC-D1B-ORIGINAL-ACCESS-001,GitHub,https://github.com/wyan60/LIT/blob/main/LI
 LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1zZ1Ohs3MOPsqWEtcF7PUQFosFAQ5dzeG/view,evidence_ZIP_SHA256_93c9413dea6729f805d568dbfa3c45d5fc72b8354f95958503d93a6fd7683020,crc_sha_verified
 LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1Tq-OufbFz6XGOk6-eNYpSi1hf3Fho-YZ/view,report_PDF,metadata_sha_verified
 LIT-KC-D1B-ORIGINAL-ACCESS-001,GoogleDrive,https://drive.google.com/file/d/1A0iuWkTro0HqYzDOsFvZT3aI_BQE9LJ0/view,embedded_SVG_HTML,metadata_sha_verified
+LIT-KC-D1C-MAC-READONLY-KIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/D1c_Mac_Readonly_v0.1/TECHNICAL_REPORT_JA.md,public_report,readback_pass
+LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1hM8ZX7qhWTkV1Yb39S_cGTwiFCvQKSiL/view,mac_readonly_kit_zip_sha256_f88379f61feeab41964395dbe71eccc9bbc0513c4e2d89d52fe62ceefab463d1,CRC_SHA_PASS
+LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1oLhBUYwwcDNEmO18oKjZ0d7j88O90qVh/view,one_page_pdf,render_checked
+LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1I6LU9jKcQeiesQREBzZdxk59-KFocP4g/view,illustrated_html,metadata_sha_verified
