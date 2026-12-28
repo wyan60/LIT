@@ -754,3 +754,8 @@ LIT-KC-C1-VIEWER-RC7-AUDIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LI
 LIT-KC-C1-VIEWER-RC7-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/17Gucmb0RTRLyiTAlIhBWPoyHVlgTsHzX/view,PDF_SHA256_4f6b73448527562fa18b9c735f58616f1ee33e181ca87868d31091beb1be020e,readback_verified
 LIT-KC-C1-VIEWER-RC7-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/1x1ViB8TH_dRQx192cf58iUU5OwUC3Zdi/view,HTML_SHA256_058ba02cf8d4f4d0fd87840ea90e1d6d69dc5408dee277db3b2f319334ebdf44,readback_verified
 LIT-KC-C1-VIEWER-RC7-AUDIT-001,GoogleDrive,https://drive.google.com/file/d/13xpqds6BPopSHMYDwnghz0JOxgqWWSX1/view,EVIDENCE_ZIP_SHA256_3537c61f88fd4f751682e8fc9415f6387f9025a007373b8003e66bb65aa92024,readback_verified
+LIT-KC-C2-RETURN-ALL-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C2_RETURN_ALL_DERIVED_v0.1_20261228.md,public_audit,readback_pass
+LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1v8GYJpLzd0r2J-pxeZunxR4TdqFIE6cQ/view,private_derived_Viewer_zip_sha256_6b8776960c47fbfc76232932df0985cd95d615f31a6e8d620ee43d027d65b5f5,drive_sha_equal
+LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1ixEXs3EpkjFs3F05qIWX1z7_7rDUcDZZ/view,evidence_zip_sha256_e350c09698c5905785b8877a34db074b0be926bf76b75a8ea14bcd8e82de8722,drive_sha_equal
+LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1qgNnxR0KtxuJ_0xExddn_Q2S5igLtC6m/view,report_pdf,drive_reencoded_sha_not_byte_equal
+LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1G-kZCWRNUyP6ylLWqXiFJGwfVfftjhSs/view,figure_html,drive_sha_equal
