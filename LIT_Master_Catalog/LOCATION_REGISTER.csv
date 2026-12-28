@@ -806,3 +806,7 @@ LIT-KC-C3-M04-SYNC-002,GoogleDrive,https://drive.google.com/file/d/1W1WcoFBeVn9V
 LIT-KC-C3-M04-SYNC-002,GoogleDrive,https://drive.google.com/file/d/1AHgK2FaV8dp023EUjPTUVENDYDhsPsAL/view,rendered_report_pdf_SHA256_fb3bc7bc28c6ae361802c07a9403c4b39f6c73a90022951f8f2d51cdeeae06cd,byte_equal
 LIT-KC-C3-M04-SYNC-002,GoogleDrive,https://drive.google.com/file/d/1RYuPXPD300iVJ2aoE3rX1lW1gGvylbSr/view,inline_screenshot_report_html_SHA256_9f46624128c1ee9e741ccb10c19c6e04e89bcc654b5be0c6ee16aabef0a518ad,byte_equal
 LIT-KC-C3-M04-SYNC-002,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C3_M04_U01U03_Integrated_v0.1/C3_M04_BROWSER_DOM_v0.2_TECHNICAL_ADDENDUM.md,public_report_no_private_source,readback_required
+LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1EDICLTdk2oshcLzltALmB6rZJPmRkSc8/view,private_derived_viewer_zip_SHA256_38c5787959656271b9128599a9f8deefd0fe52b66857c797105ed9ef6aa6efda,drive_byte_crc_manifest_pass
+LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1ODT4pUyb8IPQnfA1o0wpykIQ4argzEb1/view,illustrated_html_SHA256_b10bcedaaeec5b7a0a70a8f7f8cd50dd2db31d07c503d9dcd2e3b22dd168eb90,drive_byte_equal
+LIT-KC-C4-EMBED-MAP-001,GoogleDrive,https://drive.google.com/file/d/1BQewnY9vae6NP_8NTh4tJBhm9BMSDf_i/view,technical_pdf_SHA256_9b0f56ecadce776c9992f75614913bfdc03ab8c14d37c920a07530b714883480,drive_byte_equal
+LIT-KC-C4-EMBED-MAP-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C4_Embedded_Map_v0.3/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pending
