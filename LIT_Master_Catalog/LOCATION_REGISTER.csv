@@ -776,3 +776,7 @@ LIT-KC-D1C-MAC-READONLY-KIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/L
 LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1hM8ZX7qhWTkV1Yb39S_cGTwiFCvQKSiL/view,mac_readonly_kit_zip_sha256_f88379f61feeab41964395dbe71eccc9bbc0513c4e2d89d52fe62ceefab463d1,CRC_SHA_PASS
 LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1oLhBUYwwcDNEmO18oKjZ0d7j88O90qVh/view,one_page_pdf,render_checked
 LIT-KC-D1C-MAC-READONLY-KIT-001,GoogleDrive,https://drive.google.com/file/d/1I6LU9jKcQeiesQREBzZdxk59-KFocP4g/view,illustrated_html,metadata_sha_verified
+LIT-KC-D1D-ID-BRIDGE-KIT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/D1d_ID_Bridge_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pending
+LIT-KC-D1D-ID-BRIDGE-KIT-001,GoogleDrive,https://drive.google.com/file/d/1eN76DmFoA8bCQpMKQHWaL8s-jdXxVZkT/view,complete_kit_zip_sha256_f2cc8a67e19810ce123594513bf5b34f66ee43f75c0593389fd446169eb616e8,CRC_SHA_verified
+LIT-KC-D1D-ID-BRIDGE-KIT-001,GoogleDrive,https://drive.google.com/file/d/10pIb9FwXN9h7zWfA_zf5f0MuuNLkzOgq/view,one_page_pdf_SHA256_b6454da66a7e4532042acd33473f46b1c24a32f2cee35ec69f4186196656297a,preview_verified
+LIT-KC-D1D-ID-BRIDGE-KIT-001,GoogleDrive,https://drive.google.com/file/d/1hQRDp9x1NHvePPZt4wJ77kByVcVClgnO/view,selfcontained_illustrated_html_SHA256_939636917b8af935ad2f5c62084b050f803d91c0410b703f0e8d5549ca2f97b8,sha_verified
