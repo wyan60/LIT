@@ -1,0 +1,8 @@
+﻿gate,condition,source_needed,status
+indicator_meaning,同一の評価対象・指標意味であること,原辞書の定義とES指標辞書,NOT_LIVE_VERIFIED
+landscape_scope,AE/ES景観区分の意味・階層・適用範囲が整合,分類辞書・地域別適用条件,NOT_LIVE_VERIFIED
+unit_and_denominator,値の単位と分母（面積/年/対象地等）を整合,原単位Ruleと定義,NOT_LIVE_VERIFIED
+time_basis,観測年・土地利用年・係数年・評価年を分離,四種年次・版・適用期間,NOT_LIVE_VERIFIED
+spatial_scale,統計の観測単位と評価適用単位を区別,空間単位・適用地域,NOT_LIVE_VERIFIED
+source_evidence,出典ID・文献・資産版/SHAの証拠,出典と実体照合,NOT_LIVE_VERIFIED
+decision_and_run,科学用途の承認とRun証拠を検証,研究責任者・評価Run,HOLD
