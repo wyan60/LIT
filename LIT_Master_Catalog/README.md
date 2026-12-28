@@ -943,3 +943,10 @@ K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 N
 
 ## D1g 36評価系列の実計算コード入力とPhase2景観参考候補を分離（2026-12-28）
 資産 `LIT-KC-D1G-CODE-INPUT-001`。Google Driveに保存されたK2の既往コード監査36行原CSVを直接再取得、SHA256 `7dab6302226d6ab4d287ce4c9a2d75117c36fbecfdf23e1fe21b555d442a0a68`。K2の既存コード証拠水準を再利用し、**コード経路確認18系列／下流のみ確認・上流未検証17系列／最終出力なし1系列**に区分。D1f Phase2景観指標の関連候補76ペアは参考情報であり実計算入力とは認定しない。Phase2↔Phase3意味的DBリンク認定0件、旧A05歴史的Runや科学係数承認、D2本番接続はHOLD。既存K2監査証拠を再分類した結果であり元コードの新規再実行はしていない。[36系列監査CSV](../LIT-KC/Coefficient_Management_Design_v1.0/D1g_Code_Input_v0.1/D1G_36_CODE_EVIDENCE_VS_CONTEXT.csv)、[技術報告MD](../LIT-KC/Coefficient_Management_Design_v1.0/D1g_Code_Input_v0.1/TECHNICAL_REPORT_JA.md)、[2頁PDF図入り](https://drive.google.com/file/d/1-k4A-BjkSDNayfUefR5TmOhHXF5uKX3K/view)、[HTML](https://drive.google.com/file/d/17Qyx4lZlllSmINsGcTCRukPzLvwF3JkH/view)、[ZIP](https://drive.google.com/file/d/1sdFkQSOSbfZVZW7c0r8gkEORMhwJuFcr/view) SHA256 `b14b4b60c63e6c4c392a919e1996280d5629a9f26884d07441ab26d870c71b37`。正本KC/原単位DB/Viewer/EN01炭素評価の書換なし。研究責任者ゲート停止。
+
+
+## 2026-12-28 Phase3全体整理・AE/ES共有Knowledge Core（最新判断）
+
+**[Phase3到達点・残課題・設計判断](Phase3_Closeout_20261228/PHASE3_STATUS_AND_DECISIONS.md)** を現況の入口とする。LIT-AEとLIT-ESは2つのViewerを維持し、ESはAEの評価応用として位置付ける。Knowledge CoreはL2の**単一の論理共有基盤**（共通知識＋AE固有知識＋ES固有知識＋AE–ES関係知識）とする。**AE Knowledge Coreの本格整備は未完了**。C8.1/C9 Explorerの実装をAE KC完成と誤認しない。AE15–ES16の15×16実測マトリックス・ダイアグラム、統合トップ画面、2026-12-28のGUI修正意見は後続計画とする。
+
+最小統合RC LIT-P3-MINIMUM-AEES-RC-001 はAE/ES Z03 32/32のID・セル・面積照合、ZIP/SHA/CRC・保全まで技術PASS。ただし **G1 Mac正式SQLite C9物理原本結合、G2 AE–ES新GUI横断実機、G3研究責任者の正式凍結の3ゲートはHOLD**。正式完成や科学的採用とは表現しない。[ゲート・後続作業7件](Phase3_Closeout_20261228/REMAINING_WORK_REGISTER.csv)、[共通知識アーキテクチャ図](Phase3_Closeout_20261228/ARCHITECTURE_SHARED_KC.svg)。現行正本DB・既存Viewer/原本は無変更.
