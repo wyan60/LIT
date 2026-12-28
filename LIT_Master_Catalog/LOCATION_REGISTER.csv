@@ -845,3 +845,5 @@ LIT-P3-CLOSEOUT-DECISION-20261228-001,GitHub,https://github.com/wyan60/LIT/blob/
 LIT-P3-CLOSEOUT-DECISION-20261228-001,GoogleDrive,https://drive.google.com/file/d/1du089b1VzqQUNkd1lklH9FpHYkZbFm6W/view,complete_summary_zip_SHA256_64758b6ad6ca8dd4cf5210bae1a6fb382a8fdc8ad8938f3d97bd69983cbd3f28,drive_sha_equal_zip_crc_pass
 LIT-P3-CLOSEOUT-DECISION-20261228-001,GoogleDrive,https://drive.google.com/file/d/1k7CWx38O6uSaN_uRq9C3_C4-VV2hcd_K/view,illustrated_3page_pdf_SHA256_1a43cced6d7f301546dfef9f5ab7f91fa4b4e99f2a0e8ce799e5987cf81420b2,drive_sha_equal_render_checked
 LIT-P3-CLOSEOUT-DECISION-20261228-001,GoogleDrive,https://drive.google.com/file/d/1gsogKxthUmg9resU2Z2nEDxy0r7e-gTC/view,selfcontained_html_SHA256_5aa60cad547e9f193011ae87492dc9636cefcf4b5d436be401b559872d8a9840,drive_sha_equal
+LIT-P3-FINAL-GATES-PLAN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/FINAL_GATE_G1_G2_AE_ALIGN_G3_EXECUTION_PLAN_v1.0.md,execution_plan_and_agent_contract,readback_required
+LIT-P3-FINAL-GATES-PLAN-001,GitHub,https://github.com/wyan60/LIT/issues/65,final_gate_execution_tracking,created
