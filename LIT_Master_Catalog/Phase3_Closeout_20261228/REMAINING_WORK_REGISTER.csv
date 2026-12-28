@@ -7,3 +7,4 @@ P4-B1,NextPhase,AE Knowledge Coreの本格整備は未完了,PLAN_ONLY,単一論
 P4-B2,NextPhase,AE15-ES16の実測15x16対応マトリックス/ダイアグラム未実装,PLAN_ONLY,実名と重なりセル・面積・比率を計測し意味対応・ES評価影響を別検証,post_Phase3
 P4-B3,NextPhase,トップ画面と地域名・ES16実名称・系列名称・M06 FAQのUX整理,PLAN_ONLY,2026-12-28修正意見4頁とトップ設計を一括検収,post_Phase3
 P4-B4,NextPhase,関数型原単位・GeoFM研究高度化・Nexus/Agentic拡張,PLAN_ONLY,目的変数・適用条件と科学的採用ゲートを設定して別プロジェクト化,post_Phase3
+P4-B5,NextPhase,元AEの原Z03ポリゴンとUTM格子およびS03とS06のROI35セル差の関係は未解明,RESEARCH_DIAGNOSTIC_HOLD_NOT_PHASE3_BLOCKER,元ポリゴン_10m500m格子_双方ROIを同一座標基準で重畳し原点_端点_セル差_生成手順を監査,post_Phase3
