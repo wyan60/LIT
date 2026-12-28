@@ -901,3 +901,6 @@ G2-04 S06の3 GEE Image（AE Fine15／AE PC1–15／2017 S2 B8・B4）を実機�
 
 ## K3-05 最終景観解釈と炭素評価不変の確認（2026-12-28）
 資産 `LIT-KC-K3-05-INTERPRETATION-001`。GEE RGB（R=PC2低地、G=PC5台地、B=PC10谷戸・まとまった残存緑地）の研究責任者による視覚的対応、NDVI・PCA・C11地形のPearson/偏相関を統合。PC10と単純起伏量の全域線形相関が弱くても、**周囲より低い地形的位置と谷戸に沿う緑の連続性の複合景観**を表している可能性は保持する（科学的検証済み機構ではない）。**NDVIによる炭素評価の式・係数・EN01・正式KC・Viewerは一切変更しない。** [GitHub研究報告](../LIT-KC/K3_05/Final_Interpretation_v1.0/TECHNICAL_INTERPRETATION_JA.md)、[GEE画像2点含む4頁PDF](https://drive.google.com/file/d/1UHW5PQJd-AtY29h6ddI6e92IgjxEFGHk/view)、[自己完結HTML](https://drive.google.com/file/d/1k4Lkc9wRXXrbRh8zkwGzzpoH-HfNnYzC/view)、[完全ZIP](https://drive.google.com/file/d/1d7ca31dW_Lb03vrFpXU-HcxMPqm2LKoO/view) SHA256 `f4882e6657c2656fe11091a039c206fc872808662c75580a7d63462931e2fe6e`。K3-05解釈研究を区切り、未承認の科学的Formulaやモデルfitに自動移行しない。
+
+## Phase3-C0 既存Viewer GUI統合検収（2026-12-28）
+K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 Node4件/機械146項目PASS、G3 v1.0-rc3 DOM/CSS/ZIP SHA PASSを原報告から回読。**いずれも現在のrc3 Mac GUI PASSではない。** [C0証拠・未検収マトリクス](../LIT-KC/C_Viewer_GUI_Audit/C0_EXISTING_EVIDENCE_AND_GATE_v0.1_20261228.md)、[Issue #61](https://github.com/wyan60/LIT/issues/61)。C1 GUI実機検査未実施、M04結果不一致・正式リリース等HOLD。K3-05の景観解釈はNDVI炭素評価に一切影響させない。
