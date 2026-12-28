@@ -1,10 +1,12 @@
 work_id,stage,issue,status,next_action,gate
-P3-G1,Phase3,Mac正式SQLite C9接続レシートと実値・Rule・Observation・Sourceの実原本JOIN未検収,MAC_C9_CONSOLE_PASS_RC2_AUDITOR_READY_REAL_CHAIN_HOLD,RC2 independent Mac verifier installed; use PUBLIC_G1_RECEIPT.json strict P2 P3 SHA quickcheck FK and exact Value Rule Observation Source;HOLD until real user Mac output,Phase3_minimum_required
-P3-G2,Phase3,AE-ES RCの新しい統合画面のMac GUI横断検収未実施,RC2_BUILT_23_STATIC_TESTS_PASS_MAC_GUI_HOLD,RC2 AEES isolated DOM 14 cases PASS;ES16 all classes and all-area history fixes;Mac check Z03-7 AE5_10_15 Z03-3 only,Phase3_minimum_required
-P3-G3,Phase3,Phase3最小統合RC正式技術凍結判断が未承認,RC2_FULL_ZIP_BUILT_DRIVE_SHA_CRC_PASS_FORMAL_FREEZE_HOLD,RC2 PRIVATE full viewer ZIP 323 entries CRC and Drive5of5 equal; G1 real receipt and G2 RC2 Mac AEES before formal freeze,Phase3_minimum_required
+P3-G1,Phase3,Mac正式SQLite C9接続レシートと実値・Rule・Observation・Sourceの実原本JOIN未検収,USER_MAC_PASS_RC2_RECEIPT_DETAIL_NOT_INDEPENDENTLY_READ,研究責任者からrc2予定検収項目PASS報告;独立Mac C9公開レシート実体の閲覧照合は未完了,Phase3_minimum_required
+P3-G2,Phase3,AE-ES RCの新しい統合画面のMac GUI横断検収未実施,USER_MAC_PASS_RC2_RC3_UI_NEW_HOLD,研究責任者rc2予定項目PASS;rc3新GUI4点と任意統合起動画面のMac試用待ち,Phase3_minimum_required
+P3-G3,Phase3,Phase3最小統合RC正式技術凍結判断が未承認,RC3_BUILT_19STATIC_PASS_FORMAL_FREEZE_HOLD,rc2のG1G2_USER_PASSを継承;新rc3のUXとランチャ試用後に研究責任者が正式凍結判断,Phase3_minimum_required
 P3-G4,Phase3,AE画面と地図の微小な位置ずれの原因調査・非破壊修正・Mac実機検収,G4_A_MAP_USER_PASS_REGION_SELECTION_USER_PASS_INTEGRATED_VERSION_HOLD,AE地図境界の修正v03表示PASS;ユーザーAE地域カルテ選択_ハイライト_名称PASS_空Z03_3PASS;ただしG2実機がpreflight_v01のため同一v03統合GUIは未検収,Phase3_minimum_required
 P4-B1,NextPhase,AE Knowledge Coreの本格整備は未完了,PLAN_ONLY,単一論理KCのAE領域へ既存C11/C12/GeoFM/PCA/NDVI/地形/制度/検証を参照・整理,post_Phase3
 P4-B2,NextPhase,AE15-ES16の実測15x16対応マトリックス/ダイアグラム未実装,PLAN_ONLY,実名と重なりセル・面積・比率を計測し意味対応・ES評価影響を別検証,post_Phase3
 P4-B3,NextPhase,トップ画面と地域名・ES16実名称・系列名称・M06 FAQのUX整理,PLAN_ONLY,2026-12-28修正意見4頁とトップ設計を一括検収,post_Phase3
 P4-B4,NextPhase,関数型原単位・GeoFM研究高度化・Nexus/Agentic拡張,PLAN_ONLY,目的変数・適用条件と科学的採用ゲートを設定して別プロジェクト化,post_Phase3
 P4-B5,NextPhase,元AEの原Z03ポリゴンとUTM格子およびS03とS06のROI35セル差の関係は未解明,RESEARCH_DIAGNOSTIC_HOLD_NOT_PHASE3_BLOCKER,元ポリゴン_10m500m格子_双方ROIを同一座標基準で重畳し原点_端点_セル差_生成手順を監査,post_Phase3
+P3-UX1,Phase3,以前の細部GUI4項目の修正,RC3_STATIC_PASS_MAC_UX_HOLD,新rc3のM02_M05_U01_M06を一括Mac確認,UX_acceptance
+P3-UX2,Phase3,AE_ES統合起動画面の使用可否,OPTIONAL_LAUNCH_AVAILABLE_DEFAULT_HOLD,launch入口2リンクMac検証後に既定化の要否を判断,UX_decision
