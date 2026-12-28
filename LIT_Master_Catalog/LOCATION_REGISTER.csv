@@ -856,3 +856,9 @@ LIT-P3-G4-AE-Z03-DISPLAY-FIX-001,GoogleDrive,https://drive.google.com/file/d/1_6
 LIT-P3-G4-AE-Z03-DISPLAY-FIX-001,GoogleDrive,https://drive.google.com/file/d/1Y0LG30E5WCS7aNBb6LCrm51v6anArfMl/view,figure_embedded_html_SHA256_ca25665821979ab569739bc5f53ecfa1fb7fabeb4a8772a1fba05dd41ffe36de,drive_sha_readback_equal
 LIT-P3-G4-AE-Z03-DISPLAY-FIX-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_G4_DisplayFix_v0.3,public_patch_code_technical_report_and_evidence,fetch_readback_required
 LIT-P3-ISSUE65-AGENT-RUN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Agent_Run_20261228/IMMEDIATE_RUN_REPORT.md,actual_execution_receipt_and_hold_scope,readback_required
+LIT-P3-ISSUE65-V04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_v04_FinalMacGate/TECHNICAL_REPORT_JA.md,public_technical_report_and_patch,readback_pass
+LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1HQBPQKsyTO9dJFM-9_QOW92Vx0kIDQ4C/view,private_derived_RC_and_evidence_zip_SHA256_7cb3b058aa2ce7b0b285847e73acc93617fdf4872be4707847d0dc5fe008800a,actual_byte_SHA_CRC_manifest327_pass
+LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/15JF2eetf9NzHIZ8aovfW3crfP04DmTaK/view,illustrated_3page_pdf,actual_byte_SHA_render_pass
+LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1y9xXsqhu-mIW0FG8P_yrhZxxGKNQFvE5/view,embedded_figure_html,actual_byte_SHA_pass
+LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1-Y767h9hPRC1Bmpcvod3ILEzznIHinwC/view,technical_md,actual_byte_SHA_pass
+LIT-P3-ISSUE65-V04-001,GoogleDrive,https://drive.google.com/file/d/1kHf6Kz8pIPo8ueO9zZxQYqN95_MRmkdR/view,mac_acceptance_instructions,actual_byte_SHA_pass
