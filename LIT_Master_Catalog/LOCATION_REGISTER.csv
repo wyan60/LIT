@@ -742,3 +742,7 @@ LIT-KC-K3-05-PARTIAL-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K
 LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1lIjaXjL_oKdMKLPTW37Cn1seKs1SMBhB/view,complete_zip_sha256_f61d33234d8b4761ffa704cc287505161e515b8736355cab0b154dd4fd486b74,metadata_verified
 LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1zrOxFf9ivcHJFH5skWV1HKFNW8JMXbut/view,onepage_pdf,render_verified
 LIT-KC-K3-05-PARTIAL-001,GoogleDrive,https://drive.google.com/file/d/1XhUS8ApiyHrrUYy95dFwQ0aErIo5bubu/view,embedded_figure_html,uploaded
+LIT-KC-K3-05-INTERPRETATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/K3_05/Final_Interpretation_v1.0/TECHNICAL_INTERPRETATION_JA.md,public_interpretation_report,readback_pass
+LIT-KC-K3-05-INTERPRETATION-001,GoogleDrive,https://drive.google.com/file/d/1UHW5PQJd-AtY29h6ddI6e92IgjxEFGHk/view,figure_pdf4pages_sha256_009193a976a6ee34c7c1712a91741d938405ab4e6d0099fcc7e36c4572b8597e,metadata_sha_verified
+LIT-KC-K3-05-INTERPRETATION-001,GoogleDrive,https://drive.google.com/file/d/1k4Lkc9wRXXrbRh8zkwGzzpoH-HfNnYzC/view,selfcontained_html,metadata_sha_verified
+LIT-KC-K3-05-INTERPRETATION-001,GoogleDrive,https://drive.google.com/file/d/1d7ca31dW_Lb03vrFpXU-HcxMPqm2LKoO/view,complete_zip_sha256_f4882e6657c2656fe11091a039c206fc872808662c75580a7d63462931e2fe6e,crc_sha_pass
