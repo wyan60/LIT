@@ -759,3 +759,7 @@ LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1v8GYJpLzd0
 LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1ixEXs3EpkjFs3F05qIWX1z7_7rDUcDZZ/view,evidence_zip_sha256_e350c09698c5905785b8877a34db074b0be926bf76b75a8ea14bcd8e82de8722,drive_sha_equal
 LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1qgNnxR0KtxuJ_0xExddn_Q2S5igLtC6m/view,report_pdf,drive_reencoded_sha_not_byte_equal
 LIT-KC-C2-RETURN-ALL-001,GoogleDrive,https://drive.google.com/file/d/1G-kZCWRNUyP6ylLWqXiFJGwfVfftjhSs/view,figure_html,drive_sha_equal
+LIT-KC-COEFF-UI-DESIGN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/TECHNICAL_DESIGN_JA.md,public_design_MD,readback_pass
+LIT-KC-COEFF-UI-DESIGN-001,GoogleDrive,https://drive.google.com/file/d/1muhxLyXYlRxXYf6Joj8U5dpRL9s8dcFR/view,PDF6page_sha256_18e925a9bed4e92d916f7ce3ef52039dc91f3dcecd8bc29ea3fb5027bb2d783f,byte_equal
+LIT-KC-COEFF-UI-DESIGN-001,GoogleDrive,https://drive.google.com/file/d/1H7P8bybReVvo5iXgNiObfGT1WQZTe7EQ/view,embedded_figure_html_sha256_e3474336627dfa49a5811c6a7bb6f2cedbadcf551496ceff60ac313884308afb,byte_equal
+LIT-KC-COEFF-UI-DESIGN-001,GoogleDrive,https://drive.google.com/file/d/17eI0fW1eGuSb3JTw3hB9ePjTamDndMc_/view,complete_design_zip_sha256_0f0fdd55b9ff60e59b14164953b61cca54cca1ca065a6721bb8836b11d3f0f84,CRC_PASS
