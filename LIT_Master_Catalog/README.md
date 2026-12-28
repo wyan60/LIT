@@ -954,3 +954,7 @@ K3-05解釈を最終保存後、採用計画の次工程Cへ移行。旧R07-P3 N
 
 ## 2026-12-28 Phase3最終一括ゲート（G4追加）
 研究責任者はG1正式SQLite、G2 AE–ES GUI、**G4 AE画面の位置ずれ診断・非破壊修正**、G3技術版凍結までの実行を優先・一括委任。詳細は[最終ゲート一括実行計画 v1.0](Phase3_Closeout_20261228/FINAL_GATE_G1_G2_AE_ALIGN_G3_EXECUTION_PLAN_v1.0.md)、[Issue #65](https://github.com/wyan60/LIT/issues/65)。G1/G4探索は並列可、G2/G4検収の完了後にG3正式凍結判断。AE画面ずれとS03/S06 ROI 35セル差の同一原因は未認定。既存データ/rc7/AE正式原本は不変、ユーザーMac検収は一度に集約。この計画の登録をAgent独立起動と扱わない。
+
+
+## 2026-12-28 Issue #65 第1次実測・一括Mac検収キット
+AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、alpha不一致0（全1,080,511px）、元UTM東西線の約0.918°表示方向傾きを実物から測定。位置ずれの地物対応・S03/S06 ROI35セルとの因果関係は未判定、AE/ES原分類は未変更。C9原本欠落に対するfail-closed負試験PASS。診断画面・一括Mac起動とZIP/図版PDF/HTMLは[Issue #65 第1次成果](Phase3_Closeout_20261228/Issue65_Gate65_StaticPreflight_v0.1/TECHNICAL_REPORT_JA.md)を参照。[Private派生ZIP](https://drive.google.com/file/d/17BY8vP-8dxHw7oHoO1K_MNYhUPXoNiR1/view)はSHA/CRC・Drive実バイト再取得検証済み。G1正式SQLite/G2 Mac GUI/G4地物合わせ/G3正式凍結は引き続きHOLD。
