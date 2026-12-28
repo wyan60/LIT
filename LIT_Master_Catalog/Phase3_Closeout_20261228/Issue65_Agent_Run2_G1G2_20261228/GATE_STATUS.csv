@@ -1,0 +1,11 @@
+gate,status,evidence_or_missing
+G1/正式DB,ACCESS_HOLD,Macの実DBはこの実行環境から不可。原本SHA・Value/Rule/Observation/Sourceの実JOIN検収なし
+G1/負試験,5/5 PASS,原本不存在と不一致SHAを拒否・DB無変更
+G2/データ契約,19/19 PASS,Z03 32件一致・27系列/地区・旧A05欠測301・NOT_APPROVED保全
+G2/既存ESテスト,9 suite PASS,test_grid・R02・R03・R05・P6・P8・UX02・Workbench・UX03
+G2/既存Shell,PASS,同期契約30+・Z03名称32と打戻・JS/Python/Bash構文
+G2/実ブラウザ,ENV_BLOCKED,Chromium localhostアクセス3画面がERR_BLOCKED_BY_ADMINISTRATOR
+G4-A/境界表示,USER_MAC_PASS,2026-12-28の研究責任者スクリーンショットによる既往確認を再利用
+G4-A/地域選択,MAC_HOLD,Z03-7選択ハイライト・Z03-3空表示をMacで一括確認
+G4-B/元AE ROI,RESEARCH_HOLD,S03/S06の35セル差など原因未解明、Phase3非阻害
+G3/正式凍結,HOLD,研究責任者判断は未実施
