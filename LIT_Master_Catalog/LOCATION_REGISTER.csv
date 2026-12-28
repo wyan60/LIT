@@ -883,3 +883,8 @@ LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/17k
 LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/1FM_URrHbvgUunWExYxI-5eN35NihSYEW/view,illustrated_pdf_2pages_sha_equal,drive_readback_equal_render_checked
 LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GoogleDrive,https://drive.google.com/file/d/1YhSrBJnRUQpJnr0xNmueSsfCj5DwPUcn/view,figure_embedded_html,drive_sha_equal
 LIT-P3-ISSUE65-UX-LAUNCH-RC3-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_UX_Launch_RC3,public_build_test_report_launch_decision,readback_required
+LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1MUk8wIZbllFLMXC7dJqARDGgVIhgSrdh/view,private_complete_rc4_viewer_zip_sha256_b32a39760bf0367cf280b53c11b98954f81cad0b62c6bd9ed6daea3c9448d71a,drive_byte_sha_equal_zip339_crc_pass
+LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1vdv-KlQBRuJx8uXpkHD4AfuL7PGBpobo/view,editable_display_dictionary_review_workbook_536_records,drive_byte_sha_equal
+LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1gl4G4aqzwjkhErTk3fuiMB8CvCUDTtXg/view,technical_pdf_origin_preserved_in_complete_zip,drive_provider_pdf_reencoded_source_zip_sha_equal
+LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1PnkUjU3uYcj36db5CIFNPxuisctjeZOA/view,figure_embedded_html_report,drive_byte_sha_equal
+LIT-P3-ISSUE65-DICTIONARY-RC4-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Dictionary_RC4,public_summary_build_tests_and_review_guide,readback_required
