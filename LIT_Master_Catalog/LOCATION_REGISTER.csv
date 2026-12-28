@@ -801,3 +801,4 @@ LIT-KC-C3-M04-SYNC-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_V
 LIT-KC-U01U03-READONLY-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/U01_U03_Readonly_Integrated_v0.1/index.html,standalone_readonly_html,readback_pass
 LIT-KC-C3-M04-SYNC-001,GoogleDrive,https://drive.google.com/file/d/1GTZfDIKe7gFoENOeInMKDdn6NglV0FA3/view,private_derived_zip_sha256_88bbf0a4a9c7b73c59da9842ca6ce7bad7b2a86067484f07aa998ce16709a70c,drive_actual_bytes_equal_crc_pass
 LIT-KC-C3-M04-SYNC-001,GoogleDrive,https://drive.google.com/file/d/1hUUefpsmsxZE3Xye1MvjSX5s9Xm7-SNz/view,technical_pdf_sha256_3e52567b025f6673539eacfa999f9d3c00206f84c2f7c166dd9a110e26d3f13a,drive_actual_bytes_equal
+LIT-KC-C3-M04-SYNC-001,GoogleDrive,https://drive.google.com/file/d/1TfsTt6TO5Vd55BENxNQDyFwezr_L0fli/view,figure_embedded_html_sha256_5848bb83f16c2dca21493e63abf1a8096776d922d39e37ef089114732d3b595c,drive_actual_bytes_equal
