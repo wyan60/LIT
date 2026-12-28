@@ -21,7 +21,7 @@
 
 ## 3. 推奨アーキテクチャ
 
-![図1：統合アーキテクチャ](FIG01_ARCHITECTURE.svg)
+[図1：統合アーキテクチャ（SVG原本）](https://drive.google.com/file/d/1-L3zkA4VxryoXHh0u7Ns9ZqEAIcfmdIy/view)
 
 **L3 UI**：A. ES Viewer（M01〜M06、分析主体）、B. 原単位管理（検索・比較・審査主体）、C. Knowledge Explorer（原典・概念・検証の参照）。3画面とも同じ**Read API**と共通評価指標キーを使用。原単位管理の編集機能は別の権限付き Write API／Draft Storeに限定し、ViewerのJavaScriptからはアクセスできないようにする。
 
@@ -31,7 +31,7 @@
 
 ## 4. 原単位管理の画面構成（ワークスペース）
 
-![図2：管理画面ワイヤーフレーム](FIG02_WORKSPACE.svg)
+[図2：管理画面ワイヤーフレーム（SVG原本）](https://drive.google.com/file/d/1i7Y_wZd1nQbQX4sYwerSoBfWd58Bq6Xj/view)
 
 | 画面 | 主な機能 | 既定権限 |
 |---|---|---|
@@ -57,7 +57,7 @@
 
 ## 6. 権限・状態遷移・影響分析
 
-![図3：提案から採用までのゲート](FIG03_WORKFLOW.svg)
+[図3：提案から採用までのゲート（SVG原本）](https://drive.google.com/file/d/1vGYhOJIVVEDbfrew0ElcfrkUjqJLdo2V/view)
 
 | 状態 | 意味 | 許される操作 |
 |---|---|---|
