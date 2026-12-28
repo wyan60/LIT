@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "12_indicators": true,
+    "45_values": true,
+    "16_sources": true,
+    "36_series": true,
+    "76_context_candidates": true,
+    "45_source_record_urls": true,
+    "38_candidate_7_legacy": true,
+    "no_false_adoption": true,
+    "zero_cross_db_links": true,
+    "no_inferred_value_source_fk": true,
+    "GH_4_values_displayed": true,
+    "C8_to_C6_metric_sync": true,
+    "coefficient_search": true,
+    "C6_to_C8_metric_sync": true,
+    "missing_value_not_zero": true,
+    "coefficient_js_errors_zero": true,
+    "knowledge_76": true,
+    "knowledge_zero_binding": true,
+    "knowledge_PR01_candidates": true,
+    "NDVI_not_carbon_model": true,
+    "knowledge_js_errors_zero": true,
+    "unchanged_index.html": true,
+    "unchanged_shell.js": true,
+    "unchanged_shell.css": true,
+    "unchanged_modules/M04.html": true,
+    "unchanged_base/lit-es-viewer/index.html": true,
+    "unchanged_base/lit-es-viewer/data/a05_r05_metric_snapshot.json": true
+  },
+  "pass": true
+}
