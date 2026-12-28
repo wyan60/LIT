@@ -246,3 +246,4 @@ LIT-KC-C3-M04-SYNC-001,C3_M04_評価群系列同期_Private派生,Phase3-KC,v0.1
 LIT-KC-U01U03-READONLY-001,U01_U02_U03_原単位来歴独立参照試作,Phase3-KC,v0.1,STATIC_PASS_GUI_HOLD,36series_12indicators_11of11_READBACK_PASS
 LIT-KC-C3-M04-SYNC-002,C3_M04_3InterpretationButtons_DerivedViewer_BrowserDOM,Phase3-KC,v0.2,TECHNICAL_DOM_PASS_FULL_GUI_HOLD,5of5_sync_6of6_module_smoke_DRIVE_SHA_CRC_PASS
 LIT-KC-C4-EMBED-MAP-001,C4_Embedded_Map_Viewer_Derived_Fix,Phase3-KC,v0.3,STATIC_PASS_MAP_GUI_HOLD,CHILD_SELF_EMBED_CSS_MANIFEST262_CRC_SHA_DRIVE_RETRIEVAL_PASS
+LIT-KC-C5-EXPLORER-001,C5_Explorer_and_ContextPanel_Height_Prototyping,Phase3-KC,v0.1r1,STATIC_BROWSER_PASS_MAC_GUI_HOLD,9_nodes_14_edges_2_sizes_height_equal_10MB_manifest_sha
