@@ -814,3 +814,7 @@ LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/1epfs2NjJaE3i
 LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/1ZninNyWleOaA-MR61iUQ5KkDi6IwoSWM/view,illustrated_html_sha256_7a57de9b8aaca8b12f32b2aa0deea884ab2d4caae337d83fd77f14c72996609f,drive_byte_equal
 LIT-KC-C5-EXPLORER-001,GoogleDrive,https://drive.google.com/file/d/16s5hnS6wePRMLWhYQIbzhiakEp82a4_Z/view,report_pdf_sha256_c537ba806b6f9c14037603f41e392501d3b90cb56506efe71de48c3ccd4a4b4c,drive_byte_equal
 LIT-KC-C5-EXPLORER-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/C_Viewer_GUI_Audit/C5_Knowledge_UI_v0.1/TECHNICAL_REPORT_JA.md,public_tech_report,readback_pending
+LIT-KC-C6-COEFF-GRAPH-001,GoogleDrive,https://drive.google.com/file/d/1q1LmKCESCHbNleuhZRXcVVyM_roTIiO3/view,private_C6_zip_SHA256_bf3c7a5c7eddfba6e16a3283c9fe1bccf8ed44100bee0cfcb453a128489b5c14,byte_equal_crc_manifest_pass
+LIT-KC-C6-COEFF-GRAPH-001,GoogleDrive,https://drive.google.com/file/d/18ktpN2lhvcQ3ks1bUhAyrc4YCwB7u3Mf/view,report_pdf_SHA256_224bfa0a1ea77513ab372a580430f922b7fee1cf4e44786acca456bf5a7dc814,byte_equal
+LIT-KC-C6-COEFF-GRAPH-001,GoogleDrive,https://drive.google.com/file/d/1eYc28Bui_vUTN356jKkAQrBHBvUWjE6a/view,figure_html_SHA256_7b9024c2468111d62e69ccd41f8160cedf5dbf971a12cde8eba5f22830515401,byte_equal
+LIT-KC-C6-COEFF-GRAPH-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Coefficient_Management_Design_v1.0/C6_Coefficient_Graph_v0.1/TECHNICAL_REPORT_JA.md,public_technical_report,readback_pending
