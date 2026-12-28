@@ -982,3 +982,12 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 
 ## 2026-12-28 Issue #65 最終統合Viewer実体v1.0-rc1
 研究責任者指定の最後に正常動作した `LIT-P3-G4-AE-Z03-DISPLAY-FIX_v0.3_20261228_PRIVATE.zip` を**唯一の親**として、新しい完全Viewer ZIP `LIT-P3-ISSUE65-FINAL-INTEGRATION_v1.0-rc1_20261228_PRIVATE.zip` を生成。親304ファイル全件SHA不変、Run2検証・証拠・Mac検収手順9ファイル追加、ZIP315件CRC PASS。派生ZIP SHA256 `d516c74c0465dd5b0b6a8838c7c0ba86cc47ecbad906df8cf1878059977cc796`。親のC9/G1・M01-M06/G2・AE×ES Bridge・両Explorer・G4-A境界表示をそのまま保持し、GUI実装コードの新しい変更は**0**（Run2は検査・証拠であって新機能ではない）。G2データ契約19/19再実行PASS。Drive ZIP/PDF/HTML/MD/ビルド結果の実バイトSHA5/5一致。G1 Mac正式SQLiteの詳細receiptと実Value/Rule/Source接続、G2 AE×ES Z03引継ぎのMac操作、G3研究責任者の正式凍結はHOLD。G4-B元AE UTM/ROIの原因は研究HOLDで非阻害。誤って正式リリース/科学承認としない。[公開技術報告](Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc1/TECHNICAL_REPORT_JA.md)、[Private新統合Viewer](https://drive.google.com/file/d/1X0NTZ4OwOnwcIrYpg4yj2SAzFEV4lJjV/view)、[図版PDF](https://drive.google.com/file/d/19D_F9iB_XfC6JSLPJ-vVPHx3NuMb2Am5/view)、[Issue #65](https://github.com/wyan60/LIT/issues/65)。
+
+
+## 2026-12-28 Issue #65 最終統合Viewer v1.0-rc2 実体と検収（最新）
+
+**研究責任者指定G4 v0.3を唯一の親ZIP**としてPrivate完全Viewer新派生 `LIT-P3-ISSUE65-FINAL-INTEGRATION_v1.0-rc2_20261228_PRIVATE.zip` を実際に作成。元304ファイル中301件SHAバイト不変、変更3件、削除0。ES16参考構成の12件打切りを解除し、全域に戻す際にZ03 URLが残る問題を修正。Mac C9の厳密な読取専用監査レシート生成を追加。既存M01–M06、AE Z03格子表示、AE/ES分類、評価値、原SQLiteは無変更。
+
+新ZIP 12,481,040 bytes・323 members・SHA256 `f5fcdc32b8b66207686069e7db6ae29dee54503557022112e4d7b52a5308a8b5`。全内部manifest322件のSHA一致、ZIP CRC PASS、実行テスト23/23 PASS、HTTP主要11/11 PASS。Chromium localhostはTimeoutExpiredで実GUI検収として未採用。Google Driveから再取得したZIP・図版PDF/HTML/MD・ビルド結果5/5が同一バイト。**G1 Mac正式DBの実JOIN、G2このrc2のAE×ES GUI、G3正式凍結はいずれもHOLD**。G4-A地図表示Mac USER_PASSを継承し、G4-B元AE UTM/ROI35セルの原因は非阻害研究HOLD。
+
+[Private完全Viewer rc2](https://drive.google.com/file/d/19MN62g4KGtWDA4jQsGicLLmownhywwV_/view)、[図版PDF](https://drive.google.com/file/d/1cVLp1Y7lMwZMkA8bsxnMnGlENeAifdCE/view)、[図版HTML](https://drive.google.com/file/d/13SsHwQ1HXXiLHz1pKt8JvxmZT9u8-Hy7/view)、[GitHub報告・コード](Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc2/TECHNICAL_REPORT_JA.md)、[Mac一括検収](Phase3_Closeout_20261228/Issue65_Final_Integrated_RC_v1.0-rc2/MAC_ACCEPTANCE.md)。rc1とv0.4も歴史的派生として保持し削除しない。Issue #65に実行実体を記録。
