@@ -1,0 +1,56 @@
+{
+  "LIT-P3-ISSUE65-RUN2_EVIDENCE_PRIVATE.zip": {
+    "source_sha256": "b02afd3735524b38d887fb02e66bf9043393deeaa54990becacda14c9b5f9bda",
+    "drive_readback_sha256": "b02afd3735524b38d887fb02e66bf9043393deeaa54990becacda14c9b5f9bda",
+    "bytes_equal": true,
+    "source_size": 404690,
+    "drive_size": 404690
+  },
+  "TECHNICAL_REPORT_JA.pdf": {
+    "source_sha256": "bf5910c9d8eb9736d85dcaaf7ed999c7cd3f34b99a26142fc4d62bb65748960c",
+    "drive_readback_sha256": "9dd8a9d2c7c380b70100ceeaa556cb8cd1691d39ee7db0eeadd05f350787fd1b",
+    "bytes_equal": false,
+    "source_size": 222666,
+    "drive_size": 247635
+  },
+  "TECHNICAL_REPORT_JA.html": {
+    "source_sha256": "43e4612be5ec92a8a89cacaf91b15a8fa71344b95dfa96b93f03bce8bdbce0ea",
+    "drive_readback_sha256": "43e4612be5ec92a8a89cacaf91b15a8fa71344b95dfa96b93f03bce8bdbce0ea",
+    "bytes_equal": true,
+    "source_size": 287161,
+    "drive_size": 287161
+  },
+  "TECHNICAL_REPORT_JA.md": {
+    "source_sha256": "f5b2a0f9dedb54d7fa074d0119b4d254ca53d4e286b5bb618a3f774eeb9f45c1",
+    "drive_readback_sha256": "f5b2a0f9dedb54d7fa074d0119b4d254ca53d4e286b5bb618a3f774eeb9f45c1",
+    "bytes_equal": true,
+    "source_size": 4736,
+    "drive_size": 4736
+  },
+  "G2_CONTRACT_TEST_RESULTS.json": {
+    "source_sha256": "e24284093c0acd624e1d8da8438cb1d041c2d4911e7b2d0dd8128661c3aff4de",
+    "drive_readback_sha256": "e24284093c0acd624e1d8da8438cb1d041c2d4911e7b2d0dd8128661c3aff4de",
+    "bytes_equal": true,
+    "source_size": 2911,
+    "drive_size": 2911
+  },
+  "G1_FAIL_CLOSED_TEST_RESULTS.json": {
+    "source_sha256": "e16b118084180f3452719d1b0253c4e9b753e712b8232fdcec013d794cc0a7fb",
+    "drive_readback_sha256": "e16b118084180f3452719d1b0253c4e9b753e712b8232fdcec013d794cc0a7fb",
+    "bytes_equal": true,
+    "source_size": 592,
+    "drive_size": 592
+  },
+  "GATE_STATUS.csv": {
+    "source_sha256": "12e8f6b233319dccb9a36eb38bff6187e5bf94d83a5a64cb0b5864525bdfecb4",
+    "drive_readback_sha256": "12e8f6b233319dccb9a36eb38bff6187e5bf94d83a5a64cb0b5864525bdfecb4",
+    "bytes_equal": true,
+    "source_size": 995,
+    "drive_size": 995
+  },
+  "zip_recovery": {
+    "zip_crc_pass": true,
+    "original_pdf_sha256": "bf5910c9d8eb9736d85dcaaf7ed999c7cd3f34b99a26142fc4d62bb65748960c",
+    "entries": 11
+  }
+}
