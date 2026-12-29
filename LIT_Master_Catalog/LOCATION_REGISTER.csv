@@ -916,3 +916,7 @@ LIT-GEOAI-COEVOLUTION-20261229-001,GitHub,https://github.com/wyan60/LIT/blob/mai
 LIT-P3-C9-G1-PHYSICAL-ACCEPT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1cp0kAxf2reG86gTV5yCSY6N-f7w2krQr/view,private_drive_public_field_mac_receipt_archive,drive_sha256_equal_zipcrc_pass
 LIT-P3-C9-G1-PHYSICAL-ACCEPT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1-xEkzNPxje1nAIFW5QJa-RNoEHqUOy2C/view,independent_public_receipt_acceptance_markdown,drive_sha256_equal
 LIT-P3-C9-G1-PHYSICAL-ACCEPT-20261229-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Development_Freeze_20261229/C9_G1_MAC_REAL_SQLITE_ACCEPTANCE_20261229.md,public_safe_verification_and_gate_distinction,github_readback
+LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1T-4wA8BxzRa9-qxvn4yGT8rJgQg7XgM3/view,restricted_complete_draft_zip,sha256_1b504c6b8bbdd697d247f7b0c5435480f08d944a55f7f5afdf21883d9954fdf0_CRC21_memberSHA20_PASS
+LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1xJePGpaaskamnqgsHOJ0iW2Ke3GpE7pk/view,illustrated_report_pdf,byte_equal_local_render_5pages
+LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1OXAXcT5PyiPHTGm_KGZDRIHVZTT_ikuL/view,illustrated_report_html,byte_equal
+LIT-KC-LO-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Ontology_v0.2_20261229/TECHNICAL_REPORT_PUBLIC.md,public_safe_index_only,content_readback_equal
