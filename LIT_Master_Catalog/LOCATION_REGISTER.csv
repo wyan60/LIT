@@ -920,3 +920,7 @@ LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1T-4wA8BxzRa9-qxvn4yGT
 LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1xJePGpaaskamnqgsHOJ0iW2Ke3GpE7pk/view,illustrated_report_pdf,byte_equal_local_render_5pages
 LIT-KC-LO-001,GoogleDrive,https://drive.google.com/file/d/1OXAXcT5PyiPHTGm_KGZDRIHVZTT_ikuL/view,illustrated_report_html,byte_equal
 LIT-KC-LO-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Ontology_v0.2_20261229/TECHNICAL_REPORT_PUBLIC.md,public_safe_index_only,content_readback_equal
+LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/1cq0-TYyhdPHdnuClU4gI-vtxl3Fgdq6I/view,restricted_complete_package,SHA256_9330542d7503dd62d5d063bccc1cbeba4f2c6f0e2e1cd8c460260ffc22c48faa_CRC12_MEMBER_SHA11_readback_PASS
+LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/1Dau4CB0Kk-6Tb3nwPcah_Az6Y6lljGlG/view,illustrated_report_pdf,byte_equal
+LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/12jQYg6YZ-OT_fcZM7g3Bsch2x8lR26Le/view,illustrated_report_html,byte_equal
+LIT-KC-LO-001-E01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Ontology_v0.2_20261229/E01_EVIDENCE_SUPPLEMENT_PUBLIC.md,public_safe_index_only,content_readback_equal
