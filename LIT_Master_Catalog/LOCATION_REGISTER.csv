@@ -930,3 +930,8 @@ LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/15YKOGdSZS8j7wCZDY5r5yiXe
 LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/1Mxti9qXvqrOPiWIDWpFd4J870emevKqz/view,report_md,byte_equal
 LIT-BM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Geographic_Intelligence_Benchmark_v0.1_20261229/TECHNICAL_REPORT_PUBLIC.md,public_safe_summary,content_readback_equal
 LIT-BM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Geographic_Intelligence_Benchmark_v0.1_20261229/offline_m06_probe.py,generic_test_helper,content_readback_equal
+LIT-KC-RO-001,GoogleDrive,https://drive.google.com/file/d/191Svk_yXLGgi05-8SyEL2aZxWLS8PHBr/view?usp=drivesdk,restricted_complete_design_zip,SHA256_8a5dfa77eb1310ba41d872015471439a117732da07d54092065d48caa52e488e_CRC11_SHA10_readback_PASS
+LIT-KC-RO-001,GoogleDrive,https://drive.google.com/file/d/17PXpmpwVB9dJ7kYr518vXvuKEzjK8k8i/view?usp=drivesdk,illustrated_html,byte_equal_static_checks_browser_HOLD
+LIT-KC-RO-001,GoogleDrive,https://drive.google.com/file/d/1OrKShk_cQgiXi5vu00Y8q9EcI1xtyWk5/view?usp=drivesdk,illustrated_pdf_summary,byte_equal_3pages_visual_PASS
+LIT-KC-RO-001,PrivateLibrary,libfile_b0b0c5c4d9c08191bd21e41e51bb2a40,restricted_complete_design_zip,byte_equal_readback_PASS
+LIT-KC-RO-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/TECHNICAL_REPORT_PUBLIC.md,public_safe_index_only,content_readback_equal
