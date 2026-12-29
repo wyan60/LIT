@@ -20,3 +20,10 @@ LIT Phase3 Development Freeze v1.0 (2026-12-29)
 研究責任者から「freeze版、最終描画確認しました」とのMac実機確認を受領。既存Phase3 Development Freeze v1.0（内包RC8）の最終画面描画を **USER_GUI_RENDER_PASS** として記録する。先行C9公開証拠ZIPでは正式Phase2/Phase3 SQLiteのread-only/登録SHA/before-after SHA/quick_check/FKおよびPhase3 Registry内部45/45連結を独立確認して **G1_PHYSICAL_AND_REGISTRY_CHAIN_PASS**。今回の描画確認は個別Explorer内で実Value–Rule–Observation–Sourceをクリック検証した証拠や全GUI項目の個別検収と同一視しない。該当項目は証拠範囲の限定として保留する。
 
 **凍結版の開発終了・最終描画ユーザー受入は確認済み**。元の凍結ZIP／RC8原本は改変せず、科学的採用・原本書換え・外部リリースは含まない。記録：[Issue #65](https://github.com/wyan60/LIT/issues/65#issuecomment-8173768391)。
+
+
+## 2026-12-29 最終追加検収：全Explorer操作の研究責任者受入
+
+研究責任者より「個別Explorerの全操作検証、確認しました」との明示報告を受領。Freeze版（RC8内包）の**個別Explorer全操作をMac実機 USER_GUI_FULL_EXPLORER_PASS**として受入。先行の最終描画USER_PASS、Mac正式SQLite2本のSHA・物理整合とPhase3 Registry 45/45連結PASSと合わせて、Phase3 **開発技術凍結G3を研究責任者USER_ACCEPTED**とする。本受入は研究責任者の実機確認であり、クラウド上の独立GUI全操作試験の証拠を新たに生成したものではない。
+
+元のFreeze v1.0 ZIPとRC8 ZIPは不変。ES係数・AE/ES意味的対応・旧A05実Runの科学的採否、S03/S06 ROI35セル原因の別研究、外部公開・本番置換は依然として対象外／HOLD。今後のMac中間資産整理は別工程。
