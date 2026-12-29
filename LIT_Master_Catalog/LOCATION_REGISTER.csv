@@ -902,3 +902,10 @@ LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/1aCVc
 LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/18nrhfKPpdoVFCbVfYqqtrt82DWA3k7ui/view,figure_embedded_technical_html,drive_metadata_sha_equal
 LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/1Qado9LTSq7GIXrlw7L3UY7Z64Ji3L3uY/view,freeze_acceptance_status_json,drive_metadata_sha_equal
 LIT-P3-DEV-FREEZE-20261229-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Development_Freeze_20261229/FREEZE_STATUS_AND_DECISIONS.md,public_safe_status_and_decision,github_saved
+LIT-P3-ISSUE65-FINAL-INTEGRATED-RC5-001,GoogleDrive,https://drive.google.com/file/d/1DchQGCOExqsPtwlR1SK1FpJTp2vrA8U8/view,historical_rc5_zip_sha256_7da4b06bbf4480395fa96943c456ea775a505e1f78b42958bcbe4cea330daa89,metadata_SHA_matches_issue65
+LIT-P3-ISSUE65-FINAL-INTEGRATED-RC6-001,GoogleDrive,https://drive.google.com/file/d/1p9XbxO4X52ywNddiUPBzx7JIvfGIG-PO/view,historical_rc6_zip_sha256_20f460989e8fc8d72a0e6a40739e4634eee75427a6faad982007b2ff32361ef9,metadata_SHA_matches_issue65
+LIT-P3-FINAL-AUDIT-20261229-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Development_Freeze_20261229/FINAL_RESIDUAL_GATE_AUDIT_20261229.md,public_safe_audit_record,github_commit_readback
+LIT-P3-FINAL-AUDIT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1nrixvT_Y6n_BzTq_BRNhVsFy4yL5BJtO/view,private_evidence_zip_sha256_cd0d3b859680d64f43b7898065f19c52ce62cef66a4e8c97005e73d76da6d1c3,actual_byte_readback_crc_pass
+LIT-P3-FINAL-AUDIT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1mVCC8SVvMpAiueWwm9axPCZToUiCKUra/view,two_page_pdf_report,stored_in_verified_zip
+LIT-P3-FINAL-AUDIT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1Q-BTHB7xj4ZNUedTcfDmdPHVohI-zSqJ/view,illustrated_html_report,stored_in_verified_zip
+LIT-P3-FINAL-AUDIT-20261229-001,GoogleDrive,https://drive.google.com/file/d/1KR2YX7ju_r9P9kZ64Hyp3kRbon0_c_5Z/view,non_destructive_Mac_inventory_v1.1,fixture_pass_Mac_not_executed
