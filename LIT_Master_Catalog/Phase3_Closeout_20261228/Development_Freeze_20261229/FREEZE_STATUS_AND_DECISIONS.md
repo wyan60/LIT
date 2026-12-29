@@ -13,3 +13,10 @@ LIT Phase3 Development Freeze v1.0 (2026-12-29)
 **ラベル:** UI全体 Spatial Intelligence Workbench、LIT-AE Landscape Intelligence Explorer、LIT-ES Ecosystem Services Explorer。内部資産名称は不変。Urban Nexus Explorerは次期構想のみ。
 
 **Freeze scope:** Development closure / immutable research snapshot. No production DB overwrite, no public viewer release, no change in science approval. Next investigations deliberately separated from this frozen baseline.
+
+
+## 2026-12-29 追加検収：研究責任者の最終描画確認
+
+研究責任者から「freeze版、最終描画確認しました」とのMac実機確認を受領。既存Phase3 Development Freeze v1.0（内包RC8）の最終画面描画を **USER_GUI_RENDER_PASS** として記録する。先行C9公開証拠ZIPでは正式Phase2/Phase3 SQLiteのread-only/登録SHA/before-after SHA/quick_check/FKおよびPhase3 Registry内部45/45連結を独立確認して **G1_PHYSICAL_AND_REGISTRY_CHAIN_PASS**。今回の描画確認は個別Explorer内で実Value–Rule–Observation–Sourceをクリック検証した証拠や全GUI項目の個別検収と同一視しない。該当項目は証拠範囲の限定として保留する。
+
+**凍結版の開発終了・最終描画ユーザー受入は確認済み**。元の凍結ZIP／RC8原本は改変せず、科学的採用・原本書換え・外部リリースは含まない。記録：[Issue #65](https://github.com/wyan60/LIT/issues/65#issuecomment-8173768391)。
