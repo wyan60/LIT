@@ -888,3 +888,7 @@ LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1v
 LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1gl4G4aqzwjkhErTk3fuiMB8CvCUDTtXg/view,technical_pdf_origin_preserved_in_complete_zip,drive_provider_pdf_reencoded_source_zip_sha_equal
 LIT-P3-ISSUE65-DICTIONARY-RC4-001,GoogleDrive,https://drive.google.com/file/d/1PnkUjU3uYcj36db5CIFNPxuisctjeZOA/view,figure_embedded_html_report,drive_byte_sha_equal
 LIT-P3-ISSUE65-DICTIONARY-RC4-001,GitHub,https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_Dictionary_RC4,public_summary_build_tests_and_review_guide,readback_required
+LIT-P3-ISSUE65-AEES-SANKEY-RC7-001,GoogleDrive,https://drive.google.com/file/d/1cSOh-Lxv04bMLcYPwbA6nLJkq-1QYLqw/view,private_full_viewer_rc7_zip,drive_metadata_size_sha256_equal_crc_verified
+LIT-P3-ISSUE65-AEES-SANKEY-RC7-001,GoogleDrive,https://drive.google.com/file/d/1BN7NdaYIXKAcSnMFA67Adfw9A0-lJ_f9/view,figure_included_technical_pdf,drive_saved
+LIT-P3-ISSUE65-AEES-SANKEY-RC7-001,GoogleDrive,https://drive.google.com/file/d/1UH7ZtOLxpFn7iG_U3WPtkjCN2yz7jaIZ/view,embedded_figure_technical_html,drive_saved
+LIT-P3-ISSUE65-AEES-SANKEY-RC7-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_AE_ES_Sankey_RC7/TECHNICAL_REPORT_JA.md,public_safe_technical_status,github_commit_confirmed
