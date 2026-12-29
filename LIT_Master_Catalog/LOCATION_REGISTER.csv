@@ -897,3 +897,8 @@ LIT-P3-ISSUE65-AEES-SANKEY-RC8-001,GoogleDrive,https://drive.google.com/file/d/1
 LIT-P3-ISSUE65-AEES-SANKEY-RC8-001,GoogleDrive,https://drive.google.com/file/d/1rAf9tZIsiJv7nVmxdqsBn-pR-CF3_X2i/view,figure_included_pdf,drive_saved
 LIT-P3-ISSUE65-AEES-SANKEY-RC8-001,GoogleDrive,https://drive.google.com/file/d/1qLmxmxYjjv93fOfaMPOC4BXUnr06743Q/view,figure_embedded_html,drive_saved
 LIT-P3-ISSUE65-AEES-SANKEY-RC8-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Issue65_AE_ES_Sankey_RC8/TECHNICAL_REPORT_JA.md,public_safe_technical_report,github_commit_verified
+LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/1XROYSIyUfZpSvJgm8CGNqtn35Ga_XTHR/view,private_development_freeze_package_sha7c0febea34e2,drive_metadata_sha_size_equal_crc_pass
+LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/1aCVc66dTpCYnuubVbrAEfEK89GIQnGU-/view,illustrated_technical_pdf_7pages,drive_metadata_sha_equal
+LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/18nrhfKPpdoVFCbVfYqqtrt82DWA3k7ui/view,figure_embedded_technical_html,drive_metadata_sha_equal
+LIT-P3-DEV-FREEZE-20261229-001,GoogleDrive,https://drive.google.com/file/d/1Qado9LTSq7GIXrlw7L3UY7Z64Ji3L3uY/view,freeze_acceptance_status_json,drive_metadata_sha_equal
+LIT-P3-DEV-FREEZE-20261229-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase3_Closeout_20261228/Development_Freeze_20261229/FREEZE_STATUS_AND_DECISIONS.md,public_safe_status_and_decision,github_saved
