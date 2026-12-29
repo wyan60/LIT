@@ -924,3 +924,9 @@ LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/1cq0-TYyhdPHdnuClU
 LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/1Dau4CB0Kk-6Tb3nwPcah_Az6Y6lljGlG/view,illustrated_report_pdf,byte_equal
 LIT-KC-LO-001-E01,GoogleDrive,https://drive.google.com/file/d/12jQYg6YZ-OT_fcZM7g3Bsch2x8lR26Le/view,illustrated_report_html,byte_equal
 LIT-KC-LO-001-E01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Ontology_v0.2_20261229/E01_EVIDENCE_SUPPLEMENT_PUBLIC.md,public_safe_index_only,content_readback_equal
+LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/1WhtNNCzRr4V9B89LzUHNo1N_6kUkTn03/view,restricted_complete_benchmark_zip,byte_equal_crc26_sha25
+LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/1iM1T_ifnFMX0A52OtY3-o6Kd8_hHxZqb/view,illustrated_report_pdf,byte_equal_local_render_5pages
+LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/15YKOGdSZS8j7wCZDY5r5yiXetYWNPRtP/view,self_contained_report_html,byte_equal
+LIT-BM-001,GoogleDrive,https://drive.google.com/file/d/1Mxti9qXvqrOPiWIDWpFd4J870emevKqz/view,report_md,byte_equal
+LIT-BM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Geographic_Intelligence_Benchmark_v0.1_20261229/TECHNICAL_REPORT_PUBLIC.md,public_safe_summary,content_readback_equal
+LIT-BM-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Geographic_Intelligence_Benchmark_v0.1_20261229/offline_m06_probe.py,generic_test_helper,content_readback_equal
