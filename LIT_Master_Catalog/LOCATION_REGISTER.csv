@@ -989,3 +989,11 @@ LIT-KC-RO-001-D02-02A,GoogleDrive,1MTZ_G_7JB75PDrx0E7ZzTWbnHg1dt5GS,restricted_z
 LIT-KC-RO-001-D02-02A,PrivateLibrary,libfile_e85a5c7c5e048191a5de86ac7cfe5742,restricted_html,byte_equal_readback_PASS
 LIT-KC-RO-001-D02-02A,PrivateLibrary,libfile_8e387383cab08191897dad3981c4db8d,restricted_zip,byte_equal_readback_PASS
 LIT-KC-RO-001-D02-02A,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
+LIT-KC-RO-001-D02-02B-D04,GoogleDrive,1WP4JGXwQAFWjOpOsgU34Z25wtksY83BH,restricted_html,provider_sha256_equal
+LIT-KC-RO-001-D02-02B-D04,GoogleDrive,1XalWujAwRgWiE7YlgjxB783rj9W0LQ8P,restricted_zip,provider_sha256_equal
+LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_598900f3b4cc8191aaa9081eb18f09d5,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_5ad4eb0d395081918852f062f4913ee2,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-D02-02B-D04,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02B_D04_INTEGRATED_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
+LIT-KC-RO-001-D02-02B-D04,GoogleDrive,1IDLe7DVP8sIu8vZlVY5UEGRnooewsnM_,restricted_historical_source_folder,source_manifest_SHA_verified_selected_files
+LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_ee6594b7b51881918cd28677bdd2fd30,existing_DEM5A_buffer,source_SHA_verified
+LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_3fe3997832088191bf0758dabac512ad,existing_DEM5A_audit,source_SHA_verified
