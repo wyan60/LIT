@@ -155,3 +155,8 @@ LIT-KC-LI-001-F61-F70-L2,LIT-KC-LI-001-F61-F70,Read_only_registered_formula_and_
 LIT-KC-LI-001-F61-F70-PIXELS,LIT-KC-LI-001-F61-F70,Sentinel2_actual_pixel_diagnostics_and_same_pixel_pair,libfile_efea7ec063e081919f10b96e6269b498#li-stage18/pixels/,29_SHA_11_TESTS_PASS_DIAGNOSTIC_HOLD
 LIT-KC-LI-001-F61-F70-MAP,LIT-KC-LI-001-F61-F70,AE_raw_grid_and_candidate_entity_reverse_lookup,libfile_efea7ec063e081919f10b96e6269b498#li-stage18/map/,35_TESTS_PASS_IDENTITY_HOLD
 LIT-KC-LI-001-F61-F70-REPLAY,LIT-KC-LI-001-F61-F70,Detached_replay_and_10_developer_question_fixtures,libfile_efea7ec063e081919f10b96e6269b498#li-stage18/replay.log,8_PARENT_ZIPS_RC8_64_SHA_7_SCRIPTS_6_RESULT_BYTE_MATCH
+LIT-KC-LI-001-F71-F85-L2,LIT-KC-LI-001-F71-F85,All_indicator_and_series_typed_readonly_contracts,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/l2all/,12_INDICATORS_36_SERIES_45_VALUES_56_APPLICABILITY_ALL_SCIENCE_HOLD
+LIT-KC-LI-001-F71-F85-LINKS,LIT-KC-LI-001-F71-F85,All_series_multimodal_and_ontology_candidate_references,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/links/,628_LINK_CANDIDATES_13_TESTS_PASS_NOT_SCIENTIFIC_LINKS
+LIT-KC-LI-001-F71-F85-QUESTIONS,LIT-KC-LI-001-F71-F85,All_series_question_routes_and_adversarial_fixtures,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/questions/,179_OF_179_AUTHORED_CONTRACT_TESTS_NOT_BLIND
+LIT-KC-LI-001-F71-F85-REVIEW,LIT-KC-LI-001-F71-F85,Six_review_gates_for_each_registered_series,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/review/review_queue.csv,216_REVIEW_GATES_HOLD_AND_NO_AUTO_APPROVAL
+LIT-KC-LI-001-F71-F85-REPLAY,LIT-KC-LI-001-F71-F85,Detached_replay_of_all_series_integration,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/replay.log,9_PARENT_ZIPS_RC8_82_SHA_8_SCRIPTS_10_BYTE_MATCH
