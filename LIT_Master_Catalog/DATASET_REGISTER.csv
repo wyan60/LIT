@@ -160,3 +160,8 @@ LIT-KC-LI-001-F71-F85-LINKS,LIT-KC-LI-001-F71-F85,All_series_multimodal_and_onto
 LIT-KC-LI-001-F71-F85-QUESTIONS,LIT-KC-LI-001-F71-F85,All_series_question_routes_and_adversarial_fixtures,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/questions/,179_OF_179_AUTHORED_CONTRACT_TESTS_NOT_BLIND
 LIT-KC-LI-001-F71-F85-REVIEW,LIT-KC-LI-001-F71-F85,Six_review_gates_for_each_registered_series,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/review/review_queue.csv,216_REVIEW_GATES_HOLD_AND_NO_AUTO_APPROVAL
 LIT-KC-LI-001-F71-F85-REPLAY,LIT-KC-LI-001-F71-F85,Detached_replay_of_all_series_integration,libfile_87ff3a2f964881918e2f5ef098265793#li-stage19/replay.log,9_PARENT_ZIPS_RC8_82_SHA_8_SCRIPTS_10_BYTE_MATCH
+LIT-KC-LI-001-F86-F90-VIEWER,LIT-KC-LI-001-F86-F90,Independent_all_series_Explorer_shell,libfile_37d5ed9328e88191a10e6167eaab8c55#li-stage20/viewer/,27_OF_27_HTTP_DOM_MOCK_PASS_REAL_GUI_HOLD
+LIT-KC-LI-001-F86-F90-MAP,LIT-KC-LI-001-F86-F90,AE_candidate_Entity_and_pixel_evidence_panel,libfile_37d5ed9328e88191a10e6167eaab8c55#li-stage20/map/,13_OF_13_HTTP_DOM_CANVAS_MOCK_PASS
+LIT-KC-LI-001-F86-F90-REVIEW,LIT-KC-LI-001-F86-F90,Scientific_review_and_evidence_panel,libfile_37d5ed9328e88191a10e6167eaab8c55#li-stage20/review/,36_PACKETS_216_GATES_223_REASONS_628_LINKS_DOM_PASS
+LIT-KC-LI-001-F86-F90-ARCHIVE,LIT-KC-LI-001-F86-F90,Read_only_RC8_existing_Z03_snapshot_route,libfile_37d5ed9328e88191a10e6167eaab8c55#li-stage20/server/archived.py,27_SERIES_864_ORIGINAL_ROWS_301_NULL_9_UNAVAILABLE
+LIT-KC-LI-001-F86-F90-REPLAY,LIT-KC-LI-001-F86-F90,Detached_replay_and_safe_new_workspace_restore,libfile_37d5ed9328e88191a10e6167eaab8c55#li-stage20/replay.log,10_PARENT_ZIPS_RC8_82_SHA_3_TEST_SCRIPTS_2_BYTE_MATCH
