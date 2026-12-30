@@ -192,3 +192,7 @@ KC-LI-F12-I01,LIT-KC-LI-001-F11-F15,Candidate_geometry_historical_identity_and_s
 KC-LI-F13-I01,LIT-KC-LI-001-F11-F15,Actual_browser_render_and_Mac_GUI_not_run,HOLD,One_batch_real_browser_and_Mac_local_GUI_acceptance
 KC-LI-F14-I01,LIT-KC-LI-001-F11-F15,Conditional_missingness_and_support_sensitivity_not_scientific_adoption,HOLD,Review_fitness_for_purpose_and_indicator_specific_validation
 KC-LI-F15-I01,LIT-KC-LI-001-F11-F15,Private_data_withheld_external_LLM_benchmark_not_run,HOLD,Independent_review_and_authorized_isolated_comparison
+KC-LI-F16-I01,LIT-KC-LI-001-F16-F20,Original_statistical_definitions_datum_and_valley_crosswalk_unverified,HOLD,Verify_original_definitions_and_support_before_transfer
+KC-LI-F18-I01,LIT-KC-LI-001-F16-F20,Local_raw_NDVI_PC_not_recovered_and_descriptive_grouping_not_predictive_validation,HOLD,Retrieve_registered_local_inputs_and_validate_held_out_regions
+KC-LI-F19-I01,LIT-KC-LI-001-F16-F20,Historical_support_identity_and_lexical_interpretation_unconfirmed,HOLD,Review_historical_sources_and_entity_scope
+KC-LI-F20-I01,LIT-KC-LI-001-F16-F20,Real_browser_Mac_and_external_LLM_not_run,HOLD,Batch_GUI_acceptance_and_authorized_benchmark
