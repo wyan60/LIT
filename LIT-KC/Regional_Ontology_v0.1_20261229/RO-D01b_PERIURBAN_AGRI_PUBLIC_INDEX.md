@@ -1,0 +1,3 @@
+# RO-D01b periurban agriculture evidence reconnaissance
+
+LIT-KC-RO-001-B03 v0.1, 2026-12-30. 12 incremental sources, 5 candidate relations. Historical Samukawa/Hadano research, Kanagawa land-use studies, Shonan distribution, floriculture, named agricultural examples and policy/activity records. Prior B02 tomato studies retained as references. Facility morphology does not determine crop or management. Quantities are source-specific and not approved coefficients. Original full texts and raw evidence not comprehensively archived; search excerpts flagged. HTML/ZIP local SHA and CRC, Drive and Library byte readback verified. No RC8 change. Scientific adoption HOLD.
