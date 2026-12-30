@@ -116,3 +116,7 @@ LIT-KC-LI-001-F16-F20-D03,LIT-KC-LI-001-F16-F20,Regional_abstraction_and_read_on
 LIT-KC-LI-001-F21-F24-D01,LIT-KC-LI-001-F21-F24,Six_exploratory_baseline_and_grounded_answer_traces,libfile_e792fb4dbf8c8191b7c08b4be4c4c884,67_distinct_references_22_statement_groups_25_checks_science_HOLD
 LIT-KC-LI-001-F21-F24-D02,LIT-KC-LI-001-F21-F24,Adversarial_retrieval_stress_and_detached_two_intent_repair,libfile_e792fb4dbf8c8191b7c08b4be4c4c884,20_PASS_2_GAPS_11_REPAIR_NOT_ADOPTED
 LIT-KC-LI-001-F21-F24-D03,LIT-KC-LI-001-F21-F24,Fixed_question_evidence_routing_and_availability_ablation,libfile_e792fb4dbf8c8191b7c08b4be4c4c884,22_checks_no_model_performance_score
+LIT-KC-LI-001-F25-F28-D01,LIT-KC-LI-001-F25-F28,Road_event_candidate_registry,libfile_4193b4dfcb288191a2cda816bcb724bf,26_EVENTS_17_SOURCES_PLAN_ACTUAL_SEPARATED
+LIT-KC-LI-001-F25-F28-D02,LIT-KC-LI-001-F25-F28,GSI_limited_aerial_tiles_and_photo_center_evidence,libfile_4193b4dfcb288191a2cda816bcb724bf,6_ACTUAL_IMAGES_122_CENTERS_19_HTTP200_13_404
+LIT-KC-LI-001-F25-F28-D03,LIT-KC-LI-001-F25-F28,ALOS_ASTER_Landsat_scene_metadata_and_GEE_preflight,libfile_4193b4dfcb288191a2cda816bcb724bf,866_METADATA_2006_PREVIEW_8_PASS_NO_GEE_EXEC
+LIT-KC-LI-001-F25-F28-D04,LIT-KC-LI-001-F25-F28,H27_class_inside_outside_candidate_support_spatial_diagnostic,libfile_4193b4dfcb288191a2cda816bcb724bf,14_DIAG_13_INTEGRATION_SCIENCE_HOLD
