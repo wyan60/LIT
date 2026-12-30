@@ -1009,3 +1009,8 @@ LIT-KC-LI-001,PrivateLibrary,libfile_3bb45338b7e48191b4f92a128ba8d84f,private_of
 LIT-KC-LI-001,GoogleDrive,1k3dxCQgKJfrCwCy0FXxU7K8lihUcAqem,private_illustrated_html,provider_SHA_PASS
 LIT-KC-LI-001,GoogleDrive,1FarftsmhrioEsApY_yvKgzVDj6Q-jI7A,private_reproducibility_zip,provider_SHA_PASS
 LIT-KC-LI-001,GoogleDrive,1ZrvLUSzlHCaF9GPGRvX0jrPiW-m8rMjr,private_offline_explorer,provider_SHA_PASS
+LIT-KC-LI-001-F07-F10,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F07_F10_PUBLIC_INDEX.md,public_safe_index,registered
+LIT-KC-LI-001-F07-F10,PrivateLibrary,libfile_b61d3bbe6d588191b9cb74d405be5387,private_illustrated_html,byte_readback_SHA_PASS
+LIT-KC-LI-001-F07-F10,PrivateLibrary,libfile_aae7517c67f08191849b7771f649cde2,private_reproducibility_zip,byte_readback_SHA_PASS
+LIT-KC-LI-001-F07-F10,GoogleDrive,1agSx0BnQEFYDcX9tActVNXe8z5hUEbpV,private_illustrated_html,provider_SHA_PASS
+LIT-KC-LI-001-F07-F10,GoogleDrive,15b9u6ey9Pvl_NL2lMU36Rc62l-VBWiJV,private_reproducibility_zip,provider_SHA_PASS
