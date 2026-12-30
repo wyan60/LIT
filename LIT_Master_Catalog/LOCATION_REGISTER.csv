@@ -979,3 +979,8 @@ LIT-KC-RO-001-D01,GoogleDrive,https://drive.google.com/file/d/1H_DelqmFX0LHfFQcG
 LIT-KC-RO-001-D01,PrivateLibrary,libfile_bef7dd4838988191a9fc05a43c4eab86,restricted_html,byte_equal_readback_PASS
 LIT-KC-RO-001-D01,PrivateLibrary,libfile_3b619db103288191a15f4068438c82e3,restricted_zip,byte_equal_readback_PASS
 LIT-KC-RO-001-D01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01def_D02a_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
+LIT-KC-RO-001-D02-01,GoogleDrive,https://drive.google.com/file/d/1EzYcDbgMPil0OeQ-HunUJv3axg0w-9PF/view?usp=drivesdk,restricted_html,provider_sha256_size_match
+LIT-KC-RO-001-D02-01,GoogleDrive,https://drive.google.com/file/d/1O-9rqFuofdNGUCkG8zP7eGEql0ATewNd/view?usp=drivesdk,restricted_zip,provider_sha256_size_match
+LIT-KC-RO-001-D02-01,PrivateLibrary,libfile_6cf6e7a848a481918fb78e66f7bbf287,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-D02-01,PrivateLibrary,libfile_72e2d1daa1e0819190b90827f386d776,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-D02-01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-01_HISTORICAL_GEOREFERENCE_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
