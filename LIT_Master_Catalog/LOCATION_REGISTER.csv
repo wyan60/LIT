@@ -952,3 +952,8 @@ LIT-KC-RO-001-B02,GoogleDrive,https://drive.google.com/file/d/1LC1eupjbdFN50vgmO
 LIT-KC-RO-001-B02,PrivateLibrary,libfile_7e29ea9147248191bd80d06264ab369a,restricted_html,byte_equal_readback_PASS
 LIT-KC-RO-001-B02,PrivateLibrary,libfile_a295354f682c8191a6adfa0982331868,restricted_zip,byte_equal_readback_PASS
 LIT-KC-RO-001-B02,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_REGIONAL_LITERATURE_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
+LIT-KC-RO-001-B03,GoogleDrive,https://drive.google.com/file/d/1Ri9KB3ICNtGsMSGBK_n_5nDzfJOsTE-t/view?usp=drivesdk,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B03,GoogleDrive,https://drive.google.com/file/d/1s86rft_ZB4D8vausnLepMr64ZGpyPWit/view?usp=drivesdk,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B03,PrivateLibrary,libfile_c73cad426e5481919ec942619a044ab2,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B03,PrivateLibrary,libfile_15d9e4a31c3c8191bf7f10b5f2367d7d,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B03,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_PERIURBAN_AGRI_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
