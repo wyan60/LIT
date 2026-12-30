@@ -947,3 +947,8 @@ LIT-KC-RO-001-B01,GoogleDrive,https://drive.google.com/file/d/1ahxWLQjiNRzlHvCSa
 LIT-KC-RO-001-B01,PrivateLibrary,libfile_fb75adb343bc8191b9ecdff826a87635,restricted_zip,byte_equal_readback_PASS
 LIT-KC-RO-001-B01,PrivateLibrary,libfile_c544ae83a8c88191bf0b726107198507,restricted_html,byte_equal_readback_PASS
 LIT-KC-RO-001-B01,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_Y06_PUBLIC_INDEX.md,public_safe_index_only,content_readback_equal
+LIT-KC-RO-001-B02,GoogleDrive,https://drive.google.com/file/d/1KpXODDiaASpyY2MuSXtasSI4UH450AWE/view?usp=drivesdk,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B02,GoogleDrive,https://drive.google.com/file/d/1LC1eupjbdFN50vgmOE2BBcjoYs9USEuX/view?usp=drivesdk,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B02,PrivateLibrary,libfile_7e29ea9147248191bd80d06264ab369a,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B02,PrivateLibrary,libfile_a295354f682c8191a6adfa0982331868,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B02,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_REGIONAL_LITERATURE_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
