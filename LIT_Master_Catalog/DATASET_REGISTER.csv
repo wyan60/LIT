@@ -147,3 +147,6 @@ LIT-KC-LI-001-F47-F50-D02,LIT-KC-LI-001-F47-F50,F48_15_plus_6_heldout_and_select
 LIT-KC-LI-001-F47-F50-D03,LIT-KC-LI-001-F47-F50,F50_bounded_computation_and_5_model_packet_answers,libfile_fde5654484b881919d359978c1d31237,10_DEVELOPMENT_TESTS_AND_5_ACTUAL_ANSWERS
 LIT-KC-LI-001-REPORT-RO-F50-MANIFEST,LIT-KC-LI-001-REPORT-RO-F50,Frozen_parent_manifest_29_archives_and_29_reports,libfile_b8f14e32f3cc81918a40c5fe6587f6db#parent_manifest.csv,SHA256_CRC_PASS
 LIT-KC-LI-001-REPORT-RO-F50-REPLAY,LIT-KC-LI-001-REPORT-RO-F50,Reproducibility_replay_from_five_frozen_archives,libfile_b8f14e32f3cc81918a40c5fe6587f6db#replay_from_archives.log,9_SCRIPTS_6_BYTE_MATCHES
+LIT-KC-LI-001-F51-F60-CONTRACT,LIT-KC-LI-001-F51-F60,Read_only_integration_contract_and_37_parent_pins,libfile_0b5f1e9fc94081919609b11fd8e8b1cb#li-stage17/parent_manifest.csv,36_MEMBERS_7_ARCHIVES_RC8_SEPARATE_SHA_PASS
+LIT-KC-LI-001-F51-F60-EVAL,LIT-KC-LI-001-F51-F60,Exploratory_new_question_and_postfreeze_question_evaluations,libfile_0b5f1e9fc94081919609b11fd8e8b1cb#li-stage17/evaluation/,FIRST_3_OF_5_7_OF_7_ABSTAIN_FRESH_4_OF_4_4_OF_4_ABSTAIN_NOT_BLIND
+LIT-KC-LI-001-F51-F60-REPLAY,LIT-KC-LI-001-F51-F60,Detached_replay_from_7_parent_archives_and_RC8,libfile_0b5f1e9fc94081919609b11fd8e8b1cb#li-stage17/replay.log,7_SCRIPTS_6_RESULT_MATCH_PARENT_SHA_PASS
