@@ -1,0 +1,3 @@
+# RO-D01b economic context reconnaissance
+
+LIT-KC-RO-001-B04 v0.1, 2026-12-30. 16 selective source candidates and 6 relation candidates: railway/road connectivity, academic and medical facilities, land-use policy, green space and agriculture, Twin City, policy expectations. Planned infrastructure distinguished from existing facilities; secondary reporting flagged. Observed land-price examples are not causal estimates. Full primary documents, geometries, and longitudinal validation pending. HTML/ZIP local SHA and CRC, Drive and Library byte readback verified. No RC8 change. Scientific adoption HOLD.
