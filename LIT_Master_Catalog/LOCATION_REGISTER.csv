@@ -1097,3 +1097,7 @@ LIT-KC-LI-001-REPORT-RO-F50,GoogleDrive,https://drive.google.com/file/d/1cX56qc6
 LIT-KC-LI-001-REPORT-RO-F50,GoogleDrive,https://drive.google.com/file/d/1v8SiGQkDZ7iZOqJ2HJCLaR35vhu9GUlG/view?usp=drivesdk,private_reproducibility_zip,SHA256_6e5a33002c772ee4b88aab772773312501adc102a01c11ef35fefdcc9202d3ab_readback_PASS
 LIT-KC-LI-001-REPORT-RO-F50,PrivateLibrary,libfile_c98ec8d8b34081919601ebcc317f4de3,private_illustrated_html,byte_equal_readback_PASS
 LIT-KC-LI-001-REPORT-RO-F50,PrivateLibrary,libfile_b8f14e32f3cc81918a40c5fe6587f6db,private_reproducibility_zip,byte_equal_readback_PASS
+LIT-KC-LI-001-F51-F60,PrivateLibrary,libfile_591a0fc957c881918af5975a1c4a47d1,private_illustrated_html,byte_equal_readback_PASS
+LIT-KC-LI-001-F51-F60,PrivateLibrary,libfile_0b5f1e9fc94081919609b11fd8e8b1cb,private_delta_reproducibility_zip,byte_equal_readback_PASS
+LIT-KC-LI-001-F51-F60,GoogleDrive,https://drive.google.com/file/d/1m3fVMcvAr4CUn11tgeGwvTeCdQ_qUHfu/view?usp=drivesdk,private_illustrated_html,SHA256_95fa31b9e7c491878ccdffebd9f9bb0b45ef6bad0cdf93076fc680c533de979b_readback_PASS
+LIT-KC-LI-001-F51-F60,GoogleDrive,https://drive.google.com/file/d/1-5zQfkERMf0jwQktJXKsWqGoqZJ9MCDA/view?usp=drivesdk,private_delta_reproducibility_zip,SHA256_6215ecb6728ec26b94a8a8abfe561bc1becb1ae24d59a5931f2533caeaad152c_readback_PASS
