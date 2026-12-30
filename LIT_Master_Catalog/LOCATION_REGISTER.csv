@@ -997,3 +997,8 @@ LIT-KC-RO-001-D02-02B-D04,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/
 LIT-KC-RO-001-D02-02B-D04,GoogleDrive,1IDLe7DVP8sIu8vZlVY5UEGRnooewsnM_,restricted_historical_source_folder,source_manifest_SHA_verified_selected_files
 LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_ee6594b7b51881918cd28677bdd2fd30,existing_DEM5A_buffer,source_SHA_verified
 LIT-KC-RO-001-D02-02B-D04,PrivateLibrary,libfile_3fe3997832088191bf0758dabac512ad,existing_DEM5A_audit,source_SHA_verified
+LIT-KC-RO-001-E01-E03,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md,public_safe_index,registered
+LIT-KC-RO-001-E01-E03,PrivateLibrary,libfile_9cb4db75d11481918b9f563877376ed4,private_illustrated_html,byte_readback_SHA_PASS
+LIT-KC-RO-001-E01-E03,PrivateLibrary,libfile_a7c076d752b48191b8e4984aa78a392d,private_evidence_zip,byte_readback_SHA_PASS
+LIT-KC-RO-001-E01-E03,GoogleDrive,1xW0lrVbNPIa1wB7DqPYIyX6TJPRVkLnu,private_illustrated_html,provider_SHA_PASS
+LIT-KC-RO-001-E01-E03,GoogleDrive,1FOXRTxX7QPuSWZRYnIml5UiKofb8OvKO,private_evidence_zip,provider_SHA_PASS
