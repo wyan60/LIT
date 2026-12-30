@@ -1093,3 +1093,7 @@ LIT-KC-LI-001-F47-F50,PrivateLibrary,libfile_8ffdd48168c48191a268730fd165557b,il
 LIT-KC-LI-001-F47-F50,PrivateLibrary,libfile_fde5654484b881919d359978c1d31237,private_replay_and_computation_ZIP,42_PAYLOAD_SHA_PASS
 LIT-KC-LI-001-F47-F50,GoogleDrive,1GZ3By-eF9JdPOVbwiwBKAaNEPxMtz6Br,illustrated_HTML,PROVIDER_SHA256_PASS
 LIT-KC-LI-001-F47-F50,GoogleDrive,1Mky9HNCfpKk_pu-O9Hy0yAW0WjEu8eBl,private_ZIP,PROVIDER_SHA256_PASS
+LIT-KC-LI-001-REPORT-RO-F50,GoogleDrive,https://drive.google.com/file/d/1cX56qc63E3_EwmxyI8HNe8U-0HSf9_G4/view?usp=drivesdk,private_illustrated_html,SHA256_964a44032a99c0675b3f0423aef41cfd42bfcbce6342a34425ab61cb5e2bca95_readback_PASS
+LIT-KC-LI-001-REPORT-RO-F50,GoogleDrive,https://drive.google.com/file/d/1v8SiGQkDZ7iZOqJ2HJCLaR35vhu9GUlG/view?usp=drivesdk,private_reproducibility_zip,SHA256_6e5a33002c772ee4b88aab772773312501adc102a01c11ef35fefdcc9202d3ab_readback_PASS
+LIT-KC-LI-001-REPORT-RO-F50,PrivateLibrary,libfile_c98ec8d8b34081919601ebcc317f4de3,private_illustrated_html,byte_equal_readback_PASS
+LIT-KC-LI-001-REPORT-RO-F50,PrivateLibrary,libfile_b8f14e32f3cc81918a40c5fe6587f6db,private_reproducibility_zip,byte_equal_readback_PASS
