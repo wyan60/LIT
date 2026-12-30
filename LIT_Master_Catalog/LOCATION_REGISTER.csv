@@ -1069,3 +1069,8 @@ LIT-KC-LI-001-F37,PrivateLibrary,libfile_dc8e0dbe2dec81919499ae408188fbfc,privat
 LIT-KC-LI-001-F37,PrivateLibrary,libfile_c7db722a9adc81918d61e602e9529f03,private_reproducibility_zip,byte_readback_SHA_PASS
 LIT-KC-LI-001-F37,GoogleDrive,1Zbbc2nLzo-bmdYVOkjEssLHiodi3YuX1,private_illustrated_html,provider_SHA_PASS
 LIT-KC-LI-001-F37,GoogleDrive,1h84cdsAWtnFDqdzf8evFDZdsvydn_gXK,private_reproducibility_zip,provider_SHA_PASS
+LIT-KC-LI-001-F38,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F38_PUBLIC_INDEX.md,public_safe_index,commit_verified
+LIT-KC-LI-001-F38,PrivateLibrary,libfile_9760e8414f14819190257c3b94d12525,private_illustrated_html,byte_readback_SHA_PASS
+LIT-KC-LI-001-F38,PrivateLibrary,libfile_b638f3be2a98819185d24c99474263fd,private_GIS_data_and_QGIS_project_zip,byte_readback_SHA_PASS
+LIT-KC-LI-001-F38,GoogleDrive,1nsSQknUyFIJUW31NTy-qDXL_BnbPHpTW,private_illustrated_html,provider_SHA_PASS
+LIT-KC-LI-001-F38,GoogleDrive,1ujeXuseuf5Us0-Hkc0ha_o7r7AGLu5I_,private_GIS_data_and_QGIS_project_zip,provider_SHA_PASS
