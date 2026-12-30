@@ -962,3 +962,10 @@ LIT-KC-RO-001-B04,GoogleDrive,https://drive.google.com/file/d/1JI0yV1_GUBiyKRWdQ
 LIT-KC-RO-001-B04,PrivateLibrary,libfile_e3df2a47b4fc8191867de806d76efa26,restricted_html,byte_equal_readback_PASS
 LIT-KC-RO-001-B04,PrivateLibrary,libfile_db9619c3222c8191bc9202456ed69afb,restricted_zip,byte_equal_readback_PASS
 LIT-KC-RO-001-B04,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_ECONOMIC_CONTEXT_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
+LIT-KC-RO-001-B05,GoogleDrive,https://drive.google.com/file/d/11iKHbXz162aYf8EunUSjrlQImIx1j46Q/view?usp=drivesdk,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B05,GoogleDrive,https://drive.google.com/file/d/1wCIul2DpGg9o_O6gypA1N7fhWRjdHj3V/view?usp=drivesdk,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B05,PrivateLibrary,libfile_d172788d62d081918a4d074ad4ea9a58,restricted_html,byte_equal_readback_PASS
+LIT-KC-RO-001-B05,PrivateLibrary,libfile_96d4e1073a848191a705f13ffc149154,restricted_zip,byte_equal_readback_PASS
+LIT-KC-RO-001-B05,PrivateLibrary,libfile_33ec7ac17f008191ac4750fb5f8a86e5,original_2005_internal_report,workspace_SHA_manifest
+LIT-KC-RO-001-B05,PrivateLibrary,libfile_ece5b48ca790819193f0ce45d4eb5406,original_2008_internal_report,workspace_SHA_manifest
+LIT-KC-RO-001-B05,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D01b_HISTORICAL_CLOSEOUT_PUBLIC_INDEX.md,public_safe_index,content_readback_equal
