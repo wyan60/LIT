@@ -100,3 +100,6 @@ LIT-KC-RO-001-D02-02B-D04-D01,LIT-KC-RO-001-D02-02B-D04,Historical_yato_GPS_poin
 LIT-KC-RO-001-D02-02B-D04-D02,LIT-KC-RO-001-D02-02B-D04,H12_yato_inner_outer_land_use_legacy_table,private_SOURCE_MANIFEST_in_LIT-KC-RO-001-D02-02B-D04_ZIP,original_Drive_SHA_verified_geometry_unverified
 LIT-KC-RO-001-D02-02B-D04-D03,LIT-KC-RO-001-D02-02B-D04,Historical_yato_frequency_keyword_related_term_tables,private_SOURCE_MANIFEST_in_LIT-KC-RO-001-D02-02B-D04_ZIP,original_Drive_SHA_verified_source_denominator_unverified
 LIT-KC-RO-001-D02-02B-D04-D04,LIT-KC-RO-001-D02-02B-D04,Existing_C11_DEM5A_1000m_buffer,libfile_ee6594b7b51881918cd28677bdd2fd30,source_SHA_verified_terrain_sensitivity_only
+LIT-KC-RO-001-E01-E03-D01,LIT-KC-RO-001-E01-E03,Historical_yato_original_GIS_and_PDF_maps,private_source_manifest_in_E01_E03_ZIP,13_original_SHA_verified_H12_frame_HOLD
+LIT-KC-RO-001-E01-E03-D02,LIT-KC-RO-001-E01-E03,Common_grid_support_modern_composition_and_lexical_profiles,libfile_a7c076d752b48191b8e4984aa78a392d,31440_common_cells_301_compositions_128_profiles_candidate
+LIT-KC-RO-001-E01-E03-D03,LIT-KC-RO-001-E01-E03,Historical_to_current_L2_crosswalk_and_fixed_private_benchmark,libfile_a7c076d752b48191b8e4984aa78a392d,12_indicators_36_series_20_replay_no_actual_LLM_run
