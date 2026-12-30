@@ -1014,3 +1014,8 @@ LIT-KC-LI-001-F07-F10,PrivateLibrary,libfile_b61d3bbe6d588191b9cb74d405be5387,pr
 LIT-KC-LI-001-F07-F10,PrivateLibrary,libfile_aae7517c67f08191849b7771f649cde2,private_reproducibility_zip,byte_readback_SHA_PASS
 LIT-KC-LI-001-F07-F10,GoogleDrive,1agSx0BnQEFYDcX9tActVNXe8z5hUEbpV,private_illustrated_html,provider_SHA_PASS
 LIT-KC-LI-001-F07-F10,GoogleDrive,15b9u6ey9Pvl_NL2lMU36Rc62l-VBWiJV,private_reproducibility_zip,provider_SHA_PASS
+LIT-KC-LI-001-F11-F15,GitHub,https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F11_F15_PUBLIC_INDEX.md,public_safe_index,registered
+LIT-KC-LI-001-F11-F15,PrivateLibrary,libfile_7668dfc39dd08191a24f5a0ee07b7695,private_illustrated_html,byte_readback_SHA_PASS
+LIT-KC-LI-001-F11-F15,PrivateLibrary,libfile_9ed4853656188191a542d534853a3f31,private_delta_reproducibility_zip,byte_readback_SHA_PASS
+LIT-KC-LI-001-F11-F15,GoogleDrive,1NMlPe_dlZcsqnnksACvPbyK_KDhFgmUr,private_illustrated_html,provider_SHA_PASS
+LIT-KC-LI-001-F11-F15,GoogleDrive,12DhpjB_5zEc48MyREypmrngE7TKsKoqQ,private_delta_reproducibility_zip,provider_SHA_PASS
