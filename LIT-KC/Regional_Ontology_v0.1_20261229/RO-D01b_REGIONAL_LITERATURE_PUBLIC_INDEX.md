@@ -1,0 +1,3 @@
+# RO-D01b regional literature reconnaissance
+
+LIT-KC-RO-001-B02 v0.1, 2026-12-30. 16 source candidates / 6 relationship candidates, scientific adoption HOLD. Keio, Nihon University and related institutions; Shonan, Ken-o and comparable valleys. Includes land-use change, slope-bottom interface, biodiversity management, civic involvement, greenhouse cultivation and cultural landscape. Abstracts, bibliographic records and selected PDF passages only; candidate data, methods and source URLs indexed in restricted archive. No source raw-byte archiving, full-text systematic review, parameter adoption or RC8 changes. Local ZIP CRC and SHA checks, Google Drive and Library HTML/ZIP byte-equal readback passed. Next: full-text and data retrieval, extraction and applicability checks.
