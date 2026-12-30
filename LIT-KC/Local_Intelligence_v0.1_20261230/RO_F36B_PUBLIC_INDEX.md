@@ -1,0 +1,3 @@
+# F36B H12 CRS recovery (2026-12-30 JST)
+
+The research director supplied a 2000 Fujisawa land-use GIS archive with authoritative PRJ for that edition. Geometry payload identity and extent substantially support EPSG:2451 for the separate recovered Drive H12 edition. No DBF in the supplied archive; never join records of different editions. Three-digit code and facility overlap tests support the larger ROI diagnostic; retain H12 semantic and fine-edition science holds. No RC8/core change. F36 report retained unchanged. Source and detailed evidence remain private. Private illustrated report SHA256 be1bef6d4e1fec7a2416e020db2bce486bbb92dedda25778420371e6d34a10bd; supplement ZIP SHA256 1872c81c967370b904b5379970273dbe5449c127d27ebd0e3102cbf482c1a897.
