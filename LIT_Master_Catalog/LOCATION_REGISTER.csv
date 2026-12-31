@@ -1131,3 +1131,4 @@ LIT-REPORT-ARCHIVE-001,ChatGPT_Space,https://chatgpt.com/space/page_969ca80b3880
 LIT-P4-G5-DOC-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundary/LIT_G5_20261231,private_v0.2_document_zip_pdf_html,drive_zip_pdf_html_matches_document_manifest_PASS
 LIT-P4-G5-RECHECK-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundary/LIT_G5_20261231/LIT-P4-G5-RECHECK-001_v0.1_20270101_PRIVATE.zip,private_recheck_evidence,sha256_b519f8f17e44036949b74cbd9fd84e3869dc349fbd2b48bff29d208c81b86748_readback_PASS
 LIT-P4-G5-RECHECK-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20261231/RECHECK_20270101.md,public_status_only,readback_PASS
+LIT-REPORT-PORTAL-LOCAL-001,Drive,GeoAI Platform/LIT_Report_Archive/LIT-REPORT-PORTAL_v0.1_20270101_PRIVATE.zip,private_code_archive,Drive_readback_SHA256_and_ZIP_CRC_PASS
