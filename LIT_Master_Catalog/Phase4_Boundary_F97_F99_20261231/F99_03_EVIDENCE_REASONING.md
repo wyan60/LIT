@@ -6,7 +6,7 @@
 Extend L3–L4 boundary reasoning beyond extracting enterprise/facility fields. A geographic question must resolve spatial support, year and reporting period, quantitative numerator/denominator, entity scope and evaluation purpose before an observation or coefficient is considered usable.
 
 ## Inputs
-Actual prior F99-02 source/proposals: 5 source entries, 5 unadopted proposals; source JSON SHA256 `c0d26e4189ad0b6d34efca6ec32119d8e7baedba89d098a30e72de7345c137e4` should be independently checked against the package manifest before citation.
+Actual prior F99-02 source/proposals: 5 source entries, 5 unadopted proposals; source JSON SHA256 `7c9732b003e5d815534e6594f9c86e7872abc9079d8e4cb95e825ed736f15441` should be independently checked against the package manifest before citation.
 
 ## Implemented test cases
 1. Hospital function descriptions: descriptive support only.
