@@ -1123,3 +1123,6 @@ LIT-KC-LI-001-F96,GoogleDrive,https://drive.google.com/file/d/10o79jPYsYLcznH3Gf
 LIT-KC-LI-001-F96,GoogleDrive,https://drive.google.com/file/d/1MjvzSlDiO5Kxk_DwgwN1N_Sgs8luZ_Vh/view,private_dashboard_delta_zip,SHA256_fcbd525dd60145aa1ff35d14c0dbbfc8981d50f8d344cd90dd2e962400534aa3_readback_PASS
 LIT-P4-G4-05-001,Google Drive,https://drive.google.com/file/d/1yMx42_KDhHqi7cHZjk_ZhTS28CmoUrwq/view,private_documentation_zip_sha256_fb6b3b6da5d87f7f15335502b413d38cf62769e7662e13394686efbc6c6117c2,sha256_byte_readback_pass
 LIT-P4-G4-05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_Boundary_F97_F99_20261231/P4_G4_05_PHASE1_4_DOCUMENTATION_v0.1.md,public_safe_summary_and_parent_links,readback_pass
+LIT-P4-G5-RC-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundary/LIT_G5_20261231,private_split_zip_5parts,drive_5_of_5_sha_and_rejoined_zip_PASS
+LIT-P4-G5-RC-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20261231/STATUS_AND_EVIDENCE.md,public_status_only,readback_pending
+LIT-P4-G5-DOC-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundary/LIT_G5_20261231,private_report_pdf_html_evidence_zip,drive_uploaded_pdf_sha_readback_PASS
