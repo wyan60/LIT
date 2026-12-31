@@ -351,3 +351,5 @@ LIT-P4-G4-05-003,Cross_Phase_Curated_Asset_And_Gate_Index,Phase4-G4-05,v0.1,SELE
 LIT-P4-G5-RC-001,Phase4 G5 reconstructed runtime candidate,Phase4-G5,v0.1,machine_verified_candidate,clean_extract_crc_sha_http12_drive_readback_PASS_mac_original_ACCESS_HOLD
 LIT-P4-G5-DOC-001,Phase4 G5 technical report and guide evidence,Phase4-G5,v0.1,documentation_evidence_draft,pdf_html_figures_zip_sha_verified_drive_readback_partial_PASS
 LIT-REPORT-ARCHIVE-001,Phase1-4 technical HTML report cross-phase index,CrossPhase,v0.1,inventory_created,330_source_links_verified_selected_figures_only
+LIT-P4-G5-DOC-001,Phase4 G5 detailed report and guide evidence,Phase4-G5,v0.2,documentation_evidence_candidate,drive_library_zip_sha_crc_and_embedded_figures_PASS_final_acceptance_HOLD
+LIT-P4-G5-RECHECK-001,Phase4 G5 archive and runtime recheck evidence,Phase4-G5,v0.1,verified_private_evidence,drive_readback_SHA_PASS_mac_identity_HOLD
