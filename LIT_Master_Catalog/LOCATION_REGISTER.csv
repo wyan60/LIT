@@ -1121,3 +1121,5 @@ LIT-KC-LI-001-F96,PrivateLibrary,libfile_6afffe8d23108191a9f9a9280f86f766,privat
 LIT-KC-LI-001-F96,PrivateLibrary,libfile_103558b663b88191bbb4c69f6a7a8396,private_dashboard_delta_zip,byte_equal_readback_PASS
 LIT-KC-LI-001-F96,GoogleDrive,https://drive.google.com/file/d/10o79jPYsYLcznH3GfJqxoK6xT7FWiIb9/view,private_illustrated_html,SHA256_2c1e45c4facb4a8e342e285dd56f136fa4acf6e8157df68fa4e5d56f22d2e7f6_readback_PASS
 LIT-KC-LI-001-F96,GoogleDrive,https://drive.google.com/file/d/1MjvzSlDiO5Kxk_DwgwN1N_Sgs8luZ_Vh/view,private_dashboard_delta_zip,SHA256_fcbd525dd60145aa1ff35d14c0dbbfc8981d50f8d344cd90dd2e962400534aa3_readback_PASS
+LIT-P4-G4-05-001,Google Drive,https://drive.google.com/file/d/1yMx42_KDhHqi7cHZjk_ZhTS28CmoUrwq/view,private_documentation_zip_sha256_fb6b3b6da5d87f7f15335502b413d38cf62769e7662e13394686efbc6c6117c2,sha256_byte_readback_pass
+LIT-P4-G4-05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_Boundary_F97_F99_20261231/P4_G4_05_PHASE1_4_DOCUMENTATION_v0.1.md,public_safe_summary_and_parent_links,readback_pass
