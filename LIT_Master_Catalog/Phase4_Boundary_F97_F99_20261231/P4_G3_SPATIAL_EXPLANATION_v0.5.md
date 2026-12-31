@@ -15,7 +15,7 @@ With a uniform PR04 diagnostic candidate coefficient 3070 JPY/m²/year, the mone
 - 8 `KNOWLEDGE_RELATION_CANDIDATES.csv` items:
   - technically supported: area concentration, fixed-coefficient proportionality, class 160 candidate, GH50/GH75 alternative aggregation.
   - **unverified hypotheses**: possible influence of road accessibility or land-use regime; not inferred as causal facts.
-  - **gaps**: cultivated/operated area and independent crop-yield/output observations.
+  - **scope limitation (not a data-acquisition task)**: actual facility-level cultivation/operation area, crop yields, and individual facility output lie outside the LIT evaluation scope. Do not treat them as required missing evidence or future data collection targets.
 - 33 shadow comparison rows (11 Z03 × 3 formula candidates), clearly NOT_ADOPTED.
 - 15 code-level consistency/negative tests PASS. Scientific inference validity and independent real ground-truth accuracy NOT evaluated.
 
@@ -27,4 +27,4 @@ Google Drive: `GeoAI Platform/LIT_Phase4_Knowledge_Boundary/`, file ID `1yQ-eojn
 No original Phase3 RC8, authoritative Knowledge Core or coefficient DB mutation. Existing 216 scientific review HOLDs unchanged.
 
 ## Next step
-Need check more local context / original local ontology IDs before adding location mechanisms. Propose a controlled evidence-review experiment for what contributes beyond candidate rooftop area (road access, farmland tenure/regime, crop/greenhouse production records) and then, if directly justified, area-model sensitivity using separate validation of growing area and coefficient denominator. No automatic promotion.
+Restrict subsequent work to **regional / landscape / land-use / Z03 aggregation**, using existing verified GIS area proxies and documented coefficient applicability. Examine geographic concentration and interpretation using existing spatial layers and regional/context evidence only; do not initiate facility-level growing-area, utilization, crop-yield, or production/output estimation or data collection. Keep proxy-area and scientific coefficient limitations explicit. No automatic promotion.
