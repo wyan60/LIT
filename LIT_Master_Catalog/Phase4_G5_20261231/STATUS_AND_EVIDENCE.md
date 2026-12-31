@@ -36,3 +36,10 @@ Google Driveの既存 `GeoAI Platform/LIT_Phase4_Knowledge_Boundary` 配下の�
 - Phase3 RC8 / F91–F95 / 正式KC / AE・ES・LI原プログラムは変更なし。
 - 正式一般公開・Runtime配布版リリースは研究責任者の別承認が必要。
 - 本報告の機械PASSはG4既往のMac GUI USER_PASSを置き換えない。
+
+## 2026-12-31 詳細報告v0.2の保存回読追補
+- `TECHNICAL_REPORT_DETAILED_JA_v0.2.pdf`、対応自己完結HTML・MD・図版原本、ユーザーズガイド初版追補を新しい文書ZIPとしてDriveの同フォルダへ保存。
+- `LIT_G5_EVIDENCE_v0.2_20261231_PRIVATE.zip`: **25,574,249 bytes**、SHA256 `89998c67608ff90760dbc99db5230c8b6fc5fdcec6ff194565b835ced865039e`。
+- Driveからv0.2 ZIPと11頁PDFの実バイトを再取得しローカル生成物とのSHA一致を確認。HTML画像10点はすべてdata URIであり未解決参照0。
+- 技術報告の最新記録はv0.2。v0.1を歴史版として保持し、既存正本を上書きしない。
+- Runtime再構成候補のMac検収済み原本とのバイト一致と研究責任者による新パッケージ正式受入は継続HOLD。
