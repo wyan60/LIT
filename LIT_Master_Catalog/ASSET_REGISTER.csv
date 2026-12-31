@@ -350,3 +350,4 @@ LIT-P4-G4-05-002,Workbench_User_Guide_Mac_Readonly_v045,Phase4-G4-05,v0.1,DOCUME
 LIT-P4-G4-05-003,Cross_Phase_Curated_Asset_And_Gate_Index,Phase4-G4-05,v0.1,SELECTIVE_REGISTER_DERIVED_NOT_FULL_CENSUS,16_ASSET_NAV_ROWS_8_GATE_ROWS_PRIVATE_ZIP_SHA_fb6b3b6da5d87f7f15335502b413d38cf62769e7662e13394686efbc6c6117c2
 LIT-P4-G5-RC-001,Phase4 G5 reconstructed runtime candidate,Phase4-G5,v0.1,machine_verified_candidate,clean_extract_crc_sha_http12_drive_readback_PASS_mac_original_ACCESS_HOLD
 LIT-P4-G5-DOC-001,Phase4 G5 technical report and guide evidence,Phase4-G5,v0.1,documentation_evidence_draft,pdf_html_figures_zip_sha_verified_drive_readback_partial_PASS
+LIT-REPORT-ARCHIVE-001,Phase1-4 technical HTML report cross-phase index,CrossPhase,v0.1,inventory_created,330_source_links_verified_selected_figures_only
