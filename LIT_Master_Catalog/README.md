@@ -1009,3 +1009,10 @@ AE–ES既存地図のWebMercator表示範囲・1073×1007画像格子一致、a
 rc3（SHA256 `2a394fdae32264859913cbd114c6977572c210d0ebb3240d9b4d5b71dfc8602e`）から派生する**完全Viewer rc4**では、M06の左欄「授業H・I・Jに対応する問い」を6件のFAQへ置換し、右欄重複を削除。親327ファイルの変更はM06.htmlの1件のみ、レビューページ/CSV4件追加、親のAE/ES分類・C9・評価・旧Run・統合起動画面は無変更。ZIP339件CRC PASS、NodeインラインJS・辞書構造・M06イベント配線静的PASS。Mac rc4新表示GUI、辞書536件、G3正式凍結はHOLD。G4-B元AE UTM/ROI問題は別研究HOLD・非阻害。
 
 [Private完全Viewer rc4](https://drive.google.com/file/d/1MUk8wIZbllFLMXC7dJqARDGgVIhgSrdh/view) SHA256 `b32a39760bf0367cf280b53c11b98954f81cad0b62c6bd9ed6daea3c9448d71a`、[Excel編集用辞書](https://drive.google.com/file/d/1vdv-KlQBRuJx8uXpkHD4AfuL7PGBpobo/view)、[図入りHTML技術報告](https://drive.google.com/file/d/1PnkUjU3uYcj36db5CIFNPxuisctjeZOA/view)、[再現コード/回読ガイド](Phase3_Closeout_20261228/Issue65_Dictionary_RC4/REVIEW_GUIDE.md)。ZIP・XLSX・HTML・MDのDrive実バイトSHA一致、PDF単体のみDrive再符号化、原PDFはZIP内にSHA一致保存。Master Catalog上の資産/所在/監査/OPEN_ISSUES/残課題へ登録済み。
+
+## Phase1〜4 工程別図表入りHTML報告・統合トップ（2027-01-01）
+Phase1技術総括・図版入り完全記録、Phase2技術報告I〜V、Phase3評価・Viewer工程、Phase4 G1〜G5およびKnowledge Core/横断設計の既存HTML/工程ZIPを横断棚卸し。**330件の所在・工程・図版確認状態を初版索引**として登録。HTMLやZIPの存在と図版自己完結検証を区別し、未検査はそのまま明示。既存原本を一切変更しない。
+- [検索・Phase別絞込み付き統合トップHTML](LIT_Master_Catalog/Phase1_Phase4_Report_Archive_20270101/index.html)
+- [工程別HTML・ZIP台帳（330件）](LIT_Master_Catalog/Phase1_Phase4_Report_Archive_20270101/REPORT_REGISTER.csv)
+- [ChatGPT上の閲覧用統合トップ](https://chatgpt.com/space/page_969ca80b38808191876d75c4d668543f)
+- Phase1図版入りDrive原本: `LIT-P1-07_Phase1_Illustrated_Record_v01.html`、実画像12点のdata URI内包確認。Phase2 Report III相対画像4点など、図版参照が異なるものは区別。ZIP内HTML未検査項目は公開リンクを直接HTML閲覧と誤認しない。
