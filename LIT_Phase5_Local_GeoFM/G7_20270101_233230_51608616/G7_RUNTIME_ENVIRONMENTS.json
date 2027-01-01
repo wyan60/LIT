@@ -1,0 +1,12 @@
+{
+  "run_id": "G7_20270101_233230_51608616",
+  "scope": "Per-stage runtime supplement to G7_RUN_MANIFEST.json; its generic Python/GDAL/rasterio/pyarrow values refer to the lit report build environment.",
+  "G7-1": {"environment": "lit_p5_mps", "python": "3.11.11", "numpy": "2.4.6", "rasterio": "1.4.4", "gdal": "3.11.4", "device": "CPU"},
+  "G7-2": {"environment": "lit", "python": "3.12.16", "numpy": "2.5.5", "pyarrow": "26.0.1", "shapely": "2.2.0", "device": "CPU"},
+  "G7-3": {"environment": "Anaconda system Python", "python": "3.11.7", "numpy": "2.2.6", "execution": "text placeholder contract only"},
+  "G7-4": {"environment": "Anaconda system Python", "python": "3.11.7", "numpy": "2.2.6", "pytorch": "2.2.2", "device": "CPU", "mps_built": true, "mps_available": false, "primary_pytorch": "lit_p5_mps 2.16.0 import abort with Xbyak_aarch64 error 11", "alternative_note": "PyTorch reported a NumPy ABI warning; tensor fingerprints used explicit Python lists and NumPy conversion, no Torch NumPy bridge."},
+  "report_build": {"environment": "lit", "python": "3.12.16", "rasterio": "1.5.2", "gdal": "3.13.4", "pyarrow": "26.0.1"},
+  "macos": "See G7_RUN_MANIFEST.json",
+  "mps_optimizer_updates": 0,
+  "real_optimizer_updates": 0
+}
