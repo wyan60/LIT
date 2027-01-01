@@ -1249,3 +1249,7 @@ LIT-P5-04-G5-INPUT-SCHEMA-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT
 LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/1nfG4FI-NDKH7-j8PV2g-uVeqTCT6YuuV/view,illustrated_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/19KolArlvySlXgjfeH1P1w-dTkRE98Ogh/view,embedded_figure_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/1RMXgV6GMhEcYHZHs5mEjvah6cPauKOGk/view,code_CSV_report_sha_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-CLOSEOUT-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G5_CLOSEOUT_G6_GATE_INVENTORY_20270101.md,formal_phase5_closeout_and_G6_gate_record,GITHUB_READBACK_PENDING
+LIT-P5-04-G5-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1gpJ_v_HJkgD4Do2nEAlm7TfpsQeWiKKS/view,illustrated_1page_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1cstDwUlOu8AHhKxfO73r7Xbr94XWelgq/view,selfcontained_illustrated_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-CLOSEOUT-001,GoogleDrive,https://drive.google.com/file/d/1hvhVRSs_2CttcTmDa-aSLgyh1cNaccSu/view,status_CSV_MD_SHA_source_safe_ZIP,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
