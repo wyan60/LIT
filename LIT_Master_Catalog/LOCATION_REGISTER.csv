@@ -1135,3 +1135,4 @@ LIT-REPORT-PORTAL-LOCAL-001,Drive,GeoAI Platform/LIT_Report_Archive/LIT-REPORT-P
 LIT-REPORT-PORTAL-LOCAL-001,Drive,GeoAI Platform/LIT_Report_Archive/LIT-REPORT-PORTAL_v0.2_20270101_PRIVATE.zip,private_lazy_index_v0.2,Drive_readback_SHA256_a97657e8cbeb9be4b091c8fe37d4e6a8e41ed93c43cc25df87b04bf89e33fbfd_PASS
 LIT-REPORT-PORTAL-LOCAL-001,Drive,GeoAI Platform/LIT_Report_Archive/LIT-REPORT-PORTAL_v0.3_20270101_PRIVATE.zip,phase2_i_viii_curated_local_portal,Drive_SHA256_2058aa53069e3526ccab084fa15353c7b99787819aef4b7ae39f0e8668bfdd9d_PASS
 LIT-P4-G5-FORMAL-CANDIDATE-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundary/LIT_G5_20270101,private_candidate_zip_split5_and_join_manifest,Drive_5parts_sha_and_complete_zip_SHA_PASS
+LIT-P4-G5-FORMAL-CANDIDATE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20270101/STATUS_AND_ACCEPTANCE.md,public_safe_status_only,readback_pending
