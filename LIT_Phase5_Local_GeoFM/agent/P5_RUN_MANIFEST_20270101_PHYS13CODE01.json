@@ -1,0 +1,40 @@
+{
+  "run_id": "P5-01-RUN-20270101-PHYS13CODE01",
+  "date": "2027-01-01",
+  "prior_run": "P5-01-RUN-20270101-COREMASK01",
+  "sources": [
+    "C11_Terrain_T1b.py Library parsed source",
+    "C11_T4_build.py Library parsed source",
+    "C11_T4 SHA256SUMS from connected Drive",
+    "C11_Terrain_Physical13_Final10m.tif original bytes"
+  ],
+  "source_code_raw_sha_this_run": "NOT_COMPUTED_LIBRARY_RAW_MATERIALIZATION_DENIED",
+  "prior_source_code_sha_in_archive": {
+    "C11_Terrain_T1b.py": "5a16943ba07ee679b40610d6229d771135713606d34b3e6b103513e460b748f4",
+    "C11_T4_build.py": "c08398bb2ea40e1db3f8857a89c39f1e92290c1988b6d03c59b451a01da8ab00"
+  },
+  "source_raster_measured_sha256": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+  "source_raster_verified_band_order": 13,
+  "band13_formula": "ElevationSD_150/ElevationSD_500 with denominator >= 0.1",
+  "eligible_cells": 166728,
+  "exact_match_cells": 166728,
+  "mismatch_cells": 0,
+  "maximum_abs_difference": 0,
+  "unexpected_valid_values_outside_eligibility": 0,
+  "t4_classification_derived_fields": "SEPARATE_NOT_T0",
+  "standalone_13band_tiff_export_script": "NOT_LOCATED",
+  "original_dem_survey_date": "UNKNOWN",
+  "gsi_raw_xml_source_status": "SOURCE_BYTES_UNAVAILABLE_IN_CURRENT_CONNECTED_SEARCH",
+  "scientific_input_admission": "HOLD",
+  "training_executed": false,
+  "private_source_republished": false,
+  "phase3_phase4_modified": false,
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_LINEAGE_AUDIT_v0.1.csv": "ee89c7b19acf866c2739e678c4ffb04aff75d8cf",
+    "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_NUMERIC_REPLAY_v0.1.md": "f44d5916cc7d251c1d34090500e6553d00ccb61b",
+    "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_NUMERIC_REPLAY_v0.1.html": "353ca722946d2f72c587a0b1ade1b630551293d6",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_PHYSICAL13_CODE_REPLAY_FLOW_v0.1.svg": "03d9bcf6a12e3b402d206ec7fd51380242b5eefa"
+  },
+  "drive_formal_archive": "NOT_DONE",
+  "browser_gui": "NOT_TESTED"
+}
