@@ -1,0 +1,23 @@
+{
+  "run_id": "P5-01-RUN-20270101-Y06CROSSWALK",
+  "date": "2027-01-01",
+  "status": "G2_SPATIAL_SUPPORT_DIFF_APPLIED_SCIENCE_HOLD",
+  "identity_authority": "RESEARCH_LEAD_APPROVED",
+  "new_source_registry_links": 8,
+  "accepted_place_identity_links": 4,
+  "precise_event_core_polygon_assertions": 0,
+  "train_science_acceptance": 0,
+  "source_search": {
+    "fy2015_report_drive": "NOT_FOUND_IN_TARGETED_SEARCH",
+    "historic_yato6_txt": "FOUND_UNREADABLE_NON_UTF8"
+  },
+  "outputs": {
+    "P5-01_Y06_SPATIAL_SUPPORT_LINKS_v0.1.csv": "c9286321b420f031f46a50457017b075fce96613",
+    "P5-01_Y06_SPATIAL_SUPPORT_AUDIT_v0.1.md": "0f454f5740c2976bc4ebf818fe7394e334ba3042",
+    "P5-01_Y06_SPATIAL_SUPPORT_AUDIT_v0.1.html": "4bf964751c11176d5bc9f1060dc111116da63a4f",
+    "figures/P5-01_Y06_SPATIAL_SUPPORT_v0.1.svg": "56188a805555ecca1f3d21599489aa41e5723a9c"
+  },
+  "source_binary_sha_verified": false,
+  "formal_drive_save": false,
+  "phase3_phase4_changed": false
+}
