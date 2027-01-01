@@ -1,0 +1,37 @@
+{
+  "run_id": "P5-01-RUN-20270101-STATEMENTGATE01",
+  "date": "2027-01-01",
+  "parent_run": "P5-01-RUN-20270101-BRANCHGATE01",
+  "input_statements": {
+    "P5-01_STATEMENT_CANDIDATES_v0.1.csv": 7,
+    "P5-01_HISTORICAL_CLAIMS_SCREENED_v0.1.csv": 10,
+    "P5-01_Y06_2015_ATOMIC_STATEMENTS_v0.1.csv": 12
+  },
+  "source_ref_rows": 29,
+  "unique_statement_refs": 29,
+  "source_originals_newly_fetched": 0,
+  "publication_asof_unknown": true,
+  "historical_mixed_proposal_claim": "HC10",
+  "historical_old_survey_individual_observation_dates": "UNKNOWN",
+  "research_materials": "ACCEPTED",
+  "direct_training_eligibility": "HOLD",
+  "training_executed": false,
+  "model_embeddings_created": false,
+  "mechanical_structure_checks": 10,
+  "mechanical_structure_checks_pass": 10,
+  "rights": "NOT_CERTIFIED",
+  "source_full_bytes_rehashed_this_run": false,
+  "privacy": "NO_PERSONAL_RECORDS_PUBLISHED",
+  "dem5a_retained": true,
+  "dem5b_downloaded": false,
+  "phase3_4_modified": false,
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_STATEMENT_PROVENANCE_TEMPORAL_GATE_v0.1.csv": "2e888ec22cacedbf58d8354f7d29e2399c5c1d80",
+    "LIT_Phase5_Local_GeoFM/P5-01_STATEMENT_GATE_TECHNICAL_REPORT_v0.1.md": "dc1977b7ce9fe9728ae66ef72d18c09b73d3c74b",
+    "LIT_Phase5_Local_GeoFM/P5-01_STATEMENT_GATE_TECHNICAL_REPORT_v0.1.html": "72872190b3a8cdd8a0f013d1390015f776127e91",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_STATEMENT_EPOCH_PROVENANCE_FLOW_v0.1.svg": "1f3bcd8912c6109955a363aba761771394479a34"
+  },
+  "drive_formal_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED",
+  "next": "Source-anchored separation HC10 observation vs proposal and as-of publication checks for official 2015 event report; otherwise next accessible statement original"
+}
