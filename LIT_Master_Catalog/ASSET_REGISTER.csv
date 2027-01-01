@@ -355,3 +355,4 @@ LIT-P4-G5-DOC-001,Phase4 G5 detailed report and guide evidence,Phase4-G5,v0.2,do
 LIT-P4-G5-RECHECK-001,Phase4 G5 archive and runtime recheck evidence,Phase4-G5,v0.1,verified_private_evidence,drive_readback_SHA_PASS_mac_identity_HOLD
 LIT-REPORT-PORTAL-LOCAL-001,Phase1-4 private local HTML report viewer,CrossPhase,v0.1,private_local_trial,ZIP_CRC_HTTP_relative_assets_PASS_Mac_GUI_HOLD
 LIT-REPORT-PORTAL-LOCAL-001,Phase2 Reports I-VIII curated local portal,CrossPhase,v0.3,private_local_trial,Python_HTTP_zip_direct_pass_Drive_readback_PASS_Mac_GUI_HOLD
+LIT-P4-G5-FORMAL-CANDIDATE-001,Phase4 G5 final UI with five decorative eyecatches,Phase4-G5,v1.0,formal_candidate_mac_gui_HOLD,F91_RC8_verify_and_HTTP15_crc_sha_Drive5parts_PASS
