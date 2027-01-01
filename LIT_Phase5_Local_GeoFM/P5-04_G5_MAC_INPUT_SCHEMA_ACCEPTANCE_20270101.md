@@ -30,3 +30,24 @@ In `lit_p5_mps`, optionally `conda install -n lit_p5_mps -c conda-forge pyarrow 
 
 ### Evidence boundaries
 This GitHub record uses the actual console JSON supplied in this conversation; `~/LIT_P5_04_G5_INPUT_SCHEMA_AUDIT/{SUMMARY.json,RASTER_ASSET_QA.csv,RASTER_BAND_PROFILE.csv,SOURCE_BYTE_CONFIRM.csv,VECTOR_SCHEMA_QA.csv}` have not been independently transferred or byte-reverified here. Source file contents remain local and unchanged.
+
+## Final complete Mac technical acceptance — 2027-01-01T13:16:28.997532Z
+The research director submitted the second actual Mac console run after successfully installing `pyarrow`. This **supersedes the earlier vector-schema skip as the latest execution status**, while preserving both runs in the audit trail:
+```json
+{
+ "time_utc": "2027-01-01T13:16:28.997532+00:00",
+ "run": "P5-04-G5-MAC-READONLY-INPUT01",
+ "raster_assets": 6,
+ "raster_fully_valid": 6,
+ "spectral_raw_candidate_bands": 10,
+ "spectral_derived_excluded_bands": 3,
+ "raster_band_rows": 92,
+ "vector_files": 12,
+ "vector_sha_pass": 12,
+ "vector_schema_read": 12,
+ "vector_backend": "pyarrow available",
+ "problems": [],
+ "decision": "SCHEMA_QA_ONLY_NO_SCIENCE_OR_RIGHTS_ADMISSION_NO_LEARNING"
+}
+```
+**Latest technical disposition:** `USER_EXECUTED_MAC_G5_RASTER_6_OF_6_VECTOR_SCHEMA_12_OF_12_NO_PROBLEMS`. This is successful Mac **technical schema/byte/mask gate**, not scientific fitness, source licensing/temporal validity, or approved 3-stage real model training. Original individual per-band CSV and row-level results were not transferred to this chat; the claim is based on user-provided executable terminal output. No source modification. Proceed to source-specific training-admission boundary; do not keep repeating 24 SHA / schema validation absent input changes.
