@@ -1163,3 +1163,4 @@ LIT-P5-HOLDRESOLVE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5
 LIT-P5-CLOSEOUT01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_CLOSEOUT_TECHNICAL_REPORT_v1.0.html,self_contained_illustrated_closeout_and_companion_CSV_MD_SVG_MANIFEST,GitHub_blob_readback_PASS
 LIT-P5-S2S5-DESIGN01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_S2_S5_INTEGRATED_TRANSFORMER_DESIGN_v0.1.html,self_contained_illustrated_design_and_MD_CSV_SVG_MANIFEST,GitHub_blob_readback_PASS
 LIT-P5-GATEA-A-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_DIRECTOR_GATE_A_ARCHITECTURE_A_APPROVAL_v1.0.md,formal_director_design_decision,readback_pending
+LIT-P5-GATEBPREP01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_GATE_B_PREP_TECHNICAL_REPORT_v0.1.html,illustrated_Html_source_skeleton_schema_and_manifest,GitHub_blob_readback_PASS
