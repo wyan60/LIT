@@ -1,0 +1,11 @@
+gate,source,required,status
+A,Physical13,"Exact 13-band mapping/native support, DEM source epoch and clearance for this training purpose",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+A,S2 2017,License/admission for stored TOA and 20m support; propagation of seasonal and mask limitations,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+A,LST 2016–17,"License/admission for separate 100m relative LST group, temporal coverage limitations",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+B,H27 2015 + PLATEAU 2025,Purpose-specific rights; height/floors/usage ablation and survey epoch; common lineage,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+B,Fude2021,"Rights/admission for geometry-only use, 2020 preparation versus 2021 publication",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C,Survey TXT/XLS,"Private text/points, 1748 versus 1661 rows, assigned date, processing and purpose-specific rights",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C,Lexical register,"49 terms/16 series; confirm denominator, scope/rights, encoder admission",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C,Y06,"Source and web publication status; route/region scope and event validity, original text rights",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+D,Multimodal pilot,"Written per-source rights and scientific admission, approved text encoder, fold support isolation and restricted checkpoint location",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+D,Research release,"Separate publication authorization for real sources, data and weights",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL

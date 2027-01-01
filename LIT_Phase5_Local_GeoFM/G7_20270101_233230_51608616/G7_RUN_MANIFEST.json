@@ -1,0 +1,261 @@
+{
+  "run_id": "G7_20270101_233230_51608616",
+  "execution_start_jst": "2027-01-01T23:35:34+09:00",
+  "execution_end_jst": "2027-01-01T23:36:43+09:00",
+  "evidence_packaged_jst": "2027-01-01T23:39:26+09:00",
+  "runtime": [
+    {
+      "stage": "G7-1",
+      "start_jst": "2027-01-01T23:35:35+09:00",
+      "end_jst": "2027-01-01T23:35:36+09:00",
+      "seconds": "1.6365",
+      "exit_code": "0"
+    },
+    {
+      "stage": "G7-2",
+      "start_jst": "2027-01-01T23:35:36+09:00",
+      "end_jst": "2027-01-01T23:35:40+09:00",
+      "seconds": "4.0458",
+      "exit_code": "0"
+    },
+    {
+      "stage": "G7-3",
+      "start_jst": "2027-01-01T23:36:39+09:00",
+      "end_jst": "2027-01-01T23:36:40+09:00",
+      "seconds": "0.7327",
+      "exit_code": "0"
+    },
+    {
+      "stage": "G7-4",
+      "start_jst": "2027-01-01T23:36:40+09:00",
+      "end_jst": "2027-01-01T23:36:43+09:00",
+      "seconds": "3.3645",
+      "exit_code": "0"
+    }
+  ],
+  "process_ids": {
+    "intake": 29336,
+    "fixture": 29388
+  },
+  "dependencies": {
+    "macos": "26.6.2",
+    "arch": "arm64",
+    "python": "3.12.16",
+    "PyTorch": "2.2.2",
+    "MPS": false,
+    "rasterio": "1.5.2",
+    "GDAL": "3.13.4",
+    "pyarrow": "26.0.1",
+    "Shapely": "2.2.0"
+  },
+  "configuration_sha256": {
+    "RUN_CONFIG.json": "63384491c0ff3bcd6223dfe5cf639ae6c1acfb71860d574230f67f34583e64a8",
+    "RUN_CONFIG_FIXTURE.json": "cff26f5981136a380d09356e98dbe9d73c4cf294872e965fc7ad4c0bc97fbb43"
+  },
+  "code_commits": {
+    "intake": "1edea2b1792771bb40bbdf21582005d092c09b93",
+    "fixture": "7061c5a068efae696fdce315bb955c4e3890e316"
+  },
+  "restricted_output": {
+    "files": 14,
+    "bytes": 49410605,
+    "private_manifest_sha256": "99e11c1efc210de8ca14bf6adf3460b6aeca7ba8893362115dc1b0df3d6b384d",
+    "verification": "LOCAL_READBACK_PASS",
+    "locator": "Mac isolated run directory / restricted / G7_RESTRICTED_OUTPUT_MANIFEST.json"
+  },
+  "existing_g4_sources": {
+    "C11_Terrain_Physical13_Final10m.tif": {
+      "source_id": "C11_Terrain_Physical13_Final10m",
+      "existing_g4_sha256": "2aa4bd4f9382fdcaa6e30d1a885f7de62543a79ae99ec3456b9585031f3d6df9",
+      "bytes": 7890184
+    },
+    "C11_Terrain_Physical13_Final10m__mask_weights.tif": {
+      "source_id": "C11_Terrain_Physical13_Final10m",
+      "existing_g4_sha256": "ddb029c56c6299e3059c463345d2129e92df28f936eba5b4020cc6fd642ebdf5",
+      "bytes": 51199
+    },
+    "C11_Spectral2017_Final10m.tif": {
+      "source_id": "C11_Spectral2017_Final10m",
+      "existing_g4_sha256": "7f694bfc4ad677341ab61dab7d7fc328771489a1089892ab4f71bc1376946444",
+      "bytes": 7679583
+    },
+    "C11_Spectral2017_Final10m__mask_weights.tif": {
+      "source_id": "C11_Spectral2017_Final10m",
+      "existing_g4_sha256": "9025e9cb2f3826fb5e2e6506172b79a4fc3bbae65a55d1531aa2af19b61cda74",
+      "bytes": 42373
+    },
+    "C11_LST2016_2017_Final100m.tif": {
+      "source_id": "C11_LST2016_2017_Final100m",
+      "existing_g4_sha256": "5bf8c69a080d60bc36a884be9863b3a7bddb5c5be70fcaeb4d7cbed93743c381",
+      "bytes": 117220
+    },
+    "C11_LST2016_2017_Final100m__mask_weights.tif": {
+      "source_id": "C11_LST2016_2017_Final100m",
+      "existing_g4_sha256": "88c34bada87aabb4f545efc7a2ddf0b5f3b6d2d8833fd71e5a5e7f82cd4d8882",
+      "bytes": 5642
+    },
+    "C11_H27_HOUSE2015_4cities_ROI.geoparquet": {
+      "source_id": "C11_H27_HOUSE2015_4cities_ROI",
+      "existing_g4_sha256": "66e412e2fb775019ce2548a391370b4c07de4d3058624393980c03afc08d2744",
+      "bytes": 5680060
+    },
+    "C03_Fujisawa_PLATEAU_Buildings.geoparquet": {
+      "source_id": "C03_Fujisawa_PLATEAU_Buildings",
+      "existing_g4_sha256": "bd63273fe6a6f0cac83de409a6b44f823190f89bc119a8e8a0f440eac15446ba",
+      "bytes": 5362603
+    },
+    "C11_Fude2021_4cities_ROI.geoparquet": {
+      "source_id": "C11_Fude2021_4cities_ROI",
+      "existing_g4_sha256": "be5069c59e929a4b88b52f473a788cac73a44dbd240e95afa00a82343cde56c1",
+      "bytes": 2282193
+    }
+  },
+  "html_images_verified": 3,
+  "real_optimizer_updates": 0,
+  "synthetic_optimizer_updates": 120,
+  "inputs": {
+    "technical_reference": "LIT-P5-04-G6D-C11-REUSE-001",
+    "G4": "LIT-P5-04-G4-MAC-SOURCE-REUSE-001",
+    "G5": "LIT-P5-04-G5-CLOSEOUT-001",
+    "DATASET": [
+      "LIT-DATA-TER-001",
+      "LIT-DATA-H27-004"
+    ],
+    "P5-01": "LIT-P5-ADOPTION-20270101-001",
+    "text": "LIT-P5-03-G1-FUSION-INPUT-001"
+  },
+  "source_fold_masks": [
+    {
+      "fold": "Q0",
+      "train": 109911,
+      "heldout": 39884,
+      "purge": 14103,
+      "sha256": "96d096eda8003b4ff5dba0728411e102717189b75b7db0da861c1d17d1671845"
+    },
+    {
+      "fold": "Q1",
+      "train": 108237,
+      "heldout": 41785,
+      "purge": 13876,
+      "sha256": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb"
+    },
+    {
+      "fold": "Q2",
+      "train": 109405,
+      "heldout": 40585,
+      "purge": 13908,
+      "sha256": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71"
+    },
+    {
+      "fold": "Q3",
+      "train": 108325,
+      "heldout": 41644,
+      "purge": 13929,
+      "sha256": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f"
+    }
+  ],
+  "fixture_split_sha256": "e825173c8ec0607996b46a19bac51d042d9d988f8d952af97ea60a26e64d9b4c",
+  "packaging_scope": "Safe reports, aggregate data, source evidence fingerprints, code and figures only",
+  "artifacts_excluding_manifest_and_package": {
+    "G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json": {
+      "bytes": 2606,
+      "sha256": "9d0320324ac887313d410fa4742e2430d607c2bd22a57373ae72ab85008d12c0"
+    },
+    "G7_FIXTURE_QA.json": {
+      "bytes": 805,
+      "sha256": "7edcb3b2c7b81e42ffdcd9438d063ddc73e4425c4dc29aa9a51d62301024e679"
+    },
+    "G7_GATE_A_B_C_D.json": {
+      "bytes": 1211,
+      "sha256": "98f2856b45fd7a937665069c4dd1c884f9e340efef93d0ef32b1d82397e0ca55"
+    },
+    "G7_NATURAL_COUNTS.png": {
+      "bytes": 32466,
+      "sha256": "c4ab8541be78dd879560db31f092e5757e7998b4e578bfb77df6acf3adb3cbea"
+    },
+    "G7_NATURAL_COUNTS.svg": {
+      "bytes": 39590,
+      "sha256": "0481ac92520bf8cc009b6cfc35d688a8f37e3c9f276c0384da48df168f367c33"
+    },
+    "G7_NATURAL_FIELD_PROFILE.csv": {
+      "bytes": 2828,
+      "sha256": "939afb9d7c13ccc8b5f8084a85d973fd08869d96a5450feaea8ef6d779029853"
+    },
+    "G7_NATURAL_INPUT_CONTRACT.json": {
+      "bytes": 2426,
+      "sha256": "fcb4996e4bc881399894bc57bbda4e3f51063916e000b96bafe03cdd5f61e8ae"
+    },
+    "G7_OBJECT_OVERLAP.png": {
+      "bytes": 28616,
+      "sha256": "4558e6de637d1ebcbd64f2e47147b21c6c6c8d0647d67a1da084960f06586888"
+    },
+    "G7_OBJECT_OVERLAP.svg": {
+      "bytes": 40126,
+      "sha256": "37d48df50c80faaf35fc34e090cb7c4d6128f51e88cc941dbc36d4bf63050d98"
+    },
+    "G7_REPORT_JA.html": {
+      "bytes": 132438,
+      "sha256": "9893e320693d785563d763a8c974e00e7dc4bbb71bd00584ba57df8c624d6b9e"
+    },
+    "G7_REPORT_JA.md": {
+      "bytes": 6082,
+      "sha256": "a17c047d3255f7d17cb9f7618219816917550dc7ebe5d0b3e52facaa10117eb2"
+    },
+    "G7_REPORT_JA.pdf": {
+      "bytes": 238803,
+      "sha256": "49ecb09dd98235f59268732be2ef884b4a36c3171f3d53366e6763c18d2f5441"
+    },
+    "G7_RUNTIME_METRICS.csv": {
+      "bytes": 311,
+      "sha256": "d80fdb99069ef7bcaeaa54f6592311335ca281128de5b9e31695e56def9d5a3c"
+    },
+    "G7_SIMULATED_COMPARISON.png": {
+      "bytes": 32960,
+      "sha256": "dde4942a773e05d5e72c5d8519c7c4f98ec281d367ee9f414c92c3c7636495ca"
+    },
+    "G7_SIMULATED_COMPARISON.svg": {
+      "bytes": 42106,
+      "sha256": "30a24d77ed7a01234b1e50bb29d951b1e39cc15556600e657bc387cdce076458"
+    },
+    "G7_SYNTHETIC_COMPARISON.csv": {
+      "bytes": 381,
+      "sha256": "78ff17d420851f8d27dc4190720a39dffd381cd516033d3c56a69a68680e2963"
+    },
+    "G7_TEXT_SUPPORT_CONTRACT.json": {
+      "bytes": 1693,
+      "sha256": "4ad45b3e1f591d24f0cf4be6180e8eef67617d4d0b43ec1499f6e8bafb352f16"
+    },
+    "G7_UNRESOLVED_DECISIONS.csv": {
+      "bytes": 1464,
+      "sha256": "944aa737e21370dcbb40f089907d8db293c9bc8f9a63fbaecc2ef07e2e03b915"
+    },
+    "RUN_CONFIG.json": {
+      "bytes": 3480,
+      "sha256": "63384491c0ff3bcd6223dfe5cf639ae6c1acfb71860d574230f67f34583e64a8"
+    },
+    "RUN_CONFIG_FIXTURE.json": {
+      "bytes": 556,
+      "sha256": "cff26f5981136a380d09356e98dbe9d73c4cf294872e965fc7ad4c0bc97fbb43"
+    },
+    "SOURCE_SUPPORT_AND_EPOCH.csv": {
+      "bytes": 4239,
+      "sha256": "ba83fd6db5d4f79788cf2a4bfaf6a2203111aa8278d95cc69734e2c5739a173b"
+    },
+    "finalize.py": {
+      "bytes": 20565,
+      "sha256": "e174ec6a4146512d60ececd5bc89f8339b00f497194cc2bf32e9f2c3f82c219c"
+    },
+    "fixture.py": {
+      "bytes": 9054,
+      "sha256": "b64abf03b4eb52fe736a025ba4e6b28fe930e4cf30a795e1c4eccee74a597b09"
+    },
+    "prepare.py": {
+      "bytes": 13436,
+      "sha256": "42d28b60dba73f01318fc37c9418cda69641921b078c2a4dd40d2119cf5316a0"
+    },
+    "start_run.py": {
+      "bytes": 3678,
+      "sha256": "0520b16be0e3f2aa8f304fd84a4d577f0f83add232e72dc456e940523a828a9b"
+    }
+  }
+}

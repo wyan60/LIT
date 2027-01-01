@@ -1,0 +1,72 @@
+{
+  "qa": {
+    "C11_H27_HOUSE2015_4cities_ROI": {
+      "rows": 18071,
+      "valid": 18061,
+      "invalid_or_empty": 10,
+      "missing_original_id": 0,
+      "duplicate_original_ids": 488,
+      "present": {},
+      "area_links": 80542,
+      "distinct_area_anchors": 53458,
+      "context_links_30m": 734464
+    },
+    "C03_Fujisawa_PLATEAU_Buildings": {
+      "rows": 17142,
+      "valid": 17134,
+      "invalid_or_empty": 8,
+      "missing_original_id": 0,
+      "duplicate_original_ids": 0,
+      "present": {
+        "height_m": 17007,
+        "floors_ag": 12472,
+        "usage": 17142
+      },
+      "area_links": 67476,
+      "distinct_area_anchors": 41432,
+      "context_links_30m": 668110
+    },
+    "C11_Fude2021_4cities_ROI": {
+      "rows": 6138,
+      "valid": 6138,
+      "invalid_or_empty": 0,
+      "missing_original_id": 0,
+      "duplicate_original_ids": 0,
+      "present": {},
+      "area_links": 106752,
+      "distinct_area_anchors": 76327,
+      "context_links_30m": 450115
+    }
+  },
+  "overlap": {
+    "pairs": 13313,
+    "h27_with_overlap": 12513,
+    "plateau_with_overlap": 12686,
+    "iou_ge_0_5": 11766,
+    "plateau_without_positive_overlap": 4448,
+    "h27_multiple": 691,
+    "plateau_multiple": 562
+  },
+  "rights": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+  "building_group": "One group, H27 geometry baseline OR PLATEAU geometry and attribute ablation; never concatenate",
+  "overlap_policy": "Positive-area overlap is provisional, many-to-many. Unmatched remains unresolved; no canonical entity merge.",
+  "provenance": {
+    "C11_H27_HOUSE2015_4cities_ROI": "2015 building geometry; no H27 land-use labels",
+    "C03_Fujisawa_PLATEAU_Buildings": "Fujisawa partial, 2025 product, native survey epoch unknown; roof edge; height from measuredHeight; floors/usage as provided",
+    "C11_Fude2021_4cities_ROI": "geometry features only; 2021 release and 2020 preparation metadata; no farm codes"
+  },
+  "coverage": "Unlinked anchor means unknown coverage/presence. No zero imputation. Area fraction is per object and must not be summed to imply union coverage.",
+  "private_row_link": "indices are 0-based offsets into matching restricted candidates table; anchor id=row*431+col",
+  "context_policy": "30m from anchor center to object geometry; withhold object and associated context wherever support crosses fold isolation",
+  "excluded": [
+    "Morphology24",
+    "farm_code",
+    "farm_type",
+    "H27 land-use labels"
+  ],
+  "negative_checks": [
+    "touch-only excluded from area",
+    "self-intersecting polygon invalid",
+    "bounds on area/weights/distance"
+  ]
+}

@@ -1,0 +1,5 @@
+mode,regime,heldout,optimizer_updates,model_mse,no_learning_mse
+staged,within_heldout_window,64,60,0.0030132720712572336,0.0020035665947943926
+staged,blind_heldout_region,64,60,0.604182779788971,0.5270647406578064
+simultaneous,within_heldout_window,64,60,0.004633425269275904,0.0020035665947943926
+simultaneous,blind_heldout_region,64,60,0.5787615776062012,0.5270647406578064

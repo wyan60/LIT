@@ -1,0 +1,60 @@
+{
+  "status": "ARCHITECTURE_ONLY",
+  "training": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+  "safe_fixture_positive": 5,
+  "safe_fixture_rejected": 5,
+  "encoder": "DETERMINISTIC_SIMULATED_PLACEHOLDER_ONLY",
+  "features": [
+    "support_type_onehot",
+    "valid_time_known",
+    "missing",
+    "source_class"
+  ],
+  "sources": [
+    {
+      "id": "survey_txt",
+      "token_type": "historical_record",
+      "source_class": "private",
+      "support": "POINT",
+      "valid_time": "UNKNOWN",
+      "assigned_reference_date": "2006-06-30",
+      "prior_register_rows": 1748,
+      "rights": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL"
+    },
+    {
+      "id": "survey_xls",
+      "token_type": "historical_record",
+      "source_class": "private",
+      "support": "UNKNOWN",
+      "valid_time": "UNKNOWN",
+      "prior_register_rows": 1661,
+      "rights": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL"
+    },
+    {
+      "id": "lexical_register",
+      "token_type": "term_register",
+      "source_class": "register_metadata",
+      "support": "UNKNOWN",
+      "valid_time": "UNKNOWN",
+      "recorded_terms": 49,
+      "recorded_series": 16,
+      "denominator": "UNKNOWN",
+      "rights": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL"
+    },
+    {
+      "id": "Y06",
+      "token_type": "dated_assertion",
+      "source_class": "event_register",
+      "support": [
+        "REGION",
+        "ROUTE"
+      ],
+      "valid_time": "per dated 2015 event",
+      "events": 2,
+      "assertions": 12,
+      "web_publication": "UNKNOWN",
+      "rights": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL"
+    }
+  ],
+  "uncertainty": "Keep record counts and dates as provenance; no reconciliation, coordinates, original text or interpolation."
+}

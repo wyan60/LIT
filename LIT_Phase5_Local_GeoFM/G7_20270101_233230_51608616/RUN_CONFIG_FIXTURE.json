@@ -1,0 +1,15 @@
+{
+  "code_git_commit": "7061c5a068efae696fdce315bb955c4e3890e316",
+  "device": "cpu",
+  "torch": "2.2.2",
+  "mps_built": true,
+  "mps_available": false,
+  "primary_pytorch": "lit_p5_mps import aborted: Xbyak_aarch64 error 11",
+  "seed": 42,
+  "batch": 16,
+  "steps_per_arm": 60,
+  "real_updates_allowed": 0,
+  "parent_config_sha256": "63384491c0ff3bcd6223dfe5cf639ae6c1acfb71860d574230f67f34583e64a8",
+  "runner_pid": 29388,
+  "argv_public_template": "anaconda3/bin/python3 fixture.py {text|fixture} RUN_DIR --device cpu --seed 42 --batch 16 --steps 60"
+}

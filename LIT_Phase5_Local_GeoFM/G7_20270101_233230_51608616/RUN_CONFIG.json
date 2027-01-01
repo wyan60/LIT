@@ -1,0 +1,86 @@
+{
+  "run_id": "G7_20270101_233230_51608616",
+  "start_jst": "2027-01-01T23:35:34+09:00",
+  "runner": "local Codex Mac subprocess",
+  "pid": 29336,
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "code_git_commit": "1edea2b1792771bb40bbdf21582005d092c09b93",
+  "runbook_blob": "1a65e335d4c365b27d0a32bba6afb8ea4f0bc263",
+  "g4_record": "LIT_P5_04_G4_REUSE_AUDIT/SOURCE_BYTE_QA.csv",
+  "g4_record_sha256": "d80d83dd98b18a61eb302e6a9cf633b02d5d94bde6c5b3ea639d0d1a24348703",
+  "sources": {
+    "C11_Terrain_Physical13_Final10m.tif": {
+      "source_id": "C11_Terrain_Physical13_Final10m",
+      "existing_g4_sha256": "2aa4bd4f9382fdcaa6e30d1a885f7de62543a79ae99ec3456b9585031f3d6df9",
+      "bytes": 7890184
+    },
+    "C11_Terrain_Physical13_Final10m__mask_weights.tif": {
+      "source_id": "C11_Terrain_Physical13_Final10m",
+      "existing_g4_sha256": "ddb029c56c6299e3059c463345d2129e92df28f936eba5b4020cc6fd642ebdf5",
+      "bytes": 51199
+    },
+    "C11_Spectral2017_Final10m.tif": {
+      "source_id": "C11_Spectral2017_Final10m",
+      "existing_g4_sha256": "7f694bfc4ad677341ab61dab7d7fc328771489a1089892ab4f71bc1376946444",
+      "bytes": 7679583
+    },
+    "C11_Spectral2017_Final10m__mask_weights.tif": {
+      "source_id": "C11_Spectral2017_Final10m",
+      "existing_g4_sha256": "9025e9cb2f3826fb5e2e6506172b79a4fc3bbae65a55d1531aa2af19b61cda74",
+      "bytes": 42373
+    },
+    "C11_LST2016_2017_Final100m.tif": {
+      "source_id": "C11_LST2016_2017_Final100m",
+      "existing_g4_sha256": "5bf8c69a080d60bc36a884be9863b3a7bddb5c5be70fcaeb4d7cbed93743c381",
+      "bytes": 117220
+    },
+    "C11_LST2016_2017_Final100m__mask_weights.tif": {
+      "source_id": "C11_LST2016_2017_Final100m",
+      "existing_g4_sha256": "88c34bada87aabb4f545efc7a2ddf0b5f3b6d2d8833fd71e5a5e7f82cd4d8882",
+      "bytes": 5642
+    },
+    "C11_H27_HOUSE2015_4cities_ROI.geoparquet": {
+      "source_id": "C11_H27_HOUSE2015_4cities_ROI",
+      "existing_g4_sha256": "66e412e2fb775019ce2548a391370b4c07de4d3058624393980c03afc08d2744",
+      "bytes": 5680060
+    },
+    "C03_Fujisawa_PLATEAU_Buildings.geoparquet": {
+      "source_id": "C03_Fujisawa_PLATEAU_Buildings",
+      "existing_g4_sha256": "bd63273fe6a6f0cac83de409a6b44f823190f89bc119a8e8a0f440eac15446ba",
+      "bytes": 5362603
+    },
+    "C11_Fude2021_4cities_ROI.geoparquet": {
+      "source_id": "C11_Fude2021_4cities_ROI",
+      "existing_g4_sha256": "be5069c59e929a4b88b52f473a788cac73a44dbd240e95afa00a82343cde56c1",
+      "bytes": 2282193
+    }
+  },
+  "folds": [
+    "Q0",
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "purge_cells": 32,
+  "seed": 42,
+  "batch": 16,
+  "device": "CPU for source intake",
+  "learning_plan": "64D synthetic fixture only; at most 60 steps/arm; real pilot disabled",
+  "training_admission": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+  "output_path_choice": "Sandbox denied creation of the prescribed home-level directory. Private 0700 isolated workspace instead.",
+  "dependencies": {
+    "natural": "lit_p5_mps",
+    "composite": "lit (Shapely/pyproj present)"
+  },
+  "command_templates": {
+    "G7-1": "lit_p5_mps/bin/python prepare.py natural RUN_DIR REGISTERED_RASTER_DIR",
+    "G7-2": "lit/bin/python prepare.py composite RUN_DIR REGISTERED_VECTOR_DIR"
+  },
+  "evidence_reused": [
+    "P5-04 G6-D C11/C12 evidence reuse",
+    "C11 T4 / S2 / LST reports",
+    "C12 H27–PLATEAU 2026-12-12 correction",
+    "P5-03 contiguous CV",
+    "P5-01 director research-material admission; model admission separate"
+  ]
+}

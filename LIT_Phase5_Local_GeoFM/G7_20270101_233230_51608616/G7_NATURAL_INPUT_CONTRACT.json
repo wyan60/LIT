@@ -1,0 +1,82 @@
+{
+  "groups": {
+    "C11_Terrain_Physical13_Final10m": {
+      "status": "TECHNICAL_PASS",
+      "shape": [
+        402,
+        431
+      ],
+      "band_count": 13,
+      "all_band_valid": 163898,
+      "mask_sha256": "a4111ab8c6dbc08a120a55ccd819fdbd4b17430de015f4cae1cdb8cb4cf6830d"
+    },
+    "C11_Spectral2017_Final10m": {
+      "status": "TECHNICAL_PASS",
+      "shape": [
+        402,
+        431
+      ],
+      "band_count": 10,
+      "all_band_valid": 168021,
+      "mask_sha256": "970fd0df9551c5d1b3713c6e5e3b3416ecc48cad391305a84dbd759792606598"
+    },
+    "C11_LST2016_2017_Final100m": {
+      "status": "TECHNICAL_PASS",
+      "shape": [
+        41,
+        44
+      ],
+      "band_count": 2,
+      "all_band_valid": 1640,
+      "mask_sha256": "e6006295cecca1b17636a457eb9c8280c1f7737d654441ba59f59a82c54f2a4d"
+    }
+  },
+  "folds": [
+    {
+      "fold": "Q0",
+      "train": 109911,
+      "heldout": 39884,
+      "purge": 14103,
+      "sha256": "96d096eda8003b4ff5dba0728411e102717189b75b7db0da861c1d17d1671845"
+    },
+    {
+      "fold": "Q1",
+      "train": 108237,
+      "heldout": 41785,
+      "purge": 13876,
+      "sha256": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb"
+    },
+    {
+      "fold": "Q2",
+      "train": 109405,
+      "heldout": 40585,
+      "purge": 13908,
+      "sha256": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71"
+    },
+    {
+      "fold": "Q3",
+      "train": 108325,
+      "heldout": 41644,
+      "purge": 13929,
+      "sha256": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f"
+    }
+  ],
+  "forbidden": [
+    "PC1",
+    "PC2",
+    "PC3"
+  ],
+  "training_admission": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+  "physical_field_names": "b1–b13 only until exact mapping verified",
+  "spectral_qa": "C11 annual median of valid dates; 15-day minimum, CloudScore+ cs_cdf >=0.60; seasonal-balance sensitivity considered in C11",
+  "thermal_qa": "Landsat 8 relative LST; 100m; season/date coverage uneven; separate group",
+  "fold_scope": "Terrain anchor common mask only. No combined folds/normalization or eligibility for training.",
+  "leakage_policy": "Split before any fitting; exclude contextual native support if it touches train/test or embargo; no pooling across geography.",
+  "negative_checks": [
+    "nonfinite value",
+    "nodata",
+    "zero/invalid weight",
+    "internal invalid",
+    "legitimate zero retained"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "SIMULATED",
+  "device": "cpu",
+  "training_patches": 96,
+  "heldout_patches": 64,
+  "purged": 32,
+  "real_updates": 0,
+  "component_count": 3,
+  "embedding_dim": 64,
+  "max_permutation_error": 9.5367431640625e-07,
+  "embargo_perturbation": "PASS",
+  "equal_steps": 60,
+  "same_source_and_batch_fingerprints": "5f9bb71a1d21fda49f8989edccb2bff9a87ba79486aa2ae089853870bb61d03b",
+  "same_sampler_sha256": "0970798bbbfd45ff2db22c71623c4f681a65d04fe4ef0d58ff0cc5645dc8c843",
+  "split_sha256": "e825173c8ec0607996b46a19bac51d042d9d988f8d952af97ea60a26e64d9b4c",
+  "blind_protocol": "Withheld values and object features; blocked fixture only. Blind input availability differs from training. No scientific inference.",
+  "train_only_scale": [
+    0.010915602557361126,
+    0.7630866765975952
+  ]
+}

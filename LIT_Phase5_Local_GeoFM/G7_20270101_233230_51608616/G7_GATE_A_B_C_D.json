@@ -1,0 +1,30 @@
+{
+  "run_id": "G7_20270101_233230_51608616",
+  "gates": {
+    "A": {
+      "technical": "PASS",
+      "decision": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+      "scope": "3 local raster candidates, masks/epoch/support, terrain-only fold masks; no multimodal fit",
+      "exclusions": "PC1–PC3, missing/nonfinite; exact Physical13 band semantics still unverified"
+    },
+    "B": {
+      "technical": "PASS_WITH_EXCLUSIONS",
+      "decision": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+      "scope": "One building group with H27 or PLATEAU ablation; geometry-only parcels",
+      "exclusions": "18 invalid/empty geometries, no definitive match or double counting; H27 repeated original IDs use unique feature_uid"
+    },
+    "C": {
+      "technical": "SIMULATED_CONTRACT_PASS",
+      "decision": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+      "scope": "Metadata and placeholder only",
+      "exclusions": "No real content encoder, original text, or hard assignment of broad support"
+    },
+    "D": {
+      "technical": "SIMULATED_COMPARISON_PASS",
+      "decision": "GATE_HOLD_NEEDS_DIRECTOR_APPROVAL",
+      "real_pilot": "NOT_RUN",
+      "real_optimizer_updates": 0,
+      "synthetic_optimizer_updates": 120
+    }
+  }
+}

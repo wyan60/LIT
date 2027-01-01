@@ -1,0 +1,57 @@
+{
+  "run_id": "G7_20270101_233230_51608616",
+  "archive": "GeoAI Platform",
+  "drive_folder": "https://drive.google.com/drive/folders/1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+  "drive_status": "5/5 provider SHA-256 and size match local; raw file reference retrieved for each; permissions owner only",
+  "files": [
+    {
+      "local_name": "LIT-G7_20270101_233230_51608616-v0.1.zip",
+      "id": "1CgLpouDVMqamFoyFOZ6cuOxCm3siCPPD",
+      "url": "https://drive.google.com/file/d/1CgLpouDVMqamFoyFOZ6cuOxCm3siCPPD/view?usp=drivesdk",
+      "bytes": 467615,
+      "sha256": "76a2df286cdadd455524b440afd7e0598d50a45e797c05dbed355ee0bdfa8168",
+      "shared": false,
+      "raw_reference_returned": true
+    },
+    {
+      "local_name": "LIT-G7_20270101_233230_51608616-v0.1.zip.sha256",
+      "id": "1CdYr3wRdQMr0CtaHBPb9lVyGFuvR1Tln",
+      "url": "https://drive.google.com/file/d/1CdYr3wRdQMr0CtaHBPb9lVyGFuvR1Tln/view?usp=drivesdk",
+      "bytes": 107,
+      "sha256": "4359ad11fc4ab3fccae7fb2b5928f525ad284afe6edeb8b28a506dfb12e8fa9c",
+      "shared": false,
+      "raw_reference_returned": true
+    },
+    {
+      "local_name": "G7_REPORT_JA.pdf",
+      "id": "1QoLoKrK9ZZmGZcwXwemxZ0ZZ9J0H71L9",
+      "url": "https://drive.google.com/file/d/1QoLoKrK9ZZmGZcwXwemxZ0ZZ9J0H71L9/view?usp=drivesdk",
+      "bytes": 238803,
+      "sha256": "49ecb09dd98235f59268732be2ef884b4a36c3171f3d53366e6763c18d2f5441",
+      "shared": false,
+      "raw_reference_returned": true
+    },
+    {
+      "local_name": "G7_REPORT_JA.html",
+      "id": "1qHyBM3Lm8I80WwmoJpD8FxLHA3ht1uVo",
+      "url": "https://drive.google.com/file/d/1qHyBM3Lm8I80WwmoJpD8FxLHA3ht1uVo/view?usp=drivesdk",
+      "bytes": 132438,
+      "sha256": "9893e320693d785563d763a8c974e00e7dc4bbb71bd00584ba57df8c624d6b9e",
+      "shared": false,
+      "raw_reference_returned": true
+    },
+    {
+      "local_name": "G7_RUN_MANIFEST.json",
+      "id": "1gNLy4RXKeEOmj9fW6mlOouUtBUsNs6fI",
+      "url": "https://drive.google.com/file/d/1gNLy4RXKeEOmj9fW6mlOouUtBUsNs6fI/view?usp=drivesdk",
+      "bytes": 8977,
+      "sha256": "d75e051a459c3655eca033e1ff4c47f0fd1200c1bee6d9478751a9134e278d2d",
+      "shared": false,
+      "raw_reference_returned": true
+    }
+  ],
+  "pdf_validation": "All three A4 pages rendered and reviewed; PDF text extraction succeeded with Poppler font-type warning",
+  "html_validation": "3 embedded PNG byte digests match originals; headless Chrome aborted, browser display unverified",
+  "zip_validation": "Local archive: CRC and 27/27 member bytes verified",
+  "publication_scope": "Only source-safe operational artifacts archived. Original data, sensitive coordinates and checkpoints excluded. Research release HOLD."
+}

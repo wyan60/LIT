@@ -1,0 +1,26 @@
+source,field,band_index,observation_epoch,product_epoch,output_grid_m,native_m,support,rights
+C11_Terrain_Physical13_Final10m,b1,1,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b2,2,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b3,3,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b4,4,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b5,5,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b6,6,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b7,7,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b8,8,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b9,9,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b10,10,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b11,11,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b12,12,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Terrain_Physical13_Final10m,b13,13,UNKNOWN,C11 archive 2026,10,10,10m output; neighborhood-derived terrain support retained as unresolved band metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B2,1,2017,C11 archive 2026,10,10,10m native S2,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B3,2,2017,C11 archive 2026,10,10,10m native S2,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B4,3,2017,C11 archive 2026,10,10,10m native S2,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B5,4,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B6,5,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B7,6,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B8,7,2017,C11 archive 2026,10,10,10m native S2,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B8A,8,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B11,9,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_Spectral2017_Final10m,B12,10,2017,C11 archive 2026,10,20,"20m native S2; stored 10m, bilinear intended in C11 lineage",GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_LST2016_2017_Final100m,LST_Summer_Relative,1,2016–2017,C11 archive 2026,100,100,100m native cell; no upsampling,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
+C11_LST2016_2017_Final100m,LST_Winter_Relative,10,2016–2017,C11 archive 2026,100,100,100m native cell; no upsampling,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL
