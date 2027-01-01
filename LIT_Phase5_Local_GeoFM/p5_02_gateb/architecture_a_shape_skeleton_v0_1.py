@@ -40,7 +40,7 @@ class LocalGeoEncoder(nn.Module):
         self.fuse = nn.Linear(config.dim * 2, config.dim)
         self.out_norm = nn.LayerNorm(config.dim)
 
-    def _window_pass(self, x: torch.Tensor, shift: int, layer: nn.Module):
+    def _window_pass(self, x: torch.Tensor, valid_cell: torch.Tensor, shift: int, layer: nn.Module):
         # B,H,W,D; pad the edges with a validity mask (no fabricated observations).
         B,H,W,D = x.shape
         S=self.cfg.window
@@ -50,12 +50,14 @@ class LocalGeoEncoder(nn.Module):
         xp=nn.functional.pad(x.permute(0,3,1,2),
                              (shift,pw,shift,ph)).permute(0,2,3,1)
         hp,wp=xp.shape[1:3]
-        valid=torch.ones((B,H,W),dtype=torch.bool,device=x.device)
-        valid=nn.functional.pad(valid,(shift,pw,shift,ph),value=False)
+        valid=nn.functional.pad(valid_cell,(shift,pw,shift,ph),value=False)
         tokens=xp.reshape(B,hp//S,S,wp//S,S,D).permute(0,1,3,2,4,5).reshape(-1,S*S,D)
         keys=valid.reshape(B,hp//S,S,wp//S,S).permute(0,1,3,2,4).reshape(-1,S*S)
-        # The boundaries created by roll are isolated by a segment-level
-        # attention mask. For Gate B, verify all attention mask behavior separately.
+        # Avoid all-masked attention NaNs with an inert sentinel token.
+        empty=~keys.any(dim=1)
+        if empty.any():
+            keys=keys.clone();tokens=tokens.clone()
+            keys[empty,0]=True;tokens[empty,0]=0
         y=layer(tokens,src_key_padding_mask=~keys)
         y=y.reshape(B,hp//S,wp//S,S,S,D).permute(0,1,3,2,4,5).reshape(B,hp,wp,D)
         return y[:,shift:shift+H,shift:shift+W,:]
@@ -70,7 +72,7 @@ class LocalGeoEncoder(nn.Module):
         x=self.project(torch.cat([terrain,valid[...,None].to(terrain.dtype)],dim=-1))
         x=x*valid[...,None]
         for j,block in enumerate(self.blocks):
-            x=self._window_pass(x,0 if j%2==0 else self.cfg.window//2,block)
+            x=self._window_pass(x,valid,0 if j%2==0 else self.cfg.window//2,block)
             x=x*valid[...,None]
         # Wider context: pooled, not equal to a true global Transformer block.
         pooled=nn.functional.avg_pool2d(
