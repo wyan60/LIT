@@ -1,0 +1,43 @@
+{
+  "run_id": "P5-01-RUN-20270101-ETIDCROSS02",
+  "date": "2027-01-01",
+  "parent_run": "P5-01-RUN-20270101-COMMENT01",
+  "input": {
+    "txt_source": "調査ポイントファイルwith-ID.txt",
+    "txt_sha256": "d956031e27e1d4fb187469709c78d7386e69b436638c465fcc095234cb7f5b07",
+    "xls_source": "調査ポイントファイルwith-ID.xls",
+    "xls_sha256": "9c3f0cc7273101e9a735ba0b67127c1a765421d9984fc9c783d6d669cb2d85af"
+  },
+  "parser": "Read-only CP932 TSV and standard-library OLE2 BIFF8 RK MULRK NUMBER",
+  "txt_records": 1748,
+  "txt_unique_etid": 1748,
+  "txt_etid_holes": 0,
+  "xls_master_records": 1661,
+  "xls_master_unique_etid": 1661,
+  "xls_ids_subset_of_txt": true,
+  "xls_valley_sheets_union_equal_master": true,
+  "txt_not_in_xls": 87,
+  "xls_not_in_txt": 0,
+  "omitted_by_booklet": {
+    "A": 6,
+    "B": 22,
+    "C": 32,
+    "D": 27
+  },
+  "comment_chars_mean_omitted": 12.34,
+  "comment_chars_mean_included": 26.95,
+  "omitted_have_comments": 87,
+  "omitted_have_photo_urls": 87,
+  "selection_rule": "UNVERIFIED",
+  "science_train_accepted": 0,
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_SOURCE_CROSSWALK_v0.1.csv": "4778dd2492a0d2a98c8f768d0731f83e30b04ee9",
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_BOOKLET_INCLUSION_v0.1.csv": "a2afe8eec605a503587ab2ded1d3500ed0e288d6",
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_CROSSWALK_REPORT_v0.1.md": "26da5519d0c410f30d7410bc7f2b36ee358d4fb3",
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_CROSSWALK_REPORT_v0.1.html": "b34eceedf32412db44c32aa29b83a03834cb73a7",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_ETID_SOURCE_FLOW_v0.1.svg": "6bfd1dda39b93e87269186dccae77accae8fa896"
+  },
+  "formal_drive_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED",
+  "phase3_phase4_changed": false
+}
