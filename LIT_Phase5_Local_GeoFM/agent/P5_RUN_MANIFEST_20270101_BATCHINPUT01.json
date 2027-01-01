@@ -1,0 +1,38 @@
+{
+  "run_id": "P5-01-RUN-20270101-BATCHINPUT01",
+  "date": "2027-01-01",
+  "phase": "Phase5/P5-01 to P5-02 input preparedness",
+  "research_lead_material_approval": "ACCEPTED_ALL_RESEARCH_MATERIALS",
+  "historic_2006_2015_baseline": "SEPARATE_EPOCHS",
+  "input_registry_material_groups": 10,
+  "registry_properties": 14,
+  "experiment_branches": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "EVAL"
+  ],
+  "checks_total": 12,
+  "checks_pass": 8,
+  "checks_hold": 3,
+  "checks_not_run": 1,
+  "validation_errors": 0,
+  "model_training": "NOT_RUN",
+  "actual_64d_128d_embeddings": "NOT_PRODUCED",
+  "source_binary_sha_this_run": "NOT_REHASHED_PRIOR_EVIDENCE_REFERENCED",
+  "rights": "SOURCE_SPECIFIC_REVIEW_HOLD",
+  "personal_data_published": false,
+  "phase3_4_modified": false,
+  "new_files_git_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_ADOPTED_INPUT_SOURCE_REGISTRY_v0.1.csv": "f5de83a13e60eada2a4ec5af223c773b513bb931",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_T3_INPUT_BRANCH_READINESS_v0.1.csv": "9bdafdba752a5ab0d4e573f5eaa16b71d708a08f",
+    "LIT_Phase5_Local_GeoFM/P5-01_INPUT_ELIGIBILITY_CHECKS_v0.1.csv": "0811cb5373296af656461cd9870705b964462a16",
+    "LIT_Phase5_Local_GeoFM/P5-01_ADOPTED_INPUT_BATCH_REPORT_v0.1.md": "b63b80383438c19f169abdf689fbbc285a381104",
+    "LIT_Phase5_Local_GeoFM/P5-01_ADOPTED_INPUT_BATCH_REPORT_v0.1.html": "73a301f44f3a3dc17bffffc62190330177fd0912",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_ADOPTED_TEMPORAL_INPUT_GATE_v0.1.svg": "6b058eef7f9761b3e8f123684faa3678faeeb5c6"
+  },
+  "drive_new_artifacts": "NOT_DONE",
+  "mac_gui": "NOT_TESTED",
+  "next": "Statement-level epoch source registry; candidate T0 physical input provenance and leakage screening; hold model execution until scientific input gate"
+}
