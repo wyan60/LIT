@@ -1,0 +1,69 @@
+{
+  "run_id": "P5-01-RUN-20270101-HC01HC09-PRIMARY02",
+  "date": "2027-01-01",
+  "parent": "P5-01-RUN-20270101-H14PRIMARY01",
+  "primary_sources": [
+    {
+      "title": "EcoGIS REVIEW 2005 Vol.1 No.1",
+      "published": "2006-01",
+      "file_id": "1a6oacfj6h7X12kTqAhJhbL9JR9bbNE2f",
+      "size_bytes_provider": 11309664,
+      "sha256_provider": "b68f11786c2b244998f95c37210af3fe2f233c2c61d9c036127177125affdf52",
+      "original_text_fetched": true,
+      "binary_sha_this_run": "NOT_REHASHED"
+    },
+    {
+      "title": "EcoGIS REVIEW 2008 Vol.4 No.1",
+      "published": "2008-07",
+      "file_id": "1Ki352i5_ZgJ1oEjclceqHaO_iy0F5SHv",
+      "size_bytes_provider": 21719628,
+      "sha256_provider": "cfad805ec6447edbf27c000d30e0bdde8d9ef10c6aab83e65bc112f748a17165",
+      "original_text_fetched": true,
+      "binary_sha_this_run": "NOT_REHASHED"
+    }
+  ],
+  "claim_replay_count": 9,
+  "claim_refs": [
+    "HC01",
+    "HC02",
+    "HC03",
+    "HC04",
+    "HC05",
+    "HC06",
+    "HC07",
+    "HC08",
+    "HC09"
+  ],
+  "historic_2005_study_year_2006_publish_separated": true,
+  "source_landuse_years": "1954–2000",
+  "education_2005_participants": 48,
+  "education_2005_observation_places": 18,
+  "workshop_2008_walkability_mean": 3.85,
+  "workshop_2008_rest_places_mean": 2.75,
+  "vegetation_2008_regions": 4,
+  "vegetation_2008_sample_points": 30,
+  "vegetation_2008_per_region_n": [
+    10,
+    10,
+    7,
+    3
+  ],
+  "vegetation_2008_independent_of_8_yato_core_join": "NOT_VERIFIED",
+  "mechanical_tests_pass": 8,
+  "outputs_git_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_HC01_HC09_PRIMARY_SOURCE_REPLAY_v0.1.csv": "a5e73b6745bba8e247b1d7f3981c440f4e560927",
+    "LIT_Phase5_Local_GeoFM/P5-01_2008_VEGETATION_SURVEY_SOURCE_TABLE_v0.1.csv": "4f26ee9f0641ed812bf67b9279467d2b5062db5e",
+    "LIT_Phase5_Local_GeoFM/P5-01_HC01_HC09_PRIMARY_SOURCE_REPORT_v0.1.md": "05f15e17e2584e86e15a72852a5ac4cbcd644773",
+    "LIT_Phase5_Local_GeoFM/P5-01_HC01_HC09_PRIMARY_SOURCE_REPORT_v0.1.html": "3786a3cab0f82123ba27d79afdcd759e054e7545",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_HC01_HC09_EVIDENCE_ROLES_v0.1.svg": "04550c0e1411b4c6bbb15cc338cae09faf7ec8a4"
+  },
+  "raw_personal_data_published": false,
+  "material_accepted": true,
+  "scientific_direct_training": "HOLD",
+  "train_executed": false,
+  "dem5a_retained": true,
+  "dem5b_downloaded": false,
+  "frozen_phase3_4_modified": false,
+  "new_drive_formal_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED"
+}
