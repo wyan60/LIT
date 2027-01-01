@@ -1,0 +1,94 @@
+{
+  "schema_version": "P5-02_GATEB_INPUT_CONTRACT_v0.1",
+  "status": "DRAFT_GATE_B_REVIEW_ONLY",
+  "spatial": {
+    "crs": "EPSG:32654",
+    "anchor_grid_m": 10,
+    "source": "C11_Terrain_Physical13_Final10m.tif",
+    "array": "float32[B,H,W,13]",
+    "valid_mask": "bool[B,H,W]",
+    "missing": "NaN/no-data masked; never treat as observed zero",
+    "normalization": "fit train-only valid cells; serialized stats must have source and split hash",
+    "test_tile": "synthetic tensors only before Gate B",
+    "coordinate_handling": "spatial positions and relative offsets; no AE label tokens"
+  },
+  "text": {
+    "token_ids": "int64[N,L]",
+    "padding_id": 0,
+    "text_encoder": "random initialization; no external weights",
+    "source_time": [
+      "observation_time",
+      "assertion_valid_time",
+      "published_time",
+      "assigned_reference_date",
+      "processing_time"
+    ],
+    "geographic_support": [
+      "exact_point",
+      "line",
+      "polygon",
+      "named_region_ambiguous",
+      "unknown"
+    ],
+    "document_splits": "all paragraphs and equivalent statements for one source stay in one split",
+    "crossmodal_positive": "only when independently supported; weighted candidate region set, never hard false location",
+    "crossmodal_unknown": "exclude from alignment; may remain text-only unsupervised subject to rights"
+  },
+  "train_guard": {
+    "approved": false,
+    "require_explicit_Gate_B": true,
+    "mode": "SHAPE_ONLY",
+    "exclude": [
+      "LIT_AE_CLASSES",
+      "LIT_AE_EMBEDDINGS",
+      "GLOBAL_GEOFM_WEIGHTS",
+      "GLOBAL_GEOFM_TEACHER",
+      "KNOWLEDGE_CORE_TRAIN",
+      "H27_LANDUSE_CLASSES",
+      "8_YATO_CORE_BOUNDARY_LABELS",
+      "HISTORIC_LANDUSE_MAPS"
+    ],
+    "holdout_sources": [
+      "H27_2015",
+      "AE_2017",
+      "YATO_8_CORE",
+      "KNOWLEDGE_CORE_POSTHOC"
+    ],
+    "historic_assigned_date": "2006-06-30",
+    "dem5a_source_file_date": "2025-06-20",
+    "actual_ground_survey_date": "UNKNOWN"
+  },
+  "split_plan": {
+    "mode": "spatial_block",
+    "spatial_buffer_m": "TBD after receptive-field design",
+    "text_document_grouping": true,
+    "avoid_cross_tile_context_leakage": true,
+    "seed_list": "TBD",
+    "metrics": [
+      "PCA explained variance",
+      "embedding collapse diagnostics",
+      "space-only vs cross-modal uplift",
+      "unseen query Yato location",
+      "location-shuffled text baseline"
+    ]
+  },
+  "hardware": {
+    "reference_device": "MacBookPro14 M5 32GB",
+    "current_backend_smoke": "torch CPU kernel",
+    "pytorch_version_smoke": "2.10.0+cpu",
+    "MPS_status": "NOT_BENCHMARKED",
+    "training_memory_status": "NOT_ESTABLISHED",
+    "cost_per_dense_head_GiB_fp32": 111.83,
+    "local_window16_full_region_scores_per_head": 46006272,
+    "local_full_attention_scores_fp32_GiB_if_materialized": 0.1714,
+    "warning": "these figures ignore QKV, intermediate activations, gradients, overhead, and concurrent windows"
+  },
+  "output": {
+    "dim_options": [
+      64,
+      128
+    ],
+    "shape": "float32[B,H,W,D]",
+    "not_yet_generated": true
+  }
+}
