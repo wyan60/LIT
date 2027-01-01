@@ -1,0 +1,27 @@
+{
+  "run_id": "P5-01-RUN-20270101-T0MASK02",
+  "date": "2027-01-01",
+  "previous": "P5-01-RUN-20270101-PHYS13CODE01",
+  "source_asset": "C11_Terrain_Physical13_Final10m.tif",
+  "source_sha256": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+  "raster_cells": 173262,
+  "all13_common_valid_cells": 163898,
+  "band11_SlopeSD50_valid_cells": 163898,
+  "masks_equal_entire_raster": true,
+  "masks_differing_cells": 0,
+  "eight_core_raster_cells": 32583,
+  "eight_core_all13_valid_cells": 31814,
+  "eight_core_mask_difference": 0,
+  "training_executed": false,
+  "science_input_gate": "HOLD",
+  "source_dem_survey_date": "UNKNOWN",
+  "source_rights": "HOLD",
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_COMMON_MASK_BANDWISE_AUDIT_v0.1.csv": "c9111ae7ad80a4edd519ea9da71cc5281dd47aca",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_COMMON_MASK_TECHNICAL_REPORT_v0.1.md": "da0c5f98ed23f50e65ce1916e4260ac5c3c33b28",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_COMMON_MASK_TECHNICAL_REPORT_v0.1.html": "c6fad3c248ba1dc9da427ad4fb8f62089c8b1202",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_T0_MASK_IDENTITY_v0.1.svg": "1a4ad2bd54247cfea1f8d7baabf524540a187f6d"
+  },
+  "private_coordinates_published": false,
+  "phase3_phase4_changed": false
+}
