@@ -1,0 +1,61 @@
+{
+  "run_id": "P5-01-RUN-20270101-COREMASK01",
+  "date": "2027-01-01",
+  "parent_run": "P5-01-RUN-20270101-DEMLINEAGE01-02",
+  "original_geo_archive": "LIT-KC-RO-001-E01_E03_REFINEMENT_v0.1_20261230.zip",
+  "geo_archive_sha256_measured": "cfc43f65dde70fb8e3f20c1200e82f312ac52f09db83b259ea637c7bcea41c1a",
+  "private_geometry": "d02-e01/geometry/yatos_source_utm54_PRIVATE.geojson",
+  "raster": "C11_Terrain_Physical13_Final10m.tif",
+  "raster_sha256_measured": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+  "crs": "EPSG:32654",
+  "raster_resolution_m": 10,
+  "raster_size": [
+    431,
+    402
+  ],
+  "raster_bands": 13,
+  "center_cell_method": "rasterio.features.rasterize default all_touched=False",
+  "polygon_count": 8,
+  "polygon_center_overlap_max": 1,
+  "total_core_raster_cells": 32583,
+  "total_core_all_band_valid": 31814,
+  "core_valid_by_valley": [
+    4287,
+    4471,
+    4515,
+    4726,
+    3844,
+    3607,
+    4434,
+    1930
+  ],
+  "conditional_percent_by_valley": [
+    100,
+    99.799,
+    100,
+    100,
+    100,
+    94.871,
+    98.315,
+    79.785
+  ],
+  "yato08_full_polygon_area_ha": 44.243,
+  "yato08_raster_support_ha": 24.19,
+  "yato08_valid_ha": 19.3,
+  "yato08_full_polygon_valid_area_fraction_approx_pct": 43.62,
+  "original_shapefile_bytes_rehashed": false,
+  "science_training_gate": "HOLD",
+  "training_executed": false,
+  "rights": "HOLD",
+  "source_original_measurement_date": "UNKNOWN",
+  "files_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-02_EIGHT_YATO_PHYSICAL13_CORE_COVERAGE_v0.1.csv": "aae027357f7c3a2bffe6c55bb33fbebe22bd3a42",
+    "LIT_Phase5_Local_GeoFM/agent/p5_t0_core_coverage_check_v0.1.py": "ae171f3a016c66174d896673d5384e685e1a41b2",
+    "LIT_Phase5_Local_GeoFM/P5-02_EIGHT_YATO_CORE_COVERAGE_REPORT_v0.1.md": "9c7a9fb2eeeb282f9ea8f4f4e31f8b511ee04412",
+    "LIT_Phase5_Local_GeoFM/P5-02_EIGHT_YATO_CORE_COVERAGE_REPORT_v0.1.html": "0ee3de68dc45dcc20c006c94d83947dd6748a7bc",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_EIGHT_YATO_PHYSICAL13_COVERAGE_v0.1.svg": "efbf7187cfc5c1e30798dc7eb2e82cc058b4f438"
+  },
+  "drive_new_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED",
+  "phase3_phase4_modified": false
+}
