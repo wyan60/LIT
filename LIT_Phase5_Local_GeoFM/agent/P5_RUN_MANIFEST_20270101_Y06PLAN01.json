@@ -1,0 +1,32 @@
+{
+  "run_id": "P5-01-RUN-20270101-Y06PLAN01",
+  "date": "2027-01-01",
+  "source": "https://www.kanagawa-park.or.jp/satoyama/map/hozenkanri.pdf",
+  "source_publication": "2009-03",
+  "source_pdf_text_inspected": true,
+  "source_pdf_visual_screenshot": "ACCESS_FAILURE_HOLD",
+  "source_independent_sha": "NOT_CHECKED",
+  "new_claims": 9,
+  "train_accepted": 0,
+  "outputs": [
+    [
+      "P5-01_Y06_PLAN_CLAIMS_v0.1.csv",
+      "5d6b10d96a7d2c6f798c871582e62494d36971d7"
+    ],
+    [
+      "P5-01_Y06_PLAN_SCREENING_v0.1.md",
+      "c8d69cd507ec803ff961bbdd0570008a27d18408"
+    ],
+    [
+      "P5-01_Y06_PLAN_SCREENING_v0.1.html",
+      "5c0092d8d878c4f5af31eff3b4aa5ace9536019a"
+    ],
+    [
+      "figures/P5-01_Y06_PLAN_TIMELINE_v0.1.svg",
+      "40370c2d383bc890d7713ea52c0d7af0f0f6f37b"
+    ]
+  ],
+  "scientific_acceptance": "HOLD",
+  "drive_artifact_save": "NOT_DONE",
+  "phase3_4_modified": false
+}
