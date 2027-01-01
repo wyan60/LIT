@@ -1,0 +1,52 @@
+{
+  "run_id": "P5-02-RUN-20270101-GATEBPREP01",
+  "date": "2027-01-01",
+  "gateA": "APPROVED_ARCHITECTURE_A",
+  "gateB": "HOLD_NOT_AUTHORIZED",
+  "scope": "architecture A code skeleton, data contract, split and leakage gates, CPU primitive verification",
+  "files": {
+    "LIT_Phase5_Local_GeoFM/p5_02_gateb/architecture_a_shape_skeleton_v0_1.py": "7786d5862ec7f32e7c18e09e48c2ffe8ff4a5c7b",
+    "LIT_Phase5_Local_GeoFM/p5_02_gateb/P5-02_GATE_B_INPUT_AND_SPLIT_CONTRACT_v0.1.json": "fed60b0901842083339d08b738ec006f89e695f9",
+    "LIT_Phase5_Local_GeoFM/p5_02_gateb/P5-02_GATE_B_INPUT_SPLIT_AND_LEAKAGE_MATRIX_v0.1.csv": "1238b7b9ec760bae705f02cd4f0f1eb9cdb4a1be",
+    "LIT_Phase5_Local_GeoFM/P5-02_GATE_B_PREP_TECHNICAL_REPORT_v0.1.md": "ab1b1dfd137f44ea038bc8df3a584ed629afafa5",
+    "LIT_Phase5_Local_GeoFM/P5-02_GATE_B_PREP_TECHNICAL_REPORT_v0.1.html": "a07134b384be19154d15d6f73a4ce95a844cde3f",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_GATE_B_PREP_ARCHITECTURE_v0.1.svg": "fb9606f9f4b7221f4bcf74ee2b25821400db1bd7"
+  },
+  "checks": {
+    "pythonSourceReadback": true,
+    "modelClass": true,
+    "textClass": true,
+    "noTrainingLoop": true,
+    "nonCyclicWindow": true,
+    "sourceNoDataIO": true,
+    "syntheticSmokeDefined": true,
+    "contractIsDraft": true,
+    "excludedTeacherSources": true,
+    "splitBlocks": true,
+    "gate15": true,
+    "inlineSvg": true,
+    "noTrainingInReport": true
+  },
+  "source_code_runtime_full_smoke": "NOT_RUN",
+  "cpu_window_attention_primitive": {
+    "torch": "2.10.0+cpu",
+    "shape": [
+      1,
+      9,
+      11,
+      64
+    ],
+    "shifts": [
+      0,
+      2
+    ],
+    "both_finite_and_masked": "PASS",
+    "code_identity": "INDEPENDENT_PRIMITIVE_NOT_GITHUB_SCRIPT"
+  },
+  "training_performed": false,
+  "actual_embedding_generated": false,
+  "model_weights_saved": false,
+  "original_source_data_read_for_training": false,
+  "mac_MPS_benchmark": "NOT_RUN",
+  "origin_legacy_Phase3_4_unchanged": true
+}
