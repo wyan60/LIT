@@ -1,0 +1,24 @@
+{
+  "run_id": "P5-01-RUN-20270101-XLSLOC04",
+  "date": "2027-01-01",
+  "task": "P5-01 upstream historic frequency workbook retrieval",
+  "source_name": "谷戸ごとの頻度語.xls",
+  "source_drive_id": "1nETV1VQAlwK0V-HglfGY-zfMG9JEH0bE",
+  "size_bytes": 189440,
+  "drive_provider_sha256": "b7f962e6c225a6c409306b8fb79839382742cd72fadfa50fafa3a5e80822cf25",
+  "derived_archive_manifest_source_sha256": "b7f962e6c225a6c409306b8fb79839382742cd72fadfa50fafa3a5e80822cf25",
+  "identity_sha_match": true,
+  "independent_source_binary_sha_computed": false,
+  "workbook_cells_parsed": false,
+  "original_text_denominator": "UNKNOWN",
+  "train_accepted": 0,
+  "outputs_blob_shas": {
+    "LIT_Phase5_Local_GeoFM/P5-01_UPSTREAM_FREQUENCY_SOURCE_MATCH_v0.1.csv": "89d40eb1346b7ca75195797469a7f5fa007e8d2f",
+    "LIT_Phase5_Local_GeoFM/P5-01_UPSTREAM_FREQUENCY_AUDIT_v0.1.md": "fe37fe8ca4a65a2a78193fd355a77f032676a034",
+    "LIT_Phase5_Local_GeoFM/P5-01_UPSTREAM_FREQUENCY_AUDIT_v0.1.html": "ae66c7ccfcfb8b3ceb851fd279f41992b0ef341b",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_UPSTREAM_FREQUENCY_LINK_v0.1.svg": "39828f2af7c9feb48d034aaf98e9674436317fda"
+  },
+  "github_readback": "PASS",
+  "drive_output_save": "HOLD",
+  "phase3_phase4_modified": false
+}
