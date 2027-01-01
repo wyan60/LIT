@@ -1245,3 +1245,7 @@ LIT-P5-04-G4-MAC-SOURCE-REUSE-001,GitHub,https://github.com/wyan60/LIT/blob/main
 LIT-P5-04-G4-MAC-SOURCE-REUSE-001,GoogleDrive,https://drive.google.com/file/d/1XLNEAA4IliRG0C77NrPWnB_MowwajFp1/view,illustrated_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G4-MAC-SOURCE-REUSE-001,GoogleDrive,https://drive.google.com/file/d/1kFlogZrFP9u_m3gDO9dXKNhALComwQ9o/view,selfcontained_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G4-MAC-SOURCE-REUSE-001,GoogleDrive,https://drive.google.com/file/d/153oEVLUr-v6s5S7lbYnUYcW08Asf3h51/view,code_24_sha_CSV_report_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-INPUT-SCHEMA-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G5_INPUT_SCHEMA_MAC_READONLY_20270101.md,G5_technical_runbook_and_source_qa_definition,GITHUB_READBACK_PENDING
+LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/1nfG4FI-NDKH7-j8PV2g-uVeqTCT6YuuV/view,illustrated_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/19KolArlvySlXgjfeH1P1w-dTkRE98Ogh/view,embedded_figure_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G5-INPUT-SCHEMA-001,GoogleDrive,https://drive.google.com/file/d/1RMXgV6GMhEcYHZHs5mEjvah6cPauKOGk/view,code_CSV_report_sha_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
