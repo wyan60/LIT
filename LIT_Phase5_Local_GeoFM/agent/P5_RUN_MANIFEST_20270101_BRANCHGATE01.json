@@ -1,0 +1,46 @@
+{
+  "run_id": "P5-01-RUN-20270101-BRANCHGATE01",
+  "date": "2027-01-01",
+  "parent": "P5-01-RUN-20270101-T0MASK02",
+  "material_groups": 11,
+  "earlier_research_adopted_categories": 10,
+  "new_physical13_branch_group": 1,
+  "branches": [
+    "T0",
+    "T1",
+    "T2",
+    "T3",
+    "EVAL"
+  ],
+  "matrix_rows": 55,
+  "structural_checks": 8,
+  "structural_checks_pass": 8,
+  "policy_check_rows": 14,
+  "policy_pass": 10,
+  "policy_hold": 3,
+  "policy_not_run": 1,
+  "excluded_in_T0_T1_T2": [
+    "MODERN_LANDUSE",
+    "AE_GLOBAL_GEOFM",
+    "LATER_STATE_2020",
+    "KNOWLEDGE_MODELS",
+    "OFFICIAL_POLICY"
+  ],
+  "dem5a_retained": true,
+  "dem5b_downloaded": false,
+  "old2006_new2015_separated": true,
+  "model_training": "NOT_RUN",
+  "embedding_64_128_created": false,
+  "scientific_input_approval": "HOLD",
+  "rights": "HOLD",
+  "phase3_4_changed": false,
+  "new_file_blobs": {
+    "LIT_Phase5_Local_GeoFM/P5-02_MATERIAL_BRANCH_TEMPORAL_POLICY_MATRIX_v0.1.csv": "0d5eea9c2dd4a0d8f0cb784480d6198f1be9faa2",
+    "LIT_Phase5_Local_GeoFM/P5-02_BRANCH_POLICY_GATE_CHECKS_v0.1.csv": "ca8f1054274dd5f6198e58d71280fbcc4ae81dc6",
+    "LIT_Phase5_Local_GeoFM/P5-02_BRANCH_POLICY_TECHNICAL_REPORT_v0.1.md": "addb5aa3ef50cb6c6d36c7f92fa2fcfa50d77b59",
+    "LIT_Phase5_Local_GeoFM/P5-02_BRANCH_POLICY_TECHNICAL_REPORT_v0.1.html": "483844f761791b920f451dc518abf58f4afbc052",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_BRANCH_POLICY_GATE_v0.1.svg": "45ccd3394af161cb3b05efe17c40e7b271a14833"
+  },
+  "drive_new_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED"
+}
