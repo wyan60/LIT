@@ -17,6 +17,8 @@ Date: 2027-01-01, linked [Issue #80](https://github.com/wyan60/LIT/issues/80).
 4. **Next:** run once on Mac, inspect `G6B_FIELD_ADMISSION_CANDIDATES.csv` for field meanings and any unexpected columns. Assess source licenses, epochs and support with the research director before any 3-group learning; compare sequential vs simultaneous at identical valid sources/compute after gate.
 
 ## Deliverables
-- [Illustrated PDF](https://drive.google.com/file/d/FILE_ID_PDF/view)
-- [Self-contained HTML](https://drive.google.com/file/d/FILE_ID_HTML/view)
-- [Safe ZIP including Python script, synthetic test QA, figure sources and SHA](https://drive.google.com/file/d/FILE_ID_ZIP/view)
+- [Illustrated PDF](https://drive.google.com/file/d/1tIZ01KjDXgvypGRTtX9SEcfZP6CSULX6/view)
+- [Self-contained HTML](https://drive.google.com/file/d/1UDUr7A18TayKAEuKkajsnfK3qRmL5ZH7/view)
+- [Safe ZIP including Python script, synthetic test QA, figure sources and SHA](https://drive.google.com/file/d/1cUvzQIQ1y-qYpsTT4cboL7nCFKdL-BEV/view)
+
+Archive ZIP SHA256 `16017b1e7bb0298fa442bd5f4dcd3f8a30df4a1b0d3a454c677f6b913137c9f9`. Local ZIP CRC passed. Drive accepted upload; independent Drive byte SHA remains HOLD.
