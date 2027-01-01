@@ -1142,3 +1142,4 @@ LIT-P5-XLSLOC04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Lo
 LIT-P5-XLSBYTE05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_XLS_ORIGINAL_TECHNICAL_REPORT_v0.1.html,public_aggregate_report_only,GitHub_blob_readback_PASS
 LIT-P5-RESP01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_RESPONDENT_DENOMINATOR_AUDIT_v0.1.html,public_safe_summary,GitHub_readback_pass
 LIT-P5-COMMENT01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_RAW_COMMENT_SOURCE_AUDIT_v0.1.html,public_aggregate_illustrated_report,GitHub_blob_readback_PASS
+LIT-P5-ETIDCROSS02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_ETID_CROSSWALK_REPORT_v0.1.html,public_aggregate_report_only,GitHub_blob_readback_PASS
