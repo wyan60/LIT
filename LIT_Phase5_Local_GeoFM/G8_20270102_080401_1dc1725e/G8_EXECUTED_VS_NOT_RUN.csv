@@ -1,0 +1,11 @@
+gate,activity,status,evidence
+G8-A,CPU/MPS environment comparison,EXECUTED,"4 child imports, 2 Xbyak aborts, CPU fallback verified, one MPS query false"
+G8-A,G7 crash attribution and capability probe,EXECUTED,3 installed-image UUID matches; EPERM measured for exact CPU capability key
+G8-A,Unified system log,ATTEMPTED_ACCESS_HOLD,log show exited 64 in sandbox; targeted G7 .ips read
+G8-A,"Native MPS operations, original-prefix upgrade, network install",NOT_RUN,Primary import aborts; cached native wheel is same version; existing environments remain intact
+G8-B,Rights/provenance review,EXECUTED,"9 source rows, 0 newly admitted; primary terms are evidence only"
+G8-B,"Raw source files, G4/G5/G7 geospatial recomputation",NOT_RUN,Reused validated evidence and matched G7 metadata blobs only
+G8-C,Policy leakage tests and 64D CPU backward,EXECUTED,"55 checks, 46 expected rejections; two backward smokes zero optimizers"
+G8-C,"Real optimizer, T0 repeat, cache/weight export",NOT_RUN,No purpose-specific training approval; no need to repeat existing negative result
+G8-D,Source-safe local reports and archive,EXECUTED,SVG/PNG/HTML/PDF/ZIP and SHA required; external receipt follows
+G8-D,Private source/model/publication release,HOLD,"Requires explicit purpose, rights and disclosure approval"

@@ -1,0 +1,27 @@
+{
+  "qualified_scope": "libtorch_cpu.dylib matched by UUID and G7 stack; this Codex Mac run only",
+  "stack_return_offset": 584,
+  "key": "hw.optional.floatingpoint",
+  "lookup_rc": -1,
+  "errno": 1,
+  "errno_name": "EPERM",
+  "indirect_symbol": [
+    "0x000000000667a0a4 566725 _sysctlbyname"
+  ],
+  "tool_argv_template": [
+    "/usr/bin/otool",
+    "-Iv",
+    "LIBTORCH_CPU"
+  ],
+  "key_probe": "sysctlbyname(key, &uint64_result, &size_8, NULL, 0)",
+  "disassembly_command_template": [
+    "/usr/bin/xcrun",
+    "llvm-objdump",
+    "--disassemble",
+    "--start-address=0x5df7288",
+    "--stop-address=0x5df74f0",
+    "LIBTORCH_CPU"
+  ],
+  "interpretation": "For this UUID, the second capability call's nonzero return branches to Xbyak_aarch64::Error(11); G7 return offset matches. Direct capability probe measured under the same execution restrictions. Outside this run's execution context remains untested.",
+  "seconds": 0.0242
+}

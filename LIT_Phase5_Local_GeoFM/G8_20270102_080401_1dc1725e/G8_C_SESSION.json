@@ -1,0 +1,12 @@
+{
+  "start_jst": "2027-01-02T08:10:00.804+09:00",
+  "end_jst": "2027-01-02T08:10:02.985+09:00",
+  "seconds": 2.182,
+  "device": "cpu",
+  "tests": 55,
+  "rejections": 46,
+  "torch": "2.2.2",
+  "optimizer_steps": 0,
+  "scientific_evaluation": "NOT_RUN",
+  "real_data_read": false
+}

@@ -1,0 +1,24 @@
+{
+  "gates": [
+    {
+      "gate": "A",
+      "decision": "Native runtime gate",
+      "minimum": "At next authorized Mac run, rerun the short original-prefix import/CPU/MPS smoke under the intended execution context. If reproducible there, validate a known-different compatible ARM64 wheel in a new named environment after acquisition approval. No change to original prefix."
+    },
+    {
+      "gate": "B",
+      "decision": "Scientific and rights admission",
+      "minimum": "Record source edition, applicable terms/attribution, support and epoch, and approve purposes and fields. Prior corpus intake and technical QA do not provide the two approvals."
+    },
+    {
+      "gate": "C",
+      "decision": "Multimodal pilot and text rules",
+      "minimum": "Approve a text encoder and retained fields, verify fold isolation against real support and establish visible-patch and blind regional baselines before any real update."
+    },
+    {
+      "gate": "D",
+      "decision": "Research publication",
+      "minimum": "Separate authorization required before external release of restricted source bytes, coordinates, match rows or weights."
+    }
+  ]
+}

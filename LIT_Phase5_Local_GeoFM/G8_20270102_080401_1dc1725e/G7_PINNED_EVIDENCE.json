@@ -1,0 +1,16 @@
+{
+  "commit": "fe5d71afab4407130d822cc3dc0fab3fb1d49f55",
+  "files": {
+    "G7_GATE_A_B_C_D.json": "ce3ec44f826029c2fb5f7d55445ea000d848b157",
+    "G7_NATURAL_INPUT_CONTRACT.json": "ad4ac14e1e4171c5a543fe6e0e385629626a5854",
+    "G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json": "feb10ba61fb834749beb18133bbec800f4acd611",
+    "G7_TEXT_SUPPORT_CONTRACT.json": "4618b8fe50afa6957f14fbbefd52fccb2ae9cd2b",
+    "G7_FIXTURE_QA.json": "7b18ee6f7b4ce90f8d1bb8000c30cf36418baadc",
+    "G7_RUN_MANIFEST.json": "a8e68b440df7440cca5367425bc01ed88e6bb0b6",
+    "G7_RUNTIME_ENVIRONMENTS.json": "21f084ee3b3cef9e8daac0ec13f5f506981dc8a4",
+    "G7_RUNTIME_METRICS.csv": "76815a05ef34b6688710f7edba434bff38fd4fd3",
+    "SHA256SUMS": "fdb33fed23f1e2f31e5755713e5be31d5038193d",
+    "fixture.py": "47ae02a21c4d5a3520e00cb1b661f3253e121c1c",
+    "prepare.py": "f7d29772796d49edec076ed355de948bf18f051c"
+  }
+}

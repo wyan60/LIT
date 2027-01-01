@@ -1,0 +1,43 @@
+{
+  "lit_p5_mps": {
+    "file": "Mach-O 64-bit dynamically linked shared library arm64",
+    "file_exit": 0,
+    "otool_exit": 0,
+    "dependencies": [
+      "@rpath/libtorch_cpu.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders",
+      "/System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph",
+      "/System/Library/Frameworks/Metal.framework/Versions/A/Metal",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "@loader_path/libc10.dylib",
+      "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+      "/usr/lib/libSystem.B.dylib",
+      "@loader_path/libomp.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libobjc.A.dylib"
+    ],
+    "mtime_jst": "2027-01-01T16:01:52+09:00"
+  },
+  "anaconda": {
+    "file": "Mach-O 64-bit dynamically linked shared library x86_64",
+    "file_exit": 0,
+    "otool_exit": 0,
+    "dependencies": [
+      "@rpath/libtorch_cpu.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/System/Library/Frameworks/MetalPerformanceShaders.framework/Versions/A/MetalPerformanceShaders",
+      "/System/Library/Frameworks/MetalPerformanceShadersGraph.framework/Versions/A/MetalPerformanceShadersGraph",
+      "/System/Library/Frameworks/Metal.framework/Versions/A/Metal",
+      "@loader_path/libc10.dylib",
+      "@loader_path/../../functorch/.dylibs/libiomp5.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libobjc.A.dylib"
+    ],
+    "mtime_jst": "2025-12-19T09:30:49+09:00"
+  }
+}

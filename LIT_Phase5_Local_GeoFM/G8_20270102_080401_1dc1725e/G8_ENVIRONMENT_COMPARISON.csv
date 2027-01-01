@@ -1,0 +1,5 @@
+environment,process_settings,arch,python,torch_meta,import_status,exit_code,mps_built,mps_available,cpu_forward_backward,mps_forward_backward,seconds
+lit_p5_mps,inherited,arm64,3.11.11,2.16.0,XBYAK_ABORT,-6,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,0.4026
+lit_p5_mps,clean,arm64,3.11.11,2.16.0,XBYAK_ABORT,-6,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,0.1863
+lit,clean,arm64,3.12.16,NOT_INSTALLED,MISSING_TORCH,1,NOT_RUN,NOT_RUN,NOT_RUN,NOT_RUN,0.0217
+anaconda,clean,x86_64,3.11.7,2.2.2,PASS,0,True,False,PASS,NOT_RUN,2.8448

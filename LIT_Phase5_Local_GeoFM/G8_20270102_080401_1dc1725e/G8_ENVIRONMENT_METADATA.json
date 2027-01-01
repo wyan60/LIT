@@ -1,0 +1,139 @@
+{
+  "lit_p5_mps": {
+    "python": "3.11.11",
+    "process_arch": "arm64",
+    "torch_path": "<HOME>/miniforge3/envs/lit_p5_mps/lib/python3.11/site-packages/torch/__init__.py",
+    "versions": {
+      "torch": "2.16.0",
+      "numpy": "2.4.6",
+      "pyarrow": "18.1.0",
+      "rasterio": "1.4.4"
+    },
+    "binary_arch": "Mach-O 64-bit executable arm64",
+    "conda_list_exit": 0,
+    "selected_conda_packages": [
+      {
+        "name": "libcxx",
+        "version": "23.1.4",
+        "build_string": "he82aabc_1",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "llvm-openmp",
+        "version": "23.1.4",
+        "build_string": "h54618c0_0",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "numpy",
+        "version": "2.4.6",
+        "build_string": "py311heca761d_0",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "python",
+        "version": "3.11.11",
+        "build_string": "h89a136b_0_cpython",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "torch",
+        "version": "2.16.0",
+        "build_string": "pypi_0",
+        "platform": "pypi"
+      }
+    ]
+  },
+  "lit": {
+    "python": "3.12.16",
+    "process_arch": "arm64",
+    "torch_path": null,
+    "versions": {
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pyarrow": "26.0.1",
+      "rasterio": "1.5.2",
+      "shapely": "2.2.0"
+    },
+    "binary_arch": "Mach-O 64-bit executable arm64",
+    "conda_list_exit": 0,
+    "selected_conda_packages": [
+      {
+        "name": "_openmp_mutex",
+        "version": "4.5",
+        "build_string": "8_kmp_llvm",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "libcxx",
+        "version": "23.1.7",
+        "build_string": "hc645fd0_0",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "llvm-openmp",
+        "version": "23.1.7",
+        "build_string": "ha11b98b_0",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "numpy",
+        "version": "2.5.5",
+        "build_string": "py312h5b140a5_1",
+        "platform": "osx-arm64"
+      },
+      {
+        "name": "python",
+        "version": "3.12.16",
+        "build_string": "hd05a0c4_0_cpython",
+        "platform": "osx-arm64"
+      }
+    ]
+  },
+  "anaconda": {
+    "python": "3.11.7",
+    "process_arch": "x86_64",
+    "torch_path": "/opt/anaconda3/lib/python3.11/site-packages/torch/__init__.py",
+    "versions": {
+      "torch": "2.2.2",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3",
+      "pyarrow": "20.0.0",
+      "shapely": "2.1.2"
+    },
+    "binary_arch": "Mach-O 64-bit executable x86_64",
+    "conda_list_exit": 0,
+    "selected_conda_packages": [
+      {
+        "name": "libcxx",
+        "version": "14.0.6",
+        "build_string": "h9765a3e_0",
+        "platform": "osx-64"
+      },
+      {
+        "name": "llvm-openmp",
+        "version": "14.0.6",
+        "build_string": "h0dcd299_0",
+        "platform": "osx-64"
+      },
+      {
+        "name": "numpy",
+        "version": "2.2.6",
+        "build_string": "pypi_0",
+        "platform": "pypi"
+      },
+      {
+        "name": "python",
+        "version": "3.11.7",
+        "build_string": "hf27a42d_0",
+        "platform": "osx-64"
+      },
+      {
+        "name": "torch",
+        "version": "2.2.2",
+        "build_string": "pypi_0",
+        "platform": "pypi"
+      }
+    ]
+  }
+}

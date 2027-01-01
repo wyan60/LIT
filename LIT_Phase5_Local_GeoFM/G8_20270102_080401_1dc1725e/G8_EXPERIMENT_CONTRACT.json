@@ -1,0 +1,70 @@
+{
+  "shared": {
+    "seed": 42,
+    "folds": {
+      "Q0": "96d096eda8003b4ff5dba0728411e102717189b75b7db0da861c1d17d1671845",
+      "Q1": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb",
+      "Q2": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71",
+      "Q3": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f"
+    },
+    "purge_cells": 32,
+    "source_mask_fingerprints": {
+      "C11_Terrain_Physical13_Final10m": "a4111ab8c6dbc08a120a55ccd819fdbd4b17430de015f4cae1cdb8cb4cf6830d",
+      "C11_Spectral2017_Final10m": "970fd0df9551c5d1b3713c6e5e3b3416ecc48cad391305a84dbd759792606598",
+      "C11_LST2016_2017_Final100m": "e6006295cecca1b17636a457eb9c8280c1f7737d654441ba59f59a82c54f2a4d"
+    },
+    "training_sample_policy": "same sampler and ordered batch keys",
+    "real_optimizer_updates": 0,
+    "synthetic_optimizer_updates": 0,
+    "supports_policy": "Fit split only; drop whole native support if crossing purge/holdout; no pooled region text",
+    "input_channels": [
+      "natural",
+      "composite",
+      "text"
+    ],
+    "architecture": "Pinned G7 Encoder, 64D, 2 layers, 4 heads",
+    "admission": "GATE_D_HOLD",
+    "real_sources_read": false,
+    "planned_steps_per_arm": 60
+  },
+  "arms": {
+    "staged": {
+      "shared_config_sha256": "176ed75a8b5802fa6db5c60b5ca3f1d7c169fb67f1fa7e5ce74b3038b3e11d1c",
+      "example_modality_schedule": [
+        [
+          "natural"
+        ],
+        [
+          "natural",
+          "composite"
+        ],
+        [
+          "natural",
+          "composite",
+          "text"
+        ]
+      ]
+    },
+    "simultaneous": {
+      "shared_config_sha256": "176ed75a8b5802fa6db5c60b5ca3f1d7c169fb67f1fa7e5ce74b3038b3e11d1c",
+      "example_modality_schedule": [
+        [
+          "natural",
+          "composite",
+          "text"
+        ],
+        [
+          "natural",
+          "composite",
+          "text"
+        ],
+        [
+          "natural",
+          "composite",
+          "text"
+        ]
+      ]
+    }
+  },
+  "scope": "Plan only; actual backward smoke separate, no optimizer instantiated."
+}

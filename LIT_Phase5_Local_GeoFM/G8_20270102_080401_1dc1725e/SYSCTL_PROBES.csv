@@ -1,0 +1,10 @@
+key,result,stdout,exit_code
+hw.optional.arm64,ACCESS_DENIED,,1
+hw.optional.neon,ACCESS_DENIED,,1
+hw.optional.arm.FEAT_SVE,NOT_AVAILABLE,,1
+hw.optional.arm.FEAT_SME,ACCESS_DENIED,,1
+hw.l1dcachesize,ACCESS_DENIED,,1
+hw.l2cachesize,ACCESS_DENIED,,1
+hw.nperflevels,ACCESS_DENIED,,1
+hw.perflevel0.logicalcpu,ACCESS_DENIED,,1
+machdep.cpu.brand_string,ACCESS_DENIED,,1

@@ -1,0 +1,4 @@
+{
+  "candidates": [],
+  "scope": "Named prefix caches and pip wheel cache; no search of unrelated files and no install, clone, or network."
+}

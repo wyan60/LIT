@@ -1,0 +1,323 @@
+[
+  {
+    "check": "hardware",
+    "argv": [
+      "/usr/sbin/system_profiler",
+      "SPHardwareDataType",
+      "-json"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "os_build",
+    "argv": [
+      "/usr/bin/sw_vers"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_01",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.optional.arm64"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_02",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.optional.neon"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_03",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.optional.arm.FEAT_SVE"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_04",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.optional.arm.FEAT_SME"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_05",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.l1dcachesize"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_06",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.l2cachesize"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_07",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.nperflevels"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_08",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "hw.perflevel0.logicalcpu"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "sysctl_09",
+    "argv": [
+      "/usr/sbin/sysctl",
+      "-n",
+      "machdep.cpu.brand_string"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "unified_trace",
+    "argv": [
+      "/usr/bin/log",
+      "show",
+      "--style",
+      "compact",
+      "--start",
+      "2027-01-01 23:34:45",
+      "--end",
+      "2027-01-01 23:36:05",
+      "--predicate",
+      "process == \"python3.11\" AND (eventMessage CONTAINS[c] \"Xbyak\" OR eventMessage CONTAINS[c] \"abort\")"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 8
+  },
+  {
+    "check": "lit_p5_mps_meta",
+    "argv": [
+      "<HOME>/miniforge3/envs/lit_p5_mps/bin/python",
+      "-I",
+      "-B",
+      "-c",
+      "\nimport importlib.metadata as m\nimport importlib.util,json,platform,sys\np=importlib.util.find_spec(\"torch\")\nd={}\nfor x in (\"torch\",\"numpy\",\"scipy\",\"pyarrow\",\"rasterio\",\"shapely\"):\n try: d[x]=m.version(x)\n except m.PackageNotFoundError: pass\nprint(json.dumps(dict(python=sys.version.split()[0],process_arch=platform.machine(),torch_path=p.origin if p else None,versions=d)))\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_p5_mps_architecture",
+    "argv": [
+      "/usr/bin/file",
+      "-bL",
+      "<HOME>/miniforge3/envs/lit_p5_mps/bin/python"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_p5_mps_conda_list",
+    "argv": [
+      "<HOME>/miniforge3/bin/conda",
+      "--no-plugins",
+      "list",
+      "-p",
+      "<HOME>/miniforge3/envs/lit_p5_mps",
+      "--json"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_p5_mps_torch_lib_arch",
+    "argv": [
+      "/usr/bin/file",
+      "-bL",
+      "<HOME>/miniforge3/envs/lit_p5_mps/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_p5_mps_torch_links",
+    "argv": [
+      "/usr/bin/otool",
+      "-L",
+      "<HOME>/miniforge3/envs/lit_p5_mps/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 10
+  },
+  {
+    "check": "lit_p5_mps_torch_inherited",
+    "argv": [
+      "<HOME>/miniforge3/envs/lit_p5_mps/bin/python",
+      "-B",
+      "-u",
+      "-c",
+      "\nimport json\nimport torch\nprint(json.dumps(dict(step=\"import\",torch=torch.__version__)),flush=True)\ntry:\n built,available=torch.backends.mps.is_built(),torch.backends.mps.is_available()\n print(json.dumps(dict(step=\"mps_query\",built=built,available=available)),flush=True)\nexcept Exception as e:\n print(json.dumps(dict(step=\"mps_query\",error=type(e).__name__)),flush=True)\n available=False\ntorch.set_num_threads(1)\nfor device in ([\"cpu\",\"mps\"] if available else [\"cpu\"]):\n try:\n  x=torch.tensor([1.,2.,3.,4.],device=device,requires_grad=True)\n  loss=(x*x+2*x).sum()\n  loss.backward()\n  if device==\"mps\": torch.mps.synchronize()\n  assert loss.cpu().item()==50.0 and x.grad.cpu().tolist()==[4.,6.,8.,10.]\n  print(json.dumps(dict(step=device,forward_backward=\"PASS\",loss=loss.cpu().item(),grad=x.grad.cpu().tolist())),flush=True)\n except Exception as e:\n  print(json.dumps(dict(step=device,forward_backward=\"FAIL\",error=type(e).__name__)),flush=True)\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 16
+  },
+  {
+    "check": "lit_p5_mps_torch_clean",
+    "argv": [
+      "<HOME>/miniforge3/envs/lit_p5_mps/bin/python",
+      "-I",
+      "-B",
+      "-u",
+      "-c",
+      "\nimport json\nimport torch\nprint(json.dumps(dict(step=\"import\",torch=torch.__version__)),flush=True)\ntry:\n built,available=torch.backends.mps.is_built(),torch.backends.mps.is_available()\n print(json.dumps(dict(step=\"mps_query\",built=built,available=available)),flush=True)\nexcept Exception as e:\n print(json.dumps(dict(step=\"mps_query\",error=type(e).__name__)),flush=True)\n available=False\ntorch.set_num_threads(1)\nfor device in ([\"cpu\",\"mps\"] if available else [\"cpu\"]):\n try:\n  x=torch.tensor([1.,2.,3.,4.],device=device,requires_grad=True)\n  loss=(x*x+2*x).sum()\n  loss.backward()\n  if device==\"mps\": torch.mps.synchronize()\n  assert loss.cpu().item()==50.0 and x.grad.cpu().tolist()==[4.,6.,8.,10.]\n  print(json.dumps(dict(step=device,forward_backward=\"PASS\",loss=loss.cpu().item(),grad=x.grad.cpu().tolist())),flush=True)\n except Exception as e:\n  print(json.dumps(dict(step=device,forward_backward=\"FAIL\",error=type(e).__name__)),flush=True)\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 16
+  },
+  {
+    "check": "lit_meta",
+    "argv": [
+      "<HOME>/miniforge3/envs/lit/bin/python",
+      "-I",
+      "-B",
+      "-c",
+      "\nimport importlib.metadata as m\nimport importlib.util,json,platform,sys\np=importlib.util.find_spec(\"torch\")\nd={}\nfor x in (\"torch\",\"numpy\",\"scipy\",\"pyarrow\",\"rasterio\",\"shapely\"):\n try: d[x]=m.version(x)\n except m.PackageNotFoundError: pass\nprint(json.dumps(dict(python=sys.version.split()[0],process_arch=platform.machine(),torch_path=p.origin if p else None,versions=d)))\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_architecture",
+    "argv": [
+      "/usr/bin/file",
+      "-bL",
+      "<HOME>/miniforge3/envs/lit/bin/python"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_conda_list",
+    "argv": [
+      "<HOME>/miniforge3/bin/conda",
+      "--no-plugins",
+      "list",
+      "-p",
+      "<HOME>/miniforge3/envs/lit",
+      "--json"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "lit_torch_clean",
+    "argv": [
+      "<HOME>/miniforge3/envs/lit/bin/python",
+      "-I",
+      "-B",
+      "-u",
+      "-c",
+      "\nimport json\nimport torch\nprint(json.dumps(dict(step=\"import\",torch=torch.__version__)),flush=True)\ntry:\n built,available=torch.backends.mps.is_built(),torch.backends.mps.is_available()\n print(json.dumps(dict(step=\"mps_query\",built=built,available=available)),flush=True)\nexcept Exception as e:\n print(json.dumps(dict(step=\"mps_query\",error=type(e).__name__)),flush=True)\n available=False\ntorch.set_num_threads(1)\nfor device in ([\"cpu\",\"mps\"] if available else [\"cpu\"]):\n try:\n  x=torch.tensor([1.,2.,3.,4.],device=device,requires_grad=True)\n  loss=(x*x+2*x).sum()\n  loss.backward()\n  if device==\"mps\": torch.mps.synchronize()\n  assert loss.cpu().item()==50.0 and x.grad.cpu().tolist()==[4.,6.,8.,10.]\n  print(json.dumps(dict(step=device,forward_backward=\"PASS\",loss=loss.cpu().item(),grad=x.grad.cpu().tolist())),flush=True)\n except Exception as e:\n  print(json.dumps(dict(step=device,forward_backward=\"FAIL\",error=type(e).__name__)),flush=True)\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 16
+  },
+  {
+    "check": "anaconda_meta",
+    "argv": [
+      "/opt/anaconda3/bin/python",
+      "-I",
+      "-B",
+      "-c",
+      "\nimport importlib.metadata as m\nimport importlib.util,json,platform,sys\np=importlib.util.find_spec(\"torch\")\nd={}\nfor x in (\"torch\",\"numpy\",\"scipy\",\"pyarrow\",\"rasterio\",\"shapely\"):\n try: d[x]=m.version(x)\n except m.PackageNotFoundError: pass\nprint(json.dumps(dict(python=sys.version.split()[0],process_arch=platform.machine(),torch_path=p.origin if p else None,versions=d)))\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "anaconda_architecture",
+    "argv": [
+      "/usr/bin/file",
+      "-bL",
+      "/opt/anaconda3/bin/python"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "anaconda_conda_list",
+    "argv": [
+      "/opt/anaconda3/bin/conda",
+      "--no-plugins",
+      "list",
+      "-p",
+      "/opt/anaconda3",
+      "--json"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "anaconda_torch_lib_arch",
+    "argv": [
+      "/usr/bin/file",
+      "-bL",
+      "/opt/anaconda3/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 12
+  },
+  {
+    "check": "anaconda_torch_links",
+    "argv": [
+      "/usr/bin/otool",
+      "-L",
+      "/opt/anaconda3/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+    ],
+    "environment_mode": "inherited",
+    "timeout_seconds": 10
+  },
+  {
+    "check": "anaconda_torch_clean",
+    "argv": [
+      "/opt/anaconda3/bin/python",
+      "-I",
+      "-B",
+      "-u",
+      "-c",
+      "\nimport json\nimport torch\nprint(json.dumps(dict(step=\"import\",torch=torch.__version__)),flush=True)\ntry:\n built,available=torch.backends.mps.is_built(),torch.backends.mps.is_available()\n print(json.dumps(dict(step=\"mps_query\",built=built,available=available)),flush=True)\nexcept Exception as e:\n print(json.dumps(dict(step=\"mps_query\",error=type(e).__name__)),flush=True)\n available=False\ntorch.set_num_threads(1)\nfor device in ([\"cpu\",\"mps\"] if available else [\"cpu\"]):\n try:\n  x=torch.tensor([1.,2.,3.,4.],device=device,requires_grad=True)\n  loss=(x*x+2*x).sum()\n  loss.backward()\n  if device==\"mps\": torch.mps.synchronize()\n  assert loss.cpu().item()==50.0 and x.grad.cpu().tolist()==[4.,6.,8.,10.]\n  print(json.dumps(dict(step=device,forward_backward=\"PASS\",loss=loss.cpu().item(),grad=x.grad.cpu().tolist())),flush=True)\n except Exception as e:\n  print(json.dumps(dict(step=device,forward_backward=\"FAIL\",error=type(e).__name__)),flush=True)\n"
+    ],
+    "environment_mode": "child-local",
+    "timeout_seconds": 16
+  }
+]

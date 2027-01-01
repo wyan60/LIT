@@ -1,0 +1,27 @@
+{
+  "steps": {
+    "import": {
+      "step": "import",
+      "torch": "2.2.2"
+    },
+    "mps_query": {
+      "step": "mps_query",
+      "built": true,
+      "available": false
+    },
+    "cpu": {
+      "step": "cpu",
+      "forward_backward": "PASS",
+      "loss": 50.0,
+      "grad": [
+        4.0,
+        6.0,
+        8.0,
+        10.0
+      ]
+    }
+  },
+  "exit_code": 0,
+  "xbyak_error11": false,
+  "numpy_abi_warning": true
+}

@@ -1,0 +1,408 @@
+{
+  "run_id": "G8_20270102_080401_1dc1725e",
+  "start_jst": "2027-01-02T08:05:52+09:00",
+  "computation_end_jst": "2027-01-02T08:10:02.985+09:00",
+  "archive_build_jst": "2027-01-02T08:14:56+09:00",
+  "runner": "local Codex Mac process; bounded child subprocesses",
+  "runner_pid": 35436,
+  "runtime_code_exit": {
+    "diagnose_runtime": 0,
+    "native_stack_uuid": 0,
+    "capability_failure": 0,
+    "validate_experiment_attempt1": 1,
+    "validate_experiment": 0
+  },
+  "runtime_commands": {
+    "G8-A": "python3 -B diagnose_runtime.py RUN; python3 -B inspect_native.py RUN; lit_p5_mps/bin/python -B capability_failure.py RUN",
+    "G8-B": "Existing GitHub dossiers and targeted authority clauses; no original source download",
+    "G8-C": "Anaconda/bin/python3 -I -B validate_experiment.py RUN G7_SAFE",
+    "G8-D": "python3 -B package_g8.py RUN; pdfinfo/pdftoppm; SHA256 and CRC readback; GitHub and Google Drive connectors"
+  },
+  "host": {
+    "chip_type": "Apple M5",
+    "machine_model": "Mac17,2",
+    "number_processors": "proc 10:4:6:0",
+    "physical_memory": "32 GB",
+    "os": "26.6.2",
+    "agent_process": "arm64",
+    "shell": "zsh",
+    "injected_env_names_only": [
+      "CONDA_PREFIX"
+    ],
+    "os_build": "25G83",
+    "unified_logging_exit_code": 64
+  },
+  "gates": {
+    "A": {
+      "diagnosis": "PASS",
+      "mps_runtime": "MPS_RUNTIME_HOLD_CPU_FALLBACK_AVAILABLE",
+      "cause": "sysctlbyname(hw.optional.floatingpoint) returned EPERM in this Mac/Codex context, causing Xbyak Error(11) in oneDNN static initialization",
+      "control": "native 2.16.0 abort both inherited and clean; x86_64 fallback 2.2.2 CPU forward/backward PASS"
+    },
+    "B": {
+      "admission_evidence_review": "PASS",
+      "science": "HOLD",
+      "local_training_rights": "HOLD",
+      "source_groups": 9,
+      "scientifically_admitted": 0
+    },
+    "C": {
+      "contract_checks": "PASS",
+      "checks": 55,
+      "negative_controls": 46,
+      "cpu_backward_smokes": 2,
+      "real_pilot": "GATE_D_HOLD",
+      "real_optimizer_updates": 0,
+      "synthetic_optimizer_updates": 0
+    },
+    "D": {
+      "local_package": "PASS_ON_VERIFIED_BUILD",
+      "remote": "See storage receipt",
+      "research_release": "HOLD"
+    }
+  },
+  "minutes_scope": "Diagnostics and contract tests have actual timestamps. Packaging/storage follow; no background execution.",
+  "input_evidence": {
+    "runbook_blob": "f848de27cdbe1b89fca95aec7eda230176417089",
+    "g7_commit": "fe5d71afab4407130d822cc3dc0fab3fb1d49f55",
+    "g7_git_blobs": {
+      "G7_GATE_A_B_C_D.json": "ce3ec44f826029c2fb5f7d55445ea000d848b157",
+      "G7_NATURAL_INPUT_CONTRACT.json": "ad4ac14e1e4171c5a543fe6e0e385629626a5854",
+      "G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json": "feb10ba61fb834749beb18133bbec800f4acd611",
+      "G7_TEXT_SUPPORT_CONTRACT.json": "4618b8fe50afa6957f14fbbefd52fccb2ae9cd2b",
+      "G7_FIXTURE_QA.json": "7b18ee6f7b4ce90f8d1bb8000c30cf36418baadc",
+      "G7_RUN_MANIFEST.json": "a8e68b440df7440cca5367425bc01ed88e6bb0b6",
+      "G7_RUNTIME_ENVIRONMENTS.json": "21f084ee3b3cef9e8daac0ec13f5f506981dc8a4",
+      "G7_RUNTIME_METRICS.csv": "76815a05ef34b6688710f7edba434bff38fd4fd3",
+      "SHA256SUMS": "fdb33fed23f1e2f31e5755713e5be31d5038193d",
+      "fixture.py": "47ae02a21c4d5a3520e00cb1b661f3253e121c1c",
+      "prepare.py": "f7d29772796d49edec076ed355de948bf18f051c"
+    },
+    "c11_reuse_review_blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8",
+    "p5_01_material_decision_blob": "a698e102601bda5389470f85fd17f3237ba9ab34",
+    "p5_02_physical_original_tiff_review_blob": "353ca722946d2f72c587a0b1ade1b630551293d6",
+    "p5_02_dem5a_continuation_blob": "1a0fe17d409e3d46a04e7bc34d0291e96fd6d9aa",
+    "source_register_ids": [
+      "LIT-DATA-TER-001",
+      "LIT-DATA-H27-004",
+      "LIT-P5-04-G6-AGENT-INTAKE-GATE-001",
+      "LIT-P5-PHYS13CODE01-001",
+      "LIT-P5-DEM-TIME-DECISION-001"
+    ]
+  },
+  "html_embedded_png_byte_checks": 3,
+  "formal_research_release": "HOLD",
+  "restricted_runtime_log_receipts": {
+    "anaconda_architecture.log": {
+      "bytes": 32,
+      "sha256": "043c9abfd522a20b006cf8d19303f6d1e22792d0fb505f88c50d6e8e8643a619"
+    },
+    "anaconda_conda_list.log": {
+      "bytes": 187800,
+      "sha256": "d02ab3978b18498de3f3e2cd63f8317153f4eef5f98559b6d8a1c5947b6de3d6"
+    },
+    "anaconda_meta.log": {
+      "bytes": 236,
+      "sha256": "46f3652f5dcda8a33bcaf52e87c1e88389e243bd76bd195bef8c5f1718c56d32"
+    },
+    "anaconda_torch_clean.log": {
+      "bytes": 1822,
+      "sha256": "8f25cece0751b35e5c3a5958c974add27786947a7b623e1a1173cf0276398f4c"
+    },
+    "anaconda_torch_lib_arch.log": {
+      "bytes": 55,
+      "sha256": "d8d6cd8c023413f8e0c6760b92f51becac8f57dbb9897409a7afd66796a5fc22"
+    },
+    "anaconda_torch_links.log": {
+      "bytes": 1434,
+      "sha256": "ba642e972babbd41c263432d9445fe0ad8137766004fa564ad1093f5a29b9b1d"
+    },
+    "contract_runner.log": {
+      "bytes": 1803,
+      "sha256": "bf95a8a7b5da7a6f8dac043a23bf0d62584e99a616e26fc723b4fa37334a7c93"
+    },
+    "contract_runner_attempt1.log": {
+      "bytes": 1019,
+      "sha256": "f169460e5d1b9ca122c640f65b0335ece82d49fc82ce2f8eaee0c2be050db7cb"
+    },
+    "diagnose_runner.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dwarfdump_uuid.log": {
+      "bytes": 151,
+      "sha256": "175c73c94f0497e32583e7d31c931fab149f68dd307e3513eb592b8df02badda"
+    },
+    "hardware.log": {
+      "bytes": 552,
+      "sha256": "3d7de6b1d0bb7de72357b2fb4604c884bbf122721fbbfd604b65a539fc50bbba"
+    },
+    "lit_architecture.log": {
+      "bytes": 31,
+      "sha256": "643cc5d2dac8a288bdceeae0d8057fecf55ce5eb10dd5ea30d2d48cc957c662b"
+    },
+    "lit_conda_list.log": {
+      "bytes": 107314,
+      "sha256": "76432d2e99e1f4fd4d50c3c59190e27a5a85cb4e508a33f1676d4af59d1cc5fa"
+    },
+    "lit_meta.log": {
+      "bytes": 180,
+      "sha256": "c5302aabbaeb07443bb264c9af554c861578e0e47a9505a02aeabb089bbd264a"
+    },
+    "lit_p5_mps_architecture.log": {
+      "bytes": 31,
+      "sha256": "643cc5d2dac8a288bdceeae0d8057fecf55ce5eb10dd5ea30d2d48cc957c662b"
+    },
+    "lit_p5_mps_conda_list.log": {
+      "bytes": 33544,
+      "sha256": "24c874384800592b3990c9ca4c5a89dbf04a4e1015cac3f0c9da00e0500a274d"
+    },
+    "lit_p5_mps_meta.log": {
+      "bytes": 246,
+      "sha256": "1c7e109c1bad2c97ba9b4d286d9d4924c23e80fc30cdbe49d632598122ddd088"
+    },
+    "lit_p5_mps_torch_clean.log": {
+      "bytes": 121,
+      "sha256": "bda96f0b93b3bfee993d57a042243d7350e9a5a317ef217d95382027c56b5abd"
+    },
+    "lit_p5_mps_torch_inherited.log": {
+      "bytes": 121,
+      "sha256": "bda96f0b93b3bfee993d57a042243d7350e9a5a317ef217d95382027c56b5abd"
+    },
+    "lit_p5_mps_torch_lib_arch.log": {
+      "bytes": 54,
+      "sha256": "f31727034b4f715eb79d8b4961bf28151cac23cf1cafe61000840420699049f2"
+    },
+    "lit_p5_mps_torch_links.log": {
+      "bytes": 1559,
+      "sha256": "c8a68659b4192a1ef62ca4c4b9dc4c784378e81dacba7f090bb2537e99a94d10"
+    },
+    "lit_torch_clean.log": {
+      "bytes": 119,
+      "sha256": "afd6f926d5b3b6da3fcca857be0e6041e2b380412cf47036bf1d60275eb9f80f"
+    },
+    "objdump_address_range.log": {
+      "bytes": 9092,
+      "sha256": "5b4b977c2b95e8ac702f9f906ec558a0d62cdfbefe0e67de5a675b834b22b1a1"
+    },
+    "objdump_err.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "os_build.log": {
+      "bytes": 65,
+      "sha256": "cd5d6399b3785b04ceaae75045a9ca9f80f0bbc3526eff9d0c36b170ed1ec348"
+    },
+    "runtime_commands_absolute.json": {
+      "bytes": 11699,
+      "sha256": "ff0658fb2fffad96eb659d4e0a5383ed28c7d6c5df6812e31aae86b5acfa4f4e"
+    },
+    "sysctl_01.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_02.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_03.log": {
+      "bytes": 47,
+      "sha256": "78a506e790589b9958959e41dc15cc200654ff6514f745c36320c6aca1fa3a33"
+    },
+    "sysctl_04.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_05.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_06.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_07.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_08.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "sysctl_09.log": {
+      "bytes": 54,
+      "sha256": "4b48e95fc2c708e90935b4eb0c7fdbef56360fded00e57f1b083e052354d3774"
+    },
+    "targeted_native_symbols.log": {
+      "bytes": 7459,
+      "sha256": "6f9d28c75e4cf7eca5f674f9a5b7cc12bbf5b4819b522acaf19cce67215b83bd"
+    },
+    "unified_trace.log": {
+      "bytes": 32,
+      "sha256": "3d1bfc20628becabc4bda68e57c58ad567d3a8aa0c8aa281f68b58bb28a3d0e5"
+    }
+  },
+  "private_notes": "Restricted logs contain system diagnostics; external archive contains summaries and fingerprints only. No scientific raw inputs read.",
+  "safe_artifacts": {
+    "G7_PINNED_EVIDENCE.json": {
+      "bytes": 887,
+      "sha256": "8d9682fef2fdac0ebc0c72b9277f9ed6cbacb27bc5b225e3fc72c5c9f8d95807"
+    },
+    "G7_RUNTIME_EVIDENCE.json": {
+      "bytes": 669,
+      "sha256": "8e1051c78beaed21eb8d78a43d62c3980fef62a64cd07617b7fa84ef23f29e3b"
+    },
+    "G8_64D_BACKWARD_SMOKE.csv": {
+      "bytes": 383,
+      "sha256": "d284d10eead1ee654fec3febe3cfb1247e3aeb6edb09dd45c41b5381c4bd6a70"
+    },
+    "G8_ADMISSION_FIGURE.png": {
+      "bytes": 26343,
+      "sha256": "82d69b0a2fca115c586ea15f04bd94c966e727dbddd0421efff76e028f7c72c5"
+    },
+    "G8_ADMISSION_FIGURE.svg": {
+      "bytes": 33439,
+      "sha256": "b1320c1e086ed672256a2b3fec8f22bcb4a21746b57e59040910f7d5d9c2d469"
+    },
+    "G8_CACHE_CHECK.json": {
+      "bytes": 142,
+      "sha256": "df97ca512a94eb40e9af6f9295036bb183f0f99126d6713fc02284f2810264fb"
+    },
+    "G8_CAPABILITY_FAILURE.json": {
+      "bytes": 935,
+      "sha256": "937d29a4a7e24375c4f2de32030e3c6f43a4d770a9d26f37135198cf87264988"
+    },
+    "G8_CONTRACT_QA.csv": {
+      "bytes": 3114,
+      "sha256": "543fa2c05114e69247ac6c382effe0836dcd01483a863e2d5660107b17c98aa8"
+    },
+    "G8_C_SESSION.json": {
+      "bytes": 280,
+      "sha256": "466f103a0d0794bbe3facc67d16237b023398fb4babc9b098b5da5667dd49f76"
+    },
+    "G8_ENVIRONMENT_COMPARISON.csv": {
+      "bytes": 504,
+      "sha256": "e60026fc83590e6d790350334dd3c973dc5a854b154d47eebe0675d0fb17e1ab"
+    },
+    "G8_ENVIRONMENT_METADATA.json": {
+      "bytes": 3348,
+      "sha256": "6277da3727ec4c085b3142aa6bb526ca00cfe062da3d45639a480a1855360d4e"
+    },
+    "G8_EXECUTED_VS_NOT_RUN.csv": {
+      "bytes": 1293,
+      "sha256": "8aa1e9799644c2f0ab5cd1dea8e39ae03c5bf90ce6cb3a57271037654a8c3c31"
+    },
+    "G8_EXPERIMENT_CONTRACT.json": {
+      "bytes": 2125,
+      "sha256": "a59883e644a8784e426fc416b63eca8a89f5179c4f4f4ad91d880a6570a81db0"
+    },
+    "G8_GATES.json": {
+      "bytes": 1009,
+      "sha256": "2a22a98d3643a20902fdf3d62093f7905f69dfd15ff2f3451eb68865b2e7af58"
+    },
+    "G8_HOST.json": {
+      "bytes": 307,
+      "sha256": "62337c07048dc97cd7a0e7fc6fbbaffb113619d1326a15ad9476c1e14313a5ae"
+    },
+    "G8_NATIVE_DIAGNOSTIC.json": {
+      "bytes": 4665,
+      "sha256": "70569777ccb25c38b0ed14809727e724e752c79c184e680fba8c881ac5ba30e5"
+    },
+    "G8_QA_FIGURE.png": {
+      "bytes": 33700,
+      "sha256": "0cd5412d1593245ceace7cf2daf8463ba5ce9aeb2eb5453adf6017c1752ab67d"
+    },
+    "G8_QA_FIGURE.svg": {
+      "bytes": 37799,
+      "sha256": "a88028103b9993bcc33b56878266f31de621958d992dc981fa0a1fd8a3b462d6"
+    },
+    "G8_REPORT_JA.html": {
+      "bytes": 139110,
+      "sha256": "ff5e7c1ca0aad1e87edd37990b73a0dcbc71bf1276bc0504f8d69ba5f29b0725"
+    },
+    "G8_REPORT_JA.md": {
+      "bytes": 4768,
+      "sha256": "73910b8f6c5c0c1c348453446b081318f29858c94b74b3a84ed6f407a114653b"
+    },
+    "G8_REPORT_JA.pdf": {
+      "bytes": 272794,
+      "sha256": "ba43901f54ce980e194f0e56e7d46fd1e690657e140cb26682ab01678f4d50e0"
+    },
+    "G8_RESTART_DECISIONS.json": {
+      "bytes": 1154,
+      "sha256": "81822e220fddf6f2ca5e6e71717186b50fc1d844fdee0cbecea363c3595e9e36"
+    },
+    "G8_RUNTIME_COMMANDS.json": {
+      "bytes": 11595,
+      "sha256": "52bc506d52e5912bc23983a69020a4e25f1491df53f1c1e386f7eb0bd177c1cc"
+    },
+    "G8_RUNTIME_FIGURE.png": {
+      "bytes": 39865,
+      "sha256": "bfb0bf4991f20390d8b5fdc0f6c6d66789d32c8f0fe6f026327de37075b7370b"
+    },
+    "G8_RUNTIME_FIGURE.svg": {
+      "bytes": 40579,
+      "sha256": "e2b5ac09810d3bee43b7059572b3ec04c34e8b349acdefb755f9dfda5a82fe91"
+    },
+    "G8_RUNTIME_PROBES.csv": {
+      "bytes": 1621,
+      "sha256": "47a01131c6e74586f1a7ee5c1bdd5929b7078cdf76aa3ad3e8985ad3a8d80511"
+    },
+    "G8_RUNTIME_SESSION.json": {
+      "bytes": 172,
+      "sha256": "155d78f38b0cba49af48da3719b06de814960406e6e1d9943b5e4d5136480744"
+    },
+    "G8_TOOL_ATTEMPTS.json": {
+      "bytes": 402,
+      "sha256": "5902afbc322fe8b0623ca25b726cece433868f99f79aa5de2601fbf3a956df53"
+    },
+    "G8_TORCH_LINKAGE.json": {
+      "bytes": 1983,
+      "sha256": "bb1bf3cc4784d6150321df6f47ec14285d618ed661013108c33998d4ab654681"
+    },
+    "SOURCE_ADMISSION_MATRIX.csv": {
+      "bytes": 7010,
+      "sha256": "a3958c25a0185ebc485437a0e4c9e164b847e4ab65e6a47784c0bb1ead91b757"
+    },
+    "SYSCTL_PROBES.csv": {
+      "bytes": 362,
+      "sha256": "f29bfd2fb4c34652189db0c0322247fd55602078922ad009f9a8406190c72473"
+    },
+    "anaconda_torch_clean.json": {
+      "bytes": 433,
+      "sha256": "59ee507897ad51f3ac184986886fc3c392cb2e5cc960dbbb6bfa25dc83669158"
+    },
+    "capability_failure.py": {
+      "bytes": 2768,
+      "sha256": "534f60c5f7f1b0e9b6c84448ebc7d115c5a988f252f39e8f86da4c604dd5e1a1"
+    },
+    "diagnose_runtime.py": {
+      "bytes": 11234,
+      "sha256": "6a742d94807bb54b25269ddb68f816c8d803b4a7affe3803f50f37fefa8560cf"
+    },
+    "inspect_native.py": {
+      "bytes": 3777,
+      "sha256": "eb292a7038d3db019ca59f1f45070e310036a5f237f3b6e92e9be96d0d480cf7"
+    },
+    "lit_p5_mps_torch_clean.json": {
+      "bytes": 92,
+      "sha256": "d838e73349a15a533911192f47407b04c20982948fa656cb1fc8c5daad6b9ce4"
+    },
+    "lit_p5_mps_torch_inherited.json": {
+      "bytes": 92,
+      "sha256": "d838e73349a15a533911192f47407b04c20982948fa656cb1fc8c5daad6b9ce4"
+    },
+    "lit_torch_clean.json": {
+      "bytes": 92,
+      "sha256": "fc5ead8060a3fa5dd3e11520ee6dd86bf6dbb09228e1a70bd46f745e25c28cd8"
+    },
+    "package_g8.py": {
+      "bytes": 17769,
+      "sha256": "c2c1000df07b343bf2237123c7bff663250fe6d4a1b6274a07090cc9ad9b53a1"
+    },
+    "validate_experiment.py": {
+      "bytes": 10109,
+      "sha256": "06654a9f04ad1e04ea019a3555008f4fc554fe69e7ff3af1c624c0ee0382c05f"
+    }
+  }
+}

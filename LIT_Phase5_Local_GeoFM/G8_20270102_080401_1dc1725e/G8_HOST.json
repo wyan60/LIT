@@ -1,0 +1,14 @@
+{
+  "chip_type": "Apple M5",
+  "machine_model": "Mac17,2",
+  "number_processors": "proc 10:4:6:0",
+  "physical_memory": "32 GB",
+  "os": "26.6.2",
+  "agent_process": "arm64",
+  "shell": "zsh",
+  "injected_env_names_only": [
+    "CONDA_PREFIX"
+  ],
+  "os_build": "25G83",
+  "unified_logging_exit_code": 64
+}

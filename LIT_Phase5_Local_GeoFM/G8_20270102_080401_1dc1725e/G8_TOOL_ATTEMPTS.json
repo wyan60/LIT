@@ -1,0 +1,10 @@
+{
+  "action": "Canceled broad objdump subprocess; discarded generated scratch",
+  "scratch_bytes": 691198881,
+  "exit_code": 130,
+  "commands": [
+    "xcrun llvm-objdump --macho --dis-symname=SYMBOL LIBTORCH",
+    "xcrun llvm-objdump --macho --disassemble-symbols=SYMBOL LIBTORCH"
+  ],
+  "validation": "Crash-stack symbol and installed-image UUID match are independently recorded. No binary edited."
+}

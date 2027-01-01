@@ -1,0 +1,32 @@
+{
+  "run_id": "G8_20270102_080401_1dc1725e",
+  "gates": {
+    "A": {
+      "diagnosis": "PASS",
+      "mps_runtime": "MPS_RUNTIME_HOLD_CPU_FALLBACK_AVAILABLE",
+      "cause": "sysctlbyname(hw.optional.floatingpoint) returned EPERM in this Mac/Codex context, causing Xbyak Error(11) in oneDNN static initialization",
+      "control": "native 2.16.0 abort both inherited and clean; x86_64 fallback 2.2.2 CPU forward/backward PASS"
+    },
+    "B": {
+      "admission_evidence_review": "PASS",
+      "science": "HOLD",
+      "local_training_rights": "HOLD",
+      "source_groups": 9,
+      "scientifically_admitted": 0
+    },
+    "C": {
+      "contract_checks": "PASS",
+      "checks": 55,
+      "negative_controls": 46,
+      "cpu_backward_smokes": 2,
+      "real_pilot": "GATE_D_HOLD",
+      "real_optimizer_updates": 0,
+      "synthetic_optimizer_updates": 0
+    },
+    "D": {
+      "local_package": "PASS_ON_VERIFIED_BUILD",
+      "remote": "See storage receipt",
+      "research_release": "HOLD"
+    }
+  }
+}

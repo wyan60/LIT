@@ -1,0 +1,3 @@
+mode,device,optimizer_steps,forwards,backwards,active_modalities,loss,gradient_norm,seconds,initialization_sha256
+staged,cpu,0,1,1,1,0.14109081029891968,2.5515904426574707,0.120108,bec3ce620e47a10eba489a6c5393a97e223edad24782e4a3e2626427f0626a7d
+simultaneous,cpu,0,1,1,3,0.15274885296821594,3.070509195327759,0.052577,bec3ce620e47a10eba489a6c5393a97e223edad24782e4a3e2626427f0626a7d

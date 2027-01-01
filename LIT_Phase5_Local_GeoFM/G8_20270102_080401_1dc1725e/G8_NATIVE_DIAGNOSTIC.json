@@ -1,0 +1,152 @@
+{
+  "g7_crash_stacks": [
+    {
+      "id": "G7-IPS-1",
+      "timestamp": "2027-01-01 23:34:59.00 +0900",
+      "sha256": "e9c7193f754738bde26bc828f09b38cc8675b031f3fa9b8677d5f14b03e4accb",
+      "cpu_arch": "ARM-64",
+      "translated": false,
+      "signal": "SIGABRT",
+      "installed_image_uuid_match": true,
+      "frames": [
+        {
+          "stack_index": 10,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::setHwCap()",
+          "symbol_offset": 584
+        },
+        {
+          "stack_index": 11,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::CpuInfoMac()",
+          "symbol_offset": 172
+        },
+        {
+          "stack_index": 12,
+          "symbol": "Xbyak_aarch64::util::Cpu::Cpu()",
+          "symbol_offset": 36
+        },
+        {
+          "stack_index": 13,
+          "symbol": "dnnl::impl::cpu::platform::get_per_core_cache_size(int)",
+          "symbol_offset": 820
+        },
+        {
+          "stack_index": 14,
+          "symbol": "_GLOBAL__sub_I_jit_sve_conv_kernel.cpp",
+          "symbol_offset": 140
+        }
+      ]
+    },
+    {
+      "id": "G7-IPS-2",
+      "timestamp": "2027-01-01 23:35:05.00 +0900",
+      "sha256": "8faffe13f59a94e9c0aef357bf7d94000854c700effe5a95fd61851576dd1f6c",
+      "cpu_arch": "ARM-64",
+      "translated": false,
+      "signal": "SIGABRT",
+      "installed_image_uuid_match": true,
+      "frames": [
+        {
+          "stack_index": 10,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::setHwCap()",
+          "symbol_offset": 584
+        },
+        {
+          "stack_index": 11,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::CpuInfoMac()",
+          "symbol_offset": 172
+        },
+        {
+          "stack_index": 12,
+          "symbol": "Xbyak_aarch64::util::Cpu::Cpu()",
+          "symbol_offset": 36
+        },
+        {
+          "stack_index": 13,
+          "symbol": "dnnl::impl::cpu::platform::get_per_core_cache_size(int)",
+          "symbol_offset": 820
+        },
+        {
+          "stack_index": 14,
+          "symbol": "_GLOBAL__sub_I_jit_sve_conv_kernel.cpp",
+          "symbol_offset": 140
+        }
+      ]
+    },
+    {
+      "id": "G7-IPS-3",
+      "timestamp": "2027-01-01 23:35:49.00 +0900",
+      "sha256": "adfdd529aabdf3b9320ba91f90f920d0e973a78378ebee1ad3f14659d99246c8",
+      "cpu_arch": "ARM-64",
+      "translated": false,
+      "signal": "SIGABRT",
+      "installed_image_uuid_match": true,
+      "frames": [
+        {
+          "stack_index": 14,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::setHwCap()",
+          "symbol_offset": 584
+        },
+        {
+          "stack_index": 15,
+          "symbol": "Xbyak_aarch64::util::CpuInfoMac::CpuInfoMac()",
+          "symbol_offset": 172
+        },
+        {
+          "stack_index": 16,
+          "symbol": "Xbyak_aarch64::util::Cpu::Cpu()",
+          "symbol_offset": 36
+        },
+        {
+          "stack_index": 17,
+          "symbol": "dnnl::impl::cpu::platform::get_per_core_cache_size(int)",
+          "symbol_offset": 820
+        },
+        {
+          "stack_index": 18,
+          "symbol": "_GLOBAL__sub_I_jit_sve_conv_kernel.cpp",
+          "symbol_offset": 140
+        }
+      ]
+    }
+  ],
+  "trace_scope": "Stack matches current libtorch_cpu by UUID, including CpuInfoMac::setHwCap and the oneDNN static initializer.",
+  "objdump_exit_code": 2,
+  "objdump_has_sysctlbyname": false,
+  "sysctl_observation": "Codex process denied access to several CPU capabilities/cache sysctls, as separately reported in SYSCTL_PROBES.csv. Matching stack and access results localize the failing path; the exact production trigger is not established.",
+  "cache_scope": "pip HTTP cached objects >=20MB; only PyTorch wheel tags and archive names read",
+  "cache_objects_examined": 2,
+  "torch_wheel_candidates": [
+    {
+      "wheel_metadata": "torch-2.16.0.dist-info/WHEEL",
+      "tags": [
+        "cp311-cp311-macosx_14_0_arm64"
+      ],
+      "bytes": 124981416
+    }
+  ],
+  "commands": [
+    {
+      "id": "dwarfdump_uuid",
+      "argv": [
+        "/usr/bin/dwarfdump",
+        "--uuid",
+        "<HOME>/miniforge3/envs/lit_p5_mps/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+      ],
+      "timeout_seconds": 10
+    },
+    {
+      "id": "targeted_native_symbols",
+      "argv": [
+        "/usr/bin/xcrun",
+        "llvm-objdump",
+        "--macho",
+        "--dis-symname",
+        "__ZN13Xbyak_aarch644util10CpuInfoMac8setHwCapEv",
+        "<HOME>/miniforge3/envs/lit_p5_mps/lib/python3.11/site-packages/torch/lib/libtorch_cpu.dylib"
+      ],
+      "timeout_seconds": 10
+    }
+  ],
+  "start_jst": "2027-01-02T08:08:36.249+09:00",
+  "seconds": 0.0993
+}

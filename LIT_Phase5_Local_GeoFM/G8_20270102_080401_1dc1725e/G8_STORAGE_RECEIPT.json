@@ -1,0 +1,66 @@
+{
+  "run_id": "G8_20270102_080401_1dc1725e",
+  "local_package": {
+    "files_in_zip": 42,
+    "crc_and_member_sha256": "PASS",
+    "pdf": "3 pages rendered and visually inspected; text extracted",
+    "html": "3 embedded figures match original PNG SHA-256; browser rendering unverified after Quick Look returned 255"
+  },
+  "drive": {
+    "folder_title": "GeoAI Platform",
+    "folder_url": "https://drive.google.com/drive/folders/1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+    "status": "PASS_5_OF_5_PROVIDER_SHA256_AND_SIZE",
+    "files": [
+      {
+        "id": "13ZEuqYiUMAHpbpv1Iy7jxEU81mR2bXs3",
+        "url": "https://drive.google.com/file/d/13ZEuqYiUMAHpbpv1Iy7jxEU81mR2bXs3/view",
+        "local": "LIT-G8_20270102_080401_1dc1725e-v0.1.zip",
+        "bytes": 513941,
+        "sha256": "591511bb1ce8f56f99d2745d5fb11160fbf61cf7c07e297dbec2b38747b205f6",
+        "permissions": "owner-only",
+        "raw_reference_returned": true
+      },
+      {
+        "id": "1TJhmmFsubqGKB0WzlpRmRdU6KRIBnK6S",
+        "url": "https://drive.google.com/file/d/1TJhmmFsubqGKB0WzlpRmRdU6KRIBnK6S/view",
+        "local": "LIT-G8_20270102_080401_1dc1725e-v0.1.zip.sha256",
+        "bytes": 107,
+        "sha256": "e4dcf0730c3e18c8d0bf151b3619ef07e4ad2ecb15a37057748460c225db3901",
+        "permissions": "owner-only",
+        "raw_reference_returned": true
+      },
+      {
+        "id": "1lzbBjeqeP6uj6Jya9i9tzogYe-_EPmR6",
+        "url": "https://drive.google.com/file/d/1lzbBjeqeP6uj6Jya9i9tzogYe-_EPmR6/view",
+        "local": "G8_REPORT_JA.pdf",
+        "bytes": 272794,
+        "sha256": "ba43901f54ce980e194f0e56e7d46fd1e690657e140cb26682ab01678f4d50e0",
+        "permissions": "owner-only",
+        "raw_reference_returned": true
+      },
+      {
+        "id": "1pw79pDKjiNW5OELNcU8VKLLk4V_maePJ",
+        "url": "https://drive.google.com/file/d/1pw79pDKjiNW5OELNcU8VKLLk4V_maePJ/view",
+        "local": "G8_REPORT_JA.html",
+        "bytes": 139110,
+        "sha256": "ff5e7c1ca0aad1e87edd37990b73a0dcbc71bf1276bc0504f8d69ba5f29b0725",
+        "permissions": "owner-only",
+        "raw_reference_returned": true
+      },
+      {
+        "id": "1o7B7kl6t_eBGOqcORykuTWUI2x2iu2sw",
+        "url": "https://drive.google.com/file/d/1o7B7kl6t_eBGOqcORykuTWUI2x2iu2sw/view",
+        "local": "G8_RUN_MANIFEST.json",
+        "bytes": 15068,
+        "sha256": "d1ccaf7f15acd345acff0811d81f2690e9eb4aa630e685a612d59778ea03f49f",
+        "permissions": "owner-only",
+        "raw_reference_returned": true
+      }
+    ]
+  },
+  "archive_scope": "Source-safe report, code and redacted evidence only. Local restricted logs were not uploaded.",
+  "scientific_admission": "HOLD",
+  "mps": "HOLD",
+  "real_optimizer_updates": 0,
+  "synthetic_optimizer_updates": 0
+}

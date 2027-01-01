@@ -1,0 +1,24 @@
+{
+  "ips": [],
+  "prior_local_logs": [
+    {
+      "name": "G7-3.log",
+      "bytes": 1729,
+      "sha256": "5c234ccaed614ce3cdf6c6be1631e4a50db997872277b28b7405f9bbba49dbdd",
+      "numpy_abi_warning": true
+    },
+    {
+      "name": "G7-4.log",
+      "bytes": 1729,
+      "sha256": "5c234ccaed614ce3cdf6c6be1631e4a50db997872277b28b7405f9bbba49dbdd",
+      "numpy_abi_warning": true
+    },
+    {
+      "name": "torch_alternative.log",
+      "bytes": 1673,
+      "sha256": "faf7cfddb0ce22c37b468405318e602073fedc34052605971652249e2a07108a",
+      "numpy_abi_warning": true
+    }
+  ],
+  "full_crash_logs": "Read-only system reports; selected symbols only in archive."
+}
