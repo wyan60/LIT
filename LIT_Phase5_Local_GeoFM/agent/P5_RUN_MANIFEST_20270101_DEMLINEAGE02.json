@@ -1,0 +1,45 @@
+{
+  "run_id": "P5-01-RUN-20270101-DEMLINEAGE01-02",
+  "date": "2027-01-01",
+  "steps": [
+    "DEM5A official source and C11 code audit",
+    "Physical13 downstream classification leakage screen"
+  ],
+  "code_github_sha": {
+    "C11_DEM_build.py": "14c3f83d89db540500737ec62edd09cfb40820c9",
+    "C11_DEM5A_Buffer1000m_audit.json": "c8645792449c9cf70826dae05b3776abb9ef7b83",
+    "20261209_T4_terrain_dataset_design_and_audit.md": "d12d2250e5e14460391930d237be29b959a6312b",
+    "20261209_T4b_terrain_final_registration.md": "00b092f25c89d34fd98e41a6cba78f4d25c18f42"
+  },
+  "source_provider": "GSI",
+  "source_product": "FGD_DEM5A",
+  "source_archive_file_date": "2025-06-20",
+  "measurement_date": "UNKNOWN",
+  "original_source_zip_independent_sha": "NOT_MEASURED",
+  "source_zip_count_prior_audit": 2,
+  "mesh_count_prior_audit": 200,
+  "input_raster_crs": "EPSG:6668",
+  "target_raster_crs": "EPSG:32654",
+  "raster_processing": "5m bilinear 1000m buffer",
+  "downstream_physical13": "13 physical terrain channels extracted from 90% condition T1b 32-band per C11 design note",
+  "downstream_code": "NOT_RETRIEVED",
+  "forbidden_T0_candidates": [
+    "C11 T4 landuse-compositional and class-derived variables",
+    "2017 AE representations",
+    "Global GeoFM pretrained weights and embeddings"
+  ],
+  "status": "CODE_REPORT_READBACK_PASS_SCIENCE_TRAIN_HOLD",
+  "source_rights": "HOLD",
+  "training_run": false,
+  "outputs_git_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-02_DEM5A_C11_LINEAGE_FINDINGS_v0.1.csv": "5db8885193da6700acfaded681173480cecce13a",
+    "LIT_Phase5_Local_GeoFM/P5-02_DEM5A_C11_LINEAGE_REPORT_v0.1.md": "96c56e525ccf872caf845b95da132865299f4452",
+    "LIT_Phase5_Local_GeoFM/P5-02_DEM5A_C11_LINEAGE_REPORT_v0.1.html": "7a3551a131dcd3e7ff9679f7ceff78682a2ad400",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_DEM5A_TIME_PROVENANCE_v0.1.svg": "c9a3248dbe97d2b91b6c366349e37345ca27b661",
+    "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_T0_LINEAGE_GATE_v0.1.csv": "11b4b19a8d993f7ed24ae437d08685390c19b77f",
+    "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_T0_LINEAGE_ADDENDUM_v0.1.md": "211e31f94d444cd029b03d6cc77f625e42cdeaf5"
+  },
+  "drive_artifact_formal_save": "NOT_DONE",
+  "mac_browser_GUI": "NOT_TESTED",
+  "phase3_phase4_modified": false
+}
