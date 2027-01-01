@@ -1,0 +1,58 @@
+# G7 Overnight Agent Handoff | 独立Local GeoFM 初回実入力と学習準備
+2027-01-01 JST | Authoritative user instruction for **one session of unattended, bounded execution**.
+Parent: https://github.com/wyan60/LIT/issues/80
+Research baseline: https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md
+
+## 0. Mission and execution authorization
+研究責任者の今夜の依頼：G7-1自然系、G7-2建物・農地筆、G7-3文字資料の入力準備、G7-4（安全条件を満たす範囲で）Transformer初期比較まで、**途中の人間の「次へ」「はい」を要求せず連続実行**。これは許容範囲内の技術作業の自律的実行を委任するものであり、**未解決の原資料利用権、科学的採用、公開権限または重大な研究方針変更まで一括承認するものではない**。許容された工程は独立して進め、止める必要がある工程のみ明記し、次の安全工程に進めるなら進む。研究責任者の睡眠中に不要な質問を発しない。Agentの実行開始時刻、runner/job識別子、コマンド、終了状態を実証ログに残す。Issue作成だけで実行開始と宣言しない。
+
+## 1. Strict research invariant
+1. 目標：特定地域の地理・社会・歴史資料に基づき、**事前AE・Global GeoFMに依存しない10mアンカー64D Transformer Local GeoFM**の学習入力と技術実験を整える。Tensorの配列順序は意味のない順序; 座標・空間支持・時間の位置関係は学習対象。自然系→複合系→文字系の段階投入は因果順序ではない。
+2. **禁止入力・教師**：AlphaEarthおよび既存AE embeddings/PCA/分類、Global GeoFM weights、H27 **土地利用ラベル**、C11/C12のAE抽出標本（例68,613行）、KC/Regional Ontology、人口2020を教師・擬似ラベル・埋込み・モデル重み・損失としない。事後の独立評価は別プロセス。
+3. C11/C12とPhase2の検証済み原本・台帳を再利用。原資料・ラスタ・ベクトル・既存GEE Asset・凍結Phase3/4は変更・上書き・削除禁止。G4 Mac 24/24 SHA PASS, G5 6/6 rasters/92bands/12/12 vectors+schema PASSを再実施しない（依存変更/破損兆候がある時のみ局所差分照合）。
+4. 地理的な点・線・面・地域文章を**10m点の観測事実に偽装しない**。元のnative解像度・support polygon・観測時点/製品時点/参照時点・欠損・権利をトークン来歴に残す。2015建物、2017 S2、2021公開/2020調製筆、2025年度PLATEAU、2016/17 LST、年代不明DEMなどを同一時点の事実とみなさない。
+
+## 2. Startup: only targeted preflight
+- GitHub `wyan60/LIT/LIT_Master_Catalog/README.md` と `MANAGEMENT_POLICY.md` を初回一度だけ回読。該当 DATASET/ASSET/LOCATION/AUDIT行を選択照合。既存「P5-04 G6-D C11-C12 evidence reuse」及びC11原記録を参照。ディレクトリ全件走査・同じ資料の重複監査をしない。
+- Working env Mac `lit_p5_mps`, M5 32 GB. Use local existing `~/LIT_Environment_Backup/ENV-07c2_20261217_201812_4gFHjO/rasters` and `~/LIT_Environment_Backup/ENV-07d2_20261217_210910_CVNCUo/geoparquet` (source location from G4/G5 accepted). Readonly inputs. Additional source location/rights only via catalog.
+- Before any significant run, write `RUN_CONFIG.json` (source IDs+SHA from existing G4 manifests, code Git commit, fold IDs, seed, CPU/GPU device, batch, learning plan, rights status), fixed `RUN_ID` and new isolated output dir `~/LIT_Phase5_G7_Runs/G7_YYYYMMDD_HHMMSS_<id>`. `Downloads` temporary only. No source duplicative private/GEE export.
+- Source manifest fingerprints and folds must match between curriculum-vs-simultaneous branches; training-only standardization and no global attention/token pooling leakage across held-out geography.
+
+## 3. G7-1 | natural inputs (autonomous technical scope)
+- Physical13 (13) verified 10m EPSG:32654, 431×402, x0=354260 y0=3919300, 10m shared anchor. Use exact existing masks, nonfinite/NoData exclusion. For ENV copy and P5-03 separately exported TIFF, **different file hashes**; do not claim pixel-identical without an explicit need. Pick a single verified source, document which.
+- C11 `C11_Spectral2017_Final10m`: take original observation B2 B3 B4 B5 B6 B7 B8 B8A B11 B12 only; **exclude PC1–PC3** from independent inputs. 4 native10m and 6 native20m channels retain native support/resampling metadata. L1C TOA, 2017 seasonal balance and quality masks from C11 report. No reconstitution of original 2015 truth.
+- `C11_LST2016_2017_Final100m`: only pre-existing `LST_Summer_Relative` and `LST_Winter_Relative` initial candidate, 100m spatial support, optional separate group. Avoid 10m overspecification; C11 LST science limitations apply.
+- Produce `G7_NATURAL_INPUT_CONTRACT.json`, sparse/numpy tensor/array with IDs and masks in restricted local storage, `SOURCE_SUPPORT_AND_EPOCH.csv`, minimal field profile and aggregated counts. Do not publish sensitive raw cell data. **Until science/rights gate, artifacts are engineering candidates, not admitted real multimodal training data.**
+
+## 4. G7-2 | composite object tokens (autonomous engineering scope)
+- **ONE building group**. Source existing C11 H27 2015 building geometry and C03 Fujisawa PLATEAU roof-edge polygons (NOT two independent observations/teachers). Avoid counting duplicated buildings twice; use original source ID and overlap-provisional markers; do not heuristically merge unmatched buildings as definitive real entities. PLATEAU only Fujisawa partial coverage, and 2025 edition is not source survey year. Both commonly derive from municipal base survey system. C11/C12 2026-12-12 lineage correction is canonical.
+- Candidate attributes **polygon shape, `height_m`, `floors_ag`, `usage`**, not invented. C03 original extraction reported 17,007/17,142 measured height from CityGML `bldg:measuredHeight`, 12,472 floors, 17,142 usage codes. Height is observed in stored processed source, **not yet scientifically approved**. Do not invent missing floors; categorical usage code retained without implicit land-use label training; build ablation capability for inclusion/exclusion if needed. Roof edge != strict ground footprint. Check only targeted fields/source semantics and overlaps already unverified, not all old ITEM columns.
+- Agricultural field parcels: `C11_Fude2021_4cities_ROI`, **geometry only** for learned features; publication and edit-year as provenance metadata; not farm type codes/labels; not a 2015 snapshot.
+- Use explicit object-level or area-weighted set support to associate polygon tokens with 10m cell anchors; include neighboring context with bounded radius and reversible provenance. Missing data/uncovered area ≠ building absence. For derived Morphology24 use a **non-independent baseline/ablation** or leave out where equivalent object features are present; never double-input as novel independent evidence.
+- Produce `G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json`, spatial intersection/overlap and missingness QA, small unrestricted schematic figures; only restricted local geometry if source rights uncertain. Do not create external public copies of private polygons.
+
+## 5. G7-3 | text and time/space-support tokens (autonomous safe preparation)
+- Reuse P5-01 corpus registers, not new scraping/re-OCR. Private historic survey TXT 1748 point-linked rows and XLS 1661 (different counts; cannot silently reconcile); assigned 2006-06-30 date **not observed timestamp**. Lexical 49 terms /16 series denominator unknown. Y06 2015 two dated events with 12 assertions, region/route support and web publication unknown.
+- Create `G7_TEXT_SUPPORT_CONTRACT.json` with safe source IDs, token types, source class, geographic support type (POINT/AREA/ROUTE/REGION/UNKNOWN), valid-time UNKNOWN or event date, rights flags, uncertainty/missingness. **No interpolation of area/route statements to individual exact 10m cells.** Do not upload student IDs, coordinates, original private text or report content.
+- Do not use pretrained global GeoFM or KC concept ontology as input. Whether text language model embeddings from a general external pretrained language model are acceptable is a distinct architecture/rights decision; **do not choose one silently**. Only use approved original text processing/encoder; otherwise stop at deterministic text-token architecture and protected placeholder tests (mark SIMULATED), no fake "real text model".
+
+## 6. G7-4 | bounded model experiments and scientific gate
+- Reuse P5-02 three-modality Transformer contract and P5-03 64D baseline, but note **17 T0-only real models with 2720 updates did NOT beat within-patch no-learning baseline**. Do not claim better regional embeddings just from lower training loss. Avoid inventing target labels.
+- Until any new source's scientific/rights admission is approved, run **only architecture/synthetic fixture and already-allowed source-specific T0 diagnostics** (if computation needed), not real restricted combined training. No user queries tonight: label `GATE_HOLD_NEEDS_DIRECTOR_APPROVAL`, document exact source/decision and proceed to non-restricted tests/report.
+- If all new sources explicitly have pre-existing written scientific and license admission, with file/record links validated, authorize a **small G7-4 pilot**: equal input sources/folds/seed/memory for one staged curriculum and one simultaneous model; 64D first, fixed compute budget and spatially heldout geographic blocks with purge 32 cells; no heldout statistics or regional text pooled into train; save private checkpoints only in approved restricted persistent storage, with SHA. If any criterion absent, skip pilot and report blocked.
+- Important evaluation: within-heldout patch visible mean baseline AND **blind held-out region** separately; landscape geometry / spatial coherence / relation across natural, object and text tokens; meaningful differences only; explicit negative result. Do not run costly seed sweep 128D/global experiment tonight.
+
+## 7. Technical gates and continuation
+Gate A after G7-1: source count, raster support/time, masks/no leakage PASS/FAIL. FAIL -> isolate failing source, continue eligible unrelated work.
+Gate B after G7-2: building/parcel source identity & overlap and provenance; no double counting, no invalid shapely geometry used as area. FAIL -> HOLD composite, continue G7-3 safe prep.
+Gate C after G7-3: text rights & spatial/temporal support, allowed encoder. Missing -> architecture only; not a false pass.
+Gate D before G7-4: explicit written scientific+rights admission to *this purpose* for each input; distinct from G4/G5 technical PASS. HOLD => **do not train multimodal model**. Preparing trainer code, source-neutral tests, fold protocol and QA is permitted without running restricted real source.
+No destructive changes, no unapproved rights/publication, no irreversible release, no autonomous source substitution. Stop work and log if confidential source would be exposed or source purpose uncertain.
+
+## 8. Mandatory deliverables, evidence, and human-facing summary
+For each gate, preserve run ID, timestamps, OS/Python/PyTorch/GDAL/rasterio/pyarrow and MPS config, exact CLI/code, run configuration hash, input manifest pointers and existing SHA, source+fold mask fingerprints, actual computed output bytes/SHA, QA JSON/CSV and negative tests, interpretable plots from **actual** data (clearly mark mock/fixture plots), acceptance status and limitations. Save `G7_RUN_MANIFEST.json`, `G7_GATE_A_B_C_D.json`, `G7_RUNTIME_METRICS.csv`, `G7_UNRESOLVED_DECISIONS.csv`, complete source-safe HTML with embedded relevant figures and linked local scientific originals, rendered PDF, Markdown, PNG/SVG figure sources, scripts, and self-contained source-safe ZIP + SHA256SUMS.
+GitHub: `wyan60/LIT/LIT_Phase5_Local_GeoFM/G7...` and Master Catalog ASSET/LOCATION/AUDIT append. Drive: project's existing appropriate nonpublic archive location; public source-safe artifacts only; never push original proprietary/private data, exact sensitive coordinates or checkpoints to public GitHub. Verify readback and manifest. No empty fake PASS; `NOT_RUN`/ `HOLD` are legitimate.
+Final overnight summary in Japanese: completion table G7-1/2/3/4, precise executed vs prepared vs held, counts and actual timing, learned scientific result (positive/negative), source rights/time decisions outstanding, paths and stable links. Prefer substantive results, not progress chatter.
+
+## 9. Explicit stopping rule
+Once all independent technical tasks are done or all remaining tasks require unapproved science/source rights, **stop and leave complete evidence**. Do not loop, perform repeated audits, invent results, ask repeated user questions or promise background execution without a real autonomous runner. This instruction file is for an Agent which the researcher must actually launch; creation of this runbook alone does not start one.
