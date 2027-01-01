@@ -1016,3 +1016,8 @@ Phase1技術総括・図版入り完全記録、Phase2技術報告I〜V、Phase3
 - [工程別HTML・ZIP台帳（330件）](LIT_Master_Catalog/Phase1_Phase4_Report_Archive_20270101/REPORT_REGISTER.csv)
 - [ChatGPT上の閲覧用統合トップ](https://chatgpt.com/space/page_969ca80b38808191876d75c4d668543f)
 - Phase1図版入りDrive原本: `LIT-P1-07_Phase1_Illustrated_Record_v01.html`、実画像12点のdata URI内包確認。Phase2 Report III相対画像4点など、図版参照が異なるものは区別。ZIP内HTML未検査項目は公開リンクを直接HTML閲覧と誤認しない。
+
+## 2027-01-01 G5 v1.0正式研究版受入・Phase1〜4保存と整理方針
+研究責任者は、統合トップのアイキャッチ5点およびLIT-AE/ES/LI、Knowledge Dashboard、Knowledge AgentのMac実機表示を確認し、G5 v1.0 Private研究版を**USER_ACCEPTED / PASS**とした。保存実体：161,841,428 bytes、SHA256 `e539ec86f9a795c213989bce92722e14b874594c0be20f1c708d52692ed58580`、Drive分割5件再取得一致PASS。ファイル名の `FORMAL_CANDIDATE` は履歴上保持する。G4原本の非キャッシュ全件SHA照合は別件FOLLOWUP_HOLD。
+研究責任者は最終G5フォルダを今後の基準版とし、Phase1〜4が含まれる見込みを示したが、**全原本・中間成果のバイト包含は未照合（INCLUSION_UNVERIFIED）**。Phase1の旧・中間フォルダ整理は後日別工程。削除・移動・上書きは現時点で実施しない。原図・工程HTML・研究過程を保持し、Master Catalogを唯一の横断インデックスとして維持する。Technical Report Portal v0.3は研究責任者受入済み、330件全件図版独立検証ではない。
+詳細： [G5正式研究版受入・旧資産整理決定記録](Phase4_G5_20270101/ACCEPTANCE_AND_ARCHIVE_DECISIONS_20270101.md) ／ [G5技術検証](Phase4_G5_20270101/STATUS_AND_ACCEPTANCE.md) ／ [Issue #76](https://github.com/wyan60/LIT/issues/76)。
