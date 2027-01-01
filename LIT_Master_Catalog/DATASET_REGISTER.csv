@@ -3,7 +3,7 @@ LIT-DATA-H27-001,LIT-ARC-C11-001,H27土地利用原資料,https://drive.google.c
 LIT-DATA-H27-002,LIT-ARC-C11-001,H27建物原資料,https://drive.google.com/drive/folders/1pcSd65njBv1yjGNZx2ZRHLjNX8TQmck8,folder_confirmed
 LIT-DATA-H27-003,LIT-ARC-C11-001,4市町統合土地利用ROI,https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/C11_H27_4cities_merge_audit.json,audit_only
 LIT-DATA-H27-004,LIT-ARC-C11-001,4市町統合建物ROI,https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/C11_H27_4cities_merge_audit.json,audit_only
-LIT-DATA-DEM-001,LIT-ARC-C11-001,DEM5A原資料,FG-GML-5339-00/01-DEM5A,source_identity_pending
+LIT-DATA-DEM-001,LIT-ARC-C11-001,DEM5A原資料,FG-GML-5339-00/01-DEM5A,GSI_FUNDAMENTAL_GEOSPATIAL_DATA_SOURCE_CONFIRMED_BY_RESEARCH_LEAD_VERSION_AND_OBSERVATION_DATE_HOLD
 LIT-DATA-DEM-002,LIT-ARC-C11-001,1000mバッファ統合DEM,https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/terrain/C11_DEM5A_Buffer1000m_audit.json,audit_only
 LIT-DATA-TER-001,LIT-ARC-C11-001,Physical13 10m,https://drive.google.com/open?id=1SJJS7j7TQnNtAQZiPIW_ip8dY0T894J-,listing_confirmed
 LIT-DATA-TER-002,LIT-ARC-C11-001,T4 ROIlimited 10m,https://drive.google.com/open?id=1xYlU76bNHKJ6svI9LLh5H8MEvrvEW_Wt,listing_confirmed
