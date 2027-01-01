@@ -1,0 +1,6 @@
+decision_id,subject,predicate,object,evidence_level,geometry_type,training_role,validation_status,limitations
+P5-Y06-GEO-01,柳谷,regional_identity_equivalent,歴史研究の谷戸6,RESEARCH_LEAD_CONFIRMED,REGIONAL_PLACE_ID,CONTEXT_LINK,APPROVED_IDENTITY,Not a polygon-byte match
+P5-Y06-GEO-02,谷戸01-08,defined_as,現地活動可能なコアエリア,RESEARCH_LEAD_CONFIRMED,OPERATIONAL_CORE_AREA,SPATIAL_SUPPORT_DEFINITION,APPROVED_SEMANTICS,Not a watershed catchment polygon
+P5-Y06-GEO-03,谷戸01-08,spatial_relation,流域より狭い区域,RESEARCH_LEAD_CONFIRMED,CORE_WITHIN_BROADER_WATERSHED,CONTEXT,APPROVED_CONCEPT,Exact area ratios and geometries not measured here
+P5-Y06-GEO-04,2014-2015柳谷の活動記録,pertains_to,谷戸6の地域文脈,REGIONAL_IDENTITY_CONFIRMED,REGIONAL_PLACE_SCOPE,REGIONAL_ACTIVITY_EVIDENCE,IDENTITY_LINK_ACCEPTED,Event footprint inside historical core not separately measured
+P5-Y06-GEO-05,2014-2015柳谷の活動記録,falls_within_exact_polygon,谷戸6活動コア区域,NOT_ESTABLISHED,POINT_OR_SITE_GEOMETRY_PENDING,PRECISE_SPATIAL_JOIN,HOLD_GEOMETRY,Do not infer individual activity coordinates from regional label
