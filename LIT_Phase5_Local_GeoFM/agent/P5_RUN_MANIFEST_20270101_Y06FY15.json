@@ -1,0 +1,30 @@
+{
+  "run_id": "P5-01-RUN-20270101-Y06FY15",
+  "date": "2027-01-01",
+  "sources": [
+    {
+      "url": "https://www.kanagawa-park.or.jp/information/pdf/h27/h-chigasaki.pdf",
+      "kind": "OFFICIAL_REPORT_LINK_ONLY",
+      "text": "NOT_READ_GARBLED_OR_FETCH_FAILED"
+    },
+    {
+      "url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/017/235/sesakutennkai27.pdf",
+      "kind": "MUNICIPAL_OFFICIAL_RETROSPECTIVE",
+      "text": "READ",
+      "published": "2016-03",
+      "event_time": "2014-2015"
+    }
+  ],
+  "new_rows": 6,
+  "source_time_distinguished": true,
+  "accepted_train": 0,
+  "original_sha": "NOT_CHECKED",
+  "outputs": {
+    "P5-01_Y06_FY2015_EVIDENCE_CANDIDATES_v0.1.csv": "338f9d42e1378802183160ecff13843d1d006905",
+    "P5-01_Y06_FY2015_SOURCE_AUDIT_v0.1.md": "78cc09360e444801288f05130c7623f6a5b33bb7",
+    "P5-01_Y06_FY2015_SOURCE_AUDIT_v0.1.html": "5209ff4a730e396804acec6426e5856bce507edf",
+    "figures/P5-01_Y06_FY2015_SOURCE_CHAIN_v0.1.svg": "5e53dffac40cf3a596fff38c4d7ed800b06b66ea"
+  },
+  "drive_save": "HOLD",
+  "phase3_4_modified": false
+}
