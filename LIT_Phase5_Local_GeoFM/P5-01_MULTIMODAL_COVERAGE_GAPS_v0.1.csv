@@ -1,0 +1,8 @@
+"layer","availability","limit","decision"
+"historic_geo","8 polygons and 1661 historical points","Original GIS registered; CRS ETID and H12 polygons unresolved","HOLD"
+"historic_text","49 selected terms; 8 themes x 2 fields x 8 valleys =128 profiles","Original token denominator / source volume per valley unverified","HOLD"
+"2015 landuse","All eight candidate polygons analyzed in prior H27 study","Source class labels must not leak self-discovered classes","HOLD"
+"2017 AE","Available for all eight in prior report","Posthoc only; never weight teacher or trained input","EXCLUDE_TRAIN"
+"2015 events Y06","Two official detailed events documented","Regional identity accepted; exact core footprint unknown","REGIONAL_CONTEXT_ONLY"
+"other seven event sources","No independently confirmed year-2015 public event sources in current candidate index","Missing discovery is not zero real activity","SEARCH_PENDING"
+"Y08 spatial coverage","40.94 percent common grid support","Do not generalize to entire valley","HOLD_FULL_AREA"
