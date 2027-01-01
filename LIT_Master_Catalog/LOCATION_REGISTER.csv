@@ -1152,3 +1152,4 @@ LIT-P5-DEM-SOURCE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_
 LIT-P5-DEMLINEAGE02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_DEM5A_C11_LINEAGE_REPORT_v0.1.html,public_source_lineage_illustrated_html,GitHub_blob_readback_PASS
 LIT-P5-COREMASK01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_EIGHT_YATO_CORE_COVERAGE_REPORT_v0.1.html,aggregates_only_illustrated_report,GitHub_blob_readback_PASS
 LIT-P5-PHYS13CODE01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_NUMERIC_REPLAY_v0.1.html,public_illustrated_technical_report,GitHub_blob_readback_PASS
+LIT-P5-T0MASK02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_T0_COMMON_MASK_TECHNICAL_REPORT_v0.1.html,public_illustrated_verification,GitHub_blob_readback_PASS
