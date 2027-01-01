@@ -1,0 +1,30 @@
+{
+  "run_id": "P5-01-RUN-20270101-EIGHTLEX02",
+  "date": "2027-01-01",
+  "status": "REUSED_PRIOR_LEXICAL_REPORT_SCREENED_SCIENCE_HOLD",
+  "source": "LIT-KC-RO-001-E01-E03",
+  "source_drive_id": "1xW0lrVbNPIa1wB7DqPYIyX6TJPRVkLnu",
+  "retrieval": "Drive HTML text of section 2 and 3 read; no original restricted ZIP byte scan",
+  "valleys_screened": 8,
+  "denominator_audit_findings": 13,
+  "raw_docs_per_valley": "UNMEASURED",
+  "raw_tokens_per_valley": "UNMEASURED",
+  "lexical_profiles": 128,
+  "prior_selected_term_records": 784,
+  "prior_duplicates": 55,
+  "prior_dedup_max_sensitivity_per_1000": 11.5,
+  "official_year2015_events_known_Y06": 2,
+  "other_valleys_event_counts": "NOT_LOCATED_NOT_ZERO",
+  "science_training_accepted": 0,
+  "original_source_byte_SHA_this_run": false,
+  "git_readback_blobs": {
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_TEXT_READINESS_v0.2.csv": "12070ef0eb5f89f0399085fec1bb9f1042b238e4",
+    "LIT_Phase5_Local_GeoFM/P5-01_LEXICAL_DENOMINATOR_AND_BIAS_AUDIT_v0.1.csv": "a8185c0c8cba1976a89a84b9aca2ff0d00b78b4f",
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_LEXICAL_AUDIT_v0.1.md": "679958b38429b543637b907e334aee0a1fdecd70",
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_LEXICAL_AUDIT_v0.1.html": "1ec7e8a101bf04df8f0e2b7e79aa8a5591755cd2",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_EIGHT_VALLEY_LEXICAL_DENOMINATOR_v0.1.svg": "2cdb6263128d5ab27be73a13cb0e5ce091137e69"
+  },
+  "drive_formal_save": "NOT_DONE",
+  "browser_visual_check": "NOT_DONE",
+  "phase3_phase4_modified": false
+}
