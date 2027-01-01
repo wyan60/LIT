@@ -1257,3 +1257,7 @@ LIT-P5-04-G6-AGENT-INTAKE-GATE-001,GitHub,https://github.com/wyan60/LIT/blob/mai
 LIT-P5-04-G6-AGENT-INTAKE-GATE-001,GoogleDrive,https://drive.google.com/file/d/1hkaKuvMBL7dgFCMStM0Zy0SgX3vPfV0-/view,illustrated_admission_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G6-AGENT-INTAKE-GATE-001,GoogleDrive,https://drive.google.com/file/d/1vB3x3SULjVu4HMseVSV-wM3CYmHGUqux/view,standalone_figure_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-04-G6-AGENT-INTAKE-GATE-001,GoogleDrive,https://drive.google.com/file/d/1MDsnO9i61ePDeoHOLC7opuD1xuKoj9Px/view,code_11source_CSV_7QA_FIG_SHA_ZIP,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G6B-FIELD-ADMISSION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6B_FIELD_LEVEL_AGENT_INTAKE_20270101.md,field_level_agent_intake_code_contract,GITHUB_READBACK_REQUIRED
+LIT-P5-04-G6B-FIELD-ADMISSION-001,GoogleDrive,https://drive.google.com/file/d/1tIZ01KjDXgvypGRTtX9SEcfZP6CSULX6/view,figure_report_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G6B-FIELD-ADMISSION-001,GoogleDrive,https://drive.google.com/file/d/1UDUr7A18TayKAEuKkajsnfK3qRmL5ZH7/view,embedded_figure_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-04-G6B-FIELD-ADMISSION-001,GoogleDrive,https://drive.google.com/file/d/1cUvzQIQ1y-qYpsTT4cboL7nCFKdL-BEV/view,script_qa_figure_report_sha_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
