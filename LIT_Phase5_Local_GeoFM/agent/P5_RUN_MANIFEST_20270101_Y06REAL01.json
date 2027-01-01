@@ -1,0 +1,24 @@
+{
+  "run_id": "P5-01-RUN-20270101-Y06REAL01",
+  "date": "2027-01-01",
+  "prior_run": "P5-01-RUN-20270101-Y06PLAN01",
+  "status": "DIFFERENTIAL_AUDIT_DONE_SCIENCE_HOLD",
+  "new_claims": 10,
+  "source_urls": [
+    "https://www.pref.kanagawa.jp/documents/25614/791627.pdf",
+    "https://www.kanagawa-park.or.jp/information/pdf/h28/h-chigasaki.pdf",
+    "https://expydoc.com/doc/7927280/"
+  ],
+  "pdf_text_read": true,
+  "pdf_screenshot": "ATTEMPTED_FAILED",
+  "original_pdf_sha": "UNVERIFIED",
+  "formal_training_acceptance": 0,
+  "git_readback": {
+    "P5-01_Y06_2014_2016_ACTUAL_CLAIMS_v0.1.csv": "c48e6de4b365e0c4306a6a9de5c21f37a8b8a427",
+    "P5-01_Y06_2014_2016_SCREENING_v0.1.md": "e85d9aaba9cc13167b2ad08278cf9a85841d290a",
+    "P5-01_Y06_2014_2016_SCREENING_v0.1.html": "b644c6db1fc342a60f7355a412a9acd8729a376a",
+    "figures/P5-01_Y06_2014_2016_TIMELINE_v0.1.svg": "50ad80ebb3a990f2ef9851d28f1a692fbb2b69ed"
+  },
+  "drive_save": "HOLD_NOT_DONE",
+  "phase3_phase4_unchanged": true
+}
