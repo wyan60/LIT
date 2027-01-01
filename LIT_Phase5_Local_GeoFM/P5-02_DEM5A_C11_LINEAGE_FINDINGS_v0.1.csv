@@ -1,0 +1,19 @@
+item,source,status,value,interpretation,limitation
+PROVIDER,research_lead,CONFIRMED,GSI_FGD_DEM5A,国土地理院基盤地図情報数値標高モデル,not acquisition proof
+INPUT_FILE_PATTERN,C11_DEM_build.py,CODE_READ,FG-GML-*-DEM5A-20250620*.zip,2025-06-20 is selected filename date,not point measurement epoch
+UNIQUE_ARCHIVES,C11_DEM5A_Buffer1000m_audit.json,DERIVED_AUDIT,2,unique source ZIP objects,source ZIP bytes not rehashed
+UNIQUE_MESHES,C11_DEM5A_Buffer1000m_audit.json,DERIVED_AUDIT,200,3rd-level grids used,not independent survey dates
+SOURCE_CRS,C11_DEM_build.py,DERIVED_CODE,EPSG:6668,JGD2024 current designation,original coordinate definition remains
+TARGET_CRS,C11_DEM_build.py,DERIVED_CODE,EPSG:32654,UTM_54N_projection,not measurement time
+GRID_RESOLUTION,C11_DEM_build.py,DERIVED_CODE,5_m,projected buffered DEM,Physical13 separately 10m
+RESAMPLING,C11_DEM_build.py,DERIVED_CODE,bilinear,DEM5A reprojected,interpolation not new observation
+TARGET_BUFFER,C11_DEM_build.py,DERIVED_CODE,1000_m,ROI expanded for neighborhood metrics,not watershed boundary
+NODATA,C11_DEM_build.py,DERIVED_CODE,-9999,source no-data also tracked,mask variations in Physical13
+SOURCE_DATE,C11_DEM5A_Buffer1000m_audit.json,DERIVED_AUDIT,2025-06-20,source filename/version date,actual laser measurement time UNKNOWN
+2006_HISTORIC_EPOCH,P5-01 temporal policy,SEPARATE,2006_approx,not automatically compatible with 2025 DEM,stability requires scientific review
+2015_REFERENCE_EPOCH,P5-01 temporal policy,SEPARATE,2015,not assert 2025 DEM is 2015 observation,change and validity need assessment
+DRIVE_5339_00_FOLDER,GoogleDrive,LOCATED,folder_1F9HaXCKTMyUbeuY9qY9tLtWeicaR_BWX,DEM5A historical folder exists,fetch gave no direct children
+DRIVE_5339_01_FOLDER,GoogleDrive,LOCATED,folder_1PR4OIkzhyYLrHx7wceGHbObS8wVV8uLb,DEM5A historical folder exists,fetch gave no direct children
+2024_KIBAN_LOG,GoogleDrive_kiban_20240508.log,OTHER_PROVENANCE,5339-03_20231113,not C11 source 5339-00_01,do not conflate
+2020_KIBAN_LOG,GoogleDrive_kiban_20200426.log,OTHER_REGION,5339-24_20161001,Tamapla provenance not C11,do not conflate
+DIRECT_TRAIN,Phase5_science_gate,HOLD,T0_Physical13,source materials adopted but eligibility unapproved,rights and measurement validity unresolved
