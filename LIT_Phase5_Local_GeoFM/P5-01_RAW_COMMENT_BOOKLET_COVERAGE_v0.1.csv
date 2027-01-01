@@ -1,0 +1,5 @@
+"booklet_type","record_count","distinct_student_id_tokens","distinct_comment_strings","comment_characters","distinct_coordinate_pairs_within_type","respondent_count","valley_assignment","status","C1","C2","C3","C4","C5","C6","C7"
+"A","534","30","520","13773","531","UNKNOWN_NOT_EQUIVALENT_TO_STUDENT_IDS","HOLD_UNJOINED","SOURCE_BYTES_AND_CP932_PARSE_PASS","B","B","B","A","A","U","U"
+"B","320","22","308","9508","318","UNKNOWN_NOT_EQUIVALENT_TO_STUDENT_IDS","HOLD_UNJOINED","SOURCE_BYTES_AND_CP932_PARSE_PASS","B","B","B","A","A","U","U"
+"C","471","36","455","13803","468","UNKNOWN_NOT_EQUIVALENT_TO_STUDENT_IDS","HOLD_UNJOINED","SOURCE_BYTES_AND_CP932_PARSE_PASS","B","B","B","A","A","U","U"
+"D","423","24","396","8400","422","UNKNOWN_NOT_EQUIVALENT_TO_STUDENT_IDS","HOLD_UNJOINED","SOURCE_BYTES_AND_CP932_PARSE_PASS","B","B","B","A","A","U","U"
