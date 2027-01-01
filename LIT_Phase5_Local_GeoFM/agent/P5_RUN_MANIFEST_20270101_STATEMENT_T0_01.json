@@ -1,0 +1,47 @@
+{
+  "run_id": "P5-01-RUN-20270101-STATEMENT-T0-01",
+  "date": "2027-01-01",
+  "parent_run": "P5-01-RUN-20270101-BATCHINPUT01",
+  "adoption": "ACCEPTED_RESEARCH_MATERIALS_NOT_ALL_DIRECT_TRAIN",
+  "statement_source_refs": 29,
+  "statement_refs_breakdown": {
+    "initial_index": 7,
+    "historical_claims": 10,
+    "official_y06_event_statements": 12
+  },
+  "statement_data_visibility": "IDENTIFIERS_ONLY_NONPERSONAL",
+  "statement_full_csv_upload": "BLOCKED_BY_CONNECTOR_SAFETY_CHECK",
+  "source": {
+    "asset_id": "LIT-DATA-TER-001",
+    "name": "C11_Terrain_Physical13_Final10m.tif",
+    "drive_file_id": "1SJJS7j7TQnNtAQZiPIW_ip8dY0T894J-",
+    "source_size_bytes": 8130922,
+    "sha256_measured": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+    "provider_sha_match": true,
+    "raster_crs": "EPSG:32654",
+    "resolution_m": 10,
+    "width_pixels": 431,
+    "height_pixels": 402,
+    "bands": 13,
+    "nodata": -9999,
+    "all_band_valid_cells": 163898,
+    "grid_cells": 173262,
+    "all_band_valid_pct": 94.6,
+    "different_masks_by_band": true
+  },
+  "scientific_train_acceptance": "HOLD",
+  "training_executed": false,
+  "dem_original_observation_date": "UNKNOWN",
+  "new_source_rights_status": "HOLD",
+  "source_privacy_breaches": 0,
+  "git_readback_blobs": {
+    "LIT_Phase5_Local_GeoFM/P5-01_STATEMENT_EPOCH_REF_ONLY_v0.1.csv": "15287a0be76b414ed2aa6c941e70d102d523fb4e",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_PHYSICAL13_BAND_AUDIT_v0.1.csv": "2563f99db683447b43ac7b6dd7d44b69d79b89e9",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_SOURCE_AND_STATEMENT_AUDIT_v0.1.md": "b46a22bff68851e1a9ca4bba8af763e1d58771dd",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_SOURCE_AND_STATEMENT_AUDIT_v0.1.html": "a15b6bfb84e44808e5bc7d421949a368062c16e3",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_T0_EPOCH_AND_VALID_MASK_v0.1.svg": "53639f6e19f9ecba4bcc66200098275ed32a6e59"
+  },
+  "drive_new_artifacts": "NOT_SAVED",
+  "mac_browser_gui": "NOT_TESTED",
+  "phase3_4_modified": false
+}
