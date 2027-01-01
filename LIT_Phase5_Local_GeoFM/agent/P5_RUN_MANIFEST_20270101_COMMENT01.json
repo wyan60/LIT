@@ -1,0 +1,42 @@
+{
+  "run_id": "P5-01-RUN-20270101-COMMENT01",
+  "date": "2027-01-01",
+  "source_file": "調査ポイントファイルwith-ID.txt",
+  "source_drive_id": "1pv2pJfW_1WiZkHpjMcBHLXOwg4C-2KVM",
+  "size_bytes": 305373,
+  "original_sha256_independent": "d956031e27e1d4fb187469709c78d7386e69b436638c465fcc095234cb7f5b07",
+  "encoding": "CP932",
+  "physical_lines": 2104,
+  "parsed_records": 1748,
+  "columns": 8,
+  "comment_records_nonempty": 1748,
+  "unique_comment_strings": 1653,
+  "comment_characters": 45484,
+  "distinct_student_id_tokens": 112,
+  "booklet_types": {
+    "A": 534,
+    "B": 320,
+    "C": 471,
+    "D": 423
+  },
+  "numeric_coordinate_rows": 1748,
+  "unique_coordinate_pairs": 1739,
+  "previous_point_XLS_rows": 1661,
+  "difference": 87,
+  "etid_crosswalk": "NOT_PERFORMED",
+  "respondent_count": "UNKNOWN",
+  "public_raw_comments": false,
+  "public_student_ids": false,
+  "public_coordinates": false,
+  "public_photo_urls": false,
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_RAW_COMMENT_BOOKLET_COVERAGE_v0.1.csv": "1175c21366dd679a1876828d39940f9ecac4b057",
+    "LIT_Phase5_Local_GeoFM/P5-01_RAW_COMMENT_DENOMINATOR_METRICS_v0.1.csv": "6ccb251d17d255a37d76c71b73fd43be1dd336f2",
+    "LIT_Phase5_Local_GeoFM/P5-01_RAW_COMMENT_SOURCE_AUDIT_v0.1.md": "d7aefd6c009345e63dbab3c2b5fba2dbe4de2dc4",
+    "LIT_Phase5_Local_GeoFM/P5-01_RAW_COMMENT_SOURCE_AUDIT_v0.1.html": "ae3294cfe5a7ccf12f775a26a3b44afc2e3e7325",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_RAW_COMMENT_COVERAGE_v0.1.svg": "bc28045687224500206020c13e816cdd3559de8c"
+  },
+  "train_approved": 0,
+  "drive_formal_output_save": "NOT_DONE",
+  "phase3_phase4_changed": false
+}
