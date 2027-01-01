@@ -1156,3 +1156,4 @@ LIT-P5-T0MASK02-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Lo
 LIT-P5-DEM-TIME-DECISION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_DIRECTOR_DEM5A_DEM5B_TEMPORAL_DECISION_v0.1.md,director_decision,GitHub_readback_required
 LIT-P5-BRANCHGATE01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_BRANCH_POLICY_TECHNICAL_REPORT_v0.1.html,public_self_contained_illustrated_html,GitHub_blob_readback_PASS
 LIT-P5-STATEMENTGATE01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_STATEMENT_GATE_TECHNICAL_REPORT_v0.1.html,public_safe_illustrated_report,GitHub_blob_readback_PASS
+LIT-P5-H14PRIMARY01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_H14_PRIMARY_SOURCE_SPLIT_REPORT_v0.1.html,public_safe_illustrated_H14_evidence_audit,GitHub_blob_readback_PASS
