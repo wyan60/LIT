@@ -44,25 +44,21 @@ class LocalGeoEncoder(nn.Module):
         # B,H,W,D; pad the edges with a validity mask (no fabricated observations).
         B,H,W,D = x.shape
         S=self.cfg.window
-        if shift:
-            x=torch.roll(x,(-shift,-shift),(1,2))
-        ph=(-H)%S; pw=(-W)%S
-        xp=nn.functional.pad(x.permute(0,3,1,2),(0,pw,0,ph)).permute(0,2,3,1)
+        # Shift the partition origin with non-cyclic padding to avoid
+        # information leakage from the opposite edge of the map.
+        ph=(-H-shift)%S; pw=(-W-shift)%S
+        xp=nn.functional.pad(x.permute(0,3,1,2),
+                             (shift,pw,shift,ph)).permute(0,2,3,1)
         hp,wp=xp.shape[1:3]
         valid=torch.ones((B,H,W),dtype=torch.bool,device=x.device)
-        if shift:
-            valid=torch.roll(valid,(-shift,-shift),(1,2))
-        valid=nn.functional.pad(valid,(0,pw,0,ph),value=False)
+        valid=nn.functional.pad(valid,(shift,pw,shift,ph),value=False)
         tokens=xp.reshape(B,hp//S,S,wp//S,S,D).permute(0,1,3,2,4,5).reshape(-1,S*S,D)
         keys=valid.reshape(B,hp//S,S,wp//S,S).permute(0,1,3,2,4).reshape(-1,S*S)
         # The boundaries created by roll are isolated by a segment-level
         # attention mask. For Gate B, verify all attention mask behavior separately.
         y=layer(tokens,src_key_padding_mask=~keys)
         y=y.reshape(B,hp//S,wp//S,S,S,D).permute(0,1,3,2,4,5).reshape(B,hp,wp,D)
-        y=y[:,:H,:W,:]
-        if shift:
-            y=torch.roll(y,(shift,shift),(1,2))
-        return y
+        return y[:,shift:shift+H,shift:shift+W,:]
 
     def forward(self, terrain: torch.Tensor, valid: torch.Tensor):
         # terrain [B,H,W,13]; valid [B,H,W]. Inputs are not read from disk.
