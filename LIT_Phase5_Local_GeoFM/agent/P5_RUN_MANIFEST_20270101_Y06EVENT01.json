@@ -1,0 +1,28 @@
+{
+  "run_id": "P5-01-RUN-20270101-Y06EVENT01",
+  "date": "2027-01-01",
+  "step": "G1_G2_G3_EVENT_LEVEL_DIFF",
+  "source_events": 2,
+  "source_statement_rows": 12,
+  "accepted_training_sources": 0,
+  "official_source_urls": [
+    "https://www.city.chigasaki.kanagawa.jp/kankyo/1003373/satoyama/1012634.html",
+    "https://www.city.chigasaki.kanagawa.jp/kankyo/1003373/satoyama/1015891.html"
+  ],
+  "participant_attendances_total_two_events": 53,
+  "not_unique_people": true,
+  "geo_identity": "APPROVED_BY_RESEARCH_LEAD",
+  "event_core_geometry": "HOLD",
+  "source_bytes_sha": "NOT_CHECKED",
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_Y06_2015_EVENT_CATALOG_v0.1.csv": "c00779518101f22171e1c6fa89581bd8f4094964",
+    "LIT_Phase5_Local_GeoFM/P5-01_Y06_2015_ATOMIC_STATEMENTS_v0.1.csv": "0fa038b6dc51b62c25dd269d09e0610477af99d0",
+    "LIT_Phase5_Local_GeoFM/P5-01_Y06_2015_EVENT_SCREENING_v0.1.md": "9f684436c98719d54b79f2a5300dda36d003b269",
+    "LIT_Phase5_Local_GeoFM/P5-01_Y06_2015_EVENT_SCREENING_v0.1.html": "3aedfa6b093613d19c3d68a99508857dfdb91952",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_Y06_2015_EVENT_EPISTEMIC_FLOW_v0.1.svg": "d23d1d8ddf9a4ca0863c3e3765e34eb5034f3d87"
+  },
+  "drive_formal_save": "NOT_DONE",
+  "browser_gui": "NOT_TESTED",
+  "science_acceptance": "HOLD",
+  "phase3_phase4_changed": false
+}
