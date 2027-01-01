@@ -1138,3 +1138,4 @@ LIT-P4-G5-FORMAL-CANDIDATE-001,Drive,GeoAI Platform/LIT_Phase4_Knowledge_Boundar
 LIT-P4-G5-FORMAL-CANDIDATE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20270101/STATUS_AND_ACCEPTANCE.md,public_safe_status_only,readback_pending
 LIT-P4-G5-ARCHIVE-DECISION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20270101/ACCEPTANCE_AND_ARCHIVE_DECISIONS_20270101.md,decision_and_archive_plan,GitHub_content_readback_required
 LIT-P5-EIGHTLEX03-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_FREQUENCY_VALIDATION_v0.1.html,public_aggregate_illustrated_report,GitHub_blob_readback_PASS
+LIT-P5-XLSLOC04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_UPSTREAM_FREQUENCY_AUDIT_v0.1.html,public_summary_only,GitHub_blob_readback_PASS
