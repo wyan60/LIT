@@ -1,0 +1,6 @@
+"source_id","source","verification","content_result","unresolved"
+"DEM","C11_DEM_build.py","GITHUB_CODE_READ","GSI DEM5A to 5m EPSG32654 buffered elevation","Measurement date and source ZIP bytes"
+"T1B","C11_Terrain_T1b.py","LIBRARY_CODE_TEXT_READ","Physical terrain32 TPI SD slope and masks from buffered DEM","Raw script-byte SHA not independently checked"
+"T4","C11_T4_build.py","LIBRARY_CODE_TEXT_READ","Select first 12 Physical13 + derive 13th TR=ElevationSD150/ElevationSD500","Original 13-band standalone TIFF export path"
+"PHYS13","C11_Terrain_Physical13_Final10m.tif","ORIGINAL_TIFF_SHA_AND_PIXEL_TEST_PASS","Band13 recomputed exact at 166728 eligible cells; 0 mismatches","Research use rights and 2015 temporal eligibility"
+"T4_CLASSES","Natural and Artificial classes T4 output","CODE_DISTINCTION_PASS","Class-derived metrics added separately after physical bands","Excluded from T0 direct training"
