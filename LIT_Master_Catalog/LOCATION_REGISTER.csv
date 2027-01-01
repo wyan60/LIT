@@ -1165,3 +1165,7 @@ LIT-P5-S2S5-DESIGN01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phas
 LIT-P5-GATEA-A-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_DIRECTOR_GATE_A_ARCHITECTURE_A_APPROVAL_v1.0.md,formal_director_design_decision,readback_pending
 LIT-P5-GATEBPREP01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_GATE_B_PREP_TECHNICAL_REPORT_v0.1.html,illustrated_Html_source_skeleton_schema_and_manifest,GitHub_blob_readback_PASS
 LIT-P5-MAC-MPS-SMOKE-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/p5_02_gateb/P5-02_MAC_MPS_FIRST_SMOKE_HANDOFF_v0.1.md,CPU_preflight_and_Mac_smoke_handoff,script_archive_chat_artifact
+LIT-P5-G1-T1T2-REAL01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G1_T1T2_REAL_SOURCE_AND_GEO_AUDIT_20270101.md,public_audit_source_without_private_data,GitHub_blob_readback_PASS
+LIT-P5-G1-T1T2-REAL01-001,GoogleDrive,https://drive.google.com/file/d/1TWrUnDzZvOsbJ3YyOnf5FkUOBteROaFm/view,illustrated_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-G1-T1T2-REAL01-001,GoogleDrive,https://drive.google.com/file/d/1oAE8iGqPmZ8aYZ8jRsCk55enY27Kd6oN/view,selfcontained_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-G1-T1T2-REAL01-001,GoogleDrive,https://drive.google.com/file/d/1p5XYovf2vp_LF4Uec17kY0-HSJKxX0q0/view,privacy_safe_evidence_ZIP,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
