@@ -1,0 +1,27 @@
+{
+  "run_id": "P5-01-RUN-20270101-T0CORR02",
+  "parent_run": "P5-01-RUN-20270101-STATEMENT-T0-01",
+  "date": "2027-01-01",
+  "input_source_sha256": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+  "common_valid_cells": 163898,
+  "total_cells": 173262,
+  "correlation_pairs": 78,
+  "pairs_abs_r_gte_0_9": 0,
+  "max_abs_r": 0.89185,
+  "max_pair": "ElevationSD_150 / SlopeSD_150",
+  "singular_value_ratio_standardized": 13.36535185,
+  "fit_for_train": "SCIENTIFIC_HOLD",
+  "source_rights": "HOLD",
+  "source_dem_observation_year": "UNKNOWN",
+  "training_executed": false,
+  "outputs_git_blob": {
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_PHYSICAL13_CORRELATION_TOP10_v0.1.csv": "af69448c0193464d14ff3660ce9a91b84a832481",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_CORRELATION_TECH_REPORT_v0.1.md": "0edef8e8e107427f7f9242d4a4e8985ed08c8f83",
+    "LIT_Phase5_Local_GeoFM/P5-02_T0_CORRELATION_TECH_REPORT_v0.1.html": "03dd77979badc8c08a91bc32f10380e72b6cd50e",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_T0_TOP_CORRELATIONS_v0.1.svg": "50d0486d92412dc174078bb8a693574bcb9a8669",
+    "LIT_Phase5_Local_GeoFM/agent/P5_RUN_MANIFEST_20270101_STATEMENT_T0_01.json": "87a6c2cf48ecd50eafe64c8e701bb2e77d60a42c"
+  },
+  "drive_formal_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED",
+  "phase3_4_mutated": false
+}
