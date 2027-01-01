@@ -1,0 +1,41 @@
+{
+  "run_id": "P5-01-RUN-20270101-H14PRIMARY01",
+  "date": "2027-01-01",
+  "parent": "P5-01-RUN-20270101-STATEMENTGATE01",
+  "source_title": "EcoGIS REVIEW 2008 Vol.4 No.1",
+  "source_drive_id": "1Ki352i5_ZgJ1oEjclceqHaO_iy0F5SHv",
+  "source_size_bytes_provider": 21719628,
+  "source_sha256_provider": "cfad805ec6447edbf27c000d30e0bdde8d9ef10c6aab83e65bc112f748a17165",
+  "source_binary_sha_remeasured_this_run": false,
+  "source_text_retrieved": true,
+  "source_article": "H14",
+  "printed_pages": "72–75",
+  "old_claim_id": "HC10",
+  "split_atomic_claims": 8,
+  "atomic_claim_refs": [
+    "HC10-A",
+    "HC10-B",
+    "HC10-C",
+    "HC10-D",
+    "HC10-E",
+    "HC10-F",
+    "HC10-G",
+    "HC10-H"
+  ],
+  "structural_checks_pass": 8,
+  "history_and_proposal_separated": true,
+  "history_2006_and_baseline_2015_separated": true,
+  "official_event_web_published_at": "NOT_VERIFIED",
+  "direct_training_approved": false,
+  "training_executed": false,
+  "private_source_copied_to_public": false,
+  "phase3_4_changed": false,
+  "git_blobs": {
+    "LIT_Phase5_Local_GeoFM/P5-01_HC10_PRIMARY_SOURCE_ATOMIC_SPLIT_v0.1.csv": "2299417ea4219b80b3f292b8fb27291ab3d36c1a",
+    "LIT_Phase5_Local_GeoFM/P5-01_H14_PRIMARY_SOURCE_SPLIT_REPORT_v0.1.md": "6d5fe3923b4935ee30decbba166eebc19da8749a",
+    "LIT_Phase5_Local_GeoFM/P5-01_H14_PRIMARY_SOURCE_SPLIT_REPORT_v0.1.html": "85e7f3220a5fa17c85567aadaedbb0b4741d6395",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_H14_EPOCH_EVIDENCE_SPLIT_v0.1.svg": "8f918b65e05ef7b2e07d5363cbb27a7d692ff76b"
+  },
+  "drive_new_archive": "NOT_DONE",
+  "mac_gui": "NOT_TESTED"
+}
