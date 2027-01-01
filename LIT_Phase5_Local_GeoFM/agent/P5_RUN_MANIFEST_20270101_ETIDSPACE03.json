@@ -1,0 +1,28 @@
+{
+  "run_id": "P5-01-RUN-20270101-ETIDSPACE03",
+  "parent_run": "P5-01-RUN-20270101-ETIDCROSS02",
+  "date": "2027-01-01",
+  "method": "Original CP932 TXT + original OLE2/BIFF8 Excel; read-only numeric coordinate comparison; KD-tree approximate metre distances",
+  "shared_id_coordinate_matches": 1661,
+  "shared_id_coordinate_tolerance_degrees": 0.00001,
+  "excluded_txt_records": 87,
+  "excluded_nearest_included_median_m": 296.1,
+  "excluded_nearest_included_p90_m": 2730,
+  "excluded_nearest_included_over100m": 81,
+  "included_nearest_included_median_m": 9.8,
+  "included_nearest_included_over100m": 6,
+  "excluded_in_any_included_valley_points_bbox": 16,
+  "precise_core_polygon_overlay": "NOT_DONE",
+  "selection_rule": "HOLD_UNKNOWN",
+  "scientific_train_acceptance": 0,
+  "outputs_git_blob_sha": {
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_SPATIAL_SELECTION_METRICS_v0.1.csv": "23b20acafefa4102d77986e808180a2448834aaa",
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_SPATIAL_SELECTION_AUDIT_v0.1.md": "8c5540c082c0542c3f8a00a986dae6be6bdd95af",
+    "LIT_Phase5_Local_GeoFM/P5-01_ETID_SPATIAL_SELECTION_AUDIT_v0.1.html": "459c284338832e71cfa395c687442e2bc745c2d5",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_ETID_SELECTION_DISTANCE_v0.1.svg": "228ca6a69705841e4fa0d250368a897866dd3a66"
+  },
+  "source_original_bytes_sha_verified": true,
+  "drive_formal_archive": "NOT_DONE",
+  "browser_gui": "NOT_TESTED",
+  "phase3_phase4_modified": false
+}
