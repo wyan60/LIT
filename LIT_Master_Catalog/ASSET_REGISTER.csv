@@ -358,3 +358,4 @@ LIT-REPORT-PORTAL-LOCAL-001,Phase2 Reports I-VIII curated local portal,CrossPhas
 LIT-P4-G5-FORMAL-CANDIDATE-001,Phase4 G5 final UI with five decorative eyecatches,Phase4-G5,v1.0,formal_candidate_mac_gui_HOLD,F91_RC8_verify_and_HTTP15_crc_sha_Drive5parts_PASS
 LIT-P4-G5-FORMAL-CANDIDATE-001,G5_v1.0_acceptance_status,Phase4-G5,v1.0,USER_ACCEPTED_PRIVATE_RESEARCH,Mac_top_5modules_render_PASS_Machine_HTTP15_Drive_SHA_PASS_nonpyc_parent_compare_followup
 LIT-P4-G5-ARCHIVE-DECISION-001,G5 final acceptance and Phase1-4 inclusion and deferred Phase1 archive cleanup,CrossPhase,v1.0,DECISION_RECORDED_NO_FILE_MUTATION,G5_PRIVATE_RESEARCH_USER_ACCEPTED_full_Phase1_4_INCLUSION_UNVERIFIED
+LIT-P5-EIGHTLEX03-001,Phase5 eight-valley listed-frequency denominator source-byte audit,Phase5-P5-01,v0.1,TECHNICAL_ARCHIVE_PASS_SCIENCE_TRAIN_HOLD,ZIP_SHA_CRC80_MEMBER_SHA79_PASS_16_DENOMINATORS_SOURCE_XLS_NOT_REHASHED
