@@ -1,0 +1,28 @@
+{
+  "run_id": "P5-01-RUN-20270101-EIGHTBATCH01",
+  "date": "2027-01-01",
+  "task_id": "6b371b1294ac8191b1783dfd4a53b939",
+  "status": "INDEXED_ALL_EIGHT_SCIENCE_HOLD",
+  "source": "RO-E01_E03_REFINEMENT_v0.1_20261230",
+  "eight_valleys_indexed": 8,
+  "original_polygons_reused_from_prior": 8,
+  "prior_historical_points": 1661,
+  "prior_historical_lexical_profiles": 128,
+  "original_gis_bytes_rehashed_in_this_run": false,
+  "year2015_validation": "HOLD",
+  "year2017_ae_training": "FORBIDDEN",
+  "source_text_volume_by_valley": "NOT_MEASURED",
+  "new_official_2015_events_outside_Y06": "NOT_LOCATED_NOT_ABSENT",
+  "yato08_common_cell_pct": 40.94,
+  "outputs_git_blob_sha": {
+    "P5-01_EIGHT_VALLEY_SOURCE_SCREENING_v0.1.csv": "acff37e6f8d70f1ec256fecdc08358cb3feaaf1a",
+    "P5-01_MULTIMODAL_COVERAGE_GAPS_v0.1.csv": "96d757dfce12c5905447c15ce86f8180e836748a",
+    "P5-01_EIGHT_VALLEY_TECHNICAL_REPORT_v0.1.md": "e6179a2cefaa295c5da63ce1f039db4985431ae5",
+    "P5-01_EIGHT_VALLEY_TECHNICAL_REPORT_v0.1.html": "6045a0683b3f1e4a0829adce88a4e96b42d97a08",
+    "figures/P5-01_EIGHT_VALLEY_COVERAGE_v0.1.svg": "8785531b9166646cdc8af80e49a9b320680e43fe"
+  },
+  "formal_training_acceptance": 0,
+  "phase3_phase4_changed": false,
+  "drive_formal_save": "NOT_DONE",
+  "browser_gui": "NOT_TESTED"
+}
