@@ -1,0 +1,4 @@
+"source","records","unique_etid","matched_with_other","only_in_source","C1","C2","C3","C4","C5","C6","C7","decision"
+"TXT","1748","1748","1661","87","B","B","B","A","A","U","B","SOURCE_MASTER_CANDIDATE"
+"XLS_MASTER","1661","1661","1661","0","B","B","B","A","A","U","B","SUBSET_OF_TXT"
+"XLS_Y01_Y08_UNION","1661","1661","1661","0","B","B","B","A","A","U","B","COMPLETE_PARTITION_OF_XLS_MASTER"
