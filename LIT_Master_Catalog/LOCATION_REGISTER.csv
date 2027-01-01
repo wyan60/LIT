@@ -1140,3 +1140,4 @@ LIT-P4-G5-ARCHIVE-DECISION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LI
 LIT-P5-EIGHTLEX03-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_FREQUENCY_VALIDATION_v0.1.html,public_aggregate_illustrated_report,GitHub_blob_readback_PASS
 LIT-P5-XLSLOC04-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_UPSTREAM_FREQUENCY_AUDIT_v0.1.html,public_summary_only,GitHub_blob_readback_PASS
 LIT-P5-XLSBYTE05-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_XLS_ORIGINAL_TECHNICAL_REPORT_v0.1.html,public_aggregate_report_only,GitHub_blob_readback_PASS
+LIT-P5-RESP01-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-01_RESPONDENT_DENOMINATOR_AUDIT_v0.1.html,public_safe_summary,GitHub_readback_pass
