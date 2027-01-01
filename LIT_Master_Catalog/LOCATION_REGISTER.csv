@@ -1196,3 +1196,7 @@ LIT-P5-03-G2-ATTENTION-ISOLATION-001,GitHub,https://github.com/wyan60/LIT/blob/m
 LIT-P5-03-G2-ATTENTION-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/1JXb9Dc9lQUm0ggCj2A7xuaYwcLLP5nRv/view,illustrated_pdf,UPLOAD_ACCEPTED_SHA_READBACK_HOLD
 LIT-P5-03-G2-ATTENTION-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/1t8e5RwB_Kt4iU5kgEO2VQLwVu4CihxGp/view,selfcontained_html,UPLOAD_ACCEPTED_SHA_READBACK_HOLD
 LIT-P5-03-G2-ATTENTION-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/1LWk7G3SZt7Hs3xyEk28mtYvIqwSTxy51/view,full_public_zip_v0.1.1_including_reproducible_Python_script,UPLOAD_ACCEPTED_SHA_READBACK_HOLD
+LIT-P5-03-G2-TENSOR-ISOLATION-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G2_REAL_TENSOR_SOURCE_ISOLATION_20270101.md,technical_record_and_scientific_gates,GitHub_readback_required
+LIT-P5-03-G2-TENSOR-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/1lGPKDr_etIHxcY6-IkGea3-CHRJPIfha/view,illustrated_4page_PDF,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-TENSOR-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/1JWh-cNDkPKzi0Y1dFFxDitowx6ZEM7Cz/view,selfcontained_three_figure_HTML,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-TENSOR-ISOLATION-001,GoogleDrive,https://drive.google.com/file/d/15PvkCjLFayB-703NE6QovGHVUiip7GpH/view,source_safe_code_CSV_manifest_ZIP,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
