@@ -1220,3 +1220,8 @@ LIT-P5-03-G2-EXPERIMENT-PROTOCOL-001,GitHub,https://github.com/wyan60/LIT/blob/m
 LIT-P5-03-G2-EXPERIMENT-PROTOCOL-001,GoogleDrive,https://drive.google.com/file/d/1CSpyb40SUbLsJ3W7zMZLzdcMmOXZ8jRc/view,illustrated_pdf,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-03-G2-EXPERIMENT-PROTOCOL-001,GoogleDrive,https://drive.google.com/file/d/1A08Iz4oc553kV3cWlNWbGPSruIZnSHhD/view,selfcontained_html,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
 LIT-P5-03-G2-EXPERIMENT-PROTOCOL-001,GoogleDrive,https://drive.google.com/file/d/1Q2IcNgLBXO9d729KMWN02qJP9jToLXu-/view,code_csv_figures_sha_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-T0-64D-FIRSTTRAIN-001,GitHub,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G2_T0_FIRST_REAL_TRAINING_20270101.md,source_safe_actual_training_record,GITHUB_READBACK_REQUIRED
+LIT-P5-03-G2-T0-64D-FIRSTTRAIN-001,GoogleDrive,https://drive.google.com/file/d/1E2MIKmbR-Yzrsz4hQ_LPXQ1H6jaFyBbu/view,illustrated_pdf_public_results,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-T0-64D-FIRSTTRAIN-001,GoogleDrive,https://drive.google.com/file/d/1XjODTeHFClV3vNmA-w58VPTNIGjZqxUv/view,html_selfcontained_public_results,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-T0-64D-FIRSTTRAIN-001,GoogleDrive,https://drive.google.com/file/d/17yd85DIVy0P2GopjP7tB8RsJQ1OIhASN/view,source_safe_code_curve_figures_zip,UPLOAD_ACCEPTED_REMOTE_SHA_HOLD
+LIT-P5-03-G2-T0-64D-FIRSTTRAIN-001,PRIVATE_LOCAL_TEMP,/mnt/data/LIT-P5-03-G2-T0-EXPERIMENT-PRIVATE,PRIVATE_CHECKPOINTS_NOT_DURABLY_ARCHIVED,DO_NOT_PUBLISH
