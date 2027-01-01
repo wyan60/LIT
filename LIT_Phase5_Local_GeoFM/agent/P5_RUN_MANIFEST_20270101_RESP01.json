@@ -1,0 +1,40 @@
+{
+  "run_id": "P5-01-RUN-20270101-RESP01",
+  "date": "2027-01-01",
+  "status": "HISTORIC_FIELDWORK_FORM_AND_POINT_SOURCE_BYTES_PASS_RESPONDENT_HOLD",
+  "source_checks": [
+    {
+      "title": "フィールドワーク１－２_A3用紙対応）.pdf",
+      "bytes": 113334,
+      "measured_sha256": "4af263378833136d460d142c621cfeec7bacac238d33ea177acd396c46aa940a",
+      "status": "BYTE_PASS_BLANK_FORM_GUI_INSPECTED"
+    },
+    {
+      "title": "調査ポイントファイルwith-ID.xls",
+      "bytes": 732160,
+      "measured_sha256": "9c3f0cc7273101e9a735ba0b67127c1a765421d9984fc9c783d6d669cb2d85af",
+      "status": "BYTE_PASS_RAW_SHEET_NOT_RECOUNTED"
+    },
+    {
+      "title": "RO_D02-02B_D04 private archive",
+      "bytes": 2194333,
+      "measured_sha256": "792a7d6b3879c32520eb22408b7e4632683de3980f970e4410163aa34c88a744",
+      "status": "BYTE_PASS_CRC81_PASS"
+    }
+  ],
+  "archived_point_records": 1661,
+  "archived_unique_coord_pairs": 1652,
+  "respondent_count": "NOT_DETERMINED",
+  "filled_questionnaire_count": "NOT_LOCATED",
+  "free_text_document_count": "NOT_LOCATED",
+  "outputs_git_blob": {
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_POINT_SUPPORT_AUDIT_v0.1.csv": "c2ed2acc7d53f1e58507b464c3a59378e22cd959",
+    "LIT_Phase5_Local_GeoFM/P5-01_HISTORIC_FORM_SOURCE_STATUS_v0.1.csv": "36bc07835f44b823338e8705dc1f0244ed3144fb",
+    "LIT_Phase5_Local_GeoFM/P5-01_RESPONDENT_DENOMINATOR_AUDIT_v0.1.md": "5b79561699da524b1e7271b975469fdcbae8cc93",
+    "LIT_Phase5_Local_GeoFM/P5-01_RESPONDENT_DENOMINATOR_AUDIT_v0.1.html": "f90d111a5e1aa79e5b38e259644eacb0a813b67e",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_EIGHT_VALLEY_POINT_RECORDS_v0.1.svg": "e487562cee6bb350b81af638c0f133359321bf94"
+  },
+  "official_train_acceptance": 0,
+  "formal_drive_save": false,
+  "phase3_phase4_modified": false
+}
