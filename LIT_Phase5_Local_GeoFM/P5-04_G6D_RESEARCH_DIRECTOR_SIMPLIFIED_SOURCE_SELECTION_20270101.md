@@ -21,3 +21,6 @@ Previously G6-C flagged the missing property-semantic examination and proposed s
 5. Halt for science/rights decisions before actual training on new restricted sources.
 
 **Status:** RESEARCH_DIRECTOR_INPUT_SCOPE_FIXED / IMPLEMENTATION_AND_SCIENCE_ADMISSION_PENDING. No data rewriting, source merging, independent external Agent or model training executed at this stage.
+
+## 2027-01-01 source-first correction (supersedes height-unavailable assertion)
+**Important:** The claim that C03 PLATEAU building height is unavailable was WRONG. Actual upstream CityGML `bldg:measuredHeight` mapping `height_m` was recorded in C03 2026-11-11 original extraction, and prior actual saved attributes confirmed **17,007/17,142 non-null heights**. Keep building group unified and avoid irrelevant field audit, but treat height as **observed candidate**, not automatically included or ruled out; retain scientific and usage decision. [Evidence and precise limits](P5-04_G6D_PLATEAU_ORIGINAL_SOURCE_VERIFICATION_20270101.md).
