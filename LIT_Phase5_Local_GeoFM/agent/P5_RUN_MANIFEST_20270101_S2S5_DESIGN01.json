@@ -1,0 +1,48 @@
+{
+  "run_id": "P5-02-RUN-20270101-S2S5-DESIGN01",
+  "date": "2027-01-01",
+  "parent_p5_01": "P5-01-RUN-20270101-CLOSEOUT01",
+  "github_issue": 78,
+  "scope": "Step 2-5 design research agent handoff / comparison proposal",
+  "candidate_count": 4,
+  "recommended_provisional": "A",
+  "mandatory_baseline": "D",
+  "comparison_alternative": "B",
+  "initially_rejected": "C",
+  "spatial_resolution_m": 10,
+  "embedding_dimensions": [
+    64,
+    128
+  ],
+  "model_family": "Transformer",
+  "source_materials": "P5-01 adopted / role-gated",
+  "knowledge_core_in_training": false,
+  "prior_ae_geoFM_weights_or_labels": false,
+  "field_landuse_history_training": false,
+  "geography_query": "谷戸",
+  "eight_yato_core_training": false,
+  "technical_design_status": "PROPOSAL_FOR_GATE_A_NOT_APPROVED",
+  "training": "NOT_RUN",
+  "engineering_implementation": "NOT_RUN",
+  "structural_checks": {
+    "fourCandidates": true,
+    "compareABCD": true,
+    "step2": true,
+    "step3": true,
+    "step4": true,
+    "step5": true,
+    "gateA": true,
+    "noTraining": true,
+    "noKnowledgeTeacher": true,
+    "tenMeter": true,
+    "inlineSvg": true,
+    "heldOutValley": true
+  },
+  "git_blob_shas": {
+    "LIT_Phase5_Local_GeoFM/P5-02_S2_S5_TRANSFORMER_CANDIDATE_COMPARISON_v0.1.csv": "729cf8d768bd2e3799afbbbdca42bf3611db5d70",
+    "LIT_Phase5_Local_GeoFM/P5-02_S2_S5_INTEGRATED_TRANSFORMER_DESIGN_v0.1.md": "9cf968836ceaaf531ad9cb2399131f541f8400b2",
+    "LIT_Phase5_Local_GeoFM/P5-02_S2_S5_INTEGRATED_TRANSFORMER_DESIGN_v0.1.html": "db05b49a5486d081820e8c4565bcdf41f3f86622",
+    "LIT_Phase5_Local_GeoFM/figures/P5-02_S2_S5_TRANSFORMER_DESIGN_v0.1.svg": "eba3a4b678d096f407e1abbeec804fcbd1e1cd44"
+  },
+  "phase3_phase4_frozen": true
+}
