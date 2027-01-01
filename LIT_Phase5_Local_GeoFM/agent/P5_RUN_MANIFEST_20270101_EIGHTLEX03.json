@@ -1,0 +1,36 @@
+{
+  "run_id": "P5-01-RUN-20270101-EIGHTLEX03",
+  "date": "2027-01-01",
+  "source_archive_asset_id": "LIT-KC-RO-001-E01-E03",
+  "source_file": "LIT-KC-RO-001-E01_E03_REFINEMENT_v0.1_20261230.zip",
+  "source_archive_bytes": 1052834,
+  "source_archive_sha256_computed": "cfc43f65dde70fb8e3f20c1200e82f312ac52f09db83b259ea637c7bcea41c1a",
+  "source_archive_sha_matches_master_catalog": true,
+  "zip_crc_all_80": "PASS",
+  "member_sha_79_of_79": "PASS",
+  "read_member_sha": {
+    "lexical/listed_denominators.csv": "3774bf393f2e76e3168b58c02e2a3fe0d3db8a1ad90c0af5ead6a7bb962bf82a",
+    "lexical/selected_term_observations.csv": "15e2742c8cb3cf23611dfd0aadc0f17512f8b79dbda920690702a1c0ebbabaee"
+  },
+  "frequency_rows": 16,
+  "selected_term_rows": 784,
+  "theme_profile_rows": 128,
+  "listed_frequency_total_adjusted": 10965,
+  "listed_frequency_total_raw": 11088,
+  "frequency_delta": 123,
+  "duplicate_candidate_rows": 55,
+  "duplicate_distribution": "Y02 FEATURE20 COMMENT13; Y03 COMMENT22; others zero",
+  "raw_documents_per_valley": "UNMEASURED",
+  "original_frequency_workbook_bytes_sha_this_run": "NOT_CHECKED_NOT_IN_ZIP",
+  "scientific_training_accepted": 0,
+  "git_output_readback_blob": {
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_LISTED_FREQUENCIES_v0.1.csv": "8069450b3dd5aedb65a80550eca08d775f60bded",
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_LEXICAL_BYTE_AUDIT_v0.1.csv": "7cf6fa7feff493cc2a91cacc513f1359e4c50e64",
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_FREQUENCY_VALIDATION_v0.1.md": "b304b69f2b3b9cfcba353404065784838f896986",
+    "LIT_Phase5_Local_GeoFM/P5-01_EIGHT_VALLEY_FREQUENCY_VALIDATION_v0.1.html": "bdae6c6996101e189eb1b0229407dbab85868725",
+    "LIT_Phase5_Local_GeoFM/figures/P5-01_EIGHT_VALLEY_FREQUENCY_DISTRIBUTION_v0.1.svg": "fbf4652f2d1fbaeb7100ebfb86d853f3e80b34ec"
+  },
+  "formal_drive_save": "NOT_DONE",
+  "browser_gui": "NOT_TESTED",
+  "phase3_phase4_modified": false
+}
