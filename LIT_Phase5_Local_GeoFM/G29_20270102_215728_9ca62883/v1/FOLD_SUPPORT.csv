@@ -1,0 +1,5 @@
+fold,train_valid_roi,heldout_valid_roi,purge_valid_roi,heldout_halo_on_g28
+Q0,109909,39880,14103,1656
+Q1,108235,41783,13874,6360
+Q2,109399,40585,13908,0
+Q3,108319,41644,13929,6078

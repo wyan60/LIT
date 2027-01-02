@@ -1,0 +1,2 @@
+date_jst,asset_id,action,source_asset_ids,verification,evidence_ref,decision
+2027-01-02,LIT-P5-G29-001,Create G29 final supplement,G7/G12/G16D/G28,Exact prior array and Drive receipt readback; GUI distinct,https://github.com/wyan60/LIT/blob/archive-G29-20270102-215728-9ca62883/LIT_Phase5_Local_GeoFM/G29_20270102_215728_9ca62883/v1/G29_STORAGE_RECEIPT.json,No additional valid support; model adoption HOLD

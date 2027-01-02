@@ -1,0 +1,60 @@
+{
+  "run_id": "G29_20270102_215728_9ca62883",
+  "asset": "LIT-P5-G29-001",
+  "release": "v1.0",
+  "payload_files": 33,
+  "local_qa": {
+    "sha256": "PASS",
+    "zip_crc": "PASS",
+    "report_embedded_figures": 4,
+    "private_arrays": "MAC_RESTRICTED",
+    "browser": "GUI_NOT_VERIFIED"
+  },
+  "drive": [
+    {
+      "name": "G29_20270102_215728_9ca62883_v1_G29_REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/14zIns8VfHQJFKwVDDo4aZ8uPEsJj5s5r/view?usp=drivesdk",
+      "size": 327336,
+      "sha256": "7fa6284cdaee1e25dcadcfaa15b428e06ad6b66c884b54fdab6f433af57856b0",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G29_20270102_215728_9ca62883_v1_G29_REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/1onyhpPFbvNCAZOOB8qyrVxNbatH_DET8/view?usp=drivesdk",
+      "size": 260382,
+      "sha256": "047f16a3563acc6424a45f55d07424810ea212ac923098ac4c11f78426fcfae4",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G29_20270102_215728_9ca62883_v1_G29_VIEWER_PUBLIC.html",
+      "url": "https://drive.google.com/file/d/1jYqP43rcKVfXF8OJZ3Ve10AB9SVmF7Fb/view?usp=drivesdk",
+      "size": 76289,
+      "sha256": "c4acaef9342c96ffe44f15d32139f29e070fe12cf4e7382536d0a327f950f5e5",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G29_20270102_215728_9ca62883_LIT-P5-G29-001_v1.0_PUBLIC.zip",
+      "url": "https://drive.google.com/file/d/1sU8H0LdBtRjLaqHJu1ZQNe6fVb93c1wr/view?usp=drivesdk",
+      "size": 814651,
+      "sha256": "6729c7fbaa10822dfeafaf63d979b726d315176454ce74f92608719821a9c863",
+      "byte_readback": "PASS"
+    }
+  ],
+  "github": {
+    "branch": "archive-G29-20270102-215728-9ca62883",
+    "archive_path": "LIT_Phase5_Local_GeoFM/G29_20270102_215728_9ca62883/v1",
+    "zip_sha256": "6729c7fbaa10822dfeafaf63d979b726d315176454ce74f92608719821a9c863",
+    "verification_record": "Mac qa/G29_REMOTE_READBACK.json"
+  },
+  "scope": {
+    "roi": 167245,
+    "geofm_centers": 28494,
+    "additional_centers": 0,
+    "forward_calls": 0
+  },
+  "scientific": {
+    "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "landscape_accuracy": "NOT_TESTED",
+    "adoption": "HOLD"
+  }
+}

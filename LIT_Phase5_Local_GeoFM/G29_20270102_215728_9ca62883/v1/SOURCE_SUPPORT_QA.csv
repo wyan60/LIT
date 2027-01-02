@@ -1,0 +1,9 @@
+source,role,result,evidence,limit
+G7 Physical13,all 13 bands and terrain halo,28494 strict eligible set reproduced,BAND_VALIDITY.csv and SUPPORT_PRIMARY.csv,registered 10m grid only
+C11 DEM5A buffer,possible off-ROI support,NOT_COMPATIBLE,LIT-DATA-DEM-002 and C11 buffer audit identify elevation,not a frozen Physical13 derivative
+G7 S2 2017,target and four context sites,PASS_ON_STRICT,10 valid bands with radius 4 on archived derived product,20m bands remain resampled observations
+G7 H27,geometry links,INHERITED_AND_POSITIVE_LINKS_COUNTED,G7 anchor-context table and G16D exact input check,no link does not establish object absence
+G7 Fude2021,geometry links,INHERITED_AND_POSITIVE_LINKS_COUNTED,G7 anchor-context table and G16D exact input check,no link does not establish object absence
+G12 Q1 normalizer and tokens,G28 frozen input recipe,REUSE_SHA_MATCH,G28 prepared hash and 96 archived 13x36 input/mask equality,no new token assembly
+Q1 heldout-safe,evaluation scope,6360,G28 masks plus no overlap with training-context mask,not independent external region
+G28 PCA,three-way common support,REUSE_SHA_MATCH,unchanged UID set and frozen PC map verification,all-ROI GeoFM unavailable

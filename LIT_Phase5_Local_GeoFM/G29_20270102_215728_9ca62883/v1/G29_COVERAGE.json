@@ -1,0 +1,22 @@
+{
+  "roi": 167245,
+  "strict": 28494,
+  "expanded_input_compatible": 0,
+  "unsupported": 138751,
+  "heldout_safe": 6360,
+  "terrain_offroi_all13_valid": 6,
+  "s2_offroi_all10_valid": 776,
+  "pinned_g7": {
+    "C11_Terrain_Physical13_Final10m.npz": "2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3",
+    "C11_Spectral2017_Final10m.npz": "f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19",
+    "terrain_folds.npz": "9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802",
+    "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+    "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83"
+  },
+  "normalizer_sha256": "540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10",
+  "checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+  "terrain_outside_source": "Registered C11 Physical13 covers the original lattice; C11 DEM5A 1000m buffer is raw elevation, not a same-definition 13-band product. No compatible extended Physical13 registered in reviewed assets.",
+  "object_absence": "No positive link means absence unverified. Existing G28 token masking remains fixed.",
+  "new_token_assembly": "NOT_APPLICABLE_NO_TERRAIN_ELIGIBLE_ADDITIONS",
+  "inference_forwards_if_eligible": 0
+}

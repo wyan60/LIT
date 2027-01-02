@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "issue": 89,
+  "g28": "G28_20270102_203203_16f87ef6",
+  "checkpoint": "Q1 TWO_GROUP_SIMULTANEOUS, frozen",
+  "coverage": {
+    "grid": "registered C11/G7/G28 10m grid",
+    "terrain": "all valid Physical13 cells within Chebyshev 56; test allowing observed off-ROI support",
+    "spectral": "same 2017 10-band derived product, target and four +/-9 neighbors, radius 4 valid support",
+    "object": "whole geometry and 30m support, positive recorded links or verified exhaustive observation; unknown absence is not zero",
+    "independent": "original heldout-safe partition separately; train/purge remains descriptive",
+    "additions": "new IDs only, no mask/normalizer changes, no external acquisition or padding",
+    "parity": {"absolute": 0.00003, "relative": 0.00002, "cosine_distance_max": 0.000001}
+  },
+  "analysis": {
+    "pca": "Compute a new full nominal ROI paired S2/AE PCA with center and axis standardization. Reuse G28 PCA/scores for the three-way common support if membership stays identical.",
+    "primary": "GEO/S2 Pearson comparison of untruncated PC1-3 scores when available, correlation of archived clipped display scores labeled separately, and original-axes centered linear RV for joint embeddings",
+    "conditional": "Linear residualization on standardized terrain13, linked object slot counts and means of active geometry fields. Also report distance-binned pair correspondence; no causal claims.",
+    "blocks": "4x4 fixed grid blocks, original Q1 heldout-safe test cells only, train from strict common cells at Chebyshev distance >112 from every tested center (non-overlapping radius-56 terrain windows), minimum 128 train and 128 test, fixed ridge alpha 1 in average-loss units, training-only transforms, run only supported blocks",
+    "uncertainty": "Report descriptive block results and sample support; no cell-level independent significance",
+    "publication": "4x4 coarse aggregates only, minimum count 128, private full spatial maps"
+  }
+}

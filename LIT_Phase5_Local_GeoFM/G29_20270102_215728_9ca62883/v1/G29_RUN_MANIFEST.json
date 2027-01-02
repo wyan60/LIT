@@ -1,0 +1,38 @@
+{
+  "run_id": "G29_20270102_215728_9ca62883",
+  "start": "2027-01-02T21:59:36.397367+09:00",
+  "end": "2027-01-02T21:59:38.626516+09:00",
+  "wall_seconds": 2.2298010420054197,
+  "protocol_sha256": "2cc654dd9684f41ece53f246798a87aae6ef176db490f3ec588d808f0105bc91",
+  "coverage_sha256": "5ee0cf95b5c8f812d9be0efbd99988da16d709ab57df05c31d13a8ce85754bcf",
+  "g28_final_manifest_sha256": "bf73a86e0f117109f946f3f5daa0d960782e82e0bf9b02d74caacbc1ca86ed2c",
+  "stages": {
+    "G29-0": "PASS_NO_EXPANDED_SUPPORT",
+    "G29-A": "NOT_RUN_NO_NEW_ELIGIBLE_CELLS",
+    "G29-B": "PASS_G28_COMMON_AND_FULL_ROI_S2_AE_ONLY"
+  },
+  "new_optimizer_updates": 0,
+  "new_mps_forwards": 0,
+  "expanded_three_way": "NOT_AVAILABLE",
+  "browser": "GUI_NOT_VERIFIED",
+  "landscape_accuracy": "NOT_TESTED",
+  "scientific_adoption": "HOLD",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "g28_private_hashes": {
+    "PRIVATE_64D.npz": "2bd2d298db6c1713796162356daa5c8f2f91e9ff341d191a6538b0f1c4f6d481",
+    "PRIVATE_PCA_MAPS.npz": "246919bf6c2ca67daac30ee9ff6434b9ef87bd484a0ab979567765abb46d8fc3",
+    "G28_VIEWER_PRIVATE.html": "034d05840c3410f468ba6be394751bec774ab69ee2303e2ba1c396dd5bea8741"
+  },
+  "g16d_input_sha256": "ad31ec65d01d25dd68a8651f702de9fc4c1df2ca8251c33b0841845c013d93c3",
+  "g16d_latent_sha256": "637b772e1a3e60c6b6d4fbc6e51d7e6722e546b326b6be0c97867578652a319c",
+  "common_g16d_input_centers": 96,
+  "overlap_g16d_centers": 32,
+  "max_abs_g16d_to_g28": 0,
+  "pc_score_archive_max_scaled_errors": [
+    3.0259589389736163e-08,
+    3.3191567272439215e-08
+  ],
+  "n_g28_reused": 28494,
+  "n_full_s2_ae": 167245,
+  "supported_buffered_blocks": 4
+}

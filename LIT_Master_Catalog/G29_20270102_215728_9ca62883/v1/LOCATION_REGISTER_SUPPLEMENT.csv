@@ -1,0 +1,4 @@
+asset_id,location_type,locator,role,verification
+LIT-P5-G29-001,GitHub,https://github.com/wyan60/LIT/tree/archive-G29-20270102-215728-9ca62883/LIT_Phase5_Local_GeoFM/G29_20270102_215728_9ca62883/v1,source-safe final files,SHA256SUMS
+LIT-P5-G29-001,Google Drive,https://drive.google.com/file/d/1sU8H0LdBtRjLaqHJu1ZQNe6fVb93c1wr/view?usp=drivesdk,source-safe ZIP,Byte readback and SHA256 PASS
+LIT-P5-G29-001,Mac,G29_20270102_215728_9ca62883/restricted,closed viewer and source comparison arrays,Local SHA256 readback PASS
