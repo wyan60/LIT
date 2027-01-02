@@ -1,0 +1,35 @@
+{
+  "state": "READY_FOR_NATIVE_TERMINAL_EXECUTION",
+  "mission": "MISSION_OPEN",
+  "g28_runtime": {
+    "device": "mps",
+    "torch": "2.16.0",
+    "python": "3.11.11"
+  },
+  "g28_native_session_sha256": "dc05685f461899b4670e6d0750622ac8047b985c133ba173722529cf1f5c85f1",
+  "g28_native_runner_sha256": "4aad795935cba7c106fd310181a5b1c4c2d6501253057049ea9dbd1d92890fab",
+  "mps_interpreter": "~/miniforge3/envs/lit_p5_mps/bin/python3.11",
+  "analysis_interpreter": "~/miniforge3/envs/lit/bin/python3.12",
+  "mps_metadata": {
+    "numpy": "2.4.6",
+    "torch": "2.16.0",
+    "scipy": "1.17.1"
+  },
+  "analysis_metadata": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "g30_original_runner_sha256": "1d9c5edcc7125673da3a6ece109eec5d7e4c16ab005814ccd22dc0738404b317",
+  "g30_repair_runner_sha256": "d6a560d4dd82494c4731389e9668c884a5d994a37f4f0afbb7c461bbdcb35bd9",
+  "g30_repair_lock_sha256": "b927c08edcaa3fa7317a696a65dccfe1323bb82f3a21e272ad4345e1e787af87",
+  "checks": [
+    "shell syntax",
+    "isolated imports",
+    "no SciPy or rasterio required by native entry",
+    "inference and checkpoint AST unchanged",
+    "synthetic collector and viewer interface"
+  ],
+  "g30_actual_new_mps_calls": 0,
+  "g30_actual_new_optimizer_updates": 0,
+  "next": "Native MPS NumPy/Torch ABI check and inference in the ordinary Mac Terminal."
+}

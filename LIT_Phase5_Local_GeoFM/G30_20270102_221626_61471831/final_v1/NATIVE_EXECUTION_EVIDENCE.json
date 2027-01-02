@@ -1,0 +1,43 @@
+{
+  "run_id": "G30_20270102_221626_61471831",
+  "state": "PASS_MPS_ADDITIONS",
+  "centers": 10776,
+  "g28_reused": 28494,
+  "forwards_total": 88,
+  "dense_forwards": 85,
+  "parity_forwards": 3,
+  "parity": [
+    {
+      "check": "A",
+      "n": 64,
+      "max_abs": 0.0,
+      "max_cosine": 1.1102230246251565e-16
+    },
+    {
+      "check": "B",
+      "n": 64,
+      "max_abs": 0.0,
+      "max_cosine": 1.1102230246251565e-16
+    },
+    {
+      "check": "union",
+      "n": 96,
+      "max_abs": 0.0,
+      "max_cosine": 1.1102230246251565e-16
+    }
+  ],
+  "overlap_32": "PASS",
+  "wall_seconds": 2.756441116333008,
+  "optimizer_updates": 0,
+  "input_sha256": "6243cae875fa80e4c82cd3e186fbd31f8fa0fc78fb93f5e65b9a35c3b9ca0c7b",
+  "checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+  "output_sha256": "c75db34dc8553d2fe402550e876f0c4d1727096cf49e3fa4e7a15ee5de36d840",
+  "runtime": {
+    "device": "mps",
+    "torch": "2.16.0",
+    "numpy": "2.4.6",
+    "python": "3.11.11",
+    "repair_lock_sha256": "b927c08edcaa3fa7317a696a65dccfe1323bb82f3a21e272ad4345e1e787af87"
+  },
+  "mission": "MISSION_OPEN"
+}

@@ -1,0 +1,22 @@
+{
+  "status": "T4B_PARITY_PASS_HALO_GENERATED",
+  "nominal": 167245,
+  "g28_reused": 28494,
+  "dem_observed_pixels": 1513686,
+  "nominal_complete_kernel_extent": 162565,
+  "nominal_all_terrain_halo_valid": 52038,
+  "nominal_all_500m_dem_observed": 2146,
+  "nominal_s2_compatible": 147273,
+  "pre_object_additional": 19589,
+  "outside_original_footprint_13_valid": 96003,
+  "physical13_sha256": "7531a86c70463a906b7faf6e02f0005ed81eb25b8b54c9cefe18fa2d04ee1c83",
+  "support_sha256": "2518074566a5a49c6f272441654400bc2cc524fc6fb9f7965ddddabad041e9ac",
+  "source_sha256": {
+    "06_Shared_Inputs/C11_Fujisawa_DEM5A_Buffer1000m.tif": "3ed3b80db3742a9092d9dba04f0cb2091ed276cb93ec99dffb0e85e2a8c15f83",
+    "02_Terrain/C11_Terrain_Physical13_Final10m.tif": "5a9efdd8d0f2d091ea8ea77e0136d4fdd4df10b21aa657d026a43bcd7324e812",
+    "02_Terrain/scripts/C11_Terrain_T1b.py": "5a16943ba07ee679b40610d6229d771135713606d34b3e6b103513e460b748f4",
+    "02_Terrain/scripts/C11_T4b_build.py": "199a4413517026df35596ad3af034e9670d68ed5a8eb00c67666e0022fe20621",
+    "02_Terrain/scripts/C11_DEM_build.py": "2de439de1353db9ad843ae72929826da371d33152f53c6cb10b63033e8d590bf"
+  },
+  "scope": "Legacy C11 inputs recovered from existing Drive archive, no external acquisition."
+}

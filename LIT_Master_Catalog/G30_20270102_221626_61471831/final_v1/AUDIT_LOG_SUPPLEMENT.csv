@@ -1,0 +1,2 @@
+date_jst,asset_id,action,source_asset_ids,verification,evidence_ref,decision
+2027-01-02,LIT-P5-G30-001,Archive actual partial inference,C11-T1b/C11-T4b/G7/G12/G28/G30-v0.2,85 dense MPS and 3 parity calls; exact UID reuse,https://github.com/wyan60/LIT/blob/archive-G30-final-20270102-221626-61471831/LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/final_v1/G30_FINAL_STORAGE_RECEIPT.json,MISSION_OPEN; science adoption HOLD; accuracy NOT_TESTED

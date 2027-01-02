@@ -1,0 +1,10 @@
+{
+  "issue": 90,
+  "version": "1.0",
+  "terrain_recipe": "Archived C11 T1b 5m central differences and population neighborhood SD; circles 50/150/500m; per-child 90 percent support; all four 5m children finite, average to aligned 10m; T4b ratio from float32 SD150/SD500 when SD500>=0.1",
+  "parity": {"physical13_absolute": 0.000002, "physical13_relative": 0.000001, "mask": "exact inside frozen footprint for 13 bands", "q1_latent_absolute": 0.00003, "q1_latent_relative": 0.00002, "cosine_distance": 0.000001},
+  "strict_support": "Complete DEM kernel geometry must lie inside the archived source extent. Real missing pixels inside it count against the original 90% rule; all required center/neighbour terrain outputs must be valid. Report complete observed support separately.",
+  "new_source": "Preserve valid C11 DEM and Physical13 bytes. Extend only from documented compatible DEM5A source. Verify datum/grid and overlapping values against the C11 raster before admission; older or incompatible distributions are candidates kept separate.",
+  "q1_input": "Frozen G7/G12/G16D/G28 GEO 13x36 masks, Q1 train-only normalizer, spectral observations and object support, unchanged UID. No new optimizer steps.",
+  "scope": "All ROI when valid. Spatial Q1 training-context flag preserved. G14 independent reference unavailable; landscape accuracy not tested."
+}

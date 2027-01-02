@@ -1,0 +1,47 @@
+{
+  "scope": "G30 actual partial inference",
+  "experiment": "PARTIAL_INFERENCE_PASS",
+  "mission": "MISSION_OPEN",
+  "run_id": "G30_20270102_221626_61471831",
+  "common": 39270,
+  "additional": 10776,
+  "roi": 167245,
+  "not_inferred": 127975,
+  "drive": [
+    {
+      "name": "G30_FINAL_REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/1zVJhRLny2AX7rQAqOjfJ2jC8cned6iu5/view?usp=drivesdk",
+      "size": 305445,
+      "sha256": "0254703197be1310d08bc05a31191a843ae7e0384395ffde97d970a4af64f1ae",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_FINAL_REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/1Fz7WyXlMPRLr7YqqYIqWTUKDfSG4rV2G/view?usp=drivesdk",
+      "size": 262024,
+      "sha256": "3e40c2080350c9f1da92f3eeea125b41e36dc0de60bc813acecd86b1e6721cc6",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_VIEWER_PUBLIC.html",
+      "url": "https://drive.google.com/file/d/1bnISMRKbxXI20BaeH26Cjk74tFlSMZ8z/view?usp=drivesdk",
+      "size": 3675,
+      "sha256": "c302f8369667e4b103f8959d38febfb3367b2adaf847c9873f66434ab22ec7e0",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "LIT-P5-G30-001_v1.0_PUBLIC.zip",
+      "url": "https://drive.google.com/file/d/1AFuk0o1iBXbG7-3rNiwdAGkAHAxj5iM9/view?usp=drivesdk",
+      "size": 732328,
+      "sha256": "3af7501c623ce39e92fadef20e24360f7c64d2fe28cf330dfe2259d20d776a9d",
+      "byte_readback": "PASS"
+    }
+  ],
+  "github": {
+    "branch": "archive-G30-final-20270102-221626-61471831",
+    "path": "LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/final_v1"
+  },
+  "zip_sha256": "3af7501c623ce39e92fadef20e24360f7c64d2fe28cf330dfe2259d20d776a9d",
+  "local_zip_crc": "PASS",
+  "browser": "GUI_NOT_VERIFIED"
+}

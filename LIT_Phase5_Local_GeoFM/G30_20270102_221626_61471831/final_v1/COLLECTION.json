@@ -1,0 +1,20 @@
+{
+  "run_id": "G30_20270102_221626_61471831",
+  "state": "COMPLETE_COMMON",
+  "centers": 39270,
+  "new": 10776,
+  "g28_reused": 28494,
+  "missing": 127975,
+  "heldout_safe": 6360,
+  "added_train_overlap": 5805,
+  "native_receipt_sha256": "02d228ce837b2ec14f30d1e2fa2b2757840cef9e3a1461efb143c79d65768419",
+  "geo_tiff_sha256": "a4e6a095df0e9f2c4be99031ff9e9b14dff2c4e64d7db897f1e98479a023a668",
+  "public_files": {
+    "PCA_VARIANCE.csv": "6ee6bd0e700ce0cdd379aff6a7a3cb0fa95ed381be069f84d41d21108fc8c64d",
+    "SPATIAL_MATCH.csv": "c21cda02e5ba31a50a0a31599fb4745dc981d9af3ed09516e6553cfe76c36c61",
+    "COARSE_RGB.csv": "efe70bce55e00b43d47e280c23ac30d1242a1733eec04454b3180b9652e1177b",
+    "G30_VIEWER_PUBLIC.html": "c302f8369667e4b103f8959d38febfb3367b2adaf847c9873f66434ab22ec7e0"
+  },
+  "mission": "MISSION_OPEN",
+  "gui": "GUI_NOT_VERIFIED"
+}
