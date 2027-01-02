@@ -1,0 +1,62 @@
+{
+  "run_id": "G16C_20270102_143329_cd6c9900",
+  "technical_status": "SUPPORT_HOLD",
+  "blocking_gate": "NATIVE_S2_CONTRIBUTOR_HOLD",
+  "g16a": "PARITY_PASS_INHERITED",
+  "bounded_object_inputs": "PASS_32_OVERLAP_IDENTICAL",
+  "scientific_status": "SCIENTIFIC_HOLD",
+  "landscape_accuracy": "NOT_TESTED",
+  "new_model_inference": 0,
+  "drive_verified": [
+    {
+      "n": "G16C_REPORT_JA.html",
+      "id": "1kPDtGFoDmB9ev1GJ2ifahD42ijFQfkwX",
+      "url": "https://drive.google.com/file/d/1kPDtGFoDmB9ev1GJ2ifahD42ijFQfkwX/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "6b8dde18af30d9df34446da6172111771c9156df54c6ec0361f29eb09acfec22",
+      "size": 69769,
+      "pass": true
+    },
+    {
+      "n": "G16C_REPORT_JA.pdf",
+      "id": "1DdgdWCbpcE8uODWk8SJjkLW4aGPsjALW",
+      "url": "https://drive.google.com/file/d/1DdgdWCbpcE8uODWk8SJjkLW4aGPsjALW/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "e48ad90819f7c71ed825a779e80b033be2ea5fbf83139bb2f2b0ef2a961baf3c",
+      "size": 207307,
+      "pass": true
+    },
+    {
+      "n": "G16C_RUN_MANIFEST.json",
+      "id": "1TK1pNQImWBUD2WUXtw8sILPmGbbI6fT2",
+      "url": "https://drive.google.com/file/d/1TK1pNQImWBUD2WUXtw8sILPmGbbI6fT2/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "25f2e963bb6ca24ac2e6d7f6ae0cdc3c6f8b67c38f6ead550a9af408fc9be178",
+      "size": 2274,
+      "pass": true
+    },
+    {
+      "n": "LIT-G16C_20270102_143329_cd6c9900-v0.1.zip.sha256",
+      "id": "1_0Y1a3D5cGwPGJCszmDBqJUJcMaVrHza",
+      "url": "https://drive.google.com/file/d/1_0Y1a3D5cGwPGJCszmDBqJUJcMaVrHza/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "7c74b002c1b27a113cf6246f2d4699d39f307bea61bc8616ffd6af236b7bcf9e",
+      "size": 109,
+      "pass": true
+    },
+    {
+      "n": "LIT-G16C_20270102_143329_cd6c9900-v0.1.zip",
+      "id": "1Ih7nWSdVhIzgcwxrgTSpMV77IZg5vd2f",
+      "url": "https://drive.google.com/file/d/1Ih7nWSdVhIzgcwxrgTSpMV77IZg5vd2f/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "76f37622763d43dce2df220e933a574813e2f25c349c2a17503ad14d5564c143",
+      "size": 343122,
+      "pass": true
+    }
+  ],
+  "pdf_visual_check_pages": 2,
+  "html_embedded_png_sha256_match": 2,
+  "html_browser_display": "NOT_VERIFIED",
+  "master_catalog_supplement": "LIT_Master_Catalog/G16C_20270102_143329_cd6c9900",
+  "issue": "https://github.com/wyan60/LIT/issues/80"
+}

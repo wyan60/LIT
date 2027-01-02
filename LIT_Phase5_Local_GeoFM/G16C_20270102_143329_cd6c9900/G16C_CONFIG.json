@@ -1,0 +1,31 @@
+{
+  "run_id": "G16C_20270102_143329_cd6c9900",
+  "prior_run": "G16_20270102_134812_1a1cc9d6",
+  "g7_run": "G7_20270101_233230_51608616",
+  "g12_run": "G12_20270102_113825_748f0c01",
+  "fold": "Q1",
+  "arm": "TWO_GROUP_SIMULTANEOUS",
+  "selection": "Evaluate only G16B first_candidate, the sole serialized candidate among 306. Pick it deterministically if bounded support and both object groups have positive spatial evidence. No catalog-wide tile enumeration or substitute.",
+  "union_cells": 96,
+  "overlap_cells": 32,
+  "tile_shape": [
+    8,
+    8
+  ],
+  "stride_col": 4,
+  "grid_epsg": 32654,
+  "anchor_side_m": 10,
+  "feature_slots": 13,
+  "feature_width": 36,
+  "source_kinds": [
+    "C11_H27_HOUSE2015_4cities_ROI",
+    "C11_Fude2021_4cities_ROI"
+  ],
+  "policy": "Unlinked means no link. Determine match against existing candidate geometries, with snapshot absence kept distinct from observed absence. No zero replacement. Ensure object footprint and full 30m context do not cross Q1 exclusion.",
+  "overlap_when_allowed": {
+    "atol": 0.00003,
+    "rtol": 0.00002,
+    "max_cosine": 0.000001
+  },
+  "new_updates": 0
+}

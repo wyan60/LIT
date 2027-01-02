@@ -1,0 +1,33 @@
+{
+  "source_receipts_reused": [
+    "G16A",
+    "G16B"
+  ],
+  "only_local_candidates_evaluated": true,
+  "full_model_input_constructed": false,
+  "private_tile_selection_hash": "48d3405a36dd1301bdfea9cb475b7f3637d878ce3a01e2c80dc2d621fb832e85",
+  "obj_input_replay": [
+    {
+      "source": "C11_H27_HOUSE2015_4cities_ROI",
+      "state": "PASS_OBJECT_SLOT_REPLAY",
+      "union_centers": 96,
+      "raw_object_tokens": 284,
+      "overlap_centers": 32,
+      "identical_payload_and_masks": true
+    },
+    {
+      "source": "C11_Fude2021_4cities_ROI",
+      "state": "PASS_OBJECT_SLOT_REPLAY",
+      "union_centers": 96,
+      "raw_object_tokens": 254,
+      "overlap_centers": 32,
+      "identical_payload_and_masks": true
+    }
+  ],
+  "embedded_pngs_sha256": {
+    "G16C_STAGE_GATE.png": "b8154917f3e1ba8195c4459f7d7279dc4f67240b0136c3c4a6e6dd20cddb6e9c",
+    "G16C_OBJECT_LINKS.png": "e31b92a2ddefd867b941df61480d206332dd6242cd6bef07a5be12edb6012406"
+  },
+  "html_browser_display": "NOT_VERIFIED",
+  "pdf_pages": 2
+}

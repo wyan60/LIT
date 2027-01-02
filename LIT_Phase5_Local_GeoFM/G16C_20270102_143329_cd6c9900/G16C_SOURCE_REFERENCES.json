@@ -1,0 +1,42 @@
+{
+  "c11_report": {
+    "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/spectral/C11_Spectral2017_technical_report.md",
+    "blob": "857e7acbc3a23858591d49e8c855e9dc1a4577e7"
+  },
+  "c11_spectral_index": {
+    "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/spectral/README.md",
+    "blob": "71dede0584aa3b145fd0fd8674bb62352850c0a7"
+  },
+  "c11_asset_register": {
+    "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/ASSET_REGISTER.md",
+    "blob": "7f9b92d74340e1996e0113ffa1876533ee925ea1"
+  },
+  "c11_postexport_audit_code": {
+    "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/spectral/C11_Spectral2017_AssetAudit.js",
+    "blob": "11f9dffc3c0d7e8945fa4551013b852c1a84398a",
+    "role": "Read only. It is a post-export audit, not original production code."
+  },
+  "g6_reuse": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+    "blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8"
+  },
+  "h27_lineage": {
+    "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/C11_H27_4cities_merge_audit.json",
+    "blob": "00cf88bb772ef931a2fd565e519cd298081663b3"
+  },
+  "production_source": {
+    "status": "NOT_ACCESSIBLE_IN_CURRENT_CONNECTOR_SCOPE",
+    "registered_location": "Author's Earth Engine Code Editor",
+    "original_code_read": false
+  },
+  "raw_contributor_files": {
+    "status": "NOT_FOUND_IN_INSPECTED_REGISTERED_LOCATIONS",
+    "scope": "C11 spectral index and referenced inventory, G4 derived source manifest, G7 prepared spectral asset, location metadata and already local candidates",
+    "external_acquisition": false
+  },
+  "raster_evidence": {
+    "asset": "C11_Spectral2017_Final10m",
+    "phase2_derived_roundtrip": "PASS_IN_EXISTING_MIGRATION_LOG",
+    "note": "Native-grid in migration refers to the stored derived asset's 10 m grid. It does not verify upstream scene pixel contributions."
+  }
+}

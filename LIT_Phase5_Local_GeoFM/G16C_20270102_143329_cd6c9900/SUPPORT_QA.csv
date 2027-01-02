@@ -1,0 +1,14 @@
+check,status,evidence
+G16A_PARITY,REUSE_PASS,"90 anchors × 3 contexts, 17,280 exact float32 latent components; 0 maximum abs difference"
+G16B_ORIGINAL_RECEIPT,REUSE_SUPPORT_HOLD,"6,360 eligible centers, 306 candidates; no rerun"
+SELECTED_PAIR_AND_FOLD,PASS_BOUNDED_DERIVED_SUPPORT,"96 union centers; 32 common; Q1 derived valid, selected centers outside train and purge"
+TERRAIN_56,PASS_BOUNDED_DERIVED_SUPPORT,All 96 windows satisfied the 56-cell derived validity and Q1 mask
+S2_DERIVED_10M_R4,PASS_BOUNDED_DERIVED_SUPPORT,All 96 centers and four ±9 offset windows pass R4 derived mask
+S2_NATIVE_CONTRIBUTORS,NATIVE_S2_CONTRIBUTOR_HOLD,"Native transform, contributing dates, cells and weights NOT_VERIFIED; use S2_BAND_CONTRIBUTORS.csv"
+H27_POSITIVE_CONTEXT,PASS_BOUNDED_OBJECT_MAP,"96/96 positive 30 m links; positive intersections, geometric IDs and Q1 support match"
+FUDE_POSITIVE_CONTEXT,PASS_BOUNDED_OBJECT_MAP,96/96 positive 30 m links; geometry IDs and Q1 support match
+OBJECT_MISSINGNESS,LIMITED_TO_POSITIVE_CONTEXT,No missing center in final windows; no proof of true absence for unlinked centers elsewhere. Whole survey footprint NOT_VERIFIED.
+G10_OBJECT_SLOT_OVERLAP,PASS_OBJECT_INPUT_ONLY,Object slots and masks bitwise identical for 32 common cells in A/B/union. No latent comparison.
+FULL_13x36_INPUT_ACCEPTANCE,NOT_RUN_SUPPORT_GATE,No full model tensor built; reserved no-text slots not populated
+NATIVE_MPS_TILES,NOT_RUN_SUPPORT_GATE,"No model load, no new inference, no TILE_OVERLAP_QA.csv"
+LANDSCAPE_ACCURACY,NOT_TESTED,G14 independent boundary reference unavailable

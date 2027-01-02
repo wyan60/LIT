@@ -1,0 +1,5 @@
+# Phase5 G16C 保存資料
+
+`G16C_20270102_143329_cd6c9900` は候補窓に限定した既存成果の検収。G16AのMPS再現PASSを継承し、C11のネイティブ寄与未検証によりSUPPORT_HOLD。地物単独はPASS、フル入力検収とタイル推論はNOT_RUN。
+
+G16C_RUN_MANIFEST.json、SUPPORT_QA.csv、S2_BAND_CONTRIBUTORS.csv、OBJECT_10M_SUPPORT_QA.csv、SOURCE_LINEAGE.csv、報告と原図を収録。私的窓はMacのrestricted/TILE_SELECTION.jsonに保持。TILE_OVERLAP_QA.csvは推論未実施のため作成していない。

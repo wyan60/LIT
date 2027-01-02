@@ -1,0 +1,62 @@
+{
+  "run_id": "G16C_20270102_143329_cd6c9900",
+  "created": "2027-01-02T14:40:16.896703+09:00",
+  "fold": "Q1",
+  "arm": "TWO_GROUP_SIMULTANEOUS",
+  "inherited_native_parity": "PARITY_PASS",
+  "inherited_g16a_sha256": "f08f72d96db8f4186fc87b17eeced63244d0031bf0b721ce9f4b89f0e4d9484b",
+  "inherited_g16b_state": "SUPPORT_HOLD_NATIVE_20M_PROVENANCE_AND_OBJECT_COVERAGE",
+  "inherited_g16b_sha256": "8756417cc247b7f6fb112c408f8bd9f64ec29117973bbf4618c7d1308a3598ad",
+  "g16a_parity_csv_sha256": "f8d888986fd87be8c2dd1a69948b4fe7364f41610568b2e2d6f0f5b3322f48d6",
+  "inherited_native_runtime": {
+    "device": "mps",
+    "torch": "2.16.0",
+    "python": "3.11.11",
+    "arch": "arm64"
+  },
+  "current_execution_environment": "Mac ARM64 bounded CPU GIS and Parquet QA",
+  "inherited_checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+  "inherited_normalizer_sha256": "540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10",
+  "inherited_eligible_centers": 6360,
+  "inherited_candidate_pairs": 306,
+  "private_selection_sha256": "48d3405a36dd1301bdfea9cb475b7f3637d878ce3a01e2c80dc2d621fb832e85",
+  "public_selection": {
+    "windows": 2,
+    "shape": [
+      8,
+      8
+    ],
+    "overlap_shape": [
+      8,
+      4
+    ],
+    "overlap_centers": 32,
+    "union_centers": 96,
+    "audited_first_candidate": true,
+    "bounded_mixed_candidates_tested": 1
+  },
+  "technical_status": "SUPPORT_HOLD",
+  "blocking_status": "NATIVE_S2_CONTRIBUTOR_HOLD",
+  "object_state": "PASS_BOUNDED_POSITIVE_CONTEXT_AND_OBJECT_SLOT_OVERLAP",
+  "scientific_status": "SCIENTIFIC_HOLD_INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "preexisting_overlap_tolerances": {
+    "atol": 3e-05,
+    "rtol": 2e-05,
+    "max_cosine": 1e-06
+  },
+  "new_optimizer_updates": 0,
+  "new_inference_calls": 0,
+  "checkpoint_deserialized": false,
+  "model_tile_cells_inferred": 0,
+  "full_13x36_input_acceptance": "NOT_RUN",
+  "tile_overlap_latent_qa": "NOT_RUN",
+  "per_anchor_contents_exported": false,
+  "model_inference_excluded_cells": null,
+  "model_input_tileqa_failed_before_execution": true,
+  "seconds": {
+    "selected_geometry": 0.722638,
+    "object_only_slots": 1.20499
+  },
+  "archive": "LOCAL_PACKAGE_THEN_REMOTE_READBACK"
+}
