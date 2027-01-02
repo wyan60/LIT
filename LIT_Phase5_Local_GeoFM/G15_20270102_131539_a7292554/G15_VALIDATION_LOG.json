@@ -1,0 +1,17 @@
+{
+  "analysis_seconds": 4.184105,
+  "protocol_verified_before_latent_read": true,
+  "synthetic_ari_match_count": 50,
+  "heldout_array_count": 27,
+  "raw_weights_bytes_read": 0,
+  "updates": 0,
+  "inferences": 0,
+  "embedded_png_sha256": {
+    "G15_LOCAL_AND_PCA.png": "5e7ccda3624a00f2f44920eab78d2d572a8e885bc47f7216bb38fe53ad8b998b",
+    "G15_WARD_STABILITY.png": "9d7eabe25b344e3de84d932b847d288355407eef90078d31883f10873218048d",
+    "G15_CONDITIONAL_DISTANCE.png": "d051ac2ffd143c3c0ee47953aa03833833632c136043aadc2307378efa6311e4",
+    "G15_CROSS_ARM.png": "61df14c6c5979e1bd2b1ebe8013d5430ccefbc98d08ea28a451eb7544e2c4964"
+  },
+  "html_browser_display": "NOT_VERIFIED",
+  "pdf_pages": 4
+}

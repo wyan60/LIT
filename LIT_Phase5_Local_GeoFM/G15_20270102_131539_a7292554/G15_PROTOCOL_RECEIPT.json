@@ -1,0 +1,6 @@
+{
+  "sha256": "aef8536c4933886b0dcbf12831d878da41ca3302fc1cc4d5ba5bd549616603f7",
+  "fixed_at": "2027-01-02T13:16:01.451132+09:00",
+  "phase": "BEFORE_LATENT_READ",
+  "record": "MAC_LOCAL_SHA256_LOCK"
+}

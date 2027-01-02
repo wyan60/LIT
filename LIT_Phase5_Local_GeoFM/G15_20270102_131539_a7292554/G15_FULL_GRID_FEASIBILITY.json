@@ -1,0 +1,49 @@
+{
+  "status": "DESIGN_ONLY_NOT_RUN",
+  "scope": {
+    "nominal_cells": 167245,
+    "pixel_m": 10,
+    "observed_heldout_anchors": 264,
+    "nominal_to_observed_percent": 0.15785,
+    "grid_dimensions": [
+      402,
+      431
+    ],
+    "nominations": 9,
+    "primary": "GEO only, one arm and one heldout fold first; no full-grid cells produced in G15",
+    "optional_control": "VISIBLE only after confirmation with the same masks. NO_CONTEXT remains a collapsed control; no grid pass planned."
+  },
+  "private_inputs": {
+    "grid": "Use G7 frozen revision grid, CRS, affine, valid cells and all original contribution flags; GeoFM is never a source label",
+    "tokens": "13×36 with existing slot types. Physical13 center slot, four S2 10-band context slots at native-derived offsets ±9 cells, up to three H27 building and three 2021 agricultural parcel shape tokens, two masked reserved slots. GEO hides S2 context as in G12.",
+    "objects": "Use existing polygon candidates and original/native footprints. Retain 30 m context, centroid/distances and original IDs for deterministic ties, anchor-area relationship. Inspect G7 indexes for 10 m eligibility. Build only missing anchor relationships inside closed workspace, as a new derivative.",
+    "normalizers": "Apply each saved original fold-specific train-only normalizer, with the same source slots, group activation, missing values and key-padding masks. No fit on the full grid.",
+    "support": "Apply inherited terrain 56-cell conservative support, underlying per-band S2 native contributor windows (4 cells plus ±9 offsets where used), vectors and masks. Preserve time/date and synthetic-vs-observed attribution. No substitution, no interpolation in the output."
+  },
+  "future_acceptance": {
+    "epochs": 0,
+    "process": "Mac native MPS; read-only new inference workflow with a provenance lock before launching. Recreate tokens and numerical parity at existing anchors first. Two deterministic same-mask tiles with varied halo/support before scaling; compare overlap against untiled inference. Capture synchronization timing, term-wise precision and peak memory; predefine tolerances before any pilot inference.",
+    "leakage_boundary": "Run separate held-out-safe fold products, exclude train-support and purged pixels along with unsupported edge/gap pixels. If later approved, a clearly named transductive diagnostic within-roi can include training locations, excluded from validation. Never concatenate the nine latent coordinate systems.",
+    "output": "Owner-only tiled native arrays Zarr or tiled GeoTIFF per fold/arm/context; 64 bands, spatial transform, bitset for eligibility/native missingness/purge/support, separate model/binding hashes and train-overlap flag. Publish counts and source-safe diagnostics only.",
+    "scientific": "No local real-world claims without independent evidence. Evaluate whether lower rank reflects S2 regression objective with new preregistered evaluation. No boundary truth reconstruction or upsampling."
+  },
+  "planning_cost": {
+    "raw_fp32_bytes_one_full_layer": 42814720,
+    "raw_fp16_bytes_one_full_layer": 21407360,
+    "raw_fp32_bytes_9_full_layers": 385332480,
+    "raw_fp16_bytes_9_full_layers": 192666240,
+    "batch_plan": [
+      128,
+      256,
+      512
+    ],
+    "batch512_dense_tokens_raw_bytes": 958464,
+    "batch512_calls_one_layer": 327,
+    "runtime_model": "wall time = token construction and I/O + measured synchronized batch latency × ceil(eligible cells/batch) per fold/arm/context. No measured latency or target coverage yet."
+  },
+  "follow_up_hypotheses": [
+    "Within-arm geographic structure should persist under spatial block resampling and support-matched denser inference.",
+    "If the low-dimensional bottleneck persists, compare an explicitly spatial relation objective against locked S2-only G12 using a separately approved experiment and independent evaluation."
+  ],
+  "emitted_predictions": 0
+}

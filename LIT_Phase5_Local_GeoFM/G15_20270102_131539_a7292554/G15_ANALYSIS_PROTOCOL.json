@@ -1,0 +1,63 @@
+{
+  "run_id": "G15_20270102_131539_a7292554",
+  "analysis_type": "PRE_SPECIFIED_EXPLORATORY_INTERNAL_STRUCTURE",
+  "upstream": {
+    "runbook_git_blob": "8738749bf2986c9a70e3a83b7c6807cb9b76467d",
+    "g12_protocol_git_blob": "a44ea8133c803e5e81cdce5fa90760bd50a15de8",
+    "g13_manifest_git_blob": "9683942d3c996de0e3e80252204de49888b21df3",
+    "g14_manifest_git_blob": "af08e948030b643fb6acdc070c21dfbbc163fe5c"
+  },
+  "scope": {
+    "folds": {
+      "Q1": 90,
+      "Q2": 84,
+      "Q3": 90
+    },
+    "arms": [
+      "NATURAL_ONLY",
+      "TWO_GROUP_SIMULTANEOUS",
+      "TWO_GROUP_STAGED"
+    ],
+    "contexts": [
+      "TARGET_HIDDEN_GEO_CONTEXT",
+      "VISIBLE_NEIGHBOR",
+      "NO_CONTEXT_BLIND_CONTROL"
+    ],
+    "latent_dimensions": 64,
+    "geometry_pixel_m": 10,
+    "sparse_stride_pixels": 10,
+    "primary_context": "TARGET_HIDDEN_GEO_CONTEXT",
+    "no_context_collapse_floor_total_variance": 1e-14,
+    "published_unit": "fold arm context or aggregate stratum; no labels, coordinates or per-anchor distances"
+  },
+  "pairs": {
+    "distance_bins": "100m exact; (100,200]; (200,350]; (350,500]; (500,infinity)",
+    "minimum_pairs_per_reported_group": 12,
+    "pair_distance": "centered Euclidean divided by fold-arm-context RMS across unique pairs; centered cosine distance separately, undefined zero vectors excluded",
+    "cross_arm": "Spearman rank within each distance bin; pointwise latent 4NN Jaccard; short/far distances are separately reported",
+    "terrain": "Euclidean on the stored 13 train-normalized center fields. Compare strictly greater/lower than median within fold and distance bin; exclude ties",
+    "objects": "H27 and Fude separately. Within each distance bin and each terrain side of median, compare object-presence discordance versus concordance; continuous shape RMS similarity conditioned on both object-presence at each endpoint",
+    "local_graph": "100m undirected graph. Local heterogeneity is the mean normalized latent edge length per node at degree >=2; p10/p50/p90. Latent 4 nearest neighbours' geographic 100m hit fraction versus uniform peer expectation, no inference"
+  },
+  "dimension": {
+    "reuse": "inherit G13 effective rank and eigen spectrum; separately quantify 2D and 3D PCA pair-distance rank and latent 4NN Jaccard on same points, PCA bases independently explored per fold/arm/context"
+  },
+  "clusters": {
+    "method": "Ward Euclidean hierarchical grouping on centered 64D; k=2,3,4 fixed, no selection of winner",
+    "random_seed": 150102,
+    "point_repeats": 120,
+    "point_fraction": 0.8,
+    "blocks": "leave one occupied 300m grid block out at a time, anchored on fold-grid minimum, keep at least k+1 anchors",
+    "metric": "ARI between full grouping restricted to shared points and recomputed subgrouping; zero information no context skipped",
+    "stability_rule": "descriptive only: point median ARI >=0.75 and leave-block minimum >=0.5 for stable-under-both; convention not independent validation",
+    "additional": "report cluster size floor, within cluster 100m component count, cross-group edges / eligible edges, expected cross-group edges under fixed counts uniform labels, unassigned percent, compare PCA2/PCA3 labels to full Ward, no per-anchor export"
+  },
+  "interpretation": {
+    "no_independence": "G14 INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "no_labels": "No AE, H27 land use, KC or other truth labels",
+    "limitations": "Single training seed and overlapping fold training support. Pair reuse and spatial dependence. Descriptive diagnostics only; no p-values or scientific segmentation claim.",
+    "new_weight_updates": 0,
+    "new_checkpoint_inference": 0,
+    "full_grid_inference": "NOT_RUN_DESIGN_ONLY"
+  }
+}
