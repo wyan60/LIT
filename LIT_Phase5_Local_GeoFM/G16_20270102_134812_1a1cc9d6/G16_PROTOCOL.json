@@ -1,0 +1,58 @@
+{
+  "run_id": "G16_20270102_134812_1a1cc9d6",
+  "chosen_fold": "Q1",
+  "arm": "TWO_GROUP_SIMULTANEOUS",
+  "choice_basis": "First eligible G12 fold and simultaneous two-group arm, fixed before any G16 outputs, so H27 and Fude remain in scope.",
+  "expected_n": 90,
+  "dimension": 64,
+  "groups": 2,
+  "batch_size": 16,
+  "seed": 42,
+  "contexts": [
+    "VISIBLE_NEIGHBOR",
+    "TARGET_HIDDEN_GEO_CONTEXT",
+    "NO_CONTEXT_BLIND_CONTROL"
+  ],
+  "expected_torch": "2.16.0",
+  "device": "mps",
+  "mps_fallback_allowed": false,
+  "optimizer_updates": 0,
+  "reference_git_blobs": {
+    "recommend": "3aee88c16f8e81770bebca0a95eb486437feaefb",
+    "g15": "55a7cd894242657f43141a06855b663e12098465",
+    "g13": "9683942d3c996de0e3e80252204de49888b21df3",
+    "g14": "af08e948030b643fb6acdc070c21dfbbc163fe5c",
+    "g12": "5cd0d29a38e4a286ece4d2020e5c5edf1c979364"
+  },
+  "pinned_g12_archive_sha256": {
+    "G12_PREREGISTRATION.json": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+    "G12_PREREGISTRATION_RECEIPT.json": "0149f78344940b4327c4f49521e38acf2e9b4d2d5d20b1a36179c5a8656c9bfe",
+    "g12_common.py": "4acc2a30061f5200a2ddd293e22299c57342a949cfc8b5630a111c5dfa0a28a0",
+    "prepare_g12.py": "e3516d5fd8ec0d0afd0401fa9dd6af1598f98c2f8d18a301b90b2dc62ffd1921",
+    "train_g12.py": "e237651535a926dd35e9182911c5f8f00d41172ad625d18d9dbb2ec9e29a0732"
+  },
+  "parity": {
+    "metric": "all finite FP32 inference components, componentwise absolute and relative tolerance; pass only when all contexts pass for both latent and prediction",
+    "latent_atol": 0.00002,
+    "latent_rtol": 0.00002,
+    "pred_atol": 0.000002,
+    "pred_rtol": 0.00002,
+    "max_relative_denominator_floor": 0.000001,
+    "exact_count": "element and complete row equality; FP32 values additionally bitwise compared",
+    "rationale": "Small absolute allowance for accumulated FP32 rounding near zero plus magnitude-scaled allowance for backend variation across the same model, MPS path and 16-row batches. Scientific distances or parity data did not set these values."
+  },
+  "future_tile_overlap": {
+    "status": "GATED_UNTIL_PARITY_PASS",
+    "latent_atol": 0.00003,
+    "latent_rtol": 0.00002,
+    "cosine_distance_max": 0.000001,
+    "exclude": "Any mismatched source/mask/receptive support or unidentified native support. Keep genuine no-object/missing/outside distinctions. No tile chosen before parity PASS."
+  },
+  "upstream": {
+    "g12": "G12_20270102_113825_748f0c01",
+    "g13": "G13_20270102_121353_65eabc20",
+    "g14": "G14_20270102_123742_a69254b4",
+    "g15": "G15_20270102_131539_a7292554"
+  },
+  "scientific": "G14_INDEPENDENT_REFERENCE_UNAVAILABLE"
+}

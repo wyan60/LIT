@@ -1,0 +1,2 @@
+asset_id,title,phase,version,status,verification
+LIT-P5-G16_20270102_134812_1A1CC9D6-001,"G16 Q1 native parity preflight, runtime HOLD, and runner",Phase5-G16,v0.1,PARITY_HOLD_NATIVE_RUNTIME,32_SOURCE_FINGERPRINTS_0_NEW_UPDATES_0_INFERENCE_0_TILES

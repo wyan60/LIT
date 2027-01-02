@@ -1,0 +1,63 @@
+{
+  "run_id": "G16_20270102_134812_1a1cc9d6",
+  "technical_status": "PARITY_HOLD_WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "source_bytes": "PASS_SELECTED",
+  "scientific_status": "SCIENTIFIC_HOLD_INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "native_calls": 0,
+  "tile_stages": "NOT_RUN",
+  "archive_scope": "G16 preflight/HOLD technical evidence, no raw data",
+  "drive_verified": [
+    {
+      "n": "G16_REPORT_JA.html",
+      "id": "1Qgn0vKCLK8cvVBwxS6qJnDfaAmhkm4QD",
+      "url": "https://drive.google.com/file/d/1Qgn0vKCLK8cvVBwxS6qJnDfaAmhkm4QD/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "167872ac7013b9cfb1a55de67b872783e9093c60c919b5a85f36127d7da93d8b",
+      "size": 73074,
+      "pass": true
+    },
+    {
+      "n": "G16_REPORT_JA.pdf",
+      "id": "1tITfjN1wsJOdWnGadDtywEBlvTqCy14R",
+      "url": "https://drive.google.com/file/d/1tITfjN1wsJOdWnGadDtywEBlvTqCy14R/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "feed99a2c5b2e4e1d72ba8bbdb7d9e3bcaf644ac368936f23d2ab91fa1a830bd",
+      "size": 200571,
+      "pass": true
+    },
+    {
+      "n": "G16_RUN_MANIFEST.json",
+      "id": "142y_D47Woik9-h_HcrhEoSucNE3VVF0x",
+      "url": "https://drive.google.com/file/d/142y_D47Woik9-h_HcrhEoSucNE3VVF0x/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "91a09b815662e3a256b65038ed5bb0b7c6464c86f19c3ca4085a4f91f1983907",
+      "size": 2964,
+      "pass": true
+    },
+    {
+      "n": "LIT-G16_20270102_134812_1a1cc9d6-v0.1.zip",
+      "id": "1WQ0Ii6FVMmf5dUcSyJvGrHM0cvnMzJX9",
+      "url": "https://drive.google.com/file/d/1WQ0Ii6FVMmf5dUcSyJvGrHM0cvnMzJX9/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "833da2a41364a40c1f07492a58f4f538fa4b61c7894829d4cc61a0af66640642",
+      "size": 330636,
+      "pass": true
+    },
+    {
+      "n": "LIT-G16_20270102_134812_1a1cc9d6-v0.1.zip.sha256",
+      "id": "17Bp7iP9G1HrjSoXPlyBp2HZz0gZkjoH-",
+      "url": "https://drive.google.com/file/d/17Bp7iP9G1HrjSoXPlyBp2HZz0gZkjoH-/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "407418ffefe4ca48659f9c64218f8f846b4032745ca779e2e7005f2fa5e50ff2",
+      "size": 108,
+      "pass": true
+    }
+  ],
+  "report_verification": {
+    "pdf_visual_check": "PASS_2_PAGES",
+    "html_embedded_png_sha256": "PASS_2_FIGURES",
+    "html_browser_display": "NOT_VERIFIED"
+  },
+  "catalog_scope": "LIT_Master_Catalog/G16_20270102_134812_1a1cc9d6",
+  "issue": "https://github.com/wyan60/LIT/issues/80"
+}

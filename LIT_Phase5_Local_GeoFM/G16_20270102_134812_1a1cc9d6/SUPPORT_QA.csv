@@ -1,0 +1,6 @@
+test,status,validated_cells,note
+GRID_AND_FOLD,NOT_RUN_PARITY_GATE,,"Confirm CRS/affine, 10m center, same valid fold heldout support; exclude train and purge"
+S2_NATIVE_RESAMPLING,NOT_RUN_PARITY_GATE,,Trace native 10m/20m contributors and G12 ±9 cells offsets; holes cannot become observed zero
+TERRAIN_56_CELL,NOT_RUN_PARITY_GATE,,Require full inherited conservative terrain receptive envelope
+BUILDING_PARCEL,NOT_RUN_PARITY_GATE,,"Validate polygons, source IDs, 30m associations, valid observation flags and spatial support"
+MISSINGNESS_AND_TIME,NOT_RUN_PARITY_GATE,,"Separate observed no-object, numeric zero, unknown absence and unsupported cell; keep source years"

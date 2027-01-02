@@ -1,0 +1,15 @@
+{
+  "source_same_byte_rows": 32,
+  "synthetic_numeric_fixtures_pass": 4,
+  "static_shell_syntax_pass": true,
+  "native_guard_exit": 78,
+  "probe": {
+    "exit_code": 134,
+    "xbyak_error_11": true,
+    "mps_backend_confirmed": false,
+    "weights_loaded": 0,
+    "inferences": 0
+  },
+  "no_native_parity_output": true,
+  "html_browser_display": "NOT_VERIFIED"
+}

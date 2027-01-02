@@ -1,0 +1,3 @@
+comparison,status,n_overlap,max_abs,median_abs,cosine_distance,excluded_cells
+TILE_A_VS_TILE_B,NOT_RUN_PARITY_GATE,,,,,
+TILES_VS_UNION_IF_FEASIBLE,NOT_RUN_PARITY_GATE,,,,,
