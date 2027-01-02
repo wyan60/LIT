@@ -1,0 +1,23 @@
+{
+  "run_id": "G28_20270102_203203_16f87ef6",
+  "scope": "PROSPECTIVE_COMMON_SUPPORT_S2_AE_ONLY",
+  "current_sources": [
+    "S2_10B",
+    "AE_RAW64"
+  ],
+  "centers": 28494,
+  "heldout_safe_n": 6360,
+  "native_comparison": false,
+  "mps_forwards": 0,
+  "prepared_sha256": "bd3b104e7b5a03a315c8daa145b2fe86c0b6e31f239922d2b278f5a38280cd78",
+  "session_sha256": null,
+  "frozen_at": "2027-01-02T20:35:26.751811+09:00",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_adoption": "HOLD",
+  "csv_sha256": {
+    "PCA_SUMMARY.csv": "61ca1a7e06c0587a44da782147f520246059b117b942b5da99fb72aaba32f43b",
+    "PCA_VARIANCE.csv": "d5ead805d29b0584c386114e60c390fad3e257fb8503ddfbd850eaf23e1d37df",
+    "BLOCK_SENSITIVITY.csv": "a3598c7bbceac90dc9499ea69d07ecb6614e216919f106b8cf60d41d73241e20",
+    "SPATIAL_DIAGNOSTICS.csv": "00bf13b969ba311e95304113f603d3227fb48b5522cd1defd362b0ab0128a70c"
+  }
+}

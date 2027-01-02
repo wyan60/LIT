@@ -1,0 +1,6 @@
+run_id,operation,status
+G28_20270102_203203_16f87ef6,cpu_preflight_and_input_parity,PASS
+G28_20270102_203203_16f87ef6,native_mps,WAITING_NATIVE_EXECUTION
+G28_20270102_203203_16f87ef6,preliminary_s2_ae_pca,PASS_TWO_SOURCES_ONLY
+G28_20270102_203203_16f87ef6,drive_sha_crc,PASS
+G28_20270102_203203_16f87ef6,landscape_accuracy,NOT_TESTED

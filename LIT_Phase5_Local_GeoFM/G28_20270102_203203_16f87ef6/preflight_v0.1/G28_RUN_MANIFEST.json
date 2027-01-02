@@ -1,0 +1,23 @@
+{
+  "run_id": "G28_20270102_203203_16f87ef6",
+  "scope": "PROSPECTIVE_COMMON_SUPPORT_S2_AE_ONLY",
+  "viewer": "STATIC_IMPLEMENTED",
+  "GUI": "GUI_NOT_VERIFIED",
+  "G28_0": "CPU_PREFLIGHT_PASS",
+  "G28_A": "WAITING_NATIVE_EXECUTION",
+  "G28_B": "S2_AE_PRELIMINARY_ONLY",
+  "G28_C": "RESEARCH_PACKAGE",
+  "candidate_support_eligible": 28494,
+  "n_inferred": 0,
+  "optimizer_updates": 0,
+  "probe": {
+    "exit_code": -6,
+    "xbyak_error11": true,
+    "sandbox": true,
+    "checkpoint_loaded": false,
+    "forward_calls": 0,
+    "optimizer_updates": 0
+  },
+  "science": "NOT_TESTED",
+  "formal_adoption": "HOLD"
+}

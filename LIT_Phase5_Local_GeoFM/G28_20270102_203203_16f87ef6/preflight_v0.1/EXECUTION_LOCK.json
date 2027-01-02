@@ -1,0 +1,16 @@
+{
+  "run_id": "G28_20270102_203203_16f87ef6",
+  "frozen_at": "2027-01-02T20:38:19.377943+09:00",
+  "files": {
+    "g28_prepare.py": "9b4bccffac11c268bab003799574af531bd1d1b4b920f47d820247820af41cae",
+    "g16d_pinned.py": "4a9b65b149b431679099e84057ff442a180de8f30458d41235846426d812ba14",
+    "g28_native.py": "0493bff4307f415ac6efaf7c9ee1fd1ea7343cfd4cb59b2d65def355b1f730cc",
+    "g28_compare.py": "bd8eed21789af86710a7527f48add2baf9f1a50f146289efdab46f6124b46e26",
+    "g28_report.py": "0fecaa86fcca8de7d86852462eb13796bb3458d45e2531e4803ee6fff9cffee5",
+    "run_g28_native.sh": "4aad795935cba7c106fd310181a5b1c4c2d6501253057049ea9dbd1d92890fab",
+    "PROTOCOL.json": "4b115c1a01af5b5689f2afcc7b6c83536b026f895ef2ddf33cb1f970b91a65fb",
+    "G28_PREPARED_MANIFEST.json": "eb8223dcf92b328842dfe284f68f9484c38e2418ffd8e9f305d56c5fa067d81e"
+  },
+  "stage": "FROZEN_BEFORE_NATIVE_MODEL_LOAD",
+  "roi_contract_sha256": "4af96a7b50a5789f2356b284f39244c676f366b178c8e5fac2527d92adc44a2a"
+}

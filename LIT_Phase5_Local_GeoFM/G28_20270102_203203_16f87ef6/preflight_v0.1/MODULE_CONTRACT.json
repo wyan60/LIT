@@ -1,0 +1,17 @@
+{
+  "module_id": "LIT-LOCAL-GEOFM-G28-PCA",
+  "schema_version": "1.0",
+  "compatibility": "G27-E summary-only read-only API; raw cell API absent",
+  "datasets": [
+    "S2_10B",
+    "AE_RAW64"
+  ],
+  "stage": "G28_INPUT_ELIGIBLE_ONLY",
+  "candidate_count": 167245,
+  "eligible_input_count": 28494,
+  "n_inferred": 0,
+  "n_heldout_safe": 6360,
+  "no_context_blind": "NOT_IN_SCOPE",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_adoption": "HOLD"
+}
