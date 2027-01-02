@@ -1,0 +1,74 @@
+{
+  "run_id": "G18_20270102_154306_770af4a0",
+  "technical_status": "HOLD_NO_SEPARATED_TILE",
+  "G18_A": "NOT_RUN",
+  "G18_B": "NOT_RUN",
+  "new_inferences": 0,
+  "new_optimizer_updates": 0,
+  "landscape_accuracy": "NOT_TESTED",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "assets_scope": "Source-safe reports and aggregate support counts. No coordinates or individual embeddings exported.",
+  "drive_readback": [
+    {
+      "n": "G18_REPORT_JA.html",
+      "id": "1PUMevI6-H-DrUUEYKEARKDTq98PYDUa0",
+      "url": "https://drive.google.com/file/d/1PUMevI6-H-DrUUEYKEARKDTq98PYDUa0/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "5b782d3a76bee3f0541c0d94cdefbcbd473fc8db6340eb5d041dcb38e5fa0260",
+      "size": 80737,
+      "pass": true
+    },
+    {
+      "n": "G18_REPORT_JA.pdf",
+      "id": "13xrTFUZVzPkxYZVBxIo19u2P_wvqe59S",
+      "url": "https://drive.google.com/file/d/13xrTFUZVzPkxYZVBxIo19u2P_wvqe59S/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "6ca9eaaf5da9c1c822b976dafbe3eb63f92651d1ffccd238b1e8331c2b0fdbd5",
+      "size": 217397,
+      "pass": true
+    },
+    {
+      "n": "G18_RUN_MANIFEST.json",
+      "id": "1oBbig0a9GMLVfOQzMI5Dah6gJhTkyMJj",
+      "url": "https://drive.google.com/file/d/1oBbig0a9GMLVfOQzMI5Dah6gJhTkyMJj/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "1831dd229df3b3eacd0b06516629a79ce3d892f9defb4f66ae8ded7114c95b39",
+      "size": 3141,
+      "pass": true
+    },
+    {
+      "n": "PRE_REGISTRATION.json",
+      "id": "1TMr6YKqbsbtsqulVpT-EZ72FtXZDqzjn",
+      "url": "https://drive.google.com/file/d/1TMr6YKqbsbtsqulVpT-EZ72FtXZDqzjn/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "bff698fe056806cb9b3628953063b5eff37f637f650da775210bf38929dac3c9",
+      "size": 4250,
+      "pass": true
+    },
+    {
+      "n": "LIT-G18_20270102_154306_770af4a0-v0.1.zip",
+      "id": "1znLmGxOb4YDiVTiOPiYq04B65ZWEY8_m",
+      "url": "https://drive.google.com/file/d/1znLmGxOb4YDiVTiOPiYq04B65ZWEY8_m/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "816a13585edbaeec674cb3d230add165aca29282695a129400cbd297e69bd069",
+      "size": 357074,
+      "pass": true
+    },
+    {
+      "n": "LIT-G18_20270102_154306_770af4a0-v0.1.zip.sha256",
+      "id": "117Ruz-JjMDkB1y2TKxX8aLzoXxdjzEdd",
+      "url": "https://drive.google.com/file/d/117Ruz-JjMDkB1y2TKxX8aLzoXxdjzEdd/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "b00d2d20bc128e6ddbaf2540dcff36d05245561c1c9e35d63cd622195dae830e",
+      "size": 108,
+      "pass": true
+    }
+  ],
+  "visual_checks": {
+    "pdf_pages_visual": 2,
+    "html_embedded_png_sha_match": 2,
+    "html_browser_display": "NOT_VERIFIED"
+  },
+  "catalog_supplement": "LIT_Master_Catalog/G18_20270102_154306_770af4a0",
+  "issue": "https://github.com/wyan60/LIT/issues/82"
+}

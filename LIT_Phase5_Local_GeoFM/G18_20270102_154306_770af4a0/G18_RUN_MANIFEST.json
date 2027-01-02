@@ -1,0 +1,85 @@
+{
+  "run_id": "G18_20270102_154306_770af4a0",
+  "start": "2027-01-02T15:44:23.082+09:00",
+  "end": "2027-01-02T15:44:23.185+09:00",
+  "audit_seconds": 0.104157,
+  "selection_state": "HOLD_NO_SEPARATED_TILE",
+  "selected_tiles": 0,
+  "selected_centers": 0,
+  "required_tiles": 4,
+  "original_g17_centers": 96,
+  "original_g17_halo_cells": 56,
+  "pixel_m": 10,
+  "crs_epsg": 32654,
+  "measured_max_center_chebyshev_distance_from_prior_centers_m": 450,
+  "geometric_max_center_chebyshev_distance_from_prior_centers_m": 470,
+  "source_coverage_checks": [
+    {
+      "gate": "Q1_HELDOUT_TERRAIN_VALID",
+      "centers": 41785,
+      "complete_sliding_8x8": 38831,
+      "criterion": "Inherited Q1 valid heldout; complete halo below"
+    },
+    {
+      "gate": "Q1_GEOGRAPHIC_56_HALO_UPPER_BOUND",
+      "centers": 9256,
+      "complete_sliding_8x8": 7954,
+      "criterion": "Geography-only upper bound, no raster or object filtering"
+    },
+    {
+      "gate": "Q1_GEOGRAPHIC_56_OUTSIDE_PRIOR_HALO",
+      "centers": 0,
+      "complete_sliding_8x8": 0,
+      "criterion": "Geography-only separated upper bound"
+    },
+    {
+      "gate": "TERRAIN_56_VALID",
+      "centers": 6360,
+      "complete_sliding_8x8": 5282,
+      "criterion": "Complete 56-cell terrain validity within heldout"
+    },
+    {
+      "gate": "TERRAIN_S2_COMPLETE_BEFORE_G17_EXCLUSION",
+      "centers": 6360,
+      "complete_sliding_8x8": 5282,
+      "criterion": "Derived S2 validity at center and all ±9 offsets with radius four"
+    },
+    {
+      "gate": "REMOVE_G17_CENTERS_ONLY_DIAGNOSTIC",
+      "centers": 6264,
+      "complete_sliding_8x8": 4997,
+      "criterion": "Counterfactual count only; would still include the prior source halo"
+    },
+    {
+      "gate": "REQUIRED_EXCLUDE_G17_56_CELL_HALO",
+      "centers": 0,
+      "complete_sliding_8x8": 0,
+      "criterion": "Required separation; sampling eligibility before any object lookup"
+    },
+    {
+      "gate": "NONOVERLAP_BOTH_TERRAIN_HALOS_DIAGNOSTIC",
+      "centers": 0,
+      "complete_sliding_8x8": 0,
+      "criterion": "Stricter shared-support diagnostic only"
+    }
+  ],
+  "runbook_stage": {
+    "G18-0": "HOLD_NO_SEPARATED_TILE",
+    "G18-A": "NOT_RUN_PREREGISTRATION_SITE_GATE",
+    "G18-B": "NOT_RUN_NO_NEW_EMBEDDINGS"
+  },
+  "checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+  "g12_input_sha256": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb",
+  "normalizer_sha256": "540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10",
+  "g17_location_sha256": "48d3405a36dd1301bdfea9cb475b7f3637d878ce3a01e2c80dc2d621fb832e85",
+  "g18_protocol_sha256": "bff698fe056806cb9b3628953063b5eff37f637f650da775210bf38929dac3c9",
+  "checkpoint_loaded": false,
+  "new_optimizer_updates": 0,
+  "new_inference_calls": 0,
+  "new_coordinate_arrays_exported": false,
+  "native_mps": "NOT_ATTEMPTED_AFTER_SITE_GATE",
+  "excluded_eligible_centers_due_to_prior_halo": 6360,
+  "g14_science_status": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "knowledge_core_lookups_for_analysis": "NOT_RUN_NO_RESULT_TO_INTERPRET"
+}

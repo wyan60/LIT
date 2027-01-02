@@ -1,0 +1,13 @@
+{
+  "protocol_sha256": "bff698fe056806cb9b3628953063b5eff37f637f650da775210bf38929dac3c9",
+  "candidate_region_mask_fixtures": 5,
+  "geometry_upper_bound_zero": true,
+  "source_geo_support_fingerprints_checked": true,
+  "selected_tiles": 0,
+  "embedded_png_sha256": {
+    "G18_CANDIDATE_GATE.png": "b0e5778552ff1c4b5df254f9b52539eca08bbec95d8d895091a971b763fc122d",
+    "G18_SPATIAL_UPPER_BOUND.png": "d28d1bf899ab16f25d5d415a2033c515f05e25d164f98455302f633da681cacd"
+  },
+  "pdf_pages": 2,
+  "html_browser_display": "NOT_VERIFIED"
+}

@@ -1,0 +1,9 @@
+gate,centers,complete_sliding_8x8,criterion
+Q1_HELDOUT_TERRAIN_VALID,41785,38831,Inherited Q1 valid heldout; complete halo below
+Q1_GEOGRAPHIC_56_HALO_UPPER_BOUND,9256,7954,"Geography-only upper bound, no raster or object filtering"
+Q1_GEOGRAPHIC_56_OUTSIDE_PRIOR_HALO,0,0,Geography-only separated upper bound
+TERRAIN_56_VALID,6360,5282,Complete 56-cell terrain validity within heldout
+TERRAIN_S2_COMPLETE_BEFORE_G17_EXCLUSION,6360,5282,Derived S2 validity at center and all ±9 offsets with radius four
+REMOVE_G17_CENTERS_ONLY_DIAGNOSTIC,6264,4997,Counterfactual count only; would still include the prior source halo
+REQUIRED_EXCLUDE_G17_56_CELL_HALO,0,0,Required separation; sampling eligibility before any object lookup
+NONOVERLAP_BOTH_TERRAIN_HALOS_DIAGNOSTIC,0,0,Stricter shared-support diagnostic only

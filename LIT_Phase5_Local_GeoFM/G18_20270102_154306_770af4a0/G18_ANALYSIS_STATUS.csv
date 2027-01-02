@@ -1,0 +1,4 @@
+stage,status,new_inference_calls,new_optimizer_updates,reason
+G18-0,HOLD_NO_SEPARATED_TILE,0,0,Q1 complete support falls inside G17 halo
+G18-A,NOT_RUN,0,0,Site selection gate not met
+G18-B,NOT_RUN,0,0,No new embeddings or condition comparison

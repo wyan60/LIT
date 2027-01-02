@@ -1,0 +1,16 @@
+asset,state,sha256,note
+C11_Terrain_Physical13_Final10m.npz,REUSE_PINNED_SOURCE,2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_Spectral2017_Final10m.npz,REUSE_PINNED_SOURCE,f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+terrain_folds.npz,REUSE_PINNED_SOURCE,9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_H27_HOUSE2015_4cities_ROI_candidate.parquet,REUSE_PINNED_SOURCE,75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet,REUSE_PINNED_SOURCE,2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet,REUSE_PINNED_SOURCE,077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_Fude2021_4cities_ROI_candidate.parquet,REUSE_PINNED_SOURCE,e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_Fude2021_4cities_ROI_anchor_context.parquet,REUSE_PINNED_SOURCE,ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+C11_Fude2021_4cities_ROI_anchor_area.parquet,REUSE_PINNED_SOURCE,ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0,"Historical G7/G12/G16 evidence linked. Validity masks read only for terrain, S2 and fold."
+Q1 original checkpoint,REUSE_BYTE_SHA_MATCH,01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35,Read bytes only; no deserialization
+Q1 prepared archive,REUSE_BYTE_SHA_MATCH,947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb,Read train normalizer members only
+Q1 train-only normalization,REUSE_EMBEDDED_BYTE_SHA_MATCH,540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10,No normalization fitted or applied
+Inherited G17/G16C selection,REUSE_PRIVATE_SELECTION_SHA_MATCH,48d3405a36dd1301bdfea9cb475b7f3637d878ce3a01e2c80dc2d621fb832e85,No coordinate export
+G18 object validity gate,NOT_RUN,,No spatial window remains after the exclusion; no geometry searched for weaker inclusion
+MPS and GEO statistics,NOT_RUN,,No approved site for an inference call

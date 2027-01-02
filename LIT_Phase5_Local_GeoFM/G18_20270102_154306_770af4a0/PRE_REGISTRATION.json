@@ -1,0 +1,49 @@
+{
+  "run_id": "G18_20270102_154306_770af4a0",
+  "context": "TARGET_HIDDEN_GEO_CONTEXT",
+  "source": {
+    "model_run": "G12_20270102_113825_748f0c01",
+    "fold": "Q1",
+    "arm": "TWO_GROUP_SIMULTANEOUS",
+    "dim": 64,
+    "g7": "G7_20270101_233230_51608616",
+    "g16c": "G16C_20270102_143329_cd6c9900",
+    "g16d": "G16D_ARCHIVE_20270102_145911_8c6fac52",
+    "g17": "G17_20270102_152356_3ee3fb50",
+    "policy_git_blob": "4494884f92288eaf0a598eda4b8c35ba55bfba37",
+    "g17_manifest_git_blob": "39f14e39a34faa46aaec2b9026f527d541306f02",
+    "g16d_readback_git_blob": "119f0aea6fbd86dba3d6b440659dc3401bb5b557",
+    "runbook_git_blob": "3e08f4fd7a78b120b038cbdf17fd975f05ccfc63"
+  },
+  "sites": {
+    "shape": [
+      8,
+      8
+    ],
+    "nominal_pixel_m": 10,
+    "min_distinct_nonoverlapping_windows": 4,
+    "requested_groups_of_two": 2,
+    "grid_scan_stride_cells": 1,
+    "territory": "Q1 heldout only; never include train or purge",
+    "excluded_prior": "All prior 96 centers plus their complete 56-cell conservative terrain halo on the source grid. Every new window center must be outside it. Also report potentially shared terrain supports; no independence of overlapping halos is assumed.",
+    "invariant_candidate_rule": "A site must have a complete 56-cell terrain window within heldout and terrain validity. Require derived S2 four-cell validity at center and at all four cardinal offsets of +/-9 cells. Inspect object support only among candidate windows surviving spatial exclusion. Never select on object proximity effect, latent metrics, or PCA.",
+    "selection": "Seed 180102 to break exact geometric ties only. Greedy maximize distance from excluded support for the first tile, then maximize minimum between-tile center distance among nonoverlapping windows with valid source support. Object support must be known; no unsupported zero fill. Stop if fewer than two sets of two nonoverlapping sites; do not lower threshold post hoc.",
+    "separation_diagnostics": "Report raw per-center support counts and geometrically complete windows. A no-center-exclusion count is a geometry reference only. A whole-window disjoint support count is a stricter diagnostic, not an extra gate."
+  },
+  "analysis": {
+    "state": "FIXED_BEFORE_NEW_INFERENCE",
+    "primary": "GEO pairwise latent Euclidean vs agriculture parcel shape distance. Reproduce G17 factor definition: standardized within-site positive-slot means of seven stored geometry descriptors and positive-slot count; no fit in model path.",
+    "matching": "Within-tile only. Rank-distance strata 10m, (10,20], (20,40], (40,60], >60m. Main descriptive measure reproduces G17 distance-band rank centering. Additional terrain control: within the same distance bins stratify by within-site terrain-distance tertiles with fixed tie handling, require both low/high parcel variation and at least 12 pairs per stratum. Report discarded strata and terrain rank balance; no cross-tile pair pooling.",
+    "blocks": "Tile is the resampling unit. With fewer than eight separate blocks, use descriptive range and leave-one-tile-out only; no independent-sample p-value. With eight or more report bootstrap percentile interval from 999 tile resamples seed 180102. Terrain supports can overlap.",
+    "direction": "Report per-tile primary signed association and median across tiles. Descriptively stable direction only if all leave-one-tile-out medians are positive; mixed/opposite/insufficient retained. No target match to exploratory G17 numeric effect.",
+    "secondary": "Terrain, buildings and previously masked S2 factor associations, effective rank, PC1, and local neighbor summaries.",
+    "controls": "GEO excludes the S2 neighbor slots; nearby spectral association is a masked-input contrast, not independent ground truth. NO_CONTEXT on same tiles, if authorized by existing context, is a collapse diagnostic. Spatial permutation null does not validate class labels."
+  },
+  "limits": {
+    "new_training": 0,
+    "full_region_inference": 0,
+    "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "landscape_accuracy": "NOT_TESTED",
+    "knowledge": "Only after results freeze. Do not broaden to other Q folds or geography without a new declared design."
+  }
+}
