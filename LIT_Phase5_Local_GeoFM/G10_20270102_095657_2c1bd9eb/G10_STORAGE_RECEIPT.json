@@ -1,0 +1,65 @@
+{
+  "run_id": "G10_20270102_095657_2c1bd9eb",
+  "local_pack_validation": {
+    "zip_members": "28/28 CRC and SHA verified",
+    "pdf": "3 A4 pages rendered and visually reviewed",
+    "html": "3 embedded PNG hashes matched, browser display unverified"
+  },
+  "drive": {
+    "folder": "GeoAI Platform",
+    "folder_url": "https://drive.google.com/drive/folders/1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+    "verification": "5/5 remote SHA-256 and size matched; raw references fetched",
+    "files": [
+      {
+        "id": "1Jy6Rhhr0gnm2pLlS2Zb_Kbi66PPChn-y",
+        "url": "https://drive.google.com/file/d/1Jy6Rhhr0gnm2pLlS2Zb_Kbi66PPChn-y/view",
+        "local": "LIT-G10_20270102_095657_2c1bd9eb-v0.1.zip",
+        "bytes": 536805,
+        "sha256": "241e4f2341d19ccf5d8e7cecca2dfc89fb4c1703c2df1440bde660e8e1cfc8cf",
+        "scope": "owner-only",
+        "raw_readback": true
+      },
+      {
+        "id": "1dt5p5WIS_4xnphP2Rz6frDAfkB7gtEUg",
+        "url": "https://drive.google.com/file/d/1dt5p5WIS_4xnphP2Rz6frDAfkB7gtEUg/view",
+        "local": "LIT-G10_20270102_095657_2c1bd9eb-v0.1.zip.sha256",
+        "bytes": 108,
+        "sha256": "f3a027c7a37b4754b5c6ff0a9491f491eb3ef96b032ff90a3ca19e3edc556089",
+        "scope": "owner-only",
+        "raw_readback": true
+      },
+      {
+        "id": "1z56-VvH-uz2X00hOcmhEQvzfycwnPYeB",
+        "url": "https://drive.google.com/file/d/1z56-VvH-uz2X00hOcmhEQvzfycwnPYeB/view",
+        "local": "G10_REPORT_JA.pdf",
+        "bytes": 296997,
+        "sha256": "0e787f8c08d77332047d8a24f3f4eebd444d4a848cd4bef1473cab31ac6965af",
+        "scope": "owner-only",
+        "raw_readback": true
+      },
+      {
+        "id": "1-Hf4VeqWXifqsUmRJHaqM_0YB30eTmNm",
+        "url": "https://drive.google.com/file/d/1-Hf4VeqWXifqsUmRJHaqM_0YB30eTmNm/view",
+        "local": "G10_REPORT_JA.html",
+        "bytes": 141240,
+        "sha256": "0f84b062114d8ce3016c5b367359894d6cacb1ed2934347bf727f33ca9b8a0aa",
+        "scope": "owner-only",
+        "raw_readback": true
+      },
+      {
+        "id": "1Zxni6MXe0ocnZUxluyAkS0lFckqdMvml",
+        "url": "https://drive.google.com/file/d/1Zxni6MXe0ocnZUxluyAkS0lFckqdMvml/view",
+        "local": "G10_RUN_MANIFEST.json",
+        "bytes": 5956,
+        "sha256": "d0f7bdbbcc6130312332a701e9cd48c675c86fbd0b2561d02a4b9c0db2046d55",
+        "scope": "owner-only",
+        "raw_readback": true
+      }
+    ]
+  },
+  "training": {
+    "status": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+    "real_optimizer_updates": 0,
+    "withheld_release": "Private source text, coordinates, tensor values, and weight artifacts excluded."
+  }
+}

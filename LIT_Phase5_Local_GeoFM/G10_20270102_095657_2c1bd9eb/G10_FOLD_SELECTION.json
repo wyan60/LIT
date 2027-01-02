@@ -1,0 +1,7 @@
+{
+  "chosen": "Q0",
+  "seconds": 19.475,
+  "criterion": "At least four aggregate text anchors per side; maximize smaller side; fixed Q index tie breaker. If none qualify, Q0 natural/object pilot.",
+  "limitation": "Coverage-driven selection; no model predictions, no target values and no claim of representative all-fold performance.",
+  "full_three_group_candidate": false
+}

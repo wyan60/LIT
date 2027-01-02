@@ -1,0 +1,115 @@
+{
+  "runbook_blob": "69e0d1d1905306806523efbe6c585dbbc53a103d",
+  "authorization_blob": "2b516090e3e570b6608e6f9878d59a110b2cd440",
+  "authorization": "P5-G10-DIRECTOR-RESEARCH-GO-20270102",
+  "base_commit": "6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f",
+  "g7_restricted_manifest_sha": "99e11c1efc210de8ca14bf6adf3460b6aeca7ba8893362115dc1b0df3d6b384d",
+  "sources": [
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_DIRECTOR_RESEARCH_EXPERIMENT_BLANKET_AUTHORIZATION_20270102.md",
+      "blob": "2b516090e3e570b6608e6f9878d59a110b2cd440",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G10_DIRECTOR_RESEARCH_EXPERIMENT_BLANKET_AUTHORIZATION_20270102.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_NUMERIC_REPLAY_v0.1.html",
+      "blob": "353ca722946d2f72c587a0b1ade1b630551293d6",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/P5-02_PHYSICAL13_CODE_NUMERIC_REPLAY_v0.1.html"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/P5-02_DIRECTOR_DEM5A_DEM5B_TEMPORAL_DECISION_v0.1.md",
+      "blob": "1a0fe17d409e3d46a04e7bc34d0291e96fd6d9aa",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/P5-02_DIRECTOR_DEM5A_DEM5B_TEMPORAL_DECISION_v0.1.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G8_NATIVE_TERMINAL_MPS_ACCEPTANCE_20270102.md",
+      "blob": "50e8ee6bfa478225e8d870c24167fe74925adcbf",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G8_NATIVE_TERMINAL_MPS_ACCEPTANCE_20270102.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/P5-01_DIRECTOR_MATERIAL_ADOPTION_DECISION_v1.0.md",
+      "blob": "a698e102601bda5389470f85fd17f3237ba9ab34",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/P5-01_DIRECTOR_MATERIAL_ADOPTION_DECISION_v1.0.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_NATURAL_INPUT_CONTRACT.json",
+      "blob": "ad4ac14e1e4171c5a543fe6e0e385629626a5854",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_NATURAL_INPUT_CONTRACT.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json",
+      "blob": "feb10ba61fb834749beb18133bbec800f4acd611",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_BUILDING_AND_PARCEL_TOKEN_CONTRACT.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_TEXT_SUPPORT_CONTRACT.json",
+      "blob": "4618b8fe50afa6957f14fbbefd52fccb2ae9cd2b",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_TEXT_SUPPORT_CONTRACT.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_RUN_MANIFEST.json",
+      "blob": "a8e68b440df7440cca5367425bc01ed88e6bb0b6",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/G7_RUN_MANIFEST.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/prepare.py",
+      "blob": "f7d29772796d49edec076ed355de948bf18f051c",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G7_20270101_233230_51608616/prepare.py"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G8_20270102_080401_1dc1725e/SOURCE_ADMISSION_MATRIX.csv",
+      "blob": "6198d53f8963d073eac87c18ed38a9da1f36a7c8",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G8_20270102_080401_1dc1725e/SOURCE_ADMISSION_MATRIX.csv"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G8_20270102_080401_1dc1725e/G8_CAPABILITY_FAILURE.json",
+      "blob": "0580ab40d23671ea3b77c5b540a9f74ee296347d",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G8_20270102_080401_1dc1725e/G8_CAPABILITY_FAILURE.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9A_INHERITED_MPS_RECEIPT.json",
+      "blob": "ad2393559040ca789274f4cecf1a7e591fcdc6c2",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9A_INHERITED_MPS_RECEIPT.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_PAIRED_EXPERIMENT_PLAN.json",
+      "blob": "087f738e17ebdb7ecd6da88c6fdbf5370497c940",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_PAIRED_EXPERIMENT_PLAN.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_EVALUATION_PROTOCOL.json",
+      "blob": "a5af307ea532afd1e877bdfb0b6797e4f7fb5819",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_EVALUATION_PROTOCOL.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_SOURCE_DECISION_MATRIX.csv",
+      "blob": "0b89e055a9fbb53534d592c6dd74ba53c6b960b8",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_SOURCE_DECISION_MATRIX.csv"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_EXECUTION.json",
+      "blob": "4aca3fc93a5a8d68e0244f923adc56227a260190",
+      "url": "https://github.com/wyan60/LIT/blob/6e15f619c0bdc1182d2c9db36b84c6661e9b6e5f/LIT_Phase5_Local_GeoFM/G9/G9B_20270102_085751_5ee1cc0e/G9B_EXECUTION.json"
+    },
+    {
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G1_Y06_EVENT_GATE_20270101.md",
+      "blob": "96c06c8d2bc581704e5dd73dc0b36cb3dd4b840e"
+    },
+    {
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G1_HETEROGENEOUS_TOKEN_INTAKE_20270101.md",
+      "blob": "82e54e9f5f3dffa2d76b1a5b425b32bfd8a22ce8"
+    },
+    {
+      "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_C12_shared_data/research/20261209_T4_terrain_dataset_design_and_audit.md",
+      "blob": "d12d2250e5e14460391930d237be29b959a6312b"
+    },
+    {
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-03_G1_T1T2_REAL_SOURCE_AND_GEO_AUDIT_20270101.md",
+      "blob": "74806e9a955025a7403687ff5acdf7286e6409c6"
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "status": "BASELINES_EVALUATED_REAL_S2_NO_LEARNING",
+  "qa": [
+    {
+      "check": "physical_and_four_spectral_visible_tokens",
+      "status": "PASS"
+    },
+    {
+      "check": "train_and_test_nonempty",
+      "status": "PASS"
+    },
+    {
+      "check": "natural_arm_disables_object_and_text",
+      "status": "PASS"
+    },
+    {
+      "check": "two_group_arm_disables_text",
+      "status": "PASS"
+    },
+    {
+      "check": "blind_has_no_inputs",
+      "status": "PASS"
+    },
+    {
+      "check": "staged_schedule_balanced_30_30",
+      "status": "PASS"
+    },
+    {
+      "check": "simultaneous_schedule_both_always",
+      "status": "PASS"
+    },
+    {
+      "check": "no_text_substitution",
+      "status": "PASS"
+    },
+    {
+      "check": "scheduler_train_only",
+      "status": "PASS"
+    },
+    {
+      "check": "native_shell_syntax",
+      "status": "PASS"
+    },
+    {
+      "check": "native_interpreter_closed_input_readback_no_torch",
+      "status": "PASS"
+    },
+    {
+      "check": "launcher_blocks_restricted_context_before_torch",
+      "status": "PASS"
+    }
+  ],
+  "seconds": 0.149246,
+  "test_fold": "Q0",
+  "native_runner_blocked_exit": 78,
+  "mps_or_torch_started": false,
+  "real_optimizer_updates": 0,
+  "synthetic_optimizer_updates": 0,
+  "code_guard_scope": "native launcher + input contract checks; Torch forward/backward unexecuted",
+  "native_execute": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "artifact_binding_sha256": "e741bd53b6e2a313b7e9ea5186b6cbebb06239e845146748c266bd90e19a6862"
+}

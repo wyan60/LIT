@@ -1,0 +1,5 @@
+fold,train_centers,heldout_centers,train_text_anchors,heldout_text_anchors
+Q0,345,86,22,0
+Q1,342,90,20,0
+Q2,348,84,31,0
+Q3,343,90,19,0

@@ -1,0 +1,29 @@
+{
+  "purpose": "P5-G10-DIRECTOR-RESEARCH-GO-20270102",
+  "seed": 42,
+  "pilot_fold": "Q0",
+  "base_purge_cells": 32,
+  "terrain_support_radius_cells": 56,
+  "spectral_support_radius_cells": 4,
+  "target_anchor_stride_cells": 10,
+  "model": "fresh 64D 2 layers 4 heads",
+  "native_device": "MPS only with lit_p5_mps; separately labelled CPU control allowed if native MPS runtime fails",
+  "natural_channels": 23,
+  "target": "center S2 L1C TOA 10 observations; terrain used as context; no ancillary target replaced",
+  "arms": [
+    "G10_1_NATURAL",
+    "G10_2_SIMULTANEOUS_TWO_GROUPS",
+    "G10_4_STAGED_TWO_GROUPS"
+  ],
+  "text_stage": "No text slots activated in this real snapshot. Three-group path only if eligible text on both partition sides (minimum four anchors per side).",
+  "optimizer": {
+    "adamw_learning_rate": 0.001,
+    "steps_per_mps_arm": 60,
+    "batch": 16,
+    "cpu_control_updates": 30
+  },
+  "paired_parity": "Same input digest, model init SHA, slot layout, support split fingerprint, per-step sample/mask pattern, targets and same update count. Stage variant activates composite for steps 31–60 only.",
+  "metric_masks": "Visible targets have separate S2 contributor envelopes from visible observations; strict blind masks all local tokens for both arms.",
+  "optional_sensitivities": "LST kept separate at 100m. PLATEAU shape and height/floors/usage can be studied later only over matched partial coverage with the same folds, one building group, missingness masks and controlled ablations.",
+  "release": "Source-safe execution summary and code only; raw text, locations and checkpoints remain private."
+}

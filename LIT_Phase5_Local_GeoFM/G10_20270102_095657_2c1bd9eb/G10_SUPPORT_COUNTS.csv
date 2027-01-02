@@ -1,0 +1,5 @@
+source,partition,geometry_within_support,samples_with_context,tokens
+C11_H27_HOUSE2015_4cities_ROI,train,12253,219,537
+C11_H27_HOUSE2015_4cities_ROI,heldout,4469,70,191
+C11_Fude2021_4cities_ROI,train,3496,273,690
+C11_Fude2021_4cities_ROI,heldout,2010,83,212

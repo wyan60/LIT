@@ -1,0 +1,133 @@
+{
+  "status": "DATA_READY",
+  "started_jst": "2027-01-02T10:20:32.406+09:00",
+  "finished_jst": "2027-01-02T10:20:38.136+09:00",
+  "seconds": 5.7314,
+  "fold": "Q0",
+  "inherited_fold_sha256": "96d096eda8003b4ff5dba0728411e102717189b75b7db0da861c1d17d1671845",
+  "effective_center_split_sha256": "da33bd71f5e02f8a463b96c3952e58d0c9f6db5e138482cbbc0d0476a8cd34f5",
+  "norm_sha256": "13997cfb14a18ac4eb65ec7f9493445f54f8258f5d6bc6b5182b6287be7cad85",
+  "inputs_sha256": "e741bd53b6e2a313b7e9ea5186b6cbebb06239e845146748c266bd90e19a6862",
+  "inputs_bytes": 168073,
+  "dependency_hashes": {
+    "C11_Terrain_Physical13_Final10m.npz": "2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3",
+    "C11_Spectral2017_Final10m.npz": "f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19",
+    "terrain_folds.npz": "9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802",
+    "C11_H27_HOUSE2015_4cities_ROI_candidate.parquet": "75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a",
+    "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+    "C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet": "077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d",
+    "C11_Fude2021_4cities_ROI_candidate.parquet": "e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383",
+    "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83",
+    "C11_Fude2021_4cities_ROI_anchor_area.parquet": "ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0"
+  },
+  "fit_counts": {
+    "train": {
+      "geography_cells": 115711,
+      "terrain_interior_cells": 34230,
+      "eligible_centers": 345,
+      "visible_observations": 1380
+    },
+    "heldout": {
+      "geography_cells": 43215,
+      "terrain_interior_cells": 8794,
+      "eligible_centers": 86,
+      "visible_observations": 344
+    }
+  },
+  "object_counts": [
+    {
+      "source": "C11_H27_HOUSE2015_4cities_ROI",
+      "partition": "train",
+      "geometry_within_support": 12253,
+      "samples_with_context": 219,
+      "tokens": 537
+    },
+    {
+      "source": "C11_H27_HOUSE2015_4cities_ROI",
+      "partition": "heldout",
+      "geometry_within_support": 4469,
+      "samples_with_context": 70,
+      "tokens": 191
+    },
+    {
+      "source": "C11_Fude2021_4cities_ROI",
+      "partition": "train",
+      "geometry_within_support": 3496,
+      "samples_with_context": 273,
+      "tokens": 690
+    },
+    {
+      "source": "C11_Fude2021_4cities_ROI",
+      "partition": "heldout",
+      "geometry_within_support": 2010,
+      "samples_with_context": 83,
+      "tokens": 212
+    }
+  ],
+  "text": {
+    "status": "HOLD_TEXT_NOT_PRESENT_IN_BOTH_ELIGIBLE_FOLDS",
+    "group": "T-01",
+    "source_sha256": "d956031e27e1d4fb187469709c78d7386e69b436638c465fcc095234cb7f5b07",
+    "source_records": 1748,
+    "schema_records_without_usable_comment_or_group": 0,
+    "records_after_support_group_and_exact_duplicate_filters": 465,
+    "tiles_train_heldout": [
+      22,
+      0
+    ],
+    "anchors_train_heldout": [
+      22,
+      0
+    ],
+    "records_train_heldout": [
+      233,
+      0
+    ],
+    "support": "100m aggregate point context, minimum three contributor groups; point coordinates are never labels or public artifacts",
+    "time": "2006-06-30 administrative assignment only; observation day unknown",
+    "encoder": "length/word-count/presence or signed char 2-3gram hashing, 36 bins; no corpus-wide vocabulary or external model",
+    "encoder_norms_aggregate": [
+      0.4258983338421041,
+      1.0842320268804377
+    ]
+  },
+  "tests": {
+    "no_train_heldout_overlap": true,
+    "all_terrain_footprints_contained": true,
+    "all_s2_footprints_contained": true,
+    "target_contributor_separation": true,
+    "distinct_target_support": true,
+    "train_normalizer_excludes_heldout": true,
+    "blind_removes_all_visible_s2": true,
+    "matched_order_and_target_shapes": true,
+    "unavailable_text_has_no_slots": true,
+    "finite_payload_and_target": true,
+    "composite_present_both_partitions": true
+  },
+  "method": "23 natural input channels, only 10 S2 target fields; Q0; additional support containment (56 terrain and 4 S2 cells); nine-cell S2 visible offsets; 10-cell target stride",
+  "source_support_assumption": "56-cell terrain envelope for C11 windows up to 500m plus DEM/resampling derivative margin. Four-cell spectral envelope is conservative for documented S2 10/20m gridding and bilinear lineage, not recovered contributor maps.",
+  "target_names": [
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7",
+    "B8",
+    "B8A",
+    "B11",
+    "B12"
+  ],
+  "native_m": [
+    10,
+    10,
+    10,
+    20,
+    20,
+    20,
+    10,
+    20,
+    20,
+    20
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "G10-A": {
+    "status": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+    "launcher_validation": "PASS_SYNTAX_PRIVATE_INPUT_READBACK"
+  },
+  "G10-1": {
+    "input_preparation": "PASS_REAL_INPUT",
+    "baselines": "PASS_EXECUTED",
+    "training": "NOT_RUN"
+  },
+  "G10-2": {
+    "input_preparation": "PASS_H27_AND_FUDE_SHAPE",
+    "training": "NOT_RUN",
+    "plateau_sensitivity": "NOT_RUN"
+  },
+  "G10-3": {
+    "input_preparation": "PASS_RESTRICTED_TRANSFORM_AND_FOLD_SCREEN",
+    "status": "HOLD_NO_ELIGIBLE_HELDOUT_TEXT",
+    "training": "NOT_RUN"
+  },
+  "G10-4": {
+    "two_group_comparison": "NOT_RUN_WAITING_FOR_NATIVE_TERMINAL",
+    "three_group_comparison": "NOT_RUN_TEXT_COVERAGE_HOLD"
+  },
+  "real_optimizer_updates": 0,
+  "synthetic_optimizer_updates": 0,
+  "scientific_model_validation": "NOT_RUN",
+  "checkpoints_created": 0
+}
