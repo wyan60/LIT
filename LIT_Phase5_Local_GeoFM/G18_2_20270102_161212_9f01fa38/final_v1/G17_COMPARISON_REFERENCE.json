@@ -1,0 +1,36 @@
+{
+  "run_id": "G17_20270102_152356_3ee3fb50",
+  "context": "TARGET_HIDDEN_GEO_CONTEXT",
+  "source_sha256": {
+    "G17B_INPUT_ASSOCIATIONS.csv": "7ff9a64a9efef4f7b7226c20448b7563dea0c0468f67d57aa8e357899d6516ac",
+    "G17A_CONDITIONS.csv": "3a59d2aefe962c19b6d0f859668727dec5f665519ff8516010750483295ce5ba"
+  },
+  "association": [
+    {
+      "factor": "TERRAIN13",
+      "pairs": "4560",
+      "distance_bin_centered_rank_r": "0.5364171971526142"
+    },
+    {
+      "factor": "S2_4_NEIGHBOR_10_BAND",
+      "pairs": "4560",
+      "distance_bin_centered_rank_r": "0.04952985970827483"
+    },
+    {
+      "factor": "H27_BUILDING",
+      "pairs": "4560",
+      "distance_bin_centered_rank_r": "0.09018620009478395"
+    },
+    {
+      "factor": "FUDE2021_PARCEL",
+      "pairs": "4560",
+      "distance_bin_centered_rank_r": "0.582819781259415"
+    }
+  ],
+  "diagnostics": {
+    "n": "96",
+    "effective_rank": "1.3299195081771813",
+    "pc1_share": "0.945927695924346",
+    "pc3_cumulative": "0.9864217081604025"
+  }
+}

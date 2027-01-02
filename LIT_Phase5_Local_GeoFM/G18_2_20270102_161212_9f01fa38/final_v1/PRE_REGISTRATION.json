@@ -1,0 +1,69 @@
+{
+  "run_id": "G18_2_20270102_161212_9f01fa38",
+  "state": "DESIGN_FIXED_BEFORE_SITE_SELECTION_OR_LATENT_ACCESS",
+  "references": {
+    "runbook_blob": "f569e45b52a9e8dcea36099759239582adfb9282",
+    "policy_blob": "4494884f92288eaf0a598eda4b8c35ba55bfba37",
+    "g181_manifest_blob": "5d433d18182b6b0fab1d3552f0914b4719847341",
+    "g17_manifest_blob": "39f14e39a34faa46aaec2b9026f527d541306f02",
+    "g12_archive_code_sha256": {
+      "G12_PREREGISTRATION.json": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+      "g12_common.py": "4acc2a30061f5200a2ddd293e22299c57342a949cfc8b5630a111c5dfa0a28a0",
+      "train_g12.py": "e237651535a926dd35e9182911c5f8f00d41172ad625d18d9dbb2ec9e29a0732"
+    }
+  },
+  "model": {
+    "g12_run": "G12_20270102_113825_748f0c01",
+    "fold": "Q3",
+    "arm": "TWO_GROUP_SIMULTANEOUS",
+    "device": "mps",
+    "torch": "2.16.0",
+    "batch": 16,
+    "seed": 42,
+    "only_context": "TARGET_HIDDEN_GEO_CONTEXT",
+    "optimizer_updates": 0
+  },
+  "sites": {
+    "candidate_preflight": "G18_1_20270102_155657_b1047ac9",
+    "recovered_candidates": [
+      6078,
+      4904
+    ],
+    "bounds": "Preserve Q3 heldout source masks and exclude the G17 Chebyshev 56-cell halo",
+    "tile_shape": [
+      8,
+      8
+    ],
+    "selected_tile_min": 4,
+    "selected_tile_max": 4,
+    "no_overlap": "No shared center cells; terrain window support overlap is reported.",
+    "selection": "Start from the 8x8 window whose center is nearest the mean of all valid window centers. Greedily maximize minimum Chebyshev window-center distance to prior choices among nonoverlapping windows. Break ties by row and column. Freeze before reading object tables.",
+    "no_reselection": "With fewer than four spatial windows or fewer than three of four comparable after object QA, DESIGN_INELIGIBLE. Objects, latent structure, and G17 measurements do not determine chosen locations."
+  },
+  "inputs": {
+    "terrain_radius_cells": 56,
+    "s2_derived_radius_cells": 4,
+    "s2_cardinal_offsets_cells": 9,
+    "object_context_m": 30,
+    "no_text": true,
+    "unknown_object": "Unlinked inventory is not observed absence. Keep archived G12 inactive mask, explicitly record unlinked/withheld and exclude those Fude centers from the primary comparison; no active zero imputation.",
+    "comparable": "Per block >=16 centers with a valid Fude slot, >=2 distinct seven-mean-plus-count descriptor vectors, and >=12 Fude-positive pairs in each of at least two distance bins. Retain predetermined blocks; do not swap after support QA. Building support measured but not an additional threshold.",
+    "threshold_context": "16 is a quarter of the 64-cell block; >=12 pairs per bin avoids empty or near-empty comparisons."
+  },
+  "primary": {
+    "metric": "G17 definition: descriptor is positive-slot means of the seven Fude fields and valid slot count, standardized within a block; drop constant fields. Rank latent and Fude Euclidean pair distances; center ranks within fixed spatial bins and measure Pearson correlation of residual ranks.",
+    "scope": "Within block, Fude-positive complete cases. Do not pool pairs across blocks.",
+    "distance_bins_m": [
+      "10",
+      "(10,20]",
+      "(20,40]",
+      "(40,60]",
+      ">60"
+    ],
+    "additional_terrain_control": "Split each supported distance bin at its median pair Terrain13 distance. Compare within bin×terrain strata with >=12 pairs. Report counts, terrain ranges, and terrain imbalance when comparing high/low parcel differences. Report residual rank correlation for accepted strata when at least two strata remain.",
+    "secondary": "Terrain13, H27 geometry and masked archival S2 4x10 neighbor descriptions; per-block effective rank and PC1. No universal performance threshold tuned to G17.",
+    "uncertainty": "Report block median, range and leave-one-block-out median range. With four blocks, descriptive only; no independent-pair p-values. Stable direction only if all leave-one-block-out medians are positive; mixed/opposite/undefined retained.",
+    "null_truth": "Independent reference unavailable; landscape accuracy NOT_TESTED."
+  },
+  "future_constraints": "Knowledge Core only after measured number tables are frozen. No classification adoption."
+}

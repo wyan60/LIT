@@ -1,0 +1,3 @@
+reference,git_blob,role,outcome
+RO-D02-02A,8558f75fa3be20d825b780b2827db5cd758a9066,posthoc_terrain_hypothesis,shared_input_lineage_historical_boundary_unavailable
+G2-04,47a016eb283aeaf8d9c5725895e8c71c71e4226f,posthoc_variable_role_and_support,no_coefficients_or_training_use

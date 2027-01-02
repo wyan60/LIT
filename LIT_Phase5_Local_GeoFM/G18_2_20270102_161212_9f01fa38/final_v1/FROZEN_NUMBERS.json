@@ -1,0 +1,24 @@
+{
+  "state": "EXPLORATORY_DESCRIPTIVE_NOT_TESTED",
+  "frozen_at": "2027-01-02T16:29:11.017+09:00",
+  "native_receipt_sha": "86b70e07c06031413e028a448ce044fde8487cc9c111ca5af832d383918aeb49",
+  "n_blocks": 4,
+  "pooled_block_median": 0.26780961215612364,
+  "block_range": [
+    0.18679866830007233,
+    0.5738874458347716
+  ],
+  "leave_one_block_out_median_range": [
+    0.2060879217188725,
+    0.32953130259337476
+  ],
+  "direction": "CONSISTENT_POSITIVE_DESCRIPTIVE",
+  "knowledge_core_read": false,
+  "num_csv_sha256": {
+    "TERRAIN_STRATA.csv": "4993d2d77cc336ecc26ddcb3912b6664d4e44c5d72ed3c9b7c5ee685024c8308",
+    "CONTROLS.csv": "c48be7323d3300b46abe9e54883ca6064c3c9875def11f7ae6e77c0e289511d1",
+    "DISTANCE_BINS.csv": "1dc1f45e4bc8487f646b0299cc862c9fc87e1209987783fb43287db4e5081a1f",
+    "DIAGNOSTICS.csv": "df059ea3e8c619c30ea24b7af8b753e7894c8f2afe2183720c71f4b3696b094f",
+    "PRIMARY.csv": "437aa86fc61a7821b1601e04e47ba1820e90e69f24afbd957d82aebfe8cfb35d"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "run_id": "G18_2_20270102_161212_9f01fa38",
+  "release": "final_v1",
+  "verified_at": "2027-01-02T16:31:22.077525+09:00",
+  "verification": "PASS_ACTUAL_BYTE_READBACK",
+  "preregistration": {
+    "sha256": "3f4089f2d9e417105eca6fa0ad3bde29db2d00656c8d683a0e2d402fc19d90df",
+    "fixed_at": "2027-01-02T16:12:40.416831+09:00",
+    "stage": "BEFORE_SITE_SELECTION_OR_LATENT_ACCESS"
+  },
+  "native_inference": {
+    "status": "MPS_GEO_PASS",
+    "start": "2027-01-02T16:28:03.759+09:00",
+    "end": "2027-01-02T16:28:06.107+09:00",
+    "seconds": 2.347317,
+    "device": "mps",
+    "torch": "2.16.0",
+    "fold": "Q3",
+    "arm": "TWO_GROUP_SIMULTANEOUS",
+    "blocks": 4,
+    "centers": 256,
+    "optimizer_updates": 0,
+    "inference_calls": 16,
+    "selection_sha256": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+    "input_sha256": "032bcac5ad6131b5149c2f01a6abfabd88f66659d1855ad9775ee289e3400285",
+    "output_sha256": "42471dca7922acd2bdac6ae5d2473e65f8ce3c362be3bc2f73747bff11f86b4d",
+    "checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+    "read_no_historical_latent": true,
+    "context": "TARGET_HIDDEN_GEO_CONTEXT"
+  },
+  "frozen_analysis": {
+    "state": "EXPLORATORY_DESCRIPTIVE_NOT_TESTED",
+    "frozen_at": "2027-01-02T16:29:11.017+09:00",
+    "native_receipt_sha": "86b70e07c06031413e028a448ce044fde8487cc9c111ca5af832d383918aeb49",
+    "n_blocks": 4,
+    "pooled_block_median": 0.26780961215612364,
+    "block_range": [
+      0.18679866830007233,
+      0.5738874458347716
+    ],
+    "leave_one_block_out_median_range": [
+      0.2060879217188725,
+      0.32953130259337476
+    ],
+    "direction": "CONSISTENT_POSITIVE_DESCRIPTIVE",
+    "knowledge_core_read": false,
+    "num_csv_sha256": {
+      "TERRAIN_STRATA.csv": "4993d2d77cc336ecc26ddcb3912b6664d4e44c5d72ed3c9b7c5ee685024c8308",
+      "CONTROLS.csv": "c48be7323d3300b46abe9e54883ca6064c3c9875def11f7ae6e77c0e289511d1",
+      "DISTANCE_BINS.csv": "1dc1f45e4bc8487f646b0299cc862c9fc87e1209987783fb43287db4e5081a1f",
+      "DIAGNOSTICS.csv": "df059ea3e8c619c30ea24b7af8b753e7894c8f2afe2183720c71f4b3696b094f",
+      "PRIMARY.csv": "437aa86fc61a7821b1601e04e47ba1820e90e69f24afbd957d82aebfe8cfb35d"
+    }
+  },
+  "frozen_numbers_sha256": "cd5510665aa7fd2f01d93e36b094a5ea548cdb8d4895f430245e4fbbf979811c",
+  "q3_train_normalizer_sha256": "2ce0f9fd8685630009fc3355c0a7161a5b1fbd1393de43f3b458b1abed60684b",
+  "execution_lock": {
+    "state": "CODE_INPUT_AND_ANALYSIS_FROZEN_BEFORE_MPS_MODEL_CALL",
+    "fixed_at": "2027-01-02T16:17:21.252947+09:00",
+    "sha256": {
+      "PRE_REGISTRATION.json": "3f4089f2d9e417105eca6fa0ad3bde29db2d00656c8d683a0e2d402fc19d90df",
+      "PRE_REGISTRATION_RECEIPT.json": "b8710522369fd07d0cf210cebd6b7572ba0463fa12742c05ba69f7cd24084d0d",
+      "G18_2_SELECTION_LOCK.json": "0a8fdb9bc129d3a92b649f535d7c0e0f22931e9bb3eb92858a2f23aaa362ded9",
+      "G18_2_INPUT_QA.json": "e19d3386aecc652487553261521568cbb1acfd39ac32807b66b586ee19d31a93",
+      "g18_2_design.py": "b1700695835f592fbc5b26ca44301e09cacdf76b3adc498536640fbabfa97931",
+      "g18_2_model.py": "a00c0c0a49a9f7d68b500569b907d3ebf3d75b5cc5fbfb86e8e0fd22f132fcac",
+      "g18_2_analysis.py": "1e3d5151872454749f8f98e4066a2fcf567972ed184815b7b34ca11c5a40e559",
+      "run_g18_2_native.sh": "5539b119fddd6c9192871fc744cdd56f5cfaab95297eb7294d3c373276d393d2"
+    }
+  },
+  "prepared_q3_sha256": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477",
+  "input_shape": [
+    4,
+    64,
+    13,
+    36
+  ],
+  "science": "EXPLORATORY_DESCRIPTIVE",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "knowledge_core": "POSTHOC_INTERPRETATION_ONLY",
+  "rerun_counts": {
+    "training": 0,
+    "inference": 0,
+    "selection": 0,
+    "numerical_analysis": 0
+  },
+  "archive_status": "SEE_REMOTE_READBACK_RECEIPT"
+}

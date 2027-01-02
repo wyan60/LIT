@@ -1,0 +1,9 @@
+block,source,centers,positive_valid,no_inventory_link,links_all_withheld_fold_or_geometry,unlinked_interpreted_as_observed_absence,token_count
+B1,C11_H27_HOUSE2015_4cities_ROI,64,9,55,0,False,9
+B1,C11_Fude2021_4cities_ROI,64,54,10,0,False,124
+B2,C11_H27_HOUSE2015_4cities_ROI,64,7,57,0,False,12
+B2,C11_Fude2021_4cities_ROI,64,64,0,0,False,192
+B3,C11_H27_HOUSE2015_4cities_ROI,64,27,37,0,False,30
+B3,C11_Fude2021_4cities_ROI,64,64,0,0,False,186
+B4,C11_H27_HOUSE2015_4cities_ROI,64,64,0,0,False,186
+B4,C11_Fude2021_4cities_ROI,64,59,5,0,False,109

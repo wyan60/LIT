@@ -1,0 +1,20 @@
+{
+  "status": "MPS_GEO_PASS",
+  "start": "2027-01-02T16:28:03.759+09:00",
+  "end": "2027-01-02T16:28:06.107+09:00",
+  "seconds": 2.347317,
+  "device": "mps",
+  "torch": "2.16.0",
+  "fold": "Q3",
+  "arm": "TWO_GROUP_SIMULTANEOUS",
+  "blocks": 4,
+  "centers": 256,
+  "optimizer_updates": 0,
+  "inference_calls": 16,
+  "selection_sha256": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+  "input_sha256": "032bcac5ad6131b5149c2f01a6abfabd88f66659d1855ad9775ee289e3400285",
+  "output_sha256": "42471dca7922acd2bdac6ae5d2473e65f8ce3c362be3bc2f73747bff11f86b4d",
+  "checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+  "read_no_historical_latent": true,
+  "context": "TARGET_HIDDEN_GEO_CONTEXT"
+}
