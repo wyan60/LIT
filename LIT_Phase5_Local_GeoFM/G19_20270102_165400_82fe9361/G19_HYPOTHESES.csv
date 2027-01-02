@@ -1,0 +1,7 @@
+hypothesis,state,scope
+H1_MASK_ASSOCIATION,OBSERVATIONAL_SUPPORT,Paired Q1 visible versus GEO only; Q3 mask contrast unavailable
+H2_SHARED_FACTOR_VARIATION,PARTIAL_OBSERVATIONAL_SUPPORT,Conditional and residual associations vary; unique factor attribution unavailable
+H2_ONE_AXIS_EXHAUSTS_LOCAL_STRUCTURE,CONTRADICTED_IN_OBSERVED_WINDOWS,PC1 residual retains 10m neighbor structure and some factor associations
+H3_SPATIAL_SUPPORT,OBSERVATIONAL_SUPPORT,Q3 pooled and within decomposition change spectrum; window-size effect isolated no
+H4_OBJECTIVE_COMPRESSION,NOT_IDENTIFIED,Requires controlled objective comparison
+H5_ARCHITECTURE_OR_NORMALIZATION,NOT_IDENTIFIED,Axis scaling sensitivity and blind collapse are distinct observations

@@ -1,0 +1,35 @@
+{
+  "scope": {
+    "Q1": "G17/G16D TWO_GROUP_SIMULTANEOUS: same 96 unique 10 m centers; VISIBLE, GEO, BLIND; two overlapping 8x8 tiles reconstructed as 8x12 union; 6 disjoint 4x4 deletion blocks",
+    "Q3": "G18-2 TWO_GROUP_SIMULTANEOUS: GEO only, four 8x8 blocks, 256 centers; overlap in 56-cell terrain support; use exact original block ordering",
+    "sparse_reference": "Reuse G13 rank and G15 PCA preservation, selected Q1/Q3 two-group simultaneous rows, without loading sparse embeddings",
+    "no_cross_checkpoint_pool_or_axis_comparison": true,
+    "spatial_support": "10m centers, 56-cell terrain, derived S2 4-cell support and +/-9 center context, 30m object context; shared object IDs not present in inference arrays"
+  },
+  "spectrum": {
+    "center": "float64 feature-axis means within each block; Q3 additional pooled and concatenated within-centered spectra",
+    "effective": "exp Shannon entropy of normalized squared singular values; variance=sum squared singular values/(n-1)",
+    "collapse_variance": 1e-14,
+    "numerical_rank_relative_singular_thresholds": [0.00001, 0.0001],
+    "scale_sensitivity": "population z-score per axis when sd > 1e-8, otherwise zero; do not reinterpret scaled rank as raw information",
+    "residual": "remove local PC1 orthogonally without a sign convention; all 64 coordinates retained",
+    "axis_stability": "absolute PC1 dot product and minimum principal cosine for PC1–3, unaligned bases within Q3; eigenvalues ordered only"
+  },
+  "geometry": {
+    "distance_bins_m": ["10","(10,20]","(20,40]","(40,60]",">60"],
+    "neighbor": "fraction of 10m directed edges found among latent k=4 using stable index ties; report exchangeable combinatorial baseline k/(n-1) only; residual k4 Jaccard",
+    "autocorrelation": "descriptive rook Moran I of local PC1 and residual first score (original PC2)",
+    "factor_support": "Fude-positive only; terrain same Fude-positive centers; building intersection of Fude and H27 positive; exclude unlinked; factors 13 terrain fields and 7 object-field means plus positive slot count",
+    "rank_association": "G18-2-style globally ranked distances centered within eligible geographic bands (at least 12 pairs; at least two strata). Terrain conditioning for Fude only: split each band by median terrain difference; support >=12 per stratum",
+    "shared_support": "Inherit Q3 terrain overlap; report object support counts, descriptor equality cannot identify common polygons; no geometry-ID re-audit"
+  },
+  "uncertainty": "Report Q3 per-window range and leave-one-window-out medians, pooled Q3 omission diagnostics, and Q1 paired same-site omission of six disjoint 4x4 blocks. No independent pair or block p-values.",
+  "hypotheses": {
+    "H1": "Same-site Q1 mask association only, Q3 mask contrast unavailable",
+    "H2": "Joint factor distance associations and residual structure; no unique contribution or causal separation",
+    "H3": "Pooled vs within Q3 and sparse reference as support contrasts; no isolated window-size effect",
+    "H4": "S2 objective compression not identified without alternate objective",
+    "H5": "Architecture and normalization-induced collapse not identified, scaling diagnostic only"
+  },
+  "constraints": {"new_training":0,"new_inference":0,"knowledge_core":"AFTER_NUMERIC_FREEZE_ONLY","landscape_accuracy":"NOT_TESTED","independent_boundary":"INDEPENDENT_REFERENCE_UNAVAILABLE"}
+}

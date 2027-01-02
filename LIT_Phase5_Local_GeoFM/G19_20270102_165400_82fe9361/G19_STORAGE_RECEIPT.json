@@ -1,0 +1,55 @@
+{
+  "run_id": "G19_20270102_165400_82fe9361",
+  "pdf_visual": "PASS",
+  "html_embedded_bytes": "PASS",
+  "html_browser_display": "NOT_VERIFIED",
+  "zip_crc_and_member_sha": "PASS",
+  "drive": [
+    {
+      "name": "G19_REPORT_JA.pdf",
+      "id": "19A33Va7959duJUjp4EUo2O2g0FUB-AOl",
+      "url": "https://drive.google.com/file/d/19A33Va7959duJUjp4EUo2O2g0FUB-AOl/view?usp=drivesdk",
+      "success": true,
+      "sha256": "8ccd2bac7538cd991a373815a5544dccc3938a952f5ffe0ddfda9ee726b6ab60",
+      "size": 296186,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G19_REPORT_JA.html",
+      "id": "1frWtRCGO65DTNTmGEN-su4Fy0YLWSF7R",
+      "url": "https://drive.google.com/file/d/1frWtRCGO65DTNTmGEN-su4Fy0YLWSF7R/view?usp=drivesdk",
+      "success": true,
+      "sha256": "4f18849d82c705beb8fc77fe5ae3905610cdf4c765cce3a6959e155992917681",
+      "size": 133585,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "SHA256SUMS",
+      "id": "1r9aQQL3wRaxugjKrWM0LWH-ZOaGrwDz1",
+      "url": "https://drive.google.com/file/d/1r9aQQL3wRaxugjKrWM0LWH-ZOaGrwDz1/view?usp=drivesdk",
+      "success": true,
+      "sha256": "2f43c1c9fa06e753b212400666b0afff412fb41f772b96cc2b6bcabf7064e709",
+      "size": 2460,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G19_20270102_165400_82fe9361_source_safe.zip",
+      "id": "1sIvAQT0cs8TvQnjUB9iLNDHnst7mZ2ZQ",
+      "url": "https://drive.google.com/file/d/1sIvAQT0cs8TvQnjUB9iLNDHnst7mZ2ZQ/view?usp=drivesdk",
+      "success": true,
+      "sha256": "80c024ab6773739adc03c392cb62197ad6fc5d14eca43b7e586307179448f8ed",
+      "size": 538837,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "g18_raw_associations_checked": 8,
+  "g18_centered_ranks_checked": 4
+}
