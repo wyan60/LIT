@@ -1,0 +1,14 @@
+{
+  "module_id":"LIT-LOCAL-GEOFM-EMBEDDING-EXPLORER",
+  "module_version":"1.0.0","schema_version":"1.0",
+  "future_route":"/modules/local-geofm/embedding-explorer/",
+  "semantics":"In-process read-only JavaScript API, no live Workbench deployment.",
+  "methods":["listDatasets()","getWindowSummary(dataset,window)","getPCAVariance(dataset,window,scalePolicy)","getSpatialSummary(dataset,window)","getEvidenceLinks(window,localClusterId)"],
+  "trusted_only":["getRawEmbedding(row)"],
+  "callbacks":["onSelectionChange","onDatasetChange"],
+  "selection_fields":["dataset_id","window_id","cell_id","local_cluster_id","source_run_id"],
+  "context_fields":["region_id","grid_id","source_asset_id","temporal_context","selected_cell_id","scientific_status"],
+  "handoff":"No unknown values or implicit cross-model matches; selected_cell_id resolves only within an explicitly identified trusted collection. Public cell ID always null.",
+  "network":"CSP connect-src none; outbound navigation is user-initiated public evidence only.",
+  "scientific_status":{"partition":"PROVISIONAL","landscape_accuracy":"NOT_TESTED","formal_adoption":"HOLD"}
+}

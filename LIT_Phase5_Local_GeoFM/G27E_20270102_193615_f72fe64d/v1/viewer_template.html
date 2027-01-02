@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'sha256-@@SCRIPT_HASH@@';style-src 'unsafe-inline';connect-src 'none';img-src data:;base-uri 'none';form-action 'none'">
+<title>Local GeoFM — Embedding Explorer</title><style>@@CSS@@</style></head>
+<body>
+<a class="skip" href="#main">本文へ</a>
+<header><div class="top"><span class="wordmark">LIT / LOCAL GEOFM</span><a id="g27-link" href="#provenance">研究版の系譜</a></div></header>
+<main id="main">
+<div class="headline"><div><p class="edition" id="edition"></p><h1>Embedding Explorer</h1><p id="edition-note" class="note"></p></div>
+<div class="states"><span>PROVISIONAL</span><span>分類精度 NOT_TESTED</span><span>正式採用 HOLD</span></div></div>
+<div class="controls">
+<label>モデル・マスク<select id="dataset"></select></label>
+<label>対象窓<select id="window"></select></label>
+<label>PCA前処理<select id="fit"><option value="CENTER">中心化</option><option value="ZSCORE">軸z-score後にPCA</option></select></label>
+<label>成分ヒートマップ<select id="heat-scale"><option value="RAW">raw</option><option value="AXIS_ZSCORE">軸z-score</option></select></label>
+</div>
+<div class="dashboard">
+<section class="panel"><h2>PC1 × PC2</h2><p class="note" id="scatter-note"></p><div id="scatter" class="chart"></div></section>
+<section class="panel"><h2>PCA寄与率</h2><p class="note" id="variance-note"></p><div id="variance" class="chart"></div></section>
+<section class="panel"><div class="panel-title"><h2>局所格子</h2><label>表示<select id="grid-mode"><option value="CLASS">局所ID</option><option value="PC1">PC1</option><option value="PC2">PC2</option><option value="PC3">PC3</option></select></label></div><p class="note" id="grid-note"></p><div id="grid" class="grid"></div></section>
+<section class="panel"><h2 id="heat-title">成分ヒートマップ</h2><p class="note" id="heat-note"></p><div class="heat-scroll" id="heat"></div></section>
+</div>
+<section class="panel detail" aria-labelledby="selection-title"><h2 id="selection-title">選択対象と事後根拠</h2><p id="selection-status" aria-live="polite" class="note"></p><div id="selected"></div><h3>G26 根拠リンク</h3><div id="evidence"></div></section>
+<section class="panel detail" id="provenance"><h2>来歴と検収</h2><div id="lineage"></div><p class="note">学習・モデル推論0回。PCAの軸と局所IDは対象集合内でのみ有効。独立景観参照なし。</p></section>
+<noscript>インタラクティブ表示にはJavaScriptが必要です。</noscript>
+</main>
+<script type="application/json" id="payload">@@DATA@@</script><script>@@SCRIPT@@</script>
+</body></html>

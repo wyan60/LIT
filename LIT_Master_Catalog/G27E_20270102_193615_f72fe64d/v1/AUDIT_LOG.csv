@@ -1,0 +1,4 @@
+run_id,operation,result,evidence
+G27E_20270102_193615_f72fe64d,verification,TECHNICAL_PASS,G27E_RUN_MANIFEST.json
+G27E_20270102_193615_f72fe64d,drive_byte_readback,PASS,G27E_STORAGE_RECEIPT.json
+G27E_20270102_193615_f72fe64d,science_adoption,HOLD,landscape_accuracy_NOT_TESTED

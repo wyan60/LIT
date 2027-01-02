@@ -1,0 +1,54 @@
+{
+  "run_id": "G27E_20270102_193615_f72fe64d",
+  "version": "1.0",
+  "technical_state": "TECHNICAL_PASS",
+  "gui": "GUI_NOT_VERIFIED",
+  "verified_at": "2027-01-02T19:43:48.105197+09:00",
+  "module_manifest_sha256": "29e421ca74c3f71603388ab453230225295575a04380095ae0ffecd9a81112fa",
+  "unique_centers": 352,
+  "access": "PUBLIC_AGGREGATE_ONLY_PUBLISHED",
+  "private_window_catalog_count": 13,
+  "browser_failure": "browser connection blocked in the managed environment",
+  "dom_tests": [
+    "both modes",
+    "keyboard and mouse",
+    "all three linked views",
+    "context and window switches",
+    "collapse",
+    "no public raw API"
+  ],
+  "technical_qa": {
+    "sets_private": 13,
+    "sets_public": 7,
+    "pca_fits": 26,
+    "numeric_tests": [
+      "covariance_eigenvalue_parity",
+      "SVD_orthogonality",
+      "explained_variance_sum",
+      "cumulative_monotonic",
+      "rank_bounds",
+      "score_variance_parity",
+      "collapse_undefined",
+      "bad_shape_rejected",
+      "same_fold_window_only",
+      "two_separate_checkpoints"
+    ],
+    "privacy_negatives": {
+      "point_id": "REJECTED",
+      "full_row": "REJECTED",
+      "subset": "REJECTED",
+      "point_scores": "REJECTED"
+    },
+    "protected_sources_verified": 23,
+    "source_changes": 0,
+    "training_calls": 0,
+    "inference_calls": 0
+  },
+  "science": {
+    "partition": "PROVISIONAL",
+    "landscape_accuracy": "NOT_TESTED",
+    "formal_adoption": "HOLD",
+    "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "graph_direction": "POSTHOC_READ_ONLY"
+  }
+}

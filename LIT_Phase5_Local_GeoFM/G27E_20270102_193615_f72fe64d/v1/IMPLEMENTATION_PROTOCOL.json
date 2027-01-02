@@ -1,0 +1,9 @@
+{
+  "version":"1.0",
+  "fit":"Each declared window and context separately. Covariance sample denominator n-1. No Q1/Q3 pooling or axes alignment. SVD sign oriented within each fit by largest absolute loading. Degenerate if centered total variance <=1e-14; percentages and scores null.",
+  "collections":"Q1 96-center union and its two actual 8x8 subsets, each visible/GEO/blind; Q3 four 8x8 GEO windows. Subsets reuse Q1 G23 union labels without refitting clusters.",
+  "public_projection":"Only Q1 union and Q3 windows, disjoint 4x4 macros within each set. Heatmap compresses eight contiguous groups of eight dimensions at macro level; PCA chart shows rounded macro means. No per-cell identifiers, values, raw coordinates, confidence of semantics, or matrices with 64 per-row numbers. No overlapping Q1 subwindows in public.",
+  "privacy":"Owner-only private HTML/figures. No fetch, storage, cross-window joining, model execution or writes to historical data. G27 and G5 unchanged.",
+  "fit_preprocessing":["CENTER","ZSCORE"],"display_scales":["RAW","AXIS_ZSCORE"],
+  "status":["PROVISIONAL","NOT_TESTED","HOLD"]
+}

@@ -1,0 +1,276 @@
+{
+  "module_id": "LIT-LOCAL-GEOFM-EMBEDDING-EXPLORER",
+  "module_version": "1.0.0",
+  "schema_version": "1.0",
+  "scientific_status": {
+    "partition": "PROVISIONAL",
+    "landscape_accuracy": "NOT_TESTED",
+    "formal_adoption": "HOLD",
+    "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "graph_direction": "POSTHOC_READ_ONLY"
+  },
+  "source_runs": [
+    "G17_20270102_152356_3ee3fb50",
+    "G18_2_20270102_161212_9f01fa38",
+    "G23_20270102_173745_9b443951",
+    "G26_20270102_190219_08c710d3",
+    "G27_20270102_190219_08c710d3"
+  ],
+  "datasets": [
+    {
+      "dataset_id": "Q1_VISIBLE_NEIGHBOR",
+      "fold": "Q1",
+      "window_id": "Q1_UNION",
+      "context_mode": "VISIBLE_NEIGHBOR",
+      "checkpoint_id": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+      "source_run_id": "G17_20270102_152356_3ee3fb50",
+      "n_centers": 96,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G17_20270102_152356_3ee3fb50",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q1_UNION",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        12
+      ],
+      "derived_sha": "509b74687f6dbcfe6d27d88e1f53d5c66170f86ce45bf2351a6b8499a24e55bf",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q1_TARGET_HIDDEN_GEO_CONTEXT",
+      "fold": "Q1",
+      "window_id": "Q1_UNION",
+      "context_mode": "TARGET_HIDDEN_GEO_CONTEXT",
+      "checkpoint_id": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+      "source_run_id": "G17_20270102_152356_3ee3fb50",
+      "n_centers": 96,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G17_20270102_152356_3ee3fb50",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q1_UNION",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        12
+      ],
+      "derived_sha": "c8fa9c1d539f151a871f5d721d1761a2e84fd52d452de735ec3c006c9f570a4c",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q1_NO_CONTEXT_BLIND_CONTROL",
+      "fold": "Q1",
+      "window_id": "Q1_UNION",
+      "context_mode": "NO_CONTEXT_BLIND_CONTROL",
+      "checkpoint_id": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+      "source_run_id": "G17_20270102_152356_3ee3fb50",
+      "n_centers": 96,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G17_20270102_152356_3ee3fb50",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q1_UNION",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        12
+      ],
+      "derived_sha": "8067a6a9ff0343c1b3433e9909ef5a04015cea2141b68852713e5733ee536320",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q3_TARGET_HIDDEN_GEO_CONTEXT",
+      "fold": "Q3",
+      "window_id": "Q3_B1",
+      "context_mode": "TARGET_HIDDEN_GEO_CONTEXT",
+      "checkpoint_id": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+      "source_run_id": "G18_2_20270102_161212_9f01fa38",
+      "n_centers": 64,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G18_2_20270102_161212_9f01fa38",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q3_B1",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        8
+      ],
+      "derived_sha": "20db0ad9d2f4d28127ea227fa7cd70c31c0989850b8f740d41029b7c4919d76c",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q3_TARGET_HIDDEN_GEO_CONTEXT",
+      "fold": "Q3",
+      "window_id": "Q3_B2",
+      "context_mode": "TARGET_HIDDEN_GEO_CONTEXT",
+      "checkpoint_id": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+      "source_run_id": "G18_2_20270102_161212_9f01fa38",
+      "n_centers": 64,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G18_2_20270102_161212_9f01fa38",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q3_B2",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        8
+      ],
+      "derived_sha": "ff15bdb8ac7b4d0dee72bb1797ea1a46fb3669c6d2bbb98c2c95d8c7a31a0a2a",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q3_TARGET_HIDDEN_GEO_CONTEXT",
+      "fold": "Q3",
+      "window_id": "Q3_B3",
+      "context_mode": "TARGET_HIDDEN_GEO_CONTEXT",
+      "checkpoint_id": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+      "source_run_id": "G18_2_20270102_161212_9f01fa38",
+      "n_centers": 64,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G18_2_20270102_161212_9f01fa38",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q3_B3",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        8
+      ],
+      "derived_sha": "0e3f7bbaa50239e3f7663d9db4019c78d63c274bbc7ccef6d155187af376660f",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    },
+    {
+      "dataset_id": "Q3_TARGET_HIDDEN_GEO_CONTEXT",
+      "fold": "Q3",
+      "window_id": "Q3_B4",
+      "context_mode": "TARGET_HIDDEN_GEO_CONTEXT",
+      "checkpoint_id": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+      "source_run_id": "G18_2_20270102_161212_9f01fa38",
+      "n_centers": 64,
+      "dimensions": 64,
+      "grid_id": "G7_NATIVE_DERIVED_10M",
+      "support_type": "LOCAL_ONLY; terrain halo 56 centers; 30m objects; Q3 windows share support",
+      "epoch": {
+        "building": "2015 H27",
+        "spectral": "2017 S2",
+        "parcels": "2021 Fude",
+        "terrain": null
+      },
+      "source_ids": [
+        "G12_20270102_113825_748f0c01",
+        "G18_2_20270102_161212_9f01fa38",
+        "G23_20270102_173745_9b443951"
+      ],
+      "pca_fit_scope": "WINDOW_AND_CONTEXT_SEPARATE",
+      "partition_label_namespace": "Q3_B4",
+      "public_summary_available": true,
+      "shape": [
+        8,
+        8
+      ],
+      "derived_sha": "8135a3cf674394e2e7198f0fd70475fe884ef4c55c64bbdc3335d79f2b755ce3",
+      "permitted_access": "PUBLIC_AGGREGATE"
+    }
+  ],
+  "permitted_access": [
+    "PUBLIC_AGGREGATE",
+    "LOCAL_TRUSTED_PRIVATE"
+  ],
+  "entrypoints": {
+    "public": "G27E_VIEWER_PUBLIC.html",
+    "local_private": "restricted/G27E_VIEWER_PRIVATE.html",
+    "future": "/modules/local-geofm/embedding-explorer/"
+  },
+  "sha256": {
+    "G27E_PUBLIC_DATA.json": "338e736b820804e9ffce0b297514b0e15622117b12a2d00bdc388ece2db0969c",
+    "G27E_VIEWER_PUBLIC.html": "6260ada6212ef45716771f3b5550af12f91e6c3159634865f1c3d541709307fe",
+    "integration_bridge.js": "02cf398d91098305a2d5284e5e94862330351b80178e5ef75833d6fb58a619c9",
+    "lit_module_contract.json": "4e1b784444ad5eaf117b24f676c85c82fb55dbf92e6e0940fc56b0a3eda54391"
+  },
+  "capabilities": {
+    "dataset_switch": true,
+    "selection_events": true,
+    "pca_scatter": true,
+    "variance": true,
+    "component_heatmap": true,
+    "local_grid": true,
+    "public_raw_embedding": false,
+    "private_raw_embedding": true,
+    "remote_network": false
+  },
+  "compatibility": {
+    "G27": "READ_ONLY_EXISTING_UNCHANGED",
+    "Workbench": "FUTURE_ONLY",
+    "api": "IN_PROCESS_READ_ONLY"
+  }
+}

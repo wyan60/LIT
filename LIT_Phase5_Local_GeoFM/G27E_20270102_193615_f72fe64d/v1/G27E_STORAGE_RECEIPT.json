@@ -1,0 +1,55 @@
+{
+  "run_id": "G27E_20270102_193615_f72fe64d",
+  "viewer": "GUI_NOT_VERIFIED",
+  "clean_extract_rebuild": "PASS",
+  "report_browser": "NOT_VERIFIED",
+  "drive": [
+    {
+      "name": "G27E_REPORT_JA.pdf",
+      "id": "1ndMNYgC-goUO0soali7NeYicC_wMq72i",
+      "url": "https://drive.google.com/file/d/1ndMNYgC-goUO0soali7NeYicC_wMq72i/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "753b33dd78c9c10826d785b0a8684161e76626771196de0068fe660245a74157",
+      "size": 267196,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G27E_REPORT_JA.html",
+      "id": "1g9uU-gjzeHcwMnPZx5W3f9s8IXiDnEUc",
+      "url": "https://drive.google.com/file/d/1g9uU-gjzeHcwMnPZx5W3f9s8IXiDnEUc/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "4f509103e0e0dcccdbed2c27658821efb692c800575510bf6d96f311e136db50",
+      "size": 167014,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G27E_VIEWER_PUBLIC.html",
+      "id": "1xlPbnHdeIGa8W7uDG4Zgj2uO3FFmzsdT",
+      "url": "https://drive.google.com/file/d/1xlPbnHdeIGa8W7uDG4Zgj2uO3FFmzsdT/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "6260ada6212ef45716771f3b5550af12f91e6c3159634865f1c3d541709307fe",
+      "size": 67398,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "LIT-P5-G27E-001_v1.0_20270102_PUBLIC.zip",
+      "id": "1AUGY-uqg0AmsF8Jdh2qA6FIiCTkq8O38",
+      "url": "https://drive.google.com/file/d/1AUGY-uqg0AmsF8Jdh2qA6FIiCTkq8O38/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "4d47eaec065d1c84992b1bdc97792a35fa49fdb34b06ab75093be1ff6fc168fd",
+      "size": 592291,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "local_zip_crc": "PASS",
+  "pdf_visual": "PASS",
+  "html_embedded_bytes": "PASS"
+}
