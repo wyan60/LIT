@@ -1,0 +1,293 @@
+{
+  "folds": {
+    "Q1": {
+      "fold": "Q1",
+      "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+      "preregistration_commit": "28987f2c6dbd12004262cc83dbfcaef6a612bf0b",
+      "prior_prepared_source_sha256": {
+        "C11_Terrain_Physical13_Final10m.npz": "2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3",
+        "C11_Spectral2017_Final10m.npz": "f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19",
+        "terrain_folds.npz": "9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802",
+        "C11_H27_HOUSE2015_4cities_ROI_candidate.parquet": "75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet": "077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d",
+        "C11_Fude2021_4cities_ROI_candidate.parquet": "e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383",
+        "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83",
+        "C11_Fude2021_4cities_ROI_anchor_area.parquet": "ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0"
+      },
+      "source_verification_scope": "prior G7 source manifests reused; matching file sizes, grids and requested mask fingerprints",
+      "original_fold_sha256": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb",
+      "coverage": {
+        "train": {
+          "terrain": 342,
+          "h27": 235,
+          "fude": 297,
+          "either_object": 330,
+          "eligible": 342,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6871345029239766,
+          "fude_fraction": 0.868421052631579,
+          "either_object_fraction": 0.9649122807017544
+        },
+        "heldout": {
+          "terrain": 90,
+          "h27": 56,
+          "fude": 65,
+          "either_object": 76,
+          "eligible": 90,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6222222222222222,
+          "fude_fraction": 0.7222222222222222,
+          "either_object_fraction": 0.8444444444444444
+        }
+      },
+      "support_qa": {
+        "g7_three_way_mask_identity": true,
+        "train_and_test_territories_disjoint": true,
+        "center_terrain_support_confined": true,
+        "center_s2_support_confined": true,
+        "neighbor_s2_support_confined": true,
+        "target_visible_envelopes_disjoint": true,
+        "targets_use_disjoint_lattice_envelopes": true,
+        "train_only_normalizer": true,
+        "valid_feature_native_mask": true,
+        "object_30m_context_in_territory": true,
+        "object_extractor_pinned_exact_G10_geometry_confinement": true
+      },
+      "geometry_counts": [
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 12075,
+          "samples_with_context": 235,
+          "tokens": 591
+        },
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 4324,
+          "samples_with_context": 56,
+          "tokens": 142
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 4391,
+          "samples_with_context": 297,
+          "tokens": 773
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 1183,
+          "samples_with_context": 65,
+          "tokens": 174
+        }
+      ],
+      "parent_geographic_counts": {
+        "train": 108237,
+        "heldout": 41785,
+        "purge": 13876
+      },
+      "status": "PASS_INPUT_READY",
+      "processed_sha256": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb",
+      "processed_bytes": 171094,
+      "normalizer_sha256": "540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10",
+      "anchor_partition_sha256": "162499a701a8575ff3c1072ec719f9c4298898dde27b27b9d0e2ce60a4df014f",
+      "seconds": 0.86231
+    },
+    "Q2": {
+      "fold": "Q2",
+      "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+      "preregistration_commit": "28987f2c6dbd12004262cc83dbfcaef6a612bf0b",
+      "prior_prepared_source_sha256": {
+        "C11_Terrain_Physical13_Final10m.npz": "2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3",
+        "C11_Spectral2017_Final10m.npz": "f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19",
+        "terrain_folds.npz": "9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802",
+        "C11_H27_HOUSE2015_4cities_ROI_candidate.parquet": "75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet": "077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d",
+        "C11_Fude2021_4cities_ROI_candidate.parquet": "e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383",
+        "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83",
+        "C11_Fude2021_4cities_ROI_anchor_area.parquet": "ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0"
+      },
+      "source_verification_scope": "prior G7 source manifests reused; matching file sizes, grids and requested mask fingerprints",
+      "original_fold_sha256": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71",
+      "coverage": {
+        "train": {
+          "terrain": 348,
+          "h27": 237,
+          "fude": 282,
+          "either_object": 321,
+          "eligible": 348,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6810344827586207,
+          "fude_fraction": 0.8103448275862069,
+          "either_object_fraction": 0.9224137931034483
+        },
+        "heldout": {
+          "terrain": 84,
+          "h27": 40,
+          "fude": 77,
+          "either_object": 84,
+          "eligible": 84,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.47619047619047616,
+          "fude_fraction": 0.9166666666666666,
+          "either_object_fraction": 1.0
+        }
+      },
+      "support_qa": {
+        "g7_three_way_mask_identity": true,
+        "train_and_test_territories_disjoint": true,
+        "center_terrain_support_confined": true,
+        "center_s2_support_confined": true,
+        "neighbor_s2_support_confined": true,
+        "target_visible_envelopes_disjoint": true,
+        "targets_use_disjoint_lattice_envelopes": true,
+        "train_only_normalizer": true,
+        "valid_feature_native_mask": true,
+        "object_30m_context_in_territory": true,
+        "object_extractor_pinned_exact_G10_geometry_confinement": true
+      },
+      "geometry_counts": [
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 13241,
+          "samples_with_context": 237,
+          "tokens": 614
+        },
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 3673,
+          "samples_with_context": 40,
+          "tokens": 91
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 3754,
+          "samples_with_context": 282,
+          "tokens": 695
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 1662,
+          "samples_with_context": 77,
+          "tokens": 212
+        }
+      ],
+      "parent_geographic_counts": {
+        "train": 109405,
+        "heldout": 40585,
+        "purge": 13908
+      },
+      "status": "PASS_INPUT_READY",
+      "processed_sha256": "ff963c251e6ee9939fce70b120b8421aba52780d1e9ce01eddb8eb873090007d",
+      "processed_bytes": 169276,
+      "normalizer_sha256": "009c7c00c88d1022529b4776777e37e3f4bc43982249938d0043abf5308b2da0",
+      "anchor_partition_sha256": "b15878554b1e9985e0c2cb6c283cf45d2bf68a8feb326ff62500b766f763b6ca",
+      "seconds": 0.10095
+    },
+    "Q3": {
+      "fold": "Q3",
+      "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+      "preregistration_commit": "28987f2c6dbd12004262cc83dbfcaef6a612bf0b",
+      "prior_prepared_source_sha256": {
+        "C11_Terrain_Physical13_Final10m.npz": "2846d03383f801fc1f98e84d275309cca0626f472d16723cd6bbbc19b7c1c5c3",
+        "C11_Spectral2017_Final10m.npz": "f3d4fcfd59092e52f418d210c7d7720c03ea562641469e532a86339a599fed19",
+        "terrain_folds.npz": "9b1afb4db7e1145035984820b996e6f238e4e91ac4dc2a40590ac3ec42e90802",
+        "C11_H27_HOUSE2015_4cities_ROI_candidate.parquet": "75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+        "C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet": "077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d",
+        "C11_Fude2021_4cities_ROI_candidate.parquet": "e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383",
+        "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83",
+        "C11_Fude2021_4cities_ROI_anchor_area.parquet": "ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0"
+      },
+      "source_verification_scope": "prior G7 source manifests reused; matching file sizes, grids and requested mask fingerprints",
+      "original_fold_sha256": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f",
+      "coverage": {
+        "train": {
+          "terrain": 343,
+          "h27": 244,
+          "fude": 297,
+          "either_object": 328,
+          "eligible": 343,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.7113702623906706,
+          "fude_fraction": 0.8658892128279884,
+          "either_object_fraction": 0.956268221574344
+        },
+        "heldout": {
+          "terrain": 90,
+          "h27": 63,
+          "fude": 83,
+          "either_object": 90,
+          "eligible": 90,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.7,
+          "fude_fraction": 0.9222222222222223,
+          "either_object_fraction": 1.0
+        }
+      },
+      "support_qa": {
+        "g7_three_way_mask_identity": true,
+        "train_and_test_territories_disjoint": true,
+        "center_terrain_support_confined": true,
+        "center_s2_support_confined": true,
+        "neighbor_s2_support_confined": true,
+        "target_visible_envelopes_disjoint": true,
+        "targets_use_disjoint_lattice_envelopes": true,
+        "train_only_normalizer": true,
+        "valid_feature_native_mask": true,
+        "object_30m_context_in_territory": true,
+        "object_extractor_pinned_exact_G10_geometry_confinement": true
+      },
+      "geometry_counts": [
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 11760,
+          "samples_with_context": 244,
+          "tokens": 636
+        },
+        {
+          "source": "C11_H27_HOUSE2015_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 5517,
+          "samples_with_context": 63,
+          "tokens": 158
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "train",
+          "geometry_within_support": 4427,
+          "samples_with_context": 297,
+          "tokens": 774
+        },
+        {
+          "source": "C11_Fude2021_4cities_ROI",
+          "partition": "heldout",
+          "geometry_within_support": 1161,
+          "samples_with_context": 83,
+          "tokens": 203
+        }
+      ],
+      "parent_geographic_counts": {
+        "train": 108325,
+        "heldout": 41644,
+        "purge": 13929
+      },
+      "status": "PASS_INPUT_READY",
+      "processed_sha256": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477",
+      "processed_bytes": 173680,
+      "normalizer_sha256": "2ce0f9fd8685630009fc3355c0a7161a5b1fbd1393de43f3b458b1abed60684b",
+      "anchor_partition_sha256": "65295868cc705a6e2e0e7915475ca6a7f3fdd4709af9f65d1e46b8c997a8681e",
+      "seconds": 0.09904
+    }
+  },
+  "preregistration": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f"
+}

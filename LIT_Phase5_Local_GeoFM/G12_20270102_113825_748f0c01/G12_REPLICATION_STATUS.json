@@ -1,0 +1,79 @@
+{
+  "status": "INCOMPLETE",
+  "completed_folds": [],
+  "arms": [
+    {
+      "arm": "NATURAL_ONLY",
+      "complete_folds": 0,
+      "dual_strict": null,
+      "dual_meaningful": null,
+      "lookup_dual_meaningful": null,
+      "worst_relative_fold": null,
+      "max_raw_mse": null,
+      "max_scaled_mse": null,
+      "frozen_signal": "UNDETERMINED_INCOMPLETE",
+      "gains": []
+    },
+    {
+      "arm": "TWO_GROUP_SIMULTANEOUS",
+      "complete_folds": 0,
+      "dual_strict": null,
+      "dual_meaningful": null,
+      "lookup_dual_meaningful": null,
+      "worst_relative_fold": null,
+      "max_raw_mse": null,
+      "max_scaled_mse": null,
+      "frozen_signal": "UNDETERMINED_INCOMPLETE",
+      "gains": []
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "complete_folds": 0,
+      "dual_strict": null,
+      "dual_meaningful": null,
+      "lookup_dual_meaningful": null,
+      "worst_relative_fold": null,
+      "max_raw_mse": null,
+      "max_scaled_mse": null,
+      "frozen_signal": "UNDETERMINED_INCOMPLETE",
+      "gains": []
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "arm": "TWO_GROUP_SIMULTANEOUS",
+      "reference": "NATURAL_ONLY",
+      "meaningful_dual_folds": null,
+      "worst_relative_gain": null,
+      "status": "UNDETERMINED_INCOMPLETE"
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "reference": "NATURAL_ONLY",
+      "meaningful_dual_folds": null,
+      "worst_relative_gain": null,
+      "status": "UNDETERMINED_INCOMPLETE"
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "reference": "TWO_GROUP_SIMULTANEOUS",
+      "meaningful_dual_folds": null,
+      "worst_relative_gain": null,
+      "status": "UNDETERMINED_INCOMPLETE"
+    }
+  ],
+  "new_updates_count_from_completed_folds": 0,
+  "thresholds": {
+    "strict_dual_gain": "Raw MSE and train-scaled MSE both strictly lower than same fold's train mean.",
+    "meaningful_dual_gain_fraction": 0.01,
+    "replication_count_required": 2,
+    "all_three_evaluable_required": true,
+    "worst_fold": "Report lowest relative gain and highest raw and scaled MSE; additionally flag >5% deterioration on either scale in any fold.",
+    "geo_reproduction": "Report strict dual and >=1% dual counts over three fixed folds; report >=1% dual versus same-information k8 separately. A robust signal requires all 3 evaluable, >=2/3 >=1% dual beats of train mean, and no fold >5% worse on either scale. K8 is a distinct benchmark, not folded into mean comparison.",
+    "paired_composite_and_schedule": "For each fold, report simultaneous vs natural, staged vs natural, and staged vs simultaneous. A practical advantage needs >=1% on both scales in >=2/3 completed folds and no fold >5% worse on either scale. Otherwise describe mixed, small, negative, or insufficient results.",
+    "per_band": "Per fold and arm count improved/worsened/tied bands vs mean. Raw and standardized per-band order identical under each fold's positive scale; macro reversal possible across bands.",
+    "no_claim": "One seed, 3 overlapping-training folds, or uncovered folds do not establish conventional statistical significance or external generalization."
+  },
+  "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+  "scope": "Q0 exploratory and excluded. Independent landscape interpretation remains unresolved."
+}

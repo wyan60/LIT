@@ -1,0 +1,15 @@
+{
+  "job": "next_geo_v01_20270102_112641_afb7ae96",
+  "manifest_sha256": "0c662a448178921d9ab71e829612d3f2fc038f40125c4cb9403b12e92b883b54",
+  "prior_updates": 180,
+  "seed": 42,
+  "previous_train_count": 345,
+  "previous_heldout_count": 86,
+  "train_counts_from_runbook": true,
+  "prior_timing": {
+    "start": "2027-01-02T11:26:41.220+09:00",
+    "end": "2027-01-02T11:26:45.250+09:00"
+  },
+  "cpu_or_mps_in_g12": "NONE",
+  "note": "G11-NEXT Q0 metrics manifest read only. No Q0 arrays/checkpoint bytes opened or retraining."
+}

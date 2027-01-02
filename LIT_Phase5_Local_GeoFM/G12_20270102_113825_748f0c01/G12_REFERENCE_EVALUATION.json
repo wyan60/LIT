@@ -1,0 +1,7 @@
+{
+  "status": "PASS_NO_LEARNING",
+  "seconds": 0.14961,
+  "rows": 12,
+  "scope": "Measured fixed references only on Q1–Q3. K8 uses G11 train-only fixed distance lookup, no optimized weights.",
+  "new_optimizer_updates": 0
+}

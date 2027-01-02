@@ -1,0 +1,129 @@
+{
+  "folds": {
+    "Q1": {
+      "status": "PASS_CHECK_NO_TORCH",
+      "tests": {
+        "relabeling_as_other_fold_rejected_by_actual_coordinates": true,
+        "wrong_fold_id_rejected": true,
+        "samples_train_only": true,
+        "fixed_mask_mix": true,
+        "geo_masks_only_s2_and_text": true,
+        "query_masks_every_slot": true,
+        "natural_geo_has_terrain_without_objects": true,
+        "registered_input_and_finite_payload": true
+      },
+      "coverage": {
+        "train": {
+          "terrain": 342,
+          "h27": 235,
+          "fude": 297,
+          "either_object": 330,
+          "eligible": 342,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6871345029239766,
+          "fude_fraction": 0.868421052631579,
+          "either_object_fraction": 0.9649122807017544
+        },
+        "heldout": {
+          "terrain": 90,
+          "h27": 56,
+          "fude": 65,
+          "either_object": 76,
+          "eligible": 90,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6222222222222222,
+          "fude_fraction": 0.7222222222222222,
+          "either_object_fraction": 0.8444444444444444
+        }
+      },
+      "sample_order_sha256": "f068bbc5876ba5782d7fcc881dc706645fb9a88daf005ae86209a82930b1a597",
+      "mask_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b"
+    },
+    "Q2": {
+      "status": "PASS_CHECK_NO_TORCH",
+      "tests": {
+        "relabeling_as_other_fold_rejected_by_actual_coordinates": true,
+        "wrong_fold_id_rejected": true,
+        "samples_train_only": true,
+        "fixed_mask_mix": true,
+        "geo_masks_only_s2_and_text": true,
+        "query_masks_every_slot": true,
+        "natural_geo_has_terrain_without_objects": true,
+        "registered_input_and_finite_payload": true
+      },
+      "coverage": {
+        "train": {
+          "terrain": 348,
+          "h27": 237,
+          "fude": 282,
+          "either_object": 321,
+          "eligible": 348,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.6810344827586207,
+          "fude_fraction": 0.8103448275862069,
+          "either_object_fraction": 0.9224137931034483
+        },
+        "heldout": {
+          "terrain": 84,
+          "h27": 40,
+          "fude": 77,
+          "either_object": 84,
+          "eligible": 84,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.47619047619047616,
+          "fude_fraction": 0.9166666666666666,
+          "either_object_fraction": 1.0
+        }
+      },
+      "sample_order_sha256": "4858d4506d26108a339ea7e524919db5bff89d8b54e9391dbd40f29f86350329",
+      "mask_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b"
+    },
+    "Q3": {
+      "status": "PASS_CHECK_NO_TORCH",
+      "tests": {
+        "relabeling_as_other_fold_rejected_by_actual_coordinates": true,
+        "wrong_fold_id_rejected": true,
+        "samples_train_only": true,
+        "fixed_mask_mix": true,
+        "geo_masks_only_s2_and_text": true,
+        "query_masks_every_slot": true,
+        "natural_geo_has_terrain_without_objects": true,
+        "registered_input_and_finite_payload": true
+      },
+      "coverage": {
+        "train": {
+          "terrain": 343,
+          "h27": 244,
+          "fude": 297,
+          "either_object": 328,
+          "eligible": 343,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.7113702623906706,
+          "fude_fraction": 0.8658892128279884,
+          "either_object_fraction": 0.956268221574344
+        },
+        "heldout": {
+          "terrain": 90,
+          "h27": 63,
+          "fude": 83,
+          "either_object": 90,
+          "eligible": 90,
+          "terrain_fraction": 1.0,
+          "h27_fraction": 0.7,
+          "fude_fraction": 0.9222222222222223,
+          "either_object_fraction": 1.0
+        }
+      },
+      "sample_order_sha256": "05cdb9f9a402df74aec54261518d3d72bd833ff8aa74582e354494bf3ac28e89",
+      "mask_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b"
+    }
+  },
+  "global_tests": {
+    "Q0_rejected_before_any_payload_access": true
+  },
+  "pass_assertions": 25,
+  "no_torch": true,
+  "optimizer_updates": 0,
+  "seconds": 0.050074,
+  "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f"
+}

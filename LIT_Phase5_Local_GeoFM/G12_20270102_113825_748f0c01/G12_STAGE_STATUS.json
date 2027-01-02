@@ -1,0 +1,39 @@
+{
+  "G12-A": {
+    "status": "PASS",
+    "preregistration": {
+      "run_id": "G12_20270102_113825_748f0c01",
+      "sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+      "commit": "28987f2c6dbd12004262cc83dbfcaef6a612bf0b",
+      "blob": "a44ea8133c803e5e81cdce5fa90760bd50a15de8",
+      "verified_before_input_preparation": true,
+      "remote": "https://github.com/wyan60/LIT/blob/28987f2c6dbd12004262cc83dbfcaef6a612bf0b/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION.json"
+    }
+  },
+  "G12-B": {
+    "status": "PASS",
+    "ready_folds": [
+      "Q1",
+      "Q2",
+      "Q3"
+    ],
+    "support_checks": 33
+  },
+  "G12-C": {
+    "status": "NOT_RUN",
+    "launch_state": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+    "check": "PASS_NO_TORCH",
+    "checked_assertions": 25,
+    "restricted_launcher_exit": 78,
+    "new_optimizer_updates": 0,
+    "native_training_wall_seconds": null,
+    "checkpoints_created": 0
+  },
+  "G12-D": {
+    "references": "PASS_MEASURED_NO_LEARNING",
+    "trained_scores_and_latent_analysis": "NOT_RUN",
+    "folds_with_trained_results": 0,
+    "replication_conclusion": "UNDETERMINED",
+    "scope": "Fixed replication only; Q0 separately exploratory."
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "start_jst": "2027-01-02T11:41:43.645+09:00",
+  "end_jst": "2027-01-02T11:41:45.137+09:00",
+  "seconds": 1.4919,
+  "pid": 37682,
+  "updates": 0,
+  "command_template": "lit/bin/python -B prepare_g12.py RUN_ROOT",
+  "received_fold_ids": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "q0_inputs_opened": false
+}

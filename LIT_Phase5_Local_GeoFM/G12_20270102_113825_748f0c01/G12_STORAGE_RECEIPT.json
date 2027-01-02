@@ -1,0 +1,81 @@
+{
+  "run_id": "G12_20270102_113825_748f0c01",
+  "frozen_preregistration": {
+    "run_id": "G12_20270102_113825_748f0c01",
+    "sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+    "commit": "28987f2c6dbd12004262cc83dbfcaef6a612bf0b",
+    "blob": "a44ea8133c803e5e81cdce5fa90760bd50a15de8",
+    "verified_before_input_preparation": true,
+    "remote": "https://github.com/wyan60/LIT/blob/28987f2c6dbd12004262cc83dbfcaef6a612bf0b/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION.json"
+  },
+  "local_archive": {
+    "zip_members": "29/29 SHA and CRC verified",
+    "pdf": "3 A4 pages visually rendered and checked",
+    "html": "3 PNG byte SHA matches, browser display unverified"
+  },
+  "drive": {
+    "folder": "GeoAI Platform",
+    "url": "https://drive.google.com/drive/folders/1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+    "status": "6/6 owner-only, source size and SHA-256 matched; raw references fetched",
+    "items": [
+      {
+        "id": "1r7p1oHVMhGvoX-2KiZJi7Y2k6DYs_Fsp",
+        "url": "https://drive.google.com/file/d/1r7p1oHVMhGvoX-2KiZJi7Y2k6DYs_Fsp/view",
+        "local": "LIT-G12_20270102_113825_748f0c01-v0.1.zip",
+        "bytes": 529220,
+        "sha256": "522ecf66dea0e8a9f5691784e8e3db2be08995a4d5305ccaf87de88c723958e7",
+        "visibility": "owner-only",
+        "raw_reference": true
+      },
+      {
+        "id": "11sMyW5qhHTF4U3wPsAACFxINASjaKrta",
+        "url": "https://drive.google.com/file/d/11sMyW5qhHTF4U3wPsAACFxINASjaKrta/view",
+        "local": "LIT-G12_20270102_113825_748f0c01-v0.1.zip.sha256",
+        "bytes": 108,
+        "sha256": "78c9334ad9f3b8a74f46fb94c905411ac46651bd30b5394c3ad199b7d36e5901",
+        "visibility": "owner-only",
+        "raw_reference": true
+      },
+      {
+        "id": "1-tvdVOMVM6b1eUg6eEKiFn36QUaJ4l1M",
+        "url": "https://drive.google.com/file/d/1-tvdVOMVM6b1eUg6eEKiFn36QUaJ4l1M/view",
+        "local": "G12_REPORT_JA.pdf",
+        "bytes": 286599,
+        "sha256": "8138ae4b4830fc90e15d70783fa263930312cc41c9369c9b3e6beb8f17866e9f",
+        "visibility": "owner-only",
+        "raw_reference": true
+      },
+      {
+        "id": "1TJYizTuGC1-W79vZKoaDCuydNhh_VeCb",
+        "url": "https://drive.google.com/file/d/1TJYizTuGC1-W79vZKoaDCuydNhh_VeCb/view",
+        "local": "G12_REPORT_JA.html",
+        "bytes": 136745,
+        "sha256": "87df53d4eb28afcbb92408a84e5e1fc4bf5f6bb117b2b978fd4e8b747932a0ca",
+        "visibility": "owner-only",
+        "raw_reference": true
+      },
+      {
+        "id": "1ckIuDCgVwLv__UiHZqY0QLTALqjVaKp5",
+        "url": "https://drive.google.com/file/d/1ckIuDCgVwLv__UiHZqY0QLTALqjVaKp5/view",
+        "local": "G12_RUN_MANIFEST.json",
+        "bytes": 6487,
+        "sha256": "8c9887dbf4fb2418d3ec033f39c5fac3f33d8d7c9de241d9239ed8e31140f757",
+        "visibility": "owner-only",
+        "raw_reference": true
+      },
+      {
+        "id": "19qpd4Y8lVYVT681p6uXdiQgG4KGJ4smo",
+        "url": "https://drive.google.com/file/d/19qpd4Y8lVYVT681p6uXdiQgG4KGJ4smo/view",
+        "local": "G12_PREREGISTRATION.json",
+        "bytes": 6289,
+        "sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+        "visibility": "owner-only",
+        "raw_reference": true
+      }
+    ]
+  },
+  "github_issue": "https://github.com/wyan60/LIT/issues/80",
+  "native_status": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "training_updates": 0,
+  "privacy": "Private prepared fold payloads, coordinates and future checkpoints remain in Mac restricted directories."
+}
