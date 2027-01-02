@@ -1,0 +1,42 @@
+{
+  "runbook_blob": "3a66cc0877ec7b6075712fd396010b014b0cc5c9",
+  "catalog_base": "1a400af423304d2d691153e6b8c26f7feabfae94",
+  "g10_commit": "7ede72b146e17b0959120f7027bbef7df4289aa1",
+  "sources": [
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_NATIVE_MPS_Q0_SCIENCE_INTERPRETATION_20270102.md",
+      "blob": "af4cc1ee6eb68d04b3182aac1cb7bc5a5586c610",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_NATIVE_MPS_Q0_SCIENCE_INTERPRETATION_20270102.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_DIRECTOR_RESEARCH_EXPERIMENT_BLANKET_AUTHORIZATION_20270102.md",
+      "blob": "2b516090e3e570b6608e6f9878d59a110b2cd440",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_DIRECTOR_RESEARCH_EXPERIMENT_BLANKET_AUTHORIZATION_20270102.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/train_g10.py",
+      "blob": "f083fce3cbd9079781db3781d4c1e9b6d9eb4251",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/train_g10.py"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_RUN_MANIFEST.json",
+      "blob": "a7383f223068026727b37fed7f01c060007de8dc",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_RUN_MANIFEST.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_RUN_CONFIG.json",
+      "blob": "a6a4175cd609f2829c6f11776d9f8adaa239082d",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_RUN_CONFIG.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_INPUT_PREPARATION.json",
+      "blob": "471bf68ac337cfbc934f7c974293f5916c465dd8",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_INPUT_PREPARATION.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_NO_LEARNING_BASELINES.csv",
+      "blob": "2066cdaebe331b1328bd58f0d91ac944615d9604",
+      "url": "https://github.com/wyan60/LIT/blob/1a400af423304d2d691153e6b8c26f7feabfae94/LIT_Phase5_Local_GeoFM/G10_20270102_095657_2c1bd9eb/G10_NO_LEARNING_BASELINES.csv"
+    }
+  ]
+}

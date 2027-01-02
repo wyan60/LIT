@@ -1,0 +1,161 @@
+{
+  "run_id": "G11_20270102_111318_41519833",
+  "packaged_jst": "2027-01-02T11:21:01+09:00",
+  "stages": {
+    "G11-A": "PASS_EXISTING_180_UPDATES_READBACK_AND_10_BAND_DECOMPOSITION",
+    "G11-B": "PASS_3_CHECKPOINTS_X_3_CONTEXTS_CPU_INFERENCE_38_QA",
+    "G11-C": "NEXT_VERSION_AND_NONINTERACTIVE_MPS_RUNNER_READY_TRAINING_NOT_RUN",
+    "G11-D": "SOURCE_SAFE_ARCHIVE_AND_REMOTE_RECEIPT",
+    "existing_native_optimizer_updates": 180,
+    "new_optimizer_updates": 0,
+    "baseline_model_fit": 0,
+    "regional_generalization": "NOT_ESTABLISHED",
+    "independent_landscape_labels": "NOT_EVALUATED"
+  },
+  "evaluation_seconds": 1.45586,
+  "start": "2027-01-02T11:18:08.203+09:00",
+  "end": "2027-01-02T11:18:09.659+09:00",
+  "checkpoint_source": "G10 native_20270102_110202_c43c686d",
+  "python": "3.11.7",
+  "architecture": "x86_64",
+  "torch": "2.2.2",
+  "runtime_compatibility": {
+    "failed_attempts_before_receipt": 2,
+    "failure_types": [
+      "Torch 2.2 lacks mha fastpath switch",
+      "NumPy Boolean JSON serialization"
+    ],
+    "new_updates_in_all_attempts": 0,
+    "native_next_check": "PASS no Torch required; SciPy dependency removed from shared evaluator"
+  },
+  "commands": [
+    "Anaconda/bin/python3 -B evaluate_g11.py G11_RUN G10_RUN",
+    "bash run_g11_next_native.sh --check",
+    "python3 -B report_g11.py G11_RUN",
+    "pdftoppm PDF",
+    "SHA checks and archive readback"
+  ],
+  "restricted_prediction_receipt": {
+    "bytes": 173809,
+    "sha256": "d73d1cbb05eb001a5830be59e3fe7eeb1a5eb92bb60e889835b7d027b75c30d8"
+  },
+  "figures_embedded_byte_match": 4,
+  "safe_artifacts": {
+    "G11_BAND_WEIGHT_FIGURE.png": {
+      "bytes": 40045,
+      "sha256": "f2f942c8712ac7785210e36a616fc30cc29b5353acbd5c40d5a5a77c09f0c081"
+    },
+    "G11_BAND_WEIGHT_FIGURE.svg": {
+      "bytes": 51221,
+      "sha256": "49ab307c49f7ecb704c3b35a18c5c497587f97eed0938e9c0221213acc5519d1"
+    },
+    "G11_CONTEXT_MASK_QA.json": {
+      "bytes": 6049,
+      "sha256": "cb367b74270fdba7850098bb58a254ee42570e83e6e5499fb4913c555811304e"
+    },
+    "G11_EVIDENCE_INDEX.json": {
+      "bytes": 2535,
+      "sha256": "5d36c8be59f6a171a76950381444dc93e487d24e9ba4cb39fab6c9b66bdee984"
+    },
+    "G11_G10_REUSED_LOSS_CURVES.csv": {
+      "bytes": 8202,
+      "sha256": "b229ab7f34f08752f54e815a9146fc2830336ec87919f76277cbadbd9dd5e180"
+    },
+    "G11_LATENT_DIAGNOSTICS.json": {
+      "bytes": 9751,
+      "sha256": "decc46ce3693a43a91af46d2e8b75e960cfcbe55d3aff82351f7461a47865573"
+    },
+    "G11_LATENT_FIGURE.png": {
+      "bytes": 30002,
+      "sha256": "8af7f2cc035e7348d53c55e06e9b3d4afc5634658f81d8c0f3c3d2e5f7140a7c"
+    },
+    "G11_LATENT_FIGURE.svg": {
+      "bytes": 43081,
+      "sha256": "a9941cc54e2d6708e25cf0e868dc91b3cf269178e26441d53baf91918b4469a1"
+    },
+    "G11_NEXT_EXPERIMENT_PROTOCOL.json": {
+      "bytes": 1849,
+      "sha256": "9bfefe9448d550d8da74216b005d86082b9c48ab5a781c76466c4b5084fa0f8e"
+    },
+    "G11_NEXT_RUNNER_CHECK.json": {
+      "bytes": 100,
+      "sha256": "ebf6b617d30bef86b4edb8050f5b902b44ed16a49968b1b40499737d15a7320e"
+    },
+    "G11_PAIRED_INFLUENCE_SUMMARY.json": {
+      "bytes": 1220,
+      "sha256": "a8332dcd63feef32fc498d927c7668c0839b30d50da340f66fb61325b0015043"
+    },
+    "G11_POSTHOC_EVALUATION_PROTOCOL.json": {
+      "bytes": 1377,
+      "sha256": "c1598efdec29dff5330dfbedf8222273c7506270445c23895b13fd036d7501ba"
+    },
+    "G11_RAW_AND_SCALED_PER_BAND.csv": {
+      "bytes": 22842,
+      "sha256": "9280aeefde5e853e160fd2237b2a60d3dd519cc18968c1ee8a8044e79f8c3227"
+    },
+    "G11_REPORT_JA.html": {
+      "bytes": 245200,
+      "sha256": "00f7b1e53c7158c229347e650554af81ec236df129bbdece64d2dc2f021bd793"
+    },
+    "G11_REPORT_JA.md": {
+      "bytes": 5741,
+      "sha256": "397725a0c738b6fe169a98394910198d45bb118344a51daa731e3caf4e9e9cab"
+    },
+    "G11_REPORT_JA.pdf": {
+      "bytes": 344097,
+      "sha256": "f06efe0287566f4e7dbd6128f96f653cb10af676bc2292bf0f6843061a3e2317"
+    },
+    "G11_REUSED_LOSS_FIGURE.png": {
+      "bytes": 74590,
+      "sha256": "d6024ce9b9dec7059838916ed85b8799b5659c6d79b79cd9244ae65883adac6a"
+    },
+    "G11_REUSED_LOSS_FIGURE.svg": {
+      "bytes": 40881,
+      "sha256": "269111c3914bbf0e049cd807ee53429d698808b87190006199cb94d42a178cbe"
+    },
+    "G11_RUNTIME_AND_ENV.json": {
+      "bytes": 3941,
+      "sha256": "e57e168c92d919633c77b7783ff51feeb3ff35a4f8f7f24f081604fbffa67e4d"
+    },
+    "G11_STAGE_STATUS.json": {
+      "bytes": 477,
+      "sha256": "83cd8c7889ef2cdfaee078409f5370d89990e2ccfad53fc83dba3ed2b399fd20"
+    },
+    "G11_THREE_CONTEXT_FIGURE.png": {
+      "bytes": 33135,
+      "sha256": "34a3fadc2bc48d60f2051edcc46a267713c342ac2300beeb252dda84722aa3cc"
+    },
+    "G11_THREE_CONTEXT_FIGURE.svg": {
+      "bytes": 50638,
+      "sha256": "d161c40fa1245edad00b34acef9383fe71bec865d1a0b1454cf225c4025c9ff5"
+    },
+    "G11_THREE_CONTEXT_METRICS.csv": {
+      "bytes": 2205,
+      "sha256": "77be6f1e57fed4aebbcfc07a650737971f39f8cb8e1ea741db2490c6a3f12efc"
+    },
+    "G11_WEIGHTED_RANKING_DECOMPOSITION.csv": {
+      "bytes": 4086,
+      "sha256": "3fa86f6445dc593bc909f6ee50baf7d4dc8245c92baf8cf4c102a02f499c4510"
+    },
+    "evaluate_g11.py": {
+      "bytes": 21086,
+      "sha256": "3c3a130c02886922423c42de386c20af37386fae10009ac9f9055f3db5ae9be9"
+    },
+    "model_g11.py": {
+      "bytes": 853,
+      "sha256": "5a0d8554e639505a31ee0b669ab879144d89558a60f3a3bf36608b24a76860d9"
+    },
+    "report_g11.py": {
+      "bytes": 17005,
+      "sha256": "a4f25f2035b9edd24bd0b8ac7d69db0ba9a1de749325fceb5310d1e1cf74ed7c"
+    },
+    "run_g11_next_native.sh": {
+      "bytes": 785,
+      "sha256": "52f308f7251f164754e591e76d05a1b853b0109875a54effc68a58a5bc6bed79"
+    },
+    "train_g11_next.py": {
+      "bytes": 8035,
+      "sha256": "5b40225d179eb0674c73b034f3c21eda12b669f2e91134343453d61b1a93b12e"
+    }
+  }
+}

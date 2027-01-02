@@ -1,0 +1,287 @@
+{
+  "natural": {
+    "VISIBLE_NEIGHBOR": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9743470712650338,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.9410048420032042,
+          0.9836896496947176,
+          0.9969620862524615
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9451926576111748,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.8737174824491373,
+          0.9631007574706846,
+          0.9932090496613342
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.029154413653859068,
+      "effective_rank": 2.5934496889143124,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 2.0183257460594177,
+      "spearman_cosine_distance": -0.2059936436621446,
+      "spearman_cosine_s2_distance": 0.016420722521749337,
+      "spearman_cosine_scaled_s2_distance": 0.026573249961563666,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "TARGET_HIDDEN_GEO_CONTEXT": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9820577963739842,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.9502507457794028,
+          0.9935510578419812,
+          0.9988735792775222
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9467924260876958,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.868242180643815,
+          0.9629244468552312,
+          0.9953888017677445
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.0352653702862884,
+      "effective_rank": 2.426853003334586,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 2.23574161529541,
+      "spearman_cosine_distance": -0.29431184887804396,
+      "spearman_cosine_s2_distance": -0.1471788689154285,
+      "spearman_cosine_scaled_s2_distance": -0.1529649736004945,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "NO_CONTEXT_BLIND_CONTROL": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 1.0,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 1.0,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.0,
+      "effective_rank": 0.0,
+      "collapsed_lt_1e_6": true,
+      "max_component_range": 0.0,
+      "spearman_cosine_distance": null,
+      "spearman_cosine_s2_distance": null,
+      "spearman_cosine_scaled_s2_distance": null,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    }
+  },
+  "simultaneous": {
+    "VISIBLE_NEIGHBOR": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9572733435408716,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.8864199447405613,
+          0.9764382463356596,
+          0.9957705662928041
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9172132920904796,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.7927646173266906,
+          0.9490620590217194,
+          0.9930572573639532
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.04006005145039193,
+      "effective_rank": 2.745098288438404,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 2.15959370136261,
+      "spearman_cosine_distance": -0.18097412551151684,
+      "spearman_cosine_s2_distance": -0.08093478224870411,
+      "spearman_cosine_scaled_s2_distance": -0.07899110289779292,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "TARGET_HIDDEN_GEO_CONTEXT": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9411417593703899,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.8076775179718753,
+          0.9857858300292466,
+          0.9996947080459732
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9047991470373626,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.748192495053191,
+          0.9572697175189744,
+          0.9989977399027286
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.03634261233302727,
+      "effective_rank": 1.4193032711348301,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 2.4560563564300537,
+      "spearman_cosine_distance": -0.1332421028021773,
+      "spearman_cosine_s2_distance": -0.10322455497125704,
+      "spearman_cosine_scaled_s2_distance": -0.10299699573062351,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "NO_CONTEXT_BLIND_CONTROL": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9999999999999998,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9999999999999999,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": -1.1102230246251565e-16,
+      "effective_rank": 0.0,
+      "collapsed_lt_1e_6": true,
+      "max_component_range": 0.0,
+      "spearman_cosine_distance": null,
+      "spearman_cosine_s2_distance": null,
+      "spearman_cosine_scaled_s2_distance": null,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    }
+  },
+  "staged": {
+    "VISIBLE_NEIGHBOR": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9495376077748596,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.8760155764954183,
+          0.9679929966574559,
+          0.993756773417535
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.9003875493678885,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.7599758659434568,
+          0.9299208757838986,
+          0.9897218975621597
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.049150058406971175,
+      "effective_rank": 2.998456542885427,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 2.941851019859314,
+      "spearman_cosine_distance": -0.19150522123999653,
+      "spearman_cosine_s2_distance": -0.07968225900310658,
+      "spearman_cosine_scaled_s2_distance": -0.0762452040104066,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "TARGET_HIDDEN_GEO_CONTEXT": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 0.9169147733280237,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          0.7396513104962439,
+          0.9763167558022339,
+          0.9995039655596915
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 0.8706130582122532,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          0.6645268636261713,
+          0.9345459485901568,
+          0.9984419686877689
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.046301715115770525,
+      "effective_rank": 1.5152832910814253,
+      "collapsed_lt_1e_6": false,
+      "max_component_range": 3.6513909101486206,
+      "spearman_cosine_distance": -0.12710936164507977,
+      "spearman_cosine_s2_distance": -0.10146836124035825,
+      "spearman_cosine_scaled_s2_distance": -0.10265663550387667,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    },
+    "NO_CONTEXT_BLIND_CONTROL": {
+      "within_150m": {
+        "pairs": 285,
+        "mean_cosine": 1.0000000000000002,
+        "mean_spectral_distance": 0.08300735720190346,
+        "cosine_p10_p50_p90": [
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000002
+        ]
+      },
+      "beyond_500m": {
+        "pairs": 1885,
+        "mean_cosine": 1.0000000000000002,
+        "mean_spectral_distance": 0.09393980522086394,
+        "cosine_p10_p50_p90": [
+          1.0000000000000002,
+          1.0000000000000002,
+          1.0000000000000002
+        ]
+      },
+      "all_pairs": 3655,
+      "near_minus_far_cosine": 0.0,
+      "effective_rank": 0.0,
+      "collapsed_lt_1e_6": true,
+      "max_component_range": 0.0,
+      "spearman_cosine_distance": null,
+      "spearman_cosine_s2_distance": null,
+      "spearman_cosine_scaled_s2_distance": null,
+      "scope": "Pair observations share anchors; correlations exploratory, no significance test or independent landscape labels."
+    }
+  }
+}

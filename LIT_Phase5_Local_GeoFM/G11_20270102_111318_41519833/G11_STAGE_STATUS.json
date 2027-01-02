@@ -1,0 +1,11 @@
+{
+  "G11-A": "PASS_EXISTING_180_UPDATES_READBACK_AND_10_BAND_DECOMPOSITION",
+  "G11-B": "PASS_3_CHECKPOINTS_X_3_CONTEXTS_CPU_INFERENCE_38_QA",
+  "G11-C": "NEXT_VERSION_AND_NONINTERACTIVE_MPS_RUNNER_READY_TRAINING_NOT_RUN",
+  "G11-D": "SOURCE_SAFE_ARCHIVE_AND_REMOTE_RECEIPT",
+  "existing_native_optimizer_updates": 180,
+  "new_optimizer_updates": 0,
+  "baseline_model_fit": 0,
+  "regional_generalization": "NOT_ESTABLISHED",
+  "independent_landscape_labels": "NOT_EVALUATED"
+}

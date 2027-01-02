@@ -1,0 +1,23 @@
+{
+  "g10_job": "native_20270102_110202_c43c686d",
+  "conditions": [
+    "VISIBLE_NEIGHBOR",
+    "TARGET_HIDDEN_GEO_CONTEXT",
+    "NO_CONTEXT_BLIND_CONTROL"
+  ],
+  "truth": "Same 86 Q0 held-out anchors, 10 S2 target bands, same G10 train-only scale",
+  "contexts": {
+    "VISIBLE_NEIGHBOR": "Terrain/objects as eligible, S2 neighbors on",
+    "TARGET_HIDDEN_GEO_CONTEXT": "S2 slots 1–4 and text off; terrain and permitted independent H27/Fude features stay on",
+    "NO_CONTEXT_BLIND_CONTROL": "All input slots off, learned query only"
+  },
+  "baselines": {
+    "VISIBLE_NEIGHBOR": "G10 visible-neighbor mean",
+    "TARGET_HIDDEN_GEO_CONTEXT": "G10 train mean and fixed k=8 train-only feature lookup (no fitted model)",
+    "NO_CONTEXT_BLIND_CONTROL": "G10 train mean"
+  },
+  "lookup": "Mean of eight training targets ranked by Euclidean distance on G10-normalized terrain and, for two-group arms, two fixed-scaled seven-feature shape means plus slot count. No weighting/neighbor count tuning against holdout.",
+  "metrics": "Raw band MSE/MAE, scaled MSE = raw MSE/old train standard deviation squared, each band's macro contribution divided by 10.",
+  "optimizer_updates": 0,
+  "reference_task": "Single geographic split at requested availability; distribution shifted for geo-only. Not proof of performance on other locations. No independent landscape class labels used."
+}

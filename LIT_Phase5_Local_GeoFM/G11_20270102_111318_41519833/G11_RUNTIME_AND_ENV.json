@@ -1,0 +1,101 @@
+{
+  "start": "2027-01-02T11:18:08.203+09:00",
+  "end": "2027-01-02T11:18:09.659+09:00",
+  "seconds": 1.45586,
+  "python": "3.11.7",
+  "process_arch": "x86_64",
+  "macos": "26.6.2",
+  "torch": "2.2.2",
+  "device": "cpu",
+  "pid": 37261,
+  "g10_native_environment": {
+    "device": "mps",
+    "torch": "2.16.0",
+    "python": "3.11.11",
+    "machine": "arm64",
+    "start_jst": "2027-01-02T11:02:02.301+09:00",
+    "end_jst": "2027-01-02T11:02:07.284+09:00"
+  },
+  "inherited_updates": 180,
+  "new_transformer_optimizer_updates": 0,
+  "new_baseline_model_fits": 0,
+  "checkpoints": {
+    "natural": {
+      "g10_optimizer_updates": 60,
+      "checkpoint_sha256": "44a902c4544b27f7e1746a27052021155dd0e01ef84c4b22ef76093b03102d07",
+      "zip_members": 36,
+      "g10_seconds": 3.5042,
+      "g10_latent": {
+        "within_150m": {
+          "pairs": 285,
+          "mean_cosine": 0.9743470549583435,
+          "mean_spectral_distance": 0.08300735801458359
+        },
+        "beyond_500m": {
+          "pairs": 1885,
+          "mean_cosine": 0.9451926350593567,
+          "mean_spectral_distance": 0.09393981099128723
+        },
+        "scope": "Exploratory held-out internal pair profile. No scene boundaries or semantic ground truth are asserted."
+      },
+      "visible_cpu_minus_mps_mse": 1.0531581466285966e-11,
+      "blind_cpu_minus_mps_mse": 1.4553401431020851e-10
+    },
+    "simultaneous": {
+      "g10_optimizer_updates": 60,
+      "checkpoint_sha256": "1363c9cf9662beb6706c85a756284940766e4b8944cbb5055a20734d3c6f5450",
+      "zip_members": 36,
+      "g10_seconds": 0.7199,
+      "g10_latent": {
+        "within_150m": {
+          "pairs": 285,
+          "mean_cosine": 0.9572732448577881,
+          "mean_spectral_distance": 0.08300735801458359
+        },
+        "beyond_500m": {
+          "pairs": 1885,
+          "mean_cosine": 0.9172132611274719,
+          "mean_spectral_distance": 0.09393981099128723
+        },
+        "scope": "Exploratory held-out internal pair profile. No scene boundaries or semantic ground truth are asserted."
+      },
+      "visible_cpu_minus_mps_mse": 1.3454653515453108e-11,
+      "blind_cpu_minus_mps_mse": 1.5120086823208756e-11
+    },
+    "staged": {
+      "g10_optimizer_updates": 60,
+      "checkpoint_sha256": "cd31891c9b9335f5cd306dbb3d4db9b3eb7f540dc00f18a73819cf1529fa2923",
+      "zip_members": 36,
+      "g10_seconds": 0.7181,
+      "g10_latent": {
+        "within_150m": {
+          "pairs": 285,
+          "mean_cosine": 0.9495376348495483,
+          "mean_spectral_distance": 0.08300735801458359
+        },
+        "beyond_500m": {
+          "pairs": 1885,
+          "mean_cosine": 0.9003875255584717,
+          "mean_spectral_distance": 0.09393981099128723
+        },
+        "scope": "Exploratory held-out internal pair profile. No scene boundaries or semantic ground truth are asserted."
+      },
+      "visible_cpu_minus_mps_mse": 7.3738487104541e-14,
+      "blind_cpu_minus_mps_mse": 6.724058820590378e-11
+    }
+  },
+  "fingerprints": {
+    "input": "e741bd53b6e2a313b7e9ea5186b6cbebb06239e845146748c266bd90e19a6862",
+    "Q0_eligible_split": "da33bd71f5e02f8a463b96c3952e58d0c9f6db5e138482cbbc0d0476a8cd34f5",
+    "normalizer": "13997cfb14a18ac4eb65ec7f9493445f54f8258f5d6bc6b5182b6287be7cad85",
+    "y_scale": "f32099b40b65e28632d28cf28212e8f8627d74f84c865796191fa7e03c6bb6b3",
+    "q0_heldout_paired_targets": "6f59a35171ed55af8eec8c4f5de195af7099dc125770d34fb455ee69e6343d10"
+  },
+  "private_prediction_receipt": {
+    "bytes": 173809,
+    "sha256": "d73d1cbb05eb001a5830be59e3fe7eeb1a5eb92bb60e889835b7d027b75c30d8"
+  },
+  "command_template": "Anaconda/bin/python3 -B evaluate_g11.py G11_RUN G10_RUN",
+  "status": "EXECUTED_CHECKPOINT_INFERENCE",
+  "cpu_notes": "Trusted locally generated SHA-pinned zip-format state_dict only, weights_only=True; no JIT or CUDA use. NumPy ABI warning avoided via lists for tensor conversion. CPU vs original MPS checked numerically."
+}

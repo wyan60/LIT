@@ -1,0 +1,29 @@
+{
+  "version": "G11_NEXT_v0.1",
+  "status": "DESIGN_AND_NATIVE_RUNNER_PREPARED_NEXT_TRAINING_NOT_RUN",
+  "objective": "Prospective experiment: match training exposure to visible, geographic context only, and query-only controls. The G10 checkpoints are immutable and are not warm starts.",
+  "pilot": "Original G10 Q0, 345 training and 86 held-out, unchanged support/normalization/targets. Predeclare no tuning on Q0; use new held-out geography and independent labels for confirmatory work.",
+  "arms": [
+    "NATURAL_ONLY",
+    "TWO_GROUP_SIMULTANEOUS",
+    "TWO_GROUP_STAGED"
+  ],
+  "masks": {
+    "batch": 16,
+    "visible_per_batch": 8,
+    "geo_context_only_per_batch": 6,
+    "no_context_per_batch": 2,
+    "rotated_with_shared_seed": 42,
+    "geo_slots": "S2 neighbors 1\u20134 masked, Physical13 and eligible building/parcel retained; text always off",
+    "blind": "learned query only"
+  },
+  "budget": {
+    "optimizer": "AdamW lr 0.001",
+    "steps_per_arm": 60,
+    "seed": 42,
+    "staged_switch_step": 30
+  },
+  "primary": "Geo-context-only S2 masked raw error and predeclared scaled per-band error versus training mean and fixed same-context neighbor lookup; report all. Evaluate local visible reconstruction and no-context separately. Compare staged vs simultaneous with signed paired deltas and per-band components.",
+  "interpretation": "Check held-out support coverage, independence, geographic contrast and latent variation. Do not infer scene classes from cosine summaries alone. Resolve epoch/visibility suitability and define practical improvement before expanded rounds. Conditional only on sources available in unseen geography.",
+  "runtime": "Normal Mac arm64 lit_p5_mps 2.16.0 environment from G10; noninteractive --run starts a new owner-only job. Default --check reads inputs alone. G11 did not run this experiment."
+}

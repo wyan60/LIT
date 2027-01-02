@@ -1,0 +1,38 @@
+{
+  "results": {
+    "VISIBLE_NEIGHBOR": {
+      "staged_lower_error_centers": 42,
+      "centers": 86,
+      "paired_mean_raw_mse_delta": -1.41655501690514e-06,
+      "paired_median_raw_delta": 5.506739222847877e-07,
+      "leave_one_center_out_range": [
+        -2.670915171717114e-06,
+        6.624186740664882e-08
+      ],
+      "leave_one_center_out_sign_flips": 1
+    },
+    "TARGET_HIDDEN_GEO_CONTEXT": {
+      "staged_lower_error_centers": 44,
+      "centers": 86,
+      "paired_mean_raw_mse_delta": -6.273776538730979e-06,
+      "paired_median_raw_delta": -1.4747293327807187e-06,
+      "leave_one_center_out_range": [
+        -8.032591332961257e-06,
+        -3.474850250126744e-06
+      ],
+      "leave_one_center_out_sign_flips": 0
+    },
+    "NO_CONTEXT_BLIND_CONTROL": {
+      "staged_lower_error_centers": 34,
+      "centers": 86,
+      "paired_mean_raw_mse_delta": 2.195063013548174e-06,
+      "paired_median_raw_delta": 2.7361143198147727e-06,
+      "leave_one_center_out_range": [
+        1.8305278995636225e-06,
+        2.6827596535432675e-06
+      ],
+      "leave_one_center_out_sign_flips": 0
+    }
+  },
+  "scope": "Single-anchor sensitivity within Q0, no inference or spatial independence claim."
+}

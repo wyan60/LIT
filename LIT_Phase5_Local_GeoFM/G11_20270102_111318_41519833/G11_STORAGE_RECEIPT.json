@@ -1,0 +1,75 @@
+{
+  "run_id": "G11_20270102_111318_41519833",
+  "local": {
+    "zip_members": "31 members SHA256 and CRC verified",
+    "pdf": "4 A4 pages rendered and visually checked",
+    "html": "4 embedded PNG byte digests matched; browser preview not checked"
+  },
+  "drive": {
+    "folder": "GeoAI Platform",
+    "folder_url": "https://drive.google.com/drive/folders/1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+    "verification": "6/6 provider SHA-256, size, access and raw fetch reference confirmed",
+    "files": [
+      {
+        "id": "1RqPESCh9yGEc23UAmBuObEoIoLLWCZ9A",
+        "url": "https://drive.google.com/file/d/1RqPESCh9yGEc23UAmBuObEoIoLLWCZ9A/view",
+        "local": "LIT-G11_20270102_111318_41519833-v0.1.zip",
+        "bytes": 759346,
+        "sha256": "3ba65ae56e55590ec594d682fe6ac4e920d5ab02afffe59fe6defda1cd5b9495",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      },
+      {
+        "id": "12M2FN5_FPcXdkpgjJQN6Uj_Pt6M3CzBY",
+        "url": "https://drive.google.com/file/d/12M2FN5_FPcXdkpgjJQN6Uj_Pt6M3CzBY/view",
+        "local": "LIT-G11_20270102_111318_41519833-v0.1.zip.sha256",
+        "bytes": 108,
+        "sha256": "8827c20a22b95aa7ececa787ed2bb527a2023753b36d31cf6d9f716f9a88da52",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      },
+      {
+        "id": "1Mzw3N8XpnDuh4QFTPD3jo_gK4BCU9qTX",
+        "url": "https://drive.google.com/file/d/1Mzw3N8XpnDuh4QFTPD3jo_gK4BCU9qTX/view",
+        "local": "G11_REPORT_JA.pdf",
+        "bytes": 344097,
+        "sha256": "f06efe0287566f4e7dbd6128f96f653cb10af676bc2292bf0f6843061a3e2317",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      },
+      {
+        "id": "1gl5e3LyZTX_gHbo_GhU6acE92zUDET3i",
+        "url": "https://drive.google.com/file/d/1gl5e3LyZTX_gHbo_GhU6acE92zUDET3i/view",
+        "local": "G11_REPORT_JA.html",
+        "bytes": 245200,
+        "sha256": "00f7b1e53c7158c229347e650554af81ec236df129bbdece64d2dc2f021bd793",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      },
+      {
+        "id": "1ncRjsbsnTJgTkiFBKQCftD52y03G0yEq",
+        "url": "https://drive.google.com/file/d/1ncRjsbsnTJgTkiFBKQCftD52y03G0yEq/view",
+        "local": "G11_THREE_CONTEXT_METRICS.csv",
+        "bytes": 2205,
+        "sha256": "77be6f1e57fed4aebbcfc07a650737971f39f8cb8e1ea741db2490c6a3f12efc",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      },
+      {
+        "id": "1r2Zt7jaaQB9LmeUN_6KxQ-9Tbi3ubAY9",
+        "url": "https://drive.google.com/file/d/1r2Zt7jaaQB9LmeUN_6KxQ-9Tbi3ubAY9/view",
+        "local": "G11_RUN_MANIFEST.json",
+        "bytes": 5840,
+        "sha256": "6ae3a2fbb5eba7372a62614ebb7f897ce02bb1e1ecacbb528b5a14d9bb67ab5d",
+        "raw_reference": true,
+        "visibility": "owner-only"
+      }
+    ]
+  },
+  "scope": "Source-safe aggregate figures, QA, reports, log summaries and code. Point predictions, coordinates, and model weights stay in Mac restricted paths.",
+  "training": {
+    "g10_inherited_updates": 180,
+    "g11_updates": 0,
+    "next_pilot": "NOT_RUN"
+  }
+}

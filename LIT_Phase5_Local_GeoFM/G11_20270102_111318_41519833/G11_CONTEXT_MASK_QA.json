@@ -1,0 +1,167 @@
+{
+  "passed": 38,
+  "tests": {
+    "g10_run_pins": true,
+    "g10_fold_targets_shared": true,
+    "all_checkpoint_weights_only": true,
+    "natural_VISIBLE_NEIGHBOR_scope": true,
+    "natural_VISIBLE_NEIGHBOR_reproduced_original_MPS": true,
+    "natural_visible_inherited_latent_summary": true,
+    "natural_TARGET_HIDDEN_GEO_CONTEXT_scope": true,
+    "natural_TARGET_HIDDEN_GEO_CONTEXT_masked_payload_invariant": true,
+    "natural_TARGET_HIDDEN_GEO_CONTEXT_all_missing_matches_query_only": true,
+    "natural_NO_CONTEXT_BLIND_CONTROL_scope": true,
+    "natural_NO_CONTEXT_BLIND_CONTROL_reproduced_original_MPS": true,
+    "natural_NO_CONTEXT_BLIND_CONTROL_masked_payload_invariant": true,
+    "natural_NO_CONTEXT_BLIND_CONTROL_all_missing_matches_query_only": true,
+    "natural_no_context_constant": true,
+    "simultaneous_VISIBLE_NEIGHBOR_scope": true,
+    "simultaneous_VISIBLE_NEIGHBOR_reproduced_original_MPS": true,
+    "simultaneous_visible_inherited_latent_summary": true,
+    "simultaneous_TARGET_HIDDEN_GEO_CONTEXT_scope": true,
+    "simultaneous_TARGET_HIDDEN_GEO_CONTEXT_masked_payload_invariant": true,
+    "simultaneous_TARGET_HIDDEN_GEO_CONTEXT_all_missing_matches_query_only": true,
+    "simultaneous_NO_CONTEXT_BLIND_CONTROL_scope": true,
+    "simultaneous_NO_CONTEXT_BLIND_CONTROL_reproduced_original_MPS": true,
+    "simultaneous_NO_CONTEXT_BLIND_CONTROL_masked_payload_invariant": true,
+    "simultaneous_NO_CONTEXT_BLIND_CONTROL_all_missing_matches_query_only": true,
+    "simultaneous_no_context_constant": true,
+    "staged_VISIBLE_NEIGHBOR_scope": true,
+    "staged_VISIBLE_NEIGHBOR_reproduced_original_MPS": true,
+    "staged_visible_inherited_latent_summary": true,
+    "staged_TARGET_HIDDEN_GEO_CONTEXT_scope": true,
+    "staged_TARGET_HIDDEN_GEO_CONTEXT_masked_payload_invariant": true,
+    "staged_TARGET_HIDDEN_GEO_CONTEXT_all_missing_matches_query_only": true,
+    "staged_NO_CONTEXT_BLIND_CONTROL_scope": true,
+    "staged_NO_CONTEXT_BLIND_CONTROL_reproduced_original_MPS": true,
+    "staged_NO_CONTEXT_BLIND_CONTROL_masked_payload_invariant": true,
+    "staged_NO_CONTEXT_BLIND_CONTROL_all_missing_matches_query_only": true,
+    "staged_no_context_constant": true,
+    "lookup_heldout_target_replacement_invariant": true,
+    "transformer_heldout_targets_not_passed_to_forward": true
+  },
+  "mask_counts": {
+    "natural": {
+      "VISIBLE_NEIGHBOR": {
+        "terrain": 86,
+        "s2_near": 344,
+        "building": 0,
+        "parcel": 0,
+        "text": 0,
+        "error_profile": {
+          "row_mse_p50": 0.00028499786241364684,
+          "row_mse_p90": 0.0010048825955828403,
+          "top_five_rows_squared_error_share": 0.24604770424996078
+        }
+      },
+      "TARGET_HIDDEN_GEO_CONTEXT": {
+        "terrain": 86,
+        "s2_near": 0,
+        "building": 0,
+        "parcel": 0,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.000799974416270755,
+          "row_mse_p90": 0.0018416397758531352,
+          "top_five_rows_squared_error_share": 0.17411532529157994
+        }
+      },
+      "NO_CONTEXT_BLIND_CONTROL": {
+        "terrain": 0,
+        "s2_near": 0,
+        "building": 0,
+        "parcel": 0,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.0005407343607109155,
+          "row_mse_p90": 0.0014475422145422351,
+          "top_five_rows_squared_error_share": 0.1937939034259321
+        }
+      }
+    },
+    "simultaneous": {
+      "VISIBLE_NEIGHBOR": {
+        "terrain": 86,
+        "s2_near": 344,
+        "building": 191,
+        "parcel": 212,
+        "text": 0,
+        "error_profile": {
+          "row_mse_p50": 0.0002499766984231507,
+          "row_mse_p90": 0.0011165579189283525,
+          "top_five_rows_squared_error_share": 0.27733158828675314
+        }
+      },
+      "TARGET_HIDDEN_GEO_CONTEXT": {
+        "terrain": 86,
+        "s2_near": 0,
+        "building": 191,
+        "parcel": 212,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.0003179167269775256,
+          "row_mse_p90": 0.0013541204448751245,
+          "top_five_rows_squared_error_share": 0.24452060928418085
+        }
+      },
+      "NO_CONTEXT_BLIND_CONTROL": {
+        "terrain": 0,
+        "s2_near": 0,
+        "building": 0,
+        "parcel": 0,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.0005159106583384517,
+          "row_mse_p90": 0.0013938815420390478,
+          "top_five_rows_squared_error_share": 0.1930647338722451
+        }
+      }
+    },
+    "staged": {
+      "VISIBLE_NEIGHBOR": {
+        "terrain": 86,
+        "s2_near": 344,
+        "building": 191,
+        "parcel": 212,
+        "text": 0,
+        "error_profile": {
+          "row_mse_p50": 0.0002601929272281556,
+          "row_mse_p90": 0.0011203282370741766,
+          "top_five_rows_squared_error_share": 0.27183309494595953
+        }
+      },
+      "TARGET_HIDDEN_GEO_CONTEXT": {
+        "terrain": 86,
+        "s2_near": 0,
+        "building": 191,
+        "parcel": 212,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.0003390234539137608,
+          "row_mse_p90": 0.0012487901607805378,
+          "top_five_rows_squared_error_share": 0.2341335963189149
+        }
+      },
+      "NO_CONTEXT_BLIND_CONTROL": {
+        "terrain": 0,
+        "s2_near": 0,
+        "building": 0,
+        "parcel": 0,
+        "text": 0,
+        "masked_payload_max_prediction_absdelta": 0.0,
+        "error_profile": {
+          "row_mse_p50": 0.0005213498228985358,
+          "row_mse_p90": 0.0014027218748631956,
+          "top_five_rows_squared_error_share": 0.1932803240746039
+        }
+      }
+    }
+  },
+  "heldout_target_fingerprint": "6f59a35171ed55af8eec8c4f5de195af7099dc125770d34fb455ee69e6343d10",
+  "optimizer_updates": 0
+}
