@@ -1,0 +1,119 @@
+{
+  "run_id": "G20_20270102_171058_f30d694f",
+  "start": "2027-01-02T17:13:53.861551+09:00",
+  "frozen_at": "2027-01-02T17:13:53.939126+09:00",
+  "status": "PREFLIGHT_CPU_PASS_NATIVE_PAIRING_REQUIRED",
+  "lock_sha256": {
+    "g20.py": "d79bb97503d5624687cc67dc8cc8231c21ff39f14facfab6768170f472605fab",
+    "G20_PREREGISTRATION.json": "39a6fb42eaf289952985f6e3f0bf1ba98a553dc4aa85471743bb3094d14c08b0",
+    "run_g20_native.sh": "5dfe58e71eb87cfe2ffc9e834f0e55126571127940a789f978541f11566c38c6"
+  },
+  "source_sha256": {
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/safe/G12_PREREGISTRATION.json": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/safe/G12_PREREGISTRATION_RECEIPT.json": "0149f78344940b4327c4f49521e38acf2e9b4d2d5d20b1a36179c5a8656c9bfe",
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/safe/g12_common.py": "4acc2a30061f5200a2ddd293e22299c57342a949cfc8b5630a111c5dfa0a28a0",
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/safe/train_g12.py": "e237651535a926dd35e9182911c5f8f00d41172ad625d18d9dbb2ec9e29a0732",
+    "LIT_Phase5_G11_Runs/G11_20270102_111318_41519833/safe/model_g11.py": "5a0d8554e639505a31ee0b669ab879144d89558a60f3a3bf36608b24a76860d9",
+    "LIT_Phase5_G11_Runs/G11_20270102_111318_41519833/safe/evaluate_g11.py": "3c3a130c02886922423c42de386c20af37386fae10009ac9f9055f3db5ae9be9",
+    "LIT_Phase5_G19_Runs/G19_20270102_165400_82fe9361/safe/G19_REPORT_JA.md": "3d82cd26a197f9ef31817ed267dfafbe016993409771a8d6bcd2de7cbc754e46",
+    "LIT_Phase5_G19_Runs/G19_20270102_165400_82fe9361/safe/G19_RANK.csv": "e6502e76eaba391d637d1708f81b7289732ff953097ed85bd8edc24159523c8d",
+    "LIT_Phase5_G19_Runs/G19_20270102_165400_82fe9361/safe/G19_FROZEN_NUMBERS.json": "5eb602365628d7395d00bfb714858a822a2c9faa68100998006389ca58c7fc82"
+  },
+  "folds": {
+    "Q1": {
+      "status": "CONTROL_ARCHIVE_BOUND_NATIVE_BATCH0_PENDING",
+      "fold": "Q1",
+      "train": 342,
+      "heldout": 90,
+      "original_g7_fold_sha256": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb",
+      "partition_sha256": "162499a701a8575ff3c1072ec719f9c4298898dde27b27b9d0e2ce60a4df014f",
+      "input_sha256": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb",
+      "normalizer_sha256": "540955f2f81a3b24d19a715ff8a6a52ad3f9905c0b5c4b3906c1d950afc2ff10",
+      "sample_order_sha256": "f068bbc5876ba5782d7fcc881dc706645fb9a88daf005ae86209a82930b1a597",
+      "category_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b",
+      "actual_mask_sha256": "85bdec407c945754e48dca33b8a8b5f0dbbfd7d50f909d36334a5c3c71980819",
+      "batch0_actual_mask_sha256": "119b7f766a535e0482d1c2cb53a1be3578f594bab4e6ad951bdefa1d259d0b06",
+      "checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+      "archived_init_sha256": "d9c1283a964787f31ccc453419aa9f5153961f3db2450a63c53241a08ab8da0b",
+      "archived_batch0_mse": 1.118457555770874,
+      "archived_control_updates": 60,
+      "source_files": {
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q1/native_v1/MANIFEST.json": "d2b81f044c14eb36f88377bb055c93d76a5d03e9ca29eb586923ebd97f9384e8",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q1/native_v1/TWO_GROUP_SIMULTANEOUS.pt": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q1/native_v1/TWO_GROUP_SIMULTANEOUS_loss.csv": "2fd8614d76bbac1f6d20f9ff6f462c9fcd7b2dc54d4a48ec4c63bb63cd2371f9",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q1/native_v1/TWO_GROUP_SIMULTANEOUS_restricted_predictions.npz": "570df49931db6f18b82973ed044602e7217142da43507cc54c3e9a8843f0c087"
+      }
+    },
+    "Q2": {
+      "status": "CONTROL_ARCHIVE_BOUND_NATIVE_BATCH0_PENDING",
+      "fold": "Q2",
+      "train": 348,
+      "heldout": 84,
+      "original_g7_fold_sha256": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71",
+      "partition_sha256": "b15878554b1e9985e0c2cb6c283cf45d2bf68a8feb326ff62500b766f763b6ca",
+      "input_sha256": "ff963c251e6ee9939fce70b120b8421aba52780d1e9ce01eddb8eb873090007d",
+      "normalizer_sha256": "009c7c00c88d1022529b4776777e37e3f4bc43982249938d0043abf5308b2da0",
+      "sample_order_sha256": "4858d4506d26108a339ea7e524919db5bff89d8b54e9391dbd40f29f86350329",
+      "category_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b",
+      "actual_mask_sha256": "ec56cf375e8f808686d1ea91c7bbd1e05679ebfa2ca029ccaef21a07ae6614bd",
+      "batch0_actual_mask_sha256": "523da9084b6926ac724508c9844a2381fb5ae06333257352118e49d62369caa1",
+      "checkpoint_sha256": "b52bbf8b4632ae34892440190b52c73d8a5846090d68237c20ea423cc06fe87f",
+      "archived_init_sha256": "d9c1283a964787f31ccc453419aa9f5153961f3db2450a63c53241a08ab8da0b",
+      "archived_batch0_mse": 0.9742385745048523,
+      "archived_control_updates": 60,
+      "source_files": {
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q2/native_v1/MANIFEST.json": "7ee7cc379e073b697ef347633dacb95486d96de4380e479ba4a05f522356fb70",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q2/native_v1/TWO_GROUP_SIMULTANEOUS.pt": "b52bbf8b4632ae34892440190b52c73d8a5846090d68237c20ea423cc06fe87f",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q2/native_v1/TWO_GROUP_SIMULTANEOUS_loss.csv": "3a8b71e4b75db7c1ee77f22cf18326a96f9da8cb1860964dbafe8e6ba09f3cc2",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q2/native_v1/TWO_GROUP_SIMULTANEOUS_restricted_predictions.npz": "2010711d7295fbe939a2b8b8dd34c61380859f0bf41e1bafccfd7811add07316"
+      }
+    },
+    "Q3": {
+      "status": "CONTROL_ARCHIVE_BOUND_NATIVE_BATCH0_PENDING",
+      "fold": "Q3",
+      "train": 343,
+      "heldout": 90,
+      "original_g7_fold_sha256": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f",
+      "partition_sha256": "65295868cc705a6e2e0e7915475ca6a7f3fdd4709af9f65d1e46b8c997a8681e",
+      "input_sha256": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477",
+      "normalizer_sha256": "2ce0f9fd8685630009fc3355c0a7161a5b1fbd1393de43f3b458b1abed60684b",
+      "sample_order_sha256": "05cdb9f9a402df74aec54261518d3d72bd833ff8aa74582e354494bf3ac28e89",
+      "category_schedule_sha256": "908b906db005a26df0497c2d2fc91fe094d802b407c236f52fcba5596ea6b37b",
+      "actual_mask_sha256": "62bc6e943eb15052d5c7033d0cd69063b814e139f69953c8792dbc2625cee4c0",
+      "batch0_actual_mask_sha256": "59def4e40fa1a39e09997b5f7922108b61c0ef6846f0cb552a434e9ea11694d2",
+      "checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+      "archived_init_sha256": "d9c1283a964787f31ccc453419aa9f5153961f3db2450a63c53241a08ab8da0b",
+      "archived_batch0_mse": 1.6746314764022827,
+      "archived_control_updates": 60,
+      "source_files": {
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q3/native_v1/MANIFEST.json": "9eeb80806c9fa8d552c0b4ac3aa5292e79f7765d51e16ff1477952f00f17a396",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q3/native_v1/TWO_GROUP_SIMULTANEOUS.pt": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q3/native_v1/TWO_GROUP_SIMULTANEOUS_loss.csv": "c34c9895a7eaf3dd89af7de7554da570a13ef80eeadc04afd596f87b10092236",
+        "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q3/native_v1/TWO_GROUP_SIMULTANEOUS_restricted_predictions.npz": "4613518b2d51a401e7073fc64208dc1bcb458b74cb191fa5d13c08667c2a4b36"
+      }
+    }
+  },
+  "synthetic": {
+    "constant_loss": 0.9801000000000001,
+    "constant_gradient_zero": true,
+    "numeric_grad_check": true,
+    "perturbed_loss": 0.6396003121099842,
+    "target_free_signature": true
+  },
+  "runtime_probe": {
+    "exit_code": -6,
+    "xbyak_error11": true,
+    "sandbox": true,
+    "model_calls": 0,
+    "optimizer_updates": 0,
+    "mps_checked": false
+  },
+  "no_q0": true,
+  "baseline_policy": "REUSE_ONLY_AFTER_NATIVE_PAIRING; no control retraining authorized by this frozen run",
+  "optimizer_updates": 0,
+  "new_model_forwards": 0,
+  "stage_A": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "stage_B": "NOT_RUN",
+  "landscape_accuracy": "NOT_TESTED",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE"
+}

@@ -1,0 +1,31 @@
+{
+  "run_id": "G20_20270102_171058_f30d694f",
+  "release": "preflight",
+  "status": "PREFLIGHT_CPU_PASS_NATIVE_PAIRING_REQUIRED",
+  "G20_0": "PASS_STATIC_AND_NUMPY_NATIVE_GATE_PENDING",
+  "G20_A": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "G20_B": "NOT_RUN",
+  "new_control_updates": 0,
+  "new_aux_updates": 0,
+  "model_calls": 0,
+  "tested_folds": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "preregistration_sha256": "39a6fb42eaf289952985f6e3f0bf1ba98a553dc4aa85471743bb3094d14c08b0",
+  "pre_execution_lock_sha256": "269d19b52332f28e67bdc72b1e6422c26e2b1af8e8d9c70e00f58827d77c4d8e",
+  "runtime_probe": {
+    "exit_code": -6,
+    "xbyak_error11": true,
+    "sandbox": true,
+    "model_calls": 0,
+    "optimizer_updates": 0,
+    "mps_checked": false
+  },
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "science_adoption": "HOLD",
+  "post_native_recovery": "AUTO_LOCAL_SUMMARY",
+  "archive_status": "SEPARATE_REMOTE_READBACK_RECEIPT"
+}

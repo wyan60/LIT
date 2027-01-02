@@ -1,0 +1,23 @@
+{
+  "folds":["Q1","Q2","Q3"],
+  "q0_prohibited":true,
+  "control":"G12 archived TWO_GROUP_SIMULTANEOUS, 0 new control updates; HOLD_UNPAIRED_CONTROL when any gate fails",
+  "aux":"MSE + 0.01 * mean(relu(1 - sqrt(var(z, dim=0, unbiased=False) + 1e-4)) ** 2)",
+  "latent":"Archived model_g11 Encoder's second forward value, before any external transform",
+  "architecture":{"dim":64,"layers":2,"heads":4,"dropout":0},
+  "seed":42,"updates_per_fold":60,"batch":16,"adamw_lr":0.001,
+  "mask_schedule":{"visible":8,"geo":6,"blind":2},
+  "backend":{"device":"mps","machine":"arm64","torch":"2.16.0","python":"3.11.11","torch_cpu_threads":2,"mha_fastpath":false,"cpu_fallback":false},
+  "batch0_tolerance":{"mse_abs":0.000001,"mse_rel":0.000001,"target_scope":"train only",
+    "historical_forward_array":"Not retained. Record current batch0 prediction and latent SHA; compare archived first scalar loss and verify parameter/schedule/mask parity."},
+  "success":{"min_strict_rank_gain_folds":2,"max_relative_mse_cost_either":0.05,
+    "scope":"GEO; same fold, heldout, order, normalization and centered rank. Report both costs even when only one exceeds the limit."},
+  "metrics":{"bands":["B2","B3","B4","B5","B6","B7","B8","B8A","B11","B12"],
+    "errors":"G12 raw and train-scaled MSE/MAE per band and overall; compare stored train mean, visible mean and two-group k8",
+    "rank":"G19 float64 centered PCA exp entropy; sample total variance <=1e-14 collapse; PC1 and PC3; numerical rank relative singular cutoffs 1e-5 and 1e-4; z-score sensitivity for sd>1e-8",
+    "geography":"Heldout only. Recall of geographic 4NN in latent 4NN, stable index ties; within-distance-band rank relation between latent Euclidean distance and train-normalized terrain distance; bins <=100, (100,200], (200,500], >500 m, >=12 pairs and >=2 supported bins. Descriptive without p-values."},
+  "dense_extra_evaluation":"NOT_PLANNED", "g19_h4":"NOT_IDENTIFIED (historical)",
+  "inference":"Same net and all three G12 contexts, auxiliary disabled outside training",
+  "science":"EXPLORATORY_DESCRIPTIVE; no generalization or model adoption",
+  "independent_boundary":"INDEPENDENT_REFERENCE_UNAVAILABLE","landscape_accuracy":"NOT_TESTED"
+}
