@@ -1,0 +1,25 @@
+{
+  "run_id": "G28_20270102_203203_16f87ef6",
+  "scope": "COMPLETE_SAME_CELL",
+  "current_sources": [
+    "S2_10B",
+    "AE_RAW64",
+    "GEO_Q1",
+    "VISIBLE_Q1"
+  ],
+  "centers": 28494,
+  "heldout_safe_n": 6360,
+  "native_comparison": true,
+  "mps_forwards": 480,
+  "prepared_sha256": "bd3b104e7b5a03a315c8daa145b2fe86c0b6e31f239922d2b278f5a38280cd78",
+  "session_sha256": "dc05685f461899b4670e6d0750622ac8047b985c133ba173722529cf1f5c85f1",
+  "frozen_at": "2027-01-02T21:38:04.791686+09:00",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_adoption": "HOLD",
+  "csv_sha256": {
+    "PCA_SUMMARY.csv": "8d18a87d156cee67e2c2d8b200c2c22b9a324bb7274191561d18f56b200e29f5",
+    "PCA_VARIANCE.csv": "365280b83f06ea52a95101ebfc8e5c2a2c26b28d4f59633a9ff97ab346662b19",
+    "BLOCK_SENSITIVITY.csv": "40421e666fbdcdadb790301535abb187068e88d8d321844cd388d5dd8b9301bf",
+    "SPATIAL_DIAGNOSTICS.csv": "e8fca5a6daf2065b349ac6b976302916b99107768865bd9fc90b1d18b43c326e"
+  }
+}

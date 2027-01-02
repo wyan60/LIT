@@ -1,0 +1,11 @@
+{
+ "scope":"First fixed Q1 TWO_GROUP_SIMULTANEOUS checkpoint only. GEO primary; VISIBLE is a secondary same-cell check. No new training.",
+ "grid":"EPSG:32654 frozen G7 402x431 at 10m. C11 documented center-in-ROI WGS84 criterion, 167245 observed S2-valid centers; verify actual footprint identity with the aligned C11 reference raster mask only. Category values unused.",
+ "eligibility":"Complete 113x113 conservative terrain support within ROI and full Physical13 validity; native-derived S2 band-valid at target and +/-9 offsets, with radius4 contribution boxes inside ROI. Geometry within ROI or Q1 heldout geographic support per build path. Unlinked objects remain inactive/unknown. No interpolation over missing support. Heldout-safe uses a complete 56-cell terrain support in G7 Q1 heldout; training and purge coexist only in descriptive technical layer.",
+ "fold_tags":["TRAIN","HELDOUT","PURGE"],"train_support":"56-cell receptive square intersecting Q1 train geography; exact sparse training anchors counted separately; tags are exploratory.",
+ "parity":{"reference":"G16D fixed 96 union, A/B offset and 32 overlap. Archived input exact; native latent vs archive and across tile/union batches.","atol":0.00003,"rtol":0.00002,"cosine_distance":0.000001,"batch_candidates":[128,256,512],"batch":128,"chunk_centers":4096},
+ "fits":"Separate S2 Raw10, AE Raw64, Q1 GeoFM64 on identical measured UIDs with complete intersection, CENTER and ZSCORE. No mixing of checkpoint axes. Separate descriptive all-eligible and heldout-safe fits. AE model output not a teacher or independent truth.",
+ "pca":"float64 centered covariance, sign by first largest absolute loading, axis sd >1e-8 for scaling. RGB PC1/2/3, symmetric zero-centered max(abs(q2),abs(q98)), clipped and rounded. Report top ten, cumulative, exact entropy rank and residual after PC3. Pair Spearman and geographic 4NN PCA3 retention on fixed, deterministic sample <=1024; no significance. Four geographic blocks as sensitivity, not independent trials.",
+ "privacy":"Private grids, point values, source coordinates, embeddings, model. Public only coarse aggregates, no actual georeferenced images. TIFF mask alone is used for footprint identity.",
+ "landscape_accuracy":"NOT_TESTED","formal_adoption":"HOLD","g25":"DEFERRED"
+}
