@@ -1,0 +1,6 @@
+source,status,evidence
+G16C private TILE_SELECTION.json,REUSED_PRIVATE_SHA_MATCH,Matched against frozen G18-0 source receipt; no coordinate/selection fingerprint exported
+G7 terrain_folds.npz / G12 Q2 and Q3,REUSED_SELECTED_EMBEDDED_MASK_SHA_PASS,Selected array content matched G12 binding. Heldout checked against geography and terrain validity.
+C11/G7 Physical13 and 2017 spectral,REUSED_VALIDITY_ONLY,Pinned source records crossmatched with G12 and current sizes; equal registered derived affine; no native source re-audit
+H27 and Fude object support,NOT_CHECKED,Separate preregistration gate
+"Q2/Q3 checkpoint, embeddings and Knowledge Core",NOT_ACCESSED,No model output consulted or produced

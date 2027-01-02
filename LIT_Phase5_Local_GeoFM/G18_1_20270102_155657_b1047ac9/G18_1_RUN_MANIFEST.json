@@ -1,0 +1,123 @@
+{
+  "run_id": "G18_1_20270102_155657_b1047ac9",
+  "status": "SUPPORT_POSSIBLE_PREREG_REQUIRED",
+  "fold_status": {
+    "Q2": "HOLD_NO_COMPLETE_TERRAIN56_SUPPORT",
+    "Q3": "SUPPORT_POSSIBLE_PREREG_REQUIRED"
+  },
+  "start": "2027-01-02T15:57:37.534+09:00",
+  "end": "2027-01-02T15:57:37.689+09:00",
+  "seconds": 0.155717,
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "machine": "arm64"
+  },
+  "execution_code_sha256": "68e974aa5187ddbccbbbcfadf8c0c38f4403ff4a29d4f207ce8697738bc2b4cb",
+  "prior_g18_0_status": "HOLD_NO_SEPARATED_TILE",
+  "old_preregistration_modified": false,
+  "source_gate": {
+    "crs_epsg": 32654,
+    "grid_m": 10,
+    "tile": [
+      8,
+      8
+    ],
+    "territories": [
+      "Q2",
+      "Q3"
+    ],
+    "excluded_prior_chebyshev_cells": 56,
+    "terrain_radius_cells": 56,
+    "s2_radius_cells": 4,
+    "cardinal_neighbor_offset_cells": 9
+  },
+  "support": [
+    {
+      "fold": "Q2",
+      "gate": "GEOGRAPHIC_FOLD_HALO56",
+      "centers_before_prior_halo": 9167,
+      "windows_8x8_before_prior_halo": 7872,
+      "centers_outside_prior_halo": 9167,
+      "windows_8x8_outside_prior_halo": 7872
+    },
+    {
+      "fold": "Q2",
+      "gate": "TERRAIN56",
+      "centers_before_prior_halo": 0,
+      "windows_8x8_before_prior_halo": 0,
+      "centers_outside_prior_halo": 0,
+      "windows_8x8_outside_prior_halo": 0
+    },
+    {
+      "fold": "Q2",
+      "gate": "TERRAIN56_S2_R4_CARDINAL_9",
+      "centers_before_prior_halo": 0,
+      "windows_8x8_before_prior_halo": 0,
+      "centers_outside_prior_halo": 0,
+      "windows_8x8_outside_prior_halo": 0
+    },
+    {
+      "fold": "Q3",
+      "gate": "GEOGRAPHIC_FOLD_HALO56",
+      "centers_before_prior_halo": 9256,
+      "windows_8x8_before_prior_halo": 7954,
+      "centers_outside_prior_halo": 9256,
+      "windows_8x8_outside_prior_halo": 7954
+    },
+    {
+      "fold": "Q3",
+      "gate": "TERRAIN56",
+      "centers_before_prior_halo": 6078,
+      "windows_8x8_before_prior_halo": 4904,
+      "centers_outside_prior_halo": 6078,
+      "windows_8x8_outside_prior_halo": 4904
+    },
+    {
+      "fold": "Q3",
+      "gate": "TERRAIN56_S2_R4_CARDINAL_9",
+      "centers_before_prior_halo": 6078,
+      "windows_8x8_before_prior_halo": 4904,
+      "centers_outside_prior_halo": 6078,
+      "windows_8x8_outside_prior_halo": 4904
+    }
+  ],
+  "training_membership": [
+    {
+      "fold": "Q2",
+      "g17_in_training_side": 96,
+      "g17_in_heldout": 0,
+      "g17_in_purge": 0,
+      "g17_outside_valid_mask": 0,
+      "actual_optimizer_sample_membership": "NOT_CHECKED",
+      "train_overlap_Q2_Q3": 68278,
+      "train_union_Q2_Q3": 149452
+    },
+    {
+      "fold": "Q3",
+      "g17_in_training_side": 96,
+      "g17_in_heldout": 0,
+      "g17_in_purge": 0,
+      "g17_outside_valid_mask": 0,
+      "actual_optimizer_sample_membership": "NOT_CHECKED",
+      "train_overlap_Q2_Q3": 68278,
+      "train_union_Q2_Q3": 149452
+    }
+  ],
+  "selected_tiles": 0,
+  "selected_centers": 0,
+  "q3_minimum_eligible_center_chebyshev_distance_from_g17_m": 1620,
+  "objects_checked": false,
+  "native_contributors": "PRIOR_NONBLOCKING_LINEAGE_LIMITATION",
+  "model_outputs_read": false,
+  "model_checkpoint_loaded": false,
+  "train_steps": 0,
+  "inference_calls": 0,
+  "knowledge_core_matches": 0,
+  "next_gate": "SEPARATE_PREREGISTRATION_BEFORE_MODEL_OUTPUT_OR_SITE_SELECTION",
+  "no_external_validation_claim": true,
+  "landscape_accuracy": "NOT_TESTED",
+  "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "private_source_fingerprints": "Owner-only preflight receipt. No coordinates or original selection SHA exported."
+}

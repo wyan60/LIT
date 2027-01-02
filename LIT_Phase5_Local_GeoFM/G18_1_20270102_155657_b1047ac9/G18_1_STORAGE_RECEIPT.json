@@ -1,0 +1,73 @@
+{
+  "run_id": "G18_1_20270102_155657_b1047ac9",
+  "status": "SUPPORT_POSSIBLE_PREREG_REQUIRED",
+  "Q2": "NO_FULL_TERRAIN56_WINDOW",
+  "Q3": "6078_CENTERS_4904_OVERLAPPING_WINDOWS_OUTSIDE_G17_HALO",
+  "models_loaded": 0,
+  "inferences": 0,
+  "training_updates": 0,
+  "kc_matches": 0,
+  "scientific_landscape_accuracy": "NOT_TESTED",
+  "drive_verified": [
+    {
+      "n": "G18_1_CANDIDATE_SUPPORT.csv",
+      "id": "1hPoJeBegZgG1RMuklWD2-gfiw1F38-_1",
+      "url": "https://drive.google.com/file/d/1hPoJeBegZgG1RMuklWD2-gfiw1F38-_1/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "e3c251afba20bd232c000ea7e441fd5922c11effb5055df7486fab15c7404475",
+      "size": 365,
+      "pass": true
+    },
+    {
+      "n": "G18_1_REPORT_JA.html",
+      "id": "1Pk8n8IYC9b8cZ76p3kG_GwKIoYAyKDHo",
+      "url": "https://drive.google.com/file/d/1Pk8n8IYC9b8cZ76p3kG_GwKIoYAyKDHo/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "43db43201986f1f6a6173b36a2b0e90a822ce0465f17a16c0326847b5b6b4510",
+      "size": 84732,
+      "pass": true
+    },
+    {
+      "n": "G18_1_REPORT_JA.pdf",
+      "id": "1ReDSXwU5IkkH8vEEWmbQE8TUY38V80Zt",
+      "url": "https://drive.google.com/file/d/1ReDSXwU5IkkH8vEEWmbQE8TUY38V80Zt/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "76350cfea9b5b8f993ebc410fbbc8d96e80273b0b4c1403b28827726b85842f7",
+      "size": 210967,
+      "pass": true
+    },
+    {
+      "n": "G18_1_RUN_MANIFEST.json",
+      "id": "1bhlnqC918tICIMNqYEqQCKoiUjt5Ss6K",
+      "url": "https://drive.google.com/file/d/1bhlnqC918tICIMNqYEqQCKoiUjt5Ss6K/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "3d2b25efbe20ca54f7ff22296d6f1cbf15bfca59bedfbe71438238897594ee86",
+      "size": 3661,
+      "pass": true
+    },
+    {
+      "n": "LIT-G18_1_20270102_155657_b1047ac9-v0.1.zip",
+      "id": "1FwvXHsWVvxgELoRY_0yTLTsy2wdN4hCJ",
+      "url": "https://drive.google.com/file/d/1FwvXHsWVvxgELoRY_0yTLTsy2wdN4hCJ/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "2110057ec0baa0a81d97b32aa4b6a97a7a2689cf868df6ae6f4b0ba79f381e36",
+      "size": 348968,
+      "pass": true
+    },
+    {
+      "n": "LIT-G18_1_20270102_155657_b1047ac9-v0.1.zip.sha256",
+      "id": "1Mov8ve2VyznbIe0QkN3sXBcPyV_AFspR",
+      "url": "https://drive.google.com/file/d/1Mov8ve2VyznbIe0QkN3sXBcPyV_AFspR/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "9d28f3373b2f2878e0e4093001905ef64e47a2e238c55b4cf993ffe3914458e4",
+      "size": 110,
+      "pass": true
+    }
+  ],
+  "pdf_visual_pages": 2,
+  "html_embedded_png_sha_match": 2,
+  "html_browser_display": "NOT_VERIFIED",
+  "private_data": "Preflight source selection fingerprint and coordinates held on Mac; aggregate tables only",
+  "catalog_supplement": "LIT_Master_Catalog/G18_1_20270102_155657_b1047ac9",
+  "issue": "https://github.com/wyan60/LIT/issues/82"
+}

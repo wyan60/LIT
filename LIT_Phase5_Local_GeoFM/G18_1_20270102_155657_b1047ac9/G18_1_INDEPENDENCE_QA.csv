@@ -1,0 +1,3 @@
+fold,g17_in_training_side,g17_in_heldout,g17_in_purge,g17_outside_valid_mask,actual_optimizer_sample_membership,train_overlap_Q2_Q3,train_union_Q2_Q3
+Q2,96,0,0,0,NOT_CHECKED,68278,149452
+Q3,96,0,0,0,NOT_CHECKED,68278,149452

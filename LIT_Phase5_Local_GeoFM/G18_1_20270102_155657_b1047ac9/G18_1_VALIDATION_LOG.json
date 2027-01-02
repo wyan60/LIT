@@ -1,0 +1,12 @@
+{
+  "core_diagnostic_status": "SUPPORT_POSSIBLE_PREREG_REQUIRED",
+  "source_hashes_validated_in_private": true,
+  "only_two_fold_masks_examined": true,
+  "model_output_reads": 0,
+  "pdf_pages": 2,
+  "embedded_png_sha256": {
+    "G18_1_OUTSIDE_HALO_SUPPORT.png": "86c0942cada6da763e12d3b0e5109fb03753b2d5bf83a8eaca0c9ad140439a2c",
+    "G18_1_TRAINING_MASK_CONTEXT.png": "aaab63c031c827ece5b66433fe004d04ad392b96dcbc87e6d98e7e3e3635d677"
+  },
+  "html_browser_display": "NOT_VERIFIED"
+}

@@ -1,0 +1,20 @@
+{
+  "run_id": "G18_1_20270102_155657_b1047ac9",
+  "fixed_at": "2027-01-02T15:57:37.001874+09:00",
+  "folds": [
+    "Q2",
+    "Q3"
+  ],
+  "g17_prior_halo_cells": 56,
+  "tile_shape": [
+    8,
+    8
+  ],
+  "objects": "NOT_CHECKED",
+  "preflight_only_no_site_selection": true,
+  "git_runbook_blob": "e89f7c93c2c95f75b8c0533e3ec9dfe3892818e2",
+  "source_code_sha256": {
+    "handoff_original": "5d1541d84c6c504aa2f7017be67f78bf568d31518d873a2df6a28cdb5c4156dd",
+    "executed_copy": "68e974aa5187ddbccbbbcfadf8c0c38f4403ff4a29d4f207ce8697738bc2b4cb"
+  }
+}
