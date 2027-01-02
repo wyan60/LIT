@@ -1,0 +1,112 @@
+{
+  "run_id": "G13_20270102_121353_65eabc20",
+  "asset_id": "LIT-P5-G13_20270102_121353_65EABC20-001",
+  "source_safe_only": true,
+  "verified_drive_files": [
+    {
+      "n": "G13_REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/16DrkdMjHmGm2veq8ma3IlIkfKkyPl_3a/view",
+      "id": "16DrkdMjHmGm2veq8ma3IlIkfKkyPl_3a",
+      "sha256": "25343f929c67829e7cbbf7686ab701eaf8af60c5642ca76ee99a183170610c94",
+      "size": 298713,
+      "fetch_size": 298713,
+      "shared": false,
+      "parents": [
+        "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7"
+      ],
+      "roles": [
+        [
+          "user",
+          "owner"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "n": "G13_REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/1jZsT7dPnw8QQoqx3p4oAk3qTcm_iC3tI/view",
+      "id": "1jZsT7dPnw8QQoqx3p4oAk3qTcm_iC3tI",
+      "sha256": "96c4db5e83fccc4e228a7f0aa26aa8d826a71008164a6e3c4085d9b903f6e897",
+      "size": 439036,
+      "fetch_size": 439036,
+      "shared": false,
+      "parents": [
+        "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7"
+      ],
+      "roles": [
+        [
+          "user",
+          "owner"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "n": "G13_RUN_MANIFEST.json",
+      "url": "https://drive.google.com/file/d/1xRAW9PKCW-O38YHt_iqNMr5v7_RWv94I/view",
+      "id": "1xRAW9PKCW-O38YHt_iqNMr5v7_RWv94I",
+      "sha256": "e2986bfcec1f6d4037aafc702c0fdcdaa0cf854d0a75168463e4b8fb1a193421",
+      "size": 10954,
+      "fetch_size": 10954,
+      "shared": false,
+      "parents": [
+        "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7"
+      ],
+      "roles": [
+        [
+          "user",
+          "owner"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "n": "LIT-G13_20270102_121353_65eabc20-v0.1.zip.sha256",
+      "url": "https://drive.google.com/file/d/1iP-4_1OpQhPcsmbkU-VT_ch68VyeXGCN/view",
+      "id": "1iP-4_1OpQhPcsmbkU-VT_ch68VyeXGCN",
+      "sha256": "e2720c7eee48aa12466aee727644dd33432b8894afb008b1235a1b8ee7e94026",
+      "size": 108,
+      "fetch_size": 108,
+      "shared": false,
+      "parents": [
+        "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7"
+      ],
+      "roles": [
+        [
+          "user",
+          "owner"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "n": "LIT-G13_20270102_121353_65eabc20-v0.1.zip",
+      "url": "https://drive.google.com/file/d/1ZcrbcXhN8ETVtRpnFyX3FtWefO4-FTvJ/view",
+      "id": "1ZcrbcXhN8ETVtRpnFyX3FtWefO4-FTvJ",
+      "sha256": "016d82789eab772cec3f0905603a9a1cc01e940ec1c97e823912d461516bc103",
+      "size": 976995,
+      "fetch_size": 976995,
+      "shared": false,
+      "parents": [
+        "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7"
+      ],
+      "roles": [
+        [
+          "user",
+          "owner"
+        ]
+      ],
+      "pass": true
+    }
+  ],
+  "local_checks": {
+    "sha256sums": "PASS",
+    "zip_integrity": "PASS",
+    "pdf_visual_check": "PASS_5_OF_5_PAGES",
+    "html_embedded_figure_sha256": "PASS_5_OF_5",
+    "html_browser_display": "NOT_VERIFIED"
+  },
+  "github_scope": "individual source-safe files; Drive also holds ZIP",
+  "semantic_validation": "NOT_ESTABLISHED",
+  "issue": "https://github.com/wyan60/LIT/issues/80"
+}

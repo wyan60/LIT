@@ -1,0 +1,290 @@
+{
+  "run_id": "G13_20270102_121353_65eabc20",
+  "status": {
+    "G13-A": "PASS_ARCHIVED_9_MODELS_AND_27_ARRAYS",
+    "G13-B": "PASS_HELDOUT_EXPLORATORY_PCA_AND_SPATIAL_DIAGNOSTICS",
+    "G13-C": "ONE_FUTURE_INDEPENDENT_BOUNDARY_AUDIT_DESIGNED_NOT_RUN",
+    "G13-D": "SOURCE_SAFE_ARCHIVE_WITH_RESTRICTED_MAP",
+    "new_optimizer_updates": 0,
+    "checkpoint_inference": "NOT_NEEDED",
+    "independent_landscape_classes": "NOT_VALIDATED"
+  },
+  "analysis": {
+    "run_id": "G13_20270102_121353_65eabc20",
+    "start_jst": "2027-01-02T12:16:21.971+09:00",
+    "end_jst": "2027-01-02T12:16:22.149+09:00",
+    "seconds": 0.177614,
+    "process_arch": "arm64",
+    "python": "3.12.16",
+    "numpy": "2.5.5",
+    "g12_training_updates_inherited": 540,
+    "new_optimizer_updates": 0,
+    "models_seen": 9,
+    "checkpoint_weight_bytes_read": 0,
+    "scope": "27 saved heldout arrays and archived error/ablation metrics; PCA independently checked against saved variance and rank, no raw-source audit.",
+    "checks": {
+      "models_with_private_paths_and_g12_checkpoint_hash_records": 9,
+      "latent_arrays_aligned_and_pca_near_far_readback": 27,
+      "frozen_metric_rows": 27,
+      "per_band_rows": 270,
+      "inference_ablation_records": 27
+    },
+    "g12_aggregate_sha256": {
+      "G12_REPLICATION_SUMMARY.json": "a3e58d2d856e7f4fe3d2fc97cbe19e4aa98f59a0ccbc0f9d0d8e2e786530c532",
+      "G12_CROSS_FOLD_MODEL_METRICS.csv": "4dfaca3474f3278733010c3e953ba4c6090a0d748b3c458f75b12f8f54ad5f2f",
+      "G12_CROSS_FOLD_PER_BAND.csv": "e5954373ab25124a3f0cf99fc7a21cf375d836933a475acf244ba7bab9a82eec",
+      "G12_GEO_PAIRED_DIFFERENCES.csv": "007ce51a251c16c281618ab882109a7433b85e6e8ac76d6a3d4343b162097f90"
+    },
+    "checkpoint_provenance": [
+      {
+        "fold": "Q1",
+        "arm": "NATURAL_ONLY",
+        "job_seconds": 2.79683,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "82e95b98790870a68049c66e561957487ca15c332565d1e000350fa8e0797ab6",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb"
+      },
+      {
+        "fold": "Q1",
+        "arm": "TWO_GROUP_SIMULTANEOUS",
+        "job_seconds": 0.89781,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb"
+      },
+      {
+        "fold": "Q1",
+        "arm": "TWO_GROUP_STAGED",
+        "job_seconds": 0.93011,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "1ea8614859fc62f0f6e95f25244c42a648f94f8e198f785c8a3d1d60caaac61d",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "947e6e6b5f78702d32ecb6447edaed38cf067767b47c46a7c3c2de55cc050dcb"
+      },
+      {
+        "fold": "Q2",
+        "arm": "NATURAL_ONLY",
+        "job_seconds": 1.10835,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "5a43d142645a83c50942470aaf98860f822ba9b66fbac00ecf4e5afc88b12957",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "ff963c251e6ee9939fce70b120b8421aba52780d1e9ce01eddb8eb873090007d"
+      },
+      {
+        "fold": "Q2",
+        "arm": "TWO_GROUP_SIMULTANEOUS",
+        "job_seconds": 0.88297,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "b52bbf8b4632ae34892440190b52c73d8a5846090d68237c20ea423cc06fe87f",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "ff963c251e6ee9939fce70b120b8421aba52780d1e9ce01eddb8eb873090007d"
+      },
+      {
+        "fold": "Q2",
+        "arm": "TWO_GROUP_STAGED",
+        "job_seconds": 0.89893,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "ef821dceb5b03576540eb8a07303c077c0f750eab2feb765022185070724932d",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "ff963c251e6ee9939fce70b120b8421aba52780d1e9ce01eddb8eb873090007d"
+      },
+      {
+        "fold": "Q3",
+        "arm": "NATURAL_ONLY",
+        "job_seconds": 0.85557,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "6d41ff97ff61729754c3fbb2951f955d2bb0b7d6d3b52ca3dd52fb6c0a0d8e96",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477"
+      },
+      {
+        "fold": "Q3",
+        "arm": "TWO_GROUP_SIMULTANEOUS",
+        "job_seconds": 0.89511,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477"
+      },
+      {
+        "fold": "Q3",
+        "arm": "TWO_GROUP_STAGED",
+        "job_seconds": 0.8899,
+        "original_updates": 60,
+        "recorded_checkpoint_sha256": "c1bb274ba0e5dd0c77c20d42123bda97a0c1ca3546a4a6539e2e8bd51e3a2af1",
+        "checkpoint_bytes_present": 291721,
+        "checkpoint_reopened": false,
+        "prepared_binding_sha256_record": "31b4fb54f5c8888c97f0408f6d1db07c9472a2fff8f005334e378d19d69f7477"
+      }
+    ],
+    "private_pca_receipt": {
+      "sha256": "ba17533ad42575ff4dddba893fa04ca25462040b072cb4c24943664a0b3c2983",
+      "bytes": 24544
+    }
+  },
+  "archive_timestamp": "2027-01-02T12:24:16+09:00",
+  "scientific": {
+    "geo_two_group_erank_range": [
+      1.826619972460111,
+      2.836452760273991
+    ],
+    "geo_natural_erank_range": [
+      3.1837585738977014,
+      4.000773753411805
+    ],
+    "g12_original_mean_dual_gain_fold_counts": [
+      2,
+      3,
+      3
+    ],
+    "g12_original_k8_meaningful_dual_gain_fold_counts": [
+      1,
+      1,
+      1
+    ]
+  },
+  "private_figures": {
+    "G13_RESTRICTED_GEO_PC1_ANCHORS.png": {
+      "bytes": 269180,
+      "sha256": "221bffe8d1d89c1537fb5d1e316e6d4491a1886bec7a558d27930e8e1b3bbd4f"
+    }
+  },
+  "commands": [
+    "lit/bin/python -B analyze_g13.py RUN G12_RUN",
+    "python3 -B report_g13.py RUN",
+    "pdftoppm and SHA verification"
+  ],
+  "embedded_figures_matched": 5,
+  "safe_artifacts": {
+    "G13_ABLATIONS.png": {
+      "bytes": 60755,
+      "sha256": "aebb9edbb1b0ca7a2c827173243d3c1368ead67a59cba386e8165b83cf2e7fe7"
+    },
+    "G13_ABLATIONS.svg": {
+      "bytes": 62153,
+      "sha256": "ea38bf7c8347d92f964a780e100e483eb07cc0dd7386a14ca48cb520f30e2b07"
+    },
+    "G13_COARSE_COVERAGE.csv": {
+      "bytes": 856,
+      "sha256": "4ae0c3d216de7eca022d98b3e0c7bcaec16071b86244d552e34fd4beef87b1a3"
+    },
+    "G13_DISTANCE_BINS.csv": {
+      "bytes": 15637,
+      "sha256": "ed4bc4486a96d1d9e08e7f529d02d717a028ff1f68698f8af0c660aa36856358"
+    },
+    "G13_EVIDENCE_INDEX.json": {
+      "bytes": 2985,
+      "sha256": "18df914bf953c69f12ce9c3c3c76f046a669250e97a6295ecce493ca9a114d59"
+    },
+    "G13_G12_FROZEN_VERDICT_REUSED.json": {
+      "bytes": 6333,
+      "sha256": "a3e58d2d856e7f4fe3d2fc97cbe19e4aa98f59a0ccbc0f9d0d8e2e786530c532"
+    },
+    "G13_G12_PAIRED_DIFFERENCES_REUSED.csv": {
+      "bytes": 1192,
+      "sha256": "007ce51a251c16c281618ab882109a7433b85e6e8ac76d6a3d4343b162097f90"
+    },
+    "G13_G12_PER_BAND_REUSED.csv": {
+      "bytes": 52921,
+      "sha256": "e5954373ab25124a3f0cf99fc7a21cf375d836933a475acf244ba7bab9a82eec"
+    },
+    "G13_GEO_PERFORMANCE.png": {
+      "bytes": 30530,
+      "sha256": "2680dea82ab153d5a1ec388902314882efcca92512ea9c870fae1c86f562062f"
+    },
+    "G13_GEO_PERFORMANCE.svg": {
+      "bytes": 51365,
+      "sha256": "b30611cfc918d8df73ad566f5adaa1eb6d6a52365409773ae6935d9326a29256"
+    },
+    "G13_GEO_SPATIAL_DIAGNOSTICS.csv": {
+      "bytes": 7724,
+      "sha256": "f81448adbce5d1f1faf6771262cd9f93d98ee08699317c1a38cd8068aea16163"
+    },
+    "G13_LATENT_RANK_CROSS_FOLD.csv": {
+      "bytes": 4481,
+      "sha256": "fcfac201631eaa61f14e01733add3223a7d1359d872f517fb8ebdd56055bd14c"
+    },
+    "G13_METHOD_AND_LIMITATIONS.md": {
+      "bytes": 2787,
+      "sha256": "fc93d5afd8d7c952c9c5282def17eb2feccf116a3a31c5c08868393f7baa4fb3"
+    },
+    "G13_PCA_SPECTRUM.csv": {
+      "bytes": 178189,
+      "sha256": "69ce80a73e3e4836df665cb05050b90df69b01ff8126299fcc0c088458d194b9"
+    },
+    "G13_PCA_SPECTRUM.png": {
+      "bytes": 51762,
+      "sha256": "5e5eb4f872b0315f305fbd826b4b17aa2f436b9b6487e09d6ea47aa4404be5f6"
+    },
+    "G13_PCA_SPECTRUM.svg": {
+      "bytes": 61406,
+      "sha256": "284169469257089b5df105133c9990ab92492f03f7f5081975e610911cb98952"
+    },
+    "G13_REPORT_JA.html": {
+      "bytes": 298713,
+      "sha256": "25343f929c67829e7cbbf7686ab701eaf8af60c5642ca76ee99a183170610c94"
+    },
+    "G13_REPORT_JA.md": {
+      "bytes": 6044,
+      "sha256": "a347247a226d96aadd2aab3aa664b62e28815089e93e24f8559cd942a158da20"
+    },
+    "G13_REPORT_JA.pdf": {
+      "bytes": 439036,
+      "sha256": "96c4db5e83fccc4e228a7f0aa26aa8d826a71008164a6e3c4085d9b903f6e897"
+    },
+    "G13_RUNTIME_QA.json": {
+      "bytes": 5115,
+      "sha256": "7329361d6ae28d2dff3ba1a05332def9428c1ce5baf5ec88f9c9ab607bd11f9e"
+    },
+    "G13_SCIENCE_SUMMARY.csv": {
+      "bytes": 7546,
+      "sha256": "26981e116bf9b4c2123e9f3496d7b452c52b96fc369713bc7acb5bb204e73cf8"
+    },
+    "G13_SOURCE_ABLATION_METRICS.csv": {
+      "bytes": 7083,
+      "sha256": "f969f720e73069b7106e75cf5f23603089995ba67f6e672b689dc8126a3bcd63"
+    },
+    "G13_SPARSE_COVERAGE.png": {
+      "bytes": 17528,
+      "sha256": "0b800b77848f9c1d746502e0256dd2d717ed4d63854ec067a9d61ad55a352f8a"
+    },
+    "G13_SPARSE_COVERAGE.svg": {
+      "bytes": 42371,
+      "sha256": "d430c08600d8e96a67b8d565b6494a747eb27bac77537a8518b878ab6d35b1fe"
+    },
+    "G13_SPATIAL_LAG.png": {
+      "bytes": 56252,
+      "sha256": "ba5f40c4b34bcda4682f1edeaace147cd953ab0df7621ff87d84ebd40fb34b9b"
+    },
+    "G13_SPATIAL_LAG.svg": {
+      "bytes": 56815,
+      "sha256": "b18993bd77eba8308a21a2f084c9537ec5f92d7eaa25342911be853b267a123f"
+    },
+    "G13_STAGE_STATUS.json": {
+      "bytes": 366,
+      "sha256": "943f321bf9579a66d9af171eb0791b7e1d81163cf4161f58e04781f9de9006cc"
+    },
+    "G13_TERRAIN_NOVELTY.csv": {
+      "bytes": 2430,
+      "sha256": "4b8322172bec79abee9a58678c35029d71185c108f2bc5c90ad2504579d40585"
+    },
+    "analyze_g13.py": {
+      "bytes": 16672,
+      "sha256": "2706432d8beddfa41b4ed66c27cab2f26e16710293afc183d22408ae73aea20a"
+    },
+    "report_g13.py": {
+      "bytes": 20898,
+      "sha256": "227aed2339d84f2e0fe229a2dbabd0a56eeb5c31e4942ac838a1cd0fc58a5702"
+    }
+  }
+}

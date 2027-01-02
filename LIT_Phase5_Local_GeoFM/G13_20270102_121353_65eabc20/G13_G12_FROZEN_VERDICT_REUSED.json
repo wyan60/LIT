@@ -1,0 +1,167 @@
+{
+  "status": "FROZEN_PROTOCOL_CROSS_FOLD_REPLICATION",
+  "completed_folds": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "arms": [
+    {
+      "arm": "NATURAL_ONLY",
+      "complete_folds": 3,
+      "dual_strict": 2,
+      "dual_meaningful": 2,
+      "lookup_dual_meaningful": 1,
+      "worst_relative_fold": {
+        "fold": "Q2",
+        "raw_mean_gain": -0.13968630695689388,
+        "scaled_mean_gain": -0.0639005982525056,
+        "raw_lookup_gain": -0.21222759110597678,
+        "scaled_lookup_gain": -0.11351449890141407
+      },
+      "max_raw_mse": 0.0010142256966462317,
+      "max_scaled_mse": 1.2209713704161396,
+      "frozen_signal": "NOT_MET",
+      "gains": [
+        {
+          "fold": "Q1",
+          "raw_mean_gain": 0.056664289236750265,
+          "scaled_mean_gain": 0.08762486256206092,
+          "raw_lookup_gain": -0.06818593689450281,
+          "scaled_lookup_gain": 0.013067702550341731
+        },
+        {
+          "fold": "Q2",
+          "raw_mean_gain": -0.13968630695689388,
+          "scaled_mean_gain": -0.0639005982525056,
+          "raw_lookup_gain": -0.21222759110597678,
+          "scaled_lookup_gain": -0.11351449890141407
+        },
+        {
+          "fold": "Q3",
+          "raw_mean_gain": 0.07689358201371921,
+          "scaled_mean_gain": 0.08592246787774394,
+          "raw_lookup_gain": 0.1460646419223396,
+          "scaled_lookup_gain": 0.12119385588901344
+        }
+      ]
+    },
+    {
+      "arm": "TWO_GROUP_SIMULTANEOUS",
+      "complete_folds": 3,
+      "dual_strict": 3,
+      "dual_meaningful": 3,
+      "lookup_dual_meaningful": 1,
+      "worst_relative_fold": {
+        "fold": "Q2",
+        "raw_mean_gain": 0.10567860910370319,
+        "scaled_mean_gain": 0.08409091284222425,
+        "raw_lookup_gain": -0.02599570385486638,
+        "scaled_lookup_gain": -0.018601135950000014
+      },
+      "max_raw_mse": 0.0008907300247807788,
+      "max_scaled_mse": 1.1913333531623098,
+      "frozen_signal": "PASS_THRESHOLD",
+      "gains": [
+        {
+          "fold": "Q1",
+          "raw_mean_gain": 0.0953274457733565,
+          "scaled_mean_gain": 0.10327678427158171,
+          "raw_lookup_gain": -0.1050019082623308,
+          "scaled_lookup_gain": -0.045910445929551846
+        },
+        {
+          "fold": "Q2",
+          "raw_mean_gain": 0.10567860910370319,
+          "scaled_mean_gain": 0.08409091284222425,
+          "raw_lookup_gain": -0.02599570385486638,
+          "scaled_lookup_gain": -0.018601135950000014
+        },
+        {
+          "fold": "Q3",
+          "raw_mean_gain": 0.20277103900778815,
+          "scaled_mean_gain": 0.15503056513723656,
+          "raw_lookup_gain": 0.18451799886406717,
+          "scaled_lookup_gain": 0.1187603088819108
+        }
+      ]
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "complete_folds": 3,
+      "dual_strict": 3,
+      "dual_meaningful": 3,
+      "lookup_dual_meaningful": 1,
+      "worst_relative_fold": {
+        "fold": "Q2",
+        "raw_mean_gain": 0.10595477888197746,
+        "scaled_mean_gain": 0.09022840262580867,
+        "raw_lookup_gain": -0.02567887255805501,
+        "scaled_lookup_gain": -0.01177550865456567
+      },
+      "max_raw_mse": 0.000883487577860717,
+      "max_scaled_mse": 1.1902311842305993,
+      "frozen_signal": "PASS_THRESHOLD",
+      "gains": [
+        {
+          "fold": "Q1",
+          "raw_mean_gain": 0.102683258165148,
+          "scaled_mean_gain": 0.10410639293325141,
+          "raw_lookup_gain": -0.09601723564042541,
+          "scaled_lookup_gain": -0.044942815840294914
+        },
+        {
+          "fold": "Q2",
+          "raw_mean_gain": 0.10595477888197746,
+          "scaled_mean_gain": 0.09022840262580867,
+          "raw_lookup_gain": -0.02567887255805501,
+          "scaled_lookup_gain": -0.01177550865456567
+        },
+        {
+          "fold": "Q3",
+          "raw_mean_gain": 0.20133680725600034,
+          "scaled_mean_gain": 0.15269820170048065,
+          "raw_lookup_gain": 0.18305092950724777,
+          "scaled_lookup_gain": 0.1163278289012406
+        }
+      ]
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "arm": "TWO_GROUP_SIMULTANEOUS",
+      "reference": "NATURAL_ONLY",
+      "meaningful_dual_folds": 3,
+      "worst_relative_gain": 0.01715513834964122,
+      "status": "PASS_THRESHOLD"
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "reference": "NATURAL_ONLY",
+      "meaningful_dual_folds": 3,
+      "worst_relative_gain": 0.018064422949394032,
+      "status": "PASS_THRESHOLD"
+    },
+    {
+      "arm": "TWO_GROUP_STAGED",
+      "reference": "TWO_GROUP_SIMULTANEOUS",
+      "meaningful_dual_folds": 0,
+      "worst_relative_gain": -0.002760293260944735,
+      "status": "NOT_MET"
+    }
+  ],
+  "new_updates_count_from_completed_folds": 540,
+  "thresholds": {
+    "strict_dual_gain": "Raw MSE and train-scaled MSE both strictly lower than same fold's train mean.",
+    "meaningful_dual_gain_fraction": 0.01,
+    "replication_count_required": 2,
+    "all_three_evaluable_required": true,
+    "worst_fold": "Report lowest relative gain and highest raw and scaled MSE; additionally flag >5% deterioration on either scale in any fold.",
+    "geo_reproduction": "Report strict dual and >=1% dual counts over three fixed folds; report >=1% dual versus same-information k8 separately. A robust signal requires all 3 evaluable, >=2/3 >=1% dual beats of train mean, and no fold >5% worse on either scale. K8 is a distinct benchmark, not folded into mean comparison.",
+    "paired_composite_and_schedule": "For each fold, report simultaneous vs natural, staged vs natural, and staged vs simultaneous. A practical advantage needs >=1% on both scales in >=2/3 completed folds and no fold >5% worse on either scale. Otherwise describe mixed, small, negative, or insufficient results.",
+    "per_band": "Per fold and arm count improved/worsened/tied bands vs mean. Raw and standardized per-band order identical under each fold's positive scale; macro reversal possible across bands.",
+    "no_claim": "One seed, 3 overlapping-training folds, or uncovered folds do not establish conventional statistical significance or external generalization."
+  },
+  "preregistration_sha256": "4793660b80dfaf2c10e790530b444ff2035f2ea0ac1940d345864ba1e17c755f",
+  "scope": "Q0 exploratory and excluded. Independent landscape interpretation remains unresolved."
+}

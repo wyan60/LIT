@@ -1,0 +1,48 @@
+{
+  "runbook_blob": "d54e2f926ea8088b853567d459692aa9a3950bdd",
+  "g12_archive_preparation_commit": "9f88d484070ff8e41dfbd4d5b7e0b804d157f135",
+  "g12_registry_execution_asset": "LIT-P5-G12-NATIVE-REPLICATION-001",
+  "catalog_base": "40c9f62268570974c32d98db6e970655234062d8",
+  "sources": [
+    {
+      "path": "LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "git_blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G13_G12_EMBEDDING_GEOSPATIAL_INTERPRETATION_AGENT_RUNBOOK_20270102.md",
+      "git_blob": "d54e2f926ea8088b853567d459692aa9a3950bdd",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G13_G12_EMBEDDING_GEOSPATIAL_INTERPRETATION_AGENT_RUNBOOK_20270102.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION.json",
+      "git_blob": "a44ea8133c803e5e81cdce5fa90760bd50a15de8",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION_RECEIPT.json",
+      "git_blob": "f421b76940199f5c80154a264bd2590f57584bbc",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION_RECEIPT.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_RUN_MANIFEST.json",
+      "git_blob": "5cd0d29a38e4a286ece4d2020e5c5edf1c979364",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_RUN_MANIFEST.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_REPORT_JA.md",
+      "git_blob": "710a349d8296d586c42776d9ee97d5295fdc19a4",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_REPORT_JA.md"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_FOLD_BINDING.json",
+      "git_blob": "b7eaa577603e5f1c2370a59a95e4b996cd9edf3f",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_FOLD_BINDING.json"
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/train_g12.py",
+      "git_blob": "bd920dc7d24fcf719bebfee39b888eacf2cb7323",
+      "url": "https://github.com/wyan60/LIT/blob/40c9f62268570974c32d98db6e970655234062d8/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/train_g12.py"
+    }
+  ]
+}
