@@ -1,0 +1,192 @@
+{
+  "run_id": "G16D_ARCHIVE_20270102_145911_8c6fac52",
+  "archive_status": "ARCHIVE_PASS",
+  "record_type": "FINAL_ARTIFACT_READBACK",
+  "artifact_commit": "29bc2b01da4239234c7cfda84f327b3ad1767ad3",
+  "github_main_verified": true,
+  "github_paths_verified": 16,
+  "github_readback": [
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_ARCHIVE_20270102_145911_8c6fac52_PUBLIC.zip.sha256",
+      "blob_sha": "021e12d88280a093076b3ce03e1a87abeb17be78",
+      "local_sha256": "44e32b1c4a8f8307695afc0f5651b472a53bdeeb6aae0ccca8724e932647f391",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_REPORT_JA.md",
+      "blob_sha": "7fdb454012d5a3f7c08bae46a42001bf895f0b21",
+      "local_sha256": "b42499f4b3ac9e38532adc4284c38770a88508c19f30e1f1ea41d20bbb03714a",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/SHA256SUMS.txt",
+      "blob_sha": "3a203960a912f8b787a9b0983ff644143aa1034f",
+      "local_sha256": "e4f6c6baad56b1a4400deda684db7a627bff3d6e770be40977b199bbcc9c7aac",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_OVERLAP_AGGREGATES.csv",
+      "blob_sha": "747f6889bb1fba433fc566a3fb94b54ad5592e66",
+      "local_sha256": "eb793a752365bd7884d02fc5c1fa25aeadbe70d1579cb2caafa17945655e7d5b",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_ARCHIVE_MANIFEST.json",
+      "blob_sha": "7b5013f28e4e061a46b09d9f4feb9ce404ba1a66",
+      "local_sha256": "99abf8c483aeb53e7d3469b4a3b31964b79f428b013cf9f6ad1be439f8255cb9",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_TILE_OVERLAP.svg",
+      "blob_sha": "b2e35beb932f4c5a2c4fdcb3ad82ba470e95a3b4",
+      "local_sha256": "4c1c375629b6f94c25e42fd9f19bfd3d44d37913a4163db321af3149b48a169c",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_REPORT_JA.html",
+      "blob_sha": "5fce5997d0b4eea51773de5fbd80e72b18b39210",
+      "local_sha256": "ac6e79ad57e1548fc4da8304cc8e74cbaaefd4d74be5edf9e7e42403712e8f02",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/code/g16d_native_tile.py",
+      "blob_sha": "88d1f9d22036ee27d6356303ada8c09589287137",
+      "local_sha256": "4a9b65b149b431679099e84057ff442a180de8f30458d41235846426d812ba14",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/code/g16d_archive.py",
+      "blob_sha": "b9d6b6d75cc4111dbc12675cc6482d519f3fdc58",
+      "local_sha256": "6cb4134991e46ef9595355d5072349eca2deadcfff88ea66f6b4e3e700f06838",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_REPORT_JA.pdf",
+      "blob_sha": "b4220dd21318e12be882ccaf4247b3ae1bfc0684",
+      "local_sha256": "9d972591c89736bb9cfbdd67d50f78f245fdf73cdb4ee8469b5c108de607ae84",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_ARCHIVE_20270102_145911_8c6fac52_PUBLIC.zip",
+      "blob_sha": "03eb9661dff62de7c60bebd7f690c74d32312128",
+      "local_sha256": "2a894abd239e0eb605341395d02e94f721dea085a9cd5b3eb4710fe3ce946355",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Phase5_Local_GeoFM/G16D_ARCHIVE_20270102_145911_8c6fac52/G16D_STORAGE_RECEIPT.json",
+      "blob_sha": "057c9f817fa14ba90b065ac137a4e1183e395919",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Master_Catalog/G16D_ARCHIVE_20270102_145911_8c6fac52/ASSET_REGISTER.csv",
+      "blob_sha": "f2a52d54247fef312dc64248818eb5fce8740cc9",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Master_Catalog/G16D_ARCHIVE_20270102_145911_8c6fac52/LOCATION_REGISTER.csv",
+      "blob_sha": "89182203de865daebf7980666b81682c17a47a24",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Master_Catalog/G16D_ARCHIVE_20270102_145911_8c6fac52/AUDIT_LOG.csv",
+      "blob_sha": "ddc74f3ad11d2eac5345ecf47588afba79c01802",
+      "byte_content_equal": true,
+      "pass": true
+    },
+    {
+      "path": "LIT_Master_Catalog/G16D_ARCHIVE_20270102_145911_8c6fac52/README.md",
+      "blob_sha": "839c77dc024bd129660f7304ee1358d3c9e63608",
+      "byte_content_equal": true,
+      "pass": true
+    }
+  ],
+  "drive_verified": [
+    {
+      "n": "G16D_ARCHIVE_MANIFEST.json",
+      "id": "1jhmH2BExoHU5_6kdscUR6O8xWSTbWgZM",
+      "url": "https://drive.google.com/file/d/1jhmH2BExoHU5_6kdscUR6O8xWSTbWgZM/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "99abf8c483aeb53e7d3469b4a3b31964b79f428b013cf9f6ad1be439f8255cb9",
+      "size": 863,
+      "raw_fetch_bytes": 863,
+      "pass": true
+    },
+    {
+      "n": "G16D_OVERLAP_AGGREGATES.csv",
+      "id": "1UGrQQOrl1uqUAN3eHkVho1ftvusUqB8n",
+      "url": "https://drive.google.com/file/d/1UGrQQOrl1uqUAN3eHkVho1ftvusUqB8n/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "eb793a752365bd7884d02fc5c1fa25aeadbe70d1579cb2caafa17945655e7d5b",
+      "size": 492,
+      "raw_fetch_bytes": 492,
+      "pass": true
+    },
+    {
+      "n": "G16D_REPORT_JA.html",
+      "id": "1v6TWTCIy6Hocjc7UMU0WXgejadVMIViV",
+      "url": "https://drive.google.com/file/d/1v6TWTCIy6Hocjc7UMU0WXgejadVMIViV/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "ac6e79ad57e1548fc4da8304cc8e74cbaaefd4d74be5edf9e7e42403712e8f02",
+      "size": 2150,
+      "raw_fetch_bytes": 2150,
+      "pass": true
+    },
+    {
+      "n": "G16D_REPORT_JA.pdf",
+      "id": "1H8Rit6iB60id2earIKR1W9xkLY2flXTy",
+      "url": "https://drive.google.com/file/d/1H8Rit6iB60id2earIKR1W9xkLY2flXTy/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "9d972591c89736bb9cfbdd67d50f78f245fdf73cdb4ee8469b5c108de607ae84",
+      "size": 3065,
+      "raw_fetch_bytes": 3065,
+      "pass": true
+    },
+    {
+      "n": "G16D_ARCHIVE_20270102_145911_8c6fac52_PUBLIC.zip",
+      "id": "1J-0tpECCmQY_YM1sZFtZf4hNIXFwRG8G",
+      "url": "https://drive.google.com/file/d/1J-0tpECCmQY_YM1sZFtZf4hNIXFwRG8G/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "2a894abd239e0eb605341395d02e94f721dea085a9cd5b3eb4710fe3ce946355",
+      "size": 6415,
+      "raw_fetch_bytes": 6415,
+      "pass": true
+    },
+    {
+      "n": "G16D_ARCHIVE_20270102_145911_8c6fac52_PUBLIC.zip.sha256",
+      "id": "1mxRb36LfdMz9crAB-RBPlMetT0fTINVi",
+      "url": "https://drive.google.com/file/d/1mxRb36LfdMz9crAB-RBPlMetT0fTINVi/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "sha256": "44e32b1c4a8f8307695afc0f5651b472a53bdeeb6aae0ccca8724e932647f391",
+      "size": 115,
+      "raw_fetch_bytes": 115,
+      "pass": true
+    }
+  ],
+  "issue_readback": {
+    "url": "https://github.com/wyan60/LIT/issues/80#issuecomment-8300511769",
+    "id": 8300511769,
+    "body_exact_match": true
+  },
+  "master_catalog": "ASSET_LOCATION_AUDIT_SUPPLEMENTS_VERIFIED",
+  "technical_status": "TILE_OVERLAP_PASS_INHERITED",
+  "scientific_status": "SCIENTIFIC_HOLD_G14_INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "scientific_landscape_accuracy": "NOT_TESTED",
+  "additional_training_inference_or_scientific_calculation": 0,
+  "pdf_pages_visually_verified": 1,
+  "html_inline_svg_sha256_match": true,
+  "html_browser_display": "NOT_VERIFIED"
+}
