@@ -1,0 +1,11 @@
+{
+ "scope":"Q1 union, same 96 unique centers for VISIBLE_NEIGHBOR and TARGET_HIDDEN_GEO_CONTEXT",
+ "fit":"Independent mean-centered PCA (no axis scaling), covariance denominator n-1",
+ "sign_rule":"First index with maximum absolute loading determines sign; its loading is positive",
+ "display_normalization":"For each of the six score arrays, use linear q02/q98 and M=max(abs(q02),abs(q98)); u=clip(score/M,-1,1); RGB byte=rint(127.5*(u+1)), ties to nearest even. M==0 maps to middle gray.",
+ "channels":{"PC1":"R","PC2":"G","PC3":"B"},
+ "private_outputs":"Exact relative 8x12 layout, score and RGB arrays, figure originals; no original geographic coordinates in derived figures",
+ "public_outputs":"Six disjoint 4x4 blocks, 2x3 schematic. RGB averages clipped normalized values within each block, then converts to byte; G23 modal ID, smallest ID breaks ties",
+ "science":{"partition":"PROVISIONAL","classification_accuracy":"NOT_TESTED","formal_adoption":"HOLD"},
+ "new_model_training":0,"new_model_inference":0
+}

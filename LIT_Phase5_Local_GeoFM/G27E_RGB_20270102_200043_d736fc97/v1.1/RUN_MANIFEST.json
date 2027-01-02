@@ -1,0 +1,32 @@
+{
+  "run_id": "G27E_RGB_20270102_200043_d736fc97",
+  "version": "1.1.0-static-rgb",
+  "start": "2027-01-02T20:03:04.937142+09:00",
+  "end": "2027-01-02T20:03:30.726293+09:00",
+  "state": "TECHNICAL_PASS",
+  "model_calls": 0,
+  "optimizer_updates": 0,
+  "paired_centers": 96,
+  "private_grid": [
+    8,
+    12
+  ],
+  "public_grid": [
+    2,
+    3
+  ],
+  "qa": [
+    "Same Q1 coordinates/order for both contexts and G23",
+    "Q1 archived source/lock hashes",
+    "Covariance eigenspectrum matches each SVD",
+    "Sign anchors positive",
+    "G17 PC1 and cumulative PC3 match",
+    "Zero-to-middle-gray and clipping tests",
+    "Original sources byte-identical after generation"
+  ],
+  "source_lock_sha256": "8f52962b80135b5193fc8a57c8c502b80358cd549908bcf23d75a31367a8425b",
+  "private_npz_sha256": "eaadbe693bd4c4d1dd9b49988272ca3c6b2edcb1a29101f2802c3eb1c9de9958",
+  "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_adoption": "HOLD"
+}

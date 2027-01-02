@@ -1,0 +1,45 @@
+{
+  "run_id": "G27E_RGB_20270102_200043_d736fc97",
+  "phase": "STATIC_PCA_RGB_SUPPLEMENT",
+  "drive": [
+    {
+      "name": "REPORT_JA.pdf",
+      "id": "1fSwJm8CrqOwhTjeMCwBbT_jiXaCITbGj",
+      "url": "https://drive.google.com/file/d/1fSwJm8CrqOwhTjeMCwBbT_jiXaCITbGj/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "0abc3a2b3d77aa3fc2e6732c343c8438692fb77f169fbe669758a574741c391a",
+      "size": 151165,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "REPORT_JA.html",
+      "id": "1LM_TzorFFhA7MMasd58TULWM1h3nRGN1",
+      "url": "https://drive.google.com/file/d/1LM_TzorFFhA7MMasd58TULWM1h3nRGN1/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "5fecc37018e0088526e5e74866be4da47772152aee57acc19bc6fbda0b6617ad",
+      "size": 101678,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "LIT-P5-G27E-RGB-001_v1.1.0_20270102_PUBLIC.zip",
+      "id": "1kHMyMwM_-bwaNARoABOQ8w-TKaXnPl7a",
+      "url": "https://drive.google.com/file/d/1kHMyMwM_-bwaNARoABOQ8w-TKaXnPl7a/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "7d981932cc52a9557fc53f05bcd6a4d14971e645ada4b4899ea25f2446ca6515",
+      "size": 304936,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "public_projection": "4x4 aggregates only",
+  "pdf_visual": "PASS",
+  "html_embedded_images": "PASS",
+  "zip_crc_and_members": "PASS",
+  "git_branch": "archive-G27E-RGB-20270102-200043-d736fc97",
+  "landscape_accuracy": "NOT_TESTED"
+}
