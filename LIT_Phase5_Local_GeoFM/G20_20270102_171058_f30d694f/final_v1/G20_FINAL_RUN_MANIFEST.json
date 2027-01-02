@@ -1,0 +1,72 @@
+{
+  "run_id": "G20_20270102_171058_f30d694f",
+  "version": "final_v1",
+  "MPS_status": "PASS_MPS_180",
+  "verified_at": "2027-01-02T17:29:17.805933+09:00",
+  "verification_wall_seconds": 0.9661727920174599,
+  "session_seconds": 3.593037,
+  "new_aux_updates": 180,
+  "new_control_updates": 0,
+  "recovery_training": 0,
+  "recovery_inference": 0,
+  "decision": "DESCRIPTIVE_RANK_GAIN_WITH_BOUNDED_PREDICTION_COST",
+  "selected_metrics": [
+    {
+      "fold": "Q1",
+      "n": 90,
+      "rank_control": 2.6907355605355954,
+      "rank_aux": 2.697533371500267,
+      "rank_gain": 0.00679781096467158,
+      "raw_mse_cost": 0.0014161383357600421,
+      "scaled_mse_cost": -0.0001865630943049812,
+      "raw_mae_cost": 0.0002531268817109744,
+      "scaled_mae_cost": -0.00020594666490947322,
+      "pc1_delta": -0.009766165790637271,
+      "knn_recall_delta": 0.0,
+      "terrain_r_delta": -0.003607453307982955,
+      "warning": false
+    },
+    {
+      "fold": "Q2",
+      "n": 84,
+      "rank_control": 1.9942721720747936,
+      "rank_aux": 1.977672073311243,
+      "rank_gain": -0.01660009876355062,
+      "raw_mse_cost": -0.0035572234711949147,
+      "scaled_mse_cost": -0.00169582402236379,
+      "raw_mae_cost": -0.000915509988384744,
+      "scaled_mae_cost": -0.0005808587610326432,
+      "pc1_delta": 0.0026970348558056356,
+      "knn_recall_delta": 0.005952380952380959,
+      "terrain_r_delta": -0.0033763424377688533,
+      "warning": false
+    },
+    {
+      "fold": "Q3",
+      "n": 90,
+      "rank_control": 1.8266199724601115,
+      "rank_aux": 1.8428918426431709,
+      "rank_gain": 0.01627187018305931,
+      "raw_mse_cost": 0.0002297252371177283,
+      "scaled_mse_cost": 8.989028676165134e-05,
+      "raw_mae_cost": -0.0005016018928715171,
+      "scaled_mae_cost": -0.00035159171181031734,
+      "pc1_delta": -0.0037138655375992258,
+      "knn_recall_delta": 0.0,
+      "terrain_r_delta": 3.7209755318297344e-05,
+      "warning": false
+    }
+  ],
+  "original_session_sha256": "c35bf87b21ae8f505d750c3ef5972030f4c9e5f1eada71fa76cbcb825502c6cf",
+  "original_frozen_numbers_sha256": "1e878f655d6dc459c44c55427d0081fe37b8e266086ad66a54889d6ebe0b5a7b",
+  "prereg_sha256": "39a6fb42eaf289952985f6e3f0bf1ba98a553dc4aa85471743bb3094d14c08b0",
+  "validation_counts": {
+    "score_rows": 27,
+    "band_rows": 270,
+    "latent_rows": 18,
+    "loss_rows": 360
+  },
+  "formal_adoption": "HOLD",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED"
+}
