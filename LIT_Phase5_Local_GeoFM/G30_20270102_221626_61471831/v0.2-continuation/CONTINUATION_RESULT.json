@@ -1,0 +1,24 @@
+{
+  "mission": "MISSION_OPEN",
+  "current_run": "G30_20270102_221626_61471831",
+  "roi": 167245,
+  "historical_inferred": 28494,
+  "ready_for_mac_mps": 10776,
+  "native_receipt_observed": false,
+  "unready": 127975,
+  "s2_only_candidates_with_positive_objects": 1507,
+  "missing_s2_10m_pixels": 2748,
+  "missing_inside_grid": 1244,
+  "missing_outside_grid": 1504,
+  "h27_and_fude_requires_positive_or_verified_observation_footprint": true,
+  "original_objects_sha256": {
+    "C11_H27_HOUSE2015_4cities_ROI_candidate.parquet": "75a1023c041d61d38abf79920f7f08a5e88a160bf33810fd4e6d7c7cbac7130a",
+    "C11_H27_HOUSE2015_4cities_ROI_anchor_context.parquet": "2bf72179cb3765dabec7d7a33da1bb546a22ceadc0d65d4e149d57f01d81c1e4",
+    "C11_H27_HOUSE2015_4cities_ROI_anchor_area.parquet": "077b272509c83dbaa40b44db0f89a8f10e534b3c4040c21eb041aa2a80a19f9d",
+    "C11_Fude2021_4cities_ROI_candidate.parquet": "e7c93a22d2943a1a3e73f9738278487b6f38d4a235b0cea3871b342810172383",
+    "C11_Fude2021_4cities_ROI_anchor_context.parquet": "ddc417e796b37cdfff18430346cd562f3ece93f1a80ceae1b5de9decd1d2ef83",
+    "C11_Fude2021_4cities_ROI_anchor_area.parquet": "ecbe6d14c33473f869b93f20c58ee2bb4ccf527cedba5107fb26a0910e433fe0"
+  },
+  "private_s2_need_sha256": "3e8a30639eadf9baddebb8fca63740bc6b8b30f5349a2a12d9159d278eb8bda6",
+  "method": "G10 frozen geometry/30m context. No inference, and link absence does not establish object absence."
+}

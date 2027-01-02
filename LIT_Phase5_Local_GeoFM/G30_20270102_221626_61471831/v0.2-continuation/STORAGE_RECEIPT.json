@@ -1,0 +1,41 @@
+{
+  "scope": "input-support triage; native G30 pending",
+  "mission": "MISSION_OPEN",
+  "run_id": "G30_20270102_221626_61471831",
+  "drive": [
+    {
+      "name": "REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/1vRYVzrmemrTiNOa_sNeo6mH1eCdKyHEw/view?usp=drivesdk",
+      "size": 133571,
+      "sha256": "8cea7724a3eeb5c47720a7db80967566727a76eb751a0b58a825cecdf2c271e6",
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/1yYrqa8ZhREmOJNuhhL1MzJ7Ob9iXjHVH/view?usp=drivesdk",
+      "size": 44518,
+      "sha256": "6275f592f0dab4380e4d92132a7e63eb93e410adfad6acaadd978bc29831dcc2",
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G30_CONTINUATION_v0.2_PUBLIC.zip",
+      "url": "https://drive.google.com/file/d/1HGlZqrTY2HdTK8PLLuCWGyes6qxS9WZG/view?usp=drivesdk",
+      "size": 195980,
+      "sha256": "db323324dec60b8de56fee9ae05ae3d11fe345f1f47fbc7e54490837b4193d4d",
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "github": {
+    "branch": "archive-G30-continuation-20270102-221626-61471831",
+    "path": "LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/v0.2-continuation"
+  },
+  "zip_sha256": "db323324dec60b8de56fee9ae05ae3d11fe345f1f47fbc7e54490837b4193d4d",
+  "local_zip_crc": "PASS",
+  "browser": "GUI_NOT_VERIFIED"
+}
