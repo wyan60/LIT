@@ -1,0 +1,44 @@
+{
+  "run_id": "G27_20270102_190219_08c710d3",
+  "viewer": "GUI_NOT_VERIFIED",
+  "clean_extract_rebuild": "PASS",
+  "report_browser": "NOT_VERIFIED",
+  "drive": [
+    {
+      "name": "G27_REPORT_JA.pdf",
+      "id": "13NOdFZ3dD1rn1wCpPKuRLb5zEsg6Jhrq",
+      "url": "https://drive.google.com/file/d/13NOdFZ3dD1rn1wCpPKuRLb5zEsg6Jhrq/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "df628fa82a1eb7903a3af4724310d1f28c8ed63e81b41c290d41c5c58dfe4844",
+      "size": 221036,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G27_REPORT_JA.html",
+      "id": "1RUEgWdT_9-6YDtXG7Hai2BR-r_bWtDMc",
+      "url": "https://drive.google.com/file/d/1RUEgWdT_9-6YDtXG7Hai2BR-r_bWtDMc/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "3325b2e5f39dd9a111d70822112a5346c3a0e8b5c9ee0bd4b1da8627c563f984",
+      "size": 65876,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "LIT-P5-G27-001_v1.0_20270102_PUBLIC.zip",
+      "id": "1aio3N8p0si9vGmYLiIjSWXVzLwntPO0v",
+      "url": "https://drive.google.com/file/d/1aio3N8p0si9vGmYLiIjSWXVzLwntPO0v/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "d3a4728fb6c83322edd854a8f1eb21a028188ca759d89731eda3e0d3b3b17c7e",
+      "size": 358481,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "local_zip_crc": "PASS",
+  "pdf_visual": "PASS",
+  "html_embedded_bytes": "PASS"
+}

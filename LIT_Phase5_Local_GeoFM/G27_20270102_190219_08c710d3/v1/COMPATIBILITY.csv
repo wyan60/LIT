@@ -1,0 +1,10 @@
+layer,input_or_link,contract,verified,scientific_state
+Data Core,G7 / C11-C12 policies,13x36 schema and separate observation epochs; secure originals only,SHARED_LINEAGE_READBACK,TEXT_NOT_TESTED_INPUT_ELIGIBILITY
+Computation Core,G12 / G17 / G18-2 / G19,64D two-layer four-head two-group CONTROL; archived result reuse only,ARCHIVED_TECHNICAL_EVIDENCE,MODEL_ADOPTION_HOLD
+Local GeoFM,G23 and G24,352 centers five windows k3 without cross-window semantic labels,AGGREGATE_AND_G23_PRIVATE_COUNT_MATCH,PROVISIONAL
+Knowledge Core,G26 adapter schema 1.0,JSON CSV links posthoc documentary context; null assertion IDs retained,EXACT_G26_BYTE_READBACK,INDEPENDENT_REFERENCE_UNAVAILABLE
+LIT-AE,G2-04 public evidence,Anchor to documented results; no class mapping,DESTINATION_READBACK,NO_EXTERNAL_LABEL
+LIT-ES,G2-04 dependency design,Anchor to methodology; no computation write access,DESTINATION_READBACK,COEFFICIENT_ADOPTION_HOLD
+LIT-LI,F35 public evidence,Anchor to image support metadata; no precise map joins,DESTINATION_READBACK,NO_EXTERNAL_BOUNDARY
+Knowledge Graph and Agent,G5 status and G26 directed graph,New standalone documentary browse only,DOM_CONTRACT_PASS,FORMAL_INTEGRATION_HOLD
+Spatial Intelligence Workbench,G5 formal acceptance and G4 Single-port,Separate research variant; six selected frozen artifacts unchanged during testing,SELECTED_FROZEN_BYTES_PASS,LEGACY_RUNTIME_NOT_RETESTED

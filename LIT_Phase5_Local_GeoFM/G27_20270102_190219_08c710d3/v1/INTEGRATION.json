@@ -1,0 +1,75 @@
+{
+  "release": "v1.0",
+  "cutoff": "2015 基準・原資料の各時点を保持",
+  "g26_commit": "31a822ea3a010a88dafe1fa8528f5e6a1b804b64",
+  "modules": [
+    {
+      "label": "Spatial Intelligence Workbench / G5",
+      "purpose": "既存のPrivate研究基準版。受入記録を参照",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20270101/ACCEPTANCE_AND_ARCHIVE_DECISIONS_20270101.md",
+      "blob": "a2e433e242a1d23b4c716fbad95df96027ec2919"
+    },
+    {
+      "label": "LIT-AE",
+      "purpose": "既存AEとNDVIの関係の証拠を参照",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+      "blob": "810e343c0a3b31c5479453a67392744156502712"
+    },
+    {
+      "label": "LIT-ES",
+      "purpose": "指標・原単位の依存設計と条件を参照",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "blob": "47a016eb283aeaf8d9c5725895e8c71c71e4226f"
+    },
+    {
+      "label": "LIT-LI",
+      "purpose": "歴史航空写真の時点・支持の記録を参照",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+      "blob": "ddecbf7c749c6637629ade558d89b56383a5d56f"
+    },
+    {
+      "label": "Knowledge Graph / Knowledge Agent",
+      "purpose": "既存G5の案内と新しい事後関係を分離",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Master_Catalog/Phase4_G5_20270101/STATUS_AND_ACCEPTANCE.md",
+      "blob": "10b7a5cbda7cae8aa09758ed14b2e3e8f9c04879"
+    }
+  ],
+  "lineage": [
+    {
+      "step": "素材・許可",
+      "detail": "G1–G7のデータ受入。2015建物／2017分光／2021農地筆。地形実測時点は未確定。地域文字は未適格。",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8"
+    },
+    {
+      "step": "入力 13×36",
+      "detail": "G8–G12。G7派生の13枠・36幅、fold別訓練時正規化・GEOマスク。",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G12_NATIVE_Q1_Q3_REPLICATION_SCIENCE_ACCEPTANCE_20270102.md",
+      "blob": "31a19724420c5788b74c314ae848ea13bc58afeb"
+    },
+    {
+      "step": "Transformer 64D",
+      "detail": "G12固定2層・4 heads。Q1/Q3二群同時CONTROLの既存重みを参照。",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G12_NATIVE_Q1_Q3_REPLICATION_SCIENCE_ACCEPTANCE_20270102.md",
+      "blob": "31a19724420c5788b74c314ae848ea13bc58afeb"
+    },
+    {
+      "step": "保存済み潜在値",
+      "detail": "G13–G19。Q1 96中心、Q3 4窓256中心、MPS支持の継承。",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G19_20270102_165400_82fe9361/G19_REPORT_JA.md",
+      "blob": "6cb86368276e8674caaa91d98cc99d59dc1f36e5"
+    },
+    {
+      "step": "局所区分",
+      "detail": "G20–G24。正規化感度を継承し、G23の5窓352中心の暫定区分を表示。",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G23_20270102_173745_9b443951/v1/G23_RUN_MANIFEST.json",
+      "blob": "c2c65b056a5b4cd2fa97ae60eea1e7c7b0b93b17"
+    },
+    {
+      "step": "事後関係",
+      "detail": "G26。局所由来・共有依存・時点不一致・証拠不足。個別assertionは未確認。",
+      "url": "https://github.com/wyan60/LIT/blob/31a822ea3a010a88dafe1fa8528f5e6a1b804b64/LIT_Phase5_Local_GeoFM/G26_20270102_190219_08c710d3/v1/G26_ADAPTER.json",
+      "sha256": "b2a2d396fe6d2ac6b678cbd98dd6f3540d92bf35f262290db10315e84a6b363b"
+    }
+  ]
+}

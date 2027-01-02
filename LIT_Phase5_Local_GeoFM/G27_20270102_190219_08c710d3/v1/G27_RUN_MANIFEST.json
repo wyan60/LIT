@@ -1,0 +1,35 @@
+{
+  "run_id": "G27_20270102_190219_08c710d3",
+  "verified_at": "2027-01-02T19:10:48.389337+09:00",
+  "state": "FREEZE_PASS",
+  "G26_commit": "31a822ea3a010a88dafe1fa8528f5e6a1b804b64",
+  "viewer_sha256": "8fefe8290e47afff7e8957059e2193f4adb6b8362184f2c54d32ae43996899a0",
+  "gui": "GUI_NOT_VERIFIED",
+  "machine_DOM": "PASS: DOM interaction contract, all windows, four relation filters, source navigation counts",
+  "tests": [
+    "Inline CSP hash",
+    "JSON/CSV/graph SHA parity",
+    "no prompt or upload controls",
+    "file/fragment links and source catalog",
+    "5 windows / 352 centers / 15 IDs",
+    "epoch labels and science gates",
+    "no restricted fields",
+    "withheld concordance/property links",
+    "old Phase4/G5 and G4 selected bytes unchanged"
+  ],
+  "selected_frozen_source_sha256": {
+    "LIT_Phase4/G5_v1_acceptance/LIT-P4-G5-FORMAL_CANDIDATE_v1.0_20270101_PRIVATE/G5_PACKAGE_MANIFEST.json": "57f11e2733e2f4cb8890db57dbfab764d85b11303051c723b5f7c5cccfcbee68",
+    "LIT_Phase4/G5_v1_acceptance/LIT-P4-G5-FORMAL_CANDIDATE_v1.0_20270101_PRIVATE/README_G5_FINAL_JA.md": "cc3162c8ad7a2bac9c6bfb80d45ac54ad41de97aede11943746d33e2034261f7",
+    "LIT_Phase4/G5_v1_acceptance/LIT-P4-G5-FORMAL_CANDIDATE_v1.0_20270101_PRIVATE/ROUTE_REGISTER.csv": "1ad3a7bf164d18ca253118828c9a50df1df0f71d5798e3eda571bd5610cc324f",
+    "LIT_Phase4/G5_v1_acceptance/LIT-P4-G5-FORMAL_CANDIDATE_v1.0_20270101_PRIVATE/single_port.py": "b8d4c649b8fa5d8df022985d84ece08a69eeed1045037c288aeda1aa7d2ec91b",
+    "LIT_Phase4/G5_v1_acceptance/LIT-P4-G5-FORMAL_CANDIDATE_v1.0_20270101_PRIVATE/UI_OVERLAY/workbench.html": "d660e03425ebcd427ec7589ac7129ce6b67fc2479d232b9a5c334a9babd183a6",
+    "LIT_Phase4/G4_SinglePort/LIT-P4-G4_SINGLE_PORT_v0.2_20261231_PRIVATE/TECHNICAL_REPORT_JA.md": "4c4fcff44f30c6e48eabbe816e6fa233b7a72cf358a37cc4d305202882ab60e5"
+  },
+  "new_training": 0,
+  "new_inference": 0,
+  "formal_workbench_application": "HOLD",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_model_adoption": "HOLD",
+  "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "G25": "DEFERRED_TO_LIT_WIDE_CROSS_REGION_MISSION"
+}
