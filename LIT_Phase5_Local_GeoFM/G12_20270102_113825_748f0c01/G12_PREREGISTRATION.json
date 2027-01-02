@@ -1,0 +1,126 @@
+{
+  "version": "G12_v1.0",
+  "run_id": "G12_20270102_113825_748f0c01",
+  "created_jst": "2027-01-02T11:39:22+0900",
+  "classification": "FROZEN_PROTOCOL_CROSS_FOLD_REPLICATION",
+  "user_authorization": "P5-G10-DIRECTOR-RESEARCH-GO-20270102",
+  "runbook_git_blob": "76dfe203a75caf4d487b74a6f6c81b41641d63c8",
+  "past_results_scope": "Q0 selected the group-aware masks and is exploratory. Q1–Q3 may have informed earlier development; none is claimed external or pristine. No fit/selection on G12 holdout.",
+  "fold_ids": [
+    "Q1",
+    "Q2",
+    "Q3"
+  ],
+  "q0_prohibited": true,
+  "upstream_folds": {
+    "Q1": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb",
+    "Q2": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71",
+    "Q3": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f"
+  },
+  "upstream_assets": {
+    "g7_manifest_blob": "a8e68b440df7440cca5367425bc01ed88e6bb0b6",
+    "g10_prepare_blob": "048139d75e3ccac0fd1bd43dd9165fd3aea94dae",
+    "g11_model_blob": "04a90ac3e83f5414b24f1c70c240813bce4f363f",
+    "g11_metrics_blob": "b5a1cc9849be881a3037b887f38524d8f2790a43",
+    "g11_next_trainer_blob": "f0dcfe4e472fb44fc9b43b6c7c5d6f4ba3a07ea2",
+    "g11_next_protocol_blob": "c8a768492b763a05c406f82ba6f6e9a08310388d"
+  },
+  "model": {
+    "dim": 64,
+    "layers": 2,
+    "heads": 4,
+    "ffn": 128,
+    "dropout": 0,
+    "seed": 42,
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "batch": 16,
+    "steps_per_arm": 60,
+    "stage_switch_after": 30,
+    "arms": [
+      "NATURAL_ONLY",
+      "TWO_GROUP_SIMULTANEOUS",
+      "TWO_GROUP_STAGED"
+    ],
+    "mask_schedule": {
+      "visible": 8,
+      "geo_context": 6,
+      "query_only": 2,
+      "allocation": "G11 seeded numpy draw then step-wise permutation; same within fold"
+    }
+  },
+  "data": {
+    "anchor_grid": "G7 402 x 431 EPSG:32654, row and column at multiples of ten",
+    "target_bands": [
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7",
+      "B8",
+      "B8A",
+      "B11",
+      "B12"
+    ],
+    "terrain": "Physical13 context (13)",
+    "spectral": "S2 observed TOA bands (10); no PC1–3",
+    "objects": "H27 geometry and Fude2021 shape only, retain G10 native token order and area/context weights",
+    "excluded": [
+      "PLATEAU",
+      "LST",
+      "text",
+      "AE/Global GeoFM",
+      "H27 land-use",
+      "KC/ontology",
+      "2020 population",
+      "Morphology24"
+    ],
+    "radius_cells": {
+      "g7_purge": 32,
+      "terrain": 56,
+      "s2": 4
+    },
+    "neighbor_cardinal_offset_cells": 9,
+    "object_context_m": 30,
+    "anchor_stride_cells": 10,
+    "support_rule": "G10 envelope and same-reach definitions; entire conservative native-support box, object bounding box and 30m context footprint must be confined to same train or heldout geometry. S2 target/visible contributor boxes do not overlap within each sample; targets spaced >= 10 cells; repeated visible tokens may occur within a partition, never across partitions. Native contributor weights are not reconstructed.",
+    "normalization": "Fit from unique train-only S2 centers + eligible neighbors and eligible training terrain centers; never reuse Q0 means or standard deviations."
+  },
+  "eligibility": {
+    "min_train_centers": 256,
+    "min_heldout_centers": 64,
+    "min_terrain_context_fraction_each_partition": 1,
+    "min_any_object_context_fraction_each_partition": 0.5,
+    "min_each_object_group_fraction_each_partition": 0.1,
+    "maintain_unmodified_support": true,
+    "fail_disposition": "HOLD_SOURCE_SUPPORT for that fold; report all and no after-view relocation."
+  },
+  "evaluation": {
+    "primary": "TARGET_HIDDEN_GEO_CONTEXT: S2-neighbor slots 1–4 and text off, terrain + eligible objects (two-group arms) kept",
+    "secondary": [
+      "VISIBLE_NEIGHBOR",
+      "NO_CONTEXT_BLIND_CONTROL"
+    ],
+    "targets": "Same heldout centers and true S2 target across modes/arms. Report per-band MSE MAE raw and standardized by that fold's train-only scale; equal-band macro summaries.",
+    "references": [
+      "train-fold band mean for GEO and query-only",
+      "eligible visible S2-neighbor mean for VISIBLE",
+      "fixed k=8 unfitted train-only feature lookup for GEO, exactly the G11 algorithm with separate natural/two-group features"
+    ],
+    "geography": "Effective rank and component variance, cosine near <=150m vs far >=500m, object-group and terrain ablation from GEO, and errors by distance to train-only terrain centroid. These are exploratory geometry/representation diagnostics, not independent categories, significance or external validation."
+  },
+  "decision": {
+    "strict_dual_gain": "Raw MSE and train-scaled MSE both strictly lower than same fold's train mean.",
+    "meaningful_dual_gain_fraction": 0.01,
+    "replication_count_required": 2,
+    "all_three_evaluable_required": true,
+    "worst_fold": "Report lowest relative gain and highest raw and scaled MSE; additionally flag >5% deterioration on either scale in any fold.",
+    "geo_reproduction": "Report strict dual and >=1% dual counts over three fixed folds; report >=1% dual versus same-information k8 separately. A robust signal requires all 3 evaluable, >=2/3 >=1% dual beats of train mean, and no fold >5% worse on either scale. K8 is a distinct benchmark, not folded into mean comparison.",
+    "paired_composite_and_schedule": "For each fold, report simultaneous vs natural, staged vs natural, and staged vs simultaneous. A practical advantage needs >=1% on both scales in >=2/3 completed folds and no fold >5% worse on either scale. Otherwise describe mixed, small, negative, or insufficient results.",
+    "per_band": "Per fold and arm count improved/worsened/tied bands vs mean. Raw and standardized per-band order identical under each fold's positive scale; macro reversal possible across bands.",
+    "no_claim": "One seed, 3 overlapping-training folds, or uncovered folds do not establish conventional statistical significance or external generalization."
+  },
+  "storage": "Owner-only Mac private tensors, rows, checkpoints. Public aggregate results, hashes and code only.",
+  "native": "Normal Apple Silicon Terminal with ~/miniforge3/envs/lit_p5_mps/bin/python, no CPU training substitution, no running from Codex sandbox."
+}
