@@ -1,0 +1,4 @@
+run_id,operation,result,evidence
+G26_20270102_190219_08c710d3,verification,ADAPTER_TECHNICAL_PASS,G26_RUN_MANIFEST.json
+G26_20270102_190219_08c710d3,drive_byte_readback,PASS,G26_STORAGE_RECEIPT.json
+G26_20270102_190219_08c710d3,science_adoption,HOLD,landscape_accuracy_NOT_TESTED

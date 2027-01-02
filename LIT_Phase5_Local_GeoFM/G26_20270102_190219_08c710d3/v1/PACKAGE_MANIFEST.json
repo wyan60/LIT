@@ -1,0 +1,102 @@
+{
+  "run_id": "G26_20270102_190219_08c710d3",
+  "version": "1.0",
+  "access": "SOURCE_SAFE",
+  "members": {
+    "BUILD_LOCK.json": {
+      "size": 1026,
+      "sha256": "1a7bb3263603115ac724c0461cac83c396f45c5e254ffdbb6db9d7f7f00ace47",
+      "blob": "3b4aa2e78c9b18a25a9f101f69c471e177c7e35d"
+    },
+    "G26_ADAPTER.json": {
+      "size": 29596,
+      "sha256": "b2a2d396fe6d2ac6b678cbd98dd6f3540d92bf35f262290db10315e84a6b363b",
+      "blob": "055899dcdccad4158568fe14e2e2c763015c3ea2"
+    },
+    "G26_DEMO_Q3_B1.json": {
+      "size": 8593,
+      "sha256": "6473cee34fe3fe00cfcc73df0126b817223ce400c176db1a605c41394a7c9668",
+      "blob": "02bc5031a0a799561e0b93309d362e40d7469835"
+    },
+    "G26_GRAPH.json": {
+      "size": 6413,
+      "sha256": "44731f403911636bbe3dbe334eca0ded72868d711862be0ad8e9bc9217ddcb41",
+      "blob": "57f732c488ef12801431c096d9971bf66a6b8661"
+    },
+    "G26_LINEAGE.png": {
+      "size": 40877,
+      "sha256": "231a822405c7e3e9a6b9afa48d5d4fa917be2a0b9016055235d1dafaa2de00e6",
+      "blob": "cfce82cca1f404577e732c4dbe0a8d28b5b82cbd"
+    },
+    "G26_LINEAGE.svg": {
+      "size": 40265,
+      "sha256": "ab7dfba863535356ffde14723f4560d51690951b6cc1afaa72bcae59458153fa",
+      "blob": "c64409cbbe1f06c970f27be3e33b668d4b808b18"
+    },
+    "G26_RELATIONS.csv": {
+      "size": 11653,
+      "sha256": "a5eec1b6e1abeeada838e482d4bc8ec2a5751fdc868b43220d1d90535998d554",
+      "blob": "4d479fd4a49c90216cb6407d65f91e903f61ab18"
+    },
+    "G26_REPORT_JA.html": {
+      "size": 57401,
+      "sha256": "e788d83f54d9035a5ad24cb7d33d5e5f4e04b1e152b5358ec4566289ce4c026b",
+      "blob": "f352e21010c0b25acf27360dfb135840d4ef52a2"
+    },
+    "G26_REPORT_JA.md": {
+      "size": 2249,
+      "sha256": "353dfb1dda50dc9b3db02e228a5528bf351dfaad247ac8ddc65ff3dd9e5fd88f",
+      "blob": "31ecd9e11ad750e76d4465e37744dbcf46c644d1"
+    },
+    "G26_REPORT_JA.pdf": {
+      "size": 174429,
+      "sha256": "ac69f07107c61c1bd25781bfb82b86fb4299888697a2f6f18697a7bdaf7e98ae",
+      "blob": "6af30906b9b89cf2c0250ef425114d7d52136c43"
+    },
+    "G26_RUN_MANIFEST.json": {
+      "size": 1276,
+      "sha256": "5dba3c1bd67b20879b1fba255a66cebf0519b17c2551e5f686eab40d0a7febb9",
+      "blob": "e9eb85e883f7844be34f0f0d15df601f7199bd28"
+    },
+    "PROTOCOL.json": {
+      "size": 717,
+      "sha256": "d3cc2cd388083cc03e80ae2ba5b510ade64e4acf5d54c28830597fc8c103fb3a",
+      "blob": "26d9cbe7309e387a41967276a5fd5708a6273d9b"
+    },
+    "README.md": {
+      "size": 590,
+      "sha256": "606b74f0859f2219b5c100395b70d470f0c004bf215030781ddaf91a8a9f7bfc",
+      "blob": "9783484033667eb15f5322a5ffbb44b119707168"
+    },
+    "REPORT_CONTENT.json": {
+      "size": 2498,
+      "sha256": "80728489f1fade8ec7b4403be8ac00d830da4142b8878177fe7e2215a9b0185f",
+      "blob": "e2799c022d2ae1aaf2938b8fb779b83b4e92cf70"
+    },
+    "SOURCES.json": {
+      "size": 3578,
+      "sha256": "3a5d849ce8969d457dc924c36e33b8190550f5701afe151e9fecc3088cf883d2",
+      "blob": "48115b533c504fb3c1decda5aaa37e068c82ea15"
+    },
+    "adapter.py": {
+      "size": 13111,
+      "sha256": "08211e3901c226dc3c1fec2fb50c6fc1ddc2e77e14ba24104a873c0011d4f743",
+      "blob": "3a08ff8a4dcad204002a024cb8568cf6b035267b"
+    },
+    "export_graph.py": {
+      "size": 1038,
+      "sha256": "d665e69cf4a864cd3d9f88671ea7800aece45b9eb4fd48f62949b96b8a7d7fc7",
+      "blob": "c0caeeb9ae2ed0b10c922739a4eb533117bea852"
+    },
+    "package_run.py": {
+      "size": 1963,
+      "sha256": "3c0b899023cf41b8d07006b4ddeab84a6295bef515d3a270401987daba22664c",
+      "blob": "cc218c229e310bfcb463e6115a0cef0dbd3f36ae"
+    },
+    "report_tools.py": {
+      "size": 3625,
+      "sha256": "4535a7e12448f429e8865da03b10c9582a189fe60ebfd9dc65c7106057c52a4d",
+      "blob": "a06473fd038d19f1aa89372c5c7259e5d479d7ed"
+    }
+  }
+}

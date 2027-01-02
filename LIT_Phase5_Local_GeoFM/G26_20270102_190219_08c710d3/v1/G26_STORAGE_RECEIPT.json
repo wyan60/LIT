@@ -1,0 +1,43 @@
+{
+  "run_id": "G26_20270102_190219_08c710d3",
+  "viewer": "NOT_APPLICABLE",
+  "report_browser": "NOT_VERIFIED",
+  "drive": [
+    {
+      "name": "G26_REPORT_JA.pdf",
+      "id": "1Bpltc7NCfzSDmpnLO0bqDKX9yib9GnYt",
+      "url": "https://drive.google.com/file/d/1Bpltc7NCfzSDmpnLO0bqDKX9yib9GnYt/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "ac69f07107c61c1bd25781bfb82b86fb4299888697a2f6f18697a7bdaf7e98ae",
+      "size": 174429,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "G26_REPORT_JA.html",
+      "id": "1-fzjKe67yTZ29n00ZatKyz_Rv9FG5xR0",
+      "url": "https://drive.google.com/file/d/1-fzjKe67yTZ29n00ZatKyz_Rv9FG5xR0/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "e788d83f54d9035a5ad24cb7d33d5e5f4e04b1e152b5358ec4566289ce4c026b",
+      "size": 57401,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "name": "LIT-P5-G26-001_v1.0_20270102_PUBLIC.zip",
+      "id": "1d73RxvL5aaU2NGEahGYxAnJg3ZOJFgkL",
+      "url": "https://drive.google.com/file/d/1d73RxvL5aaU2NGEahGYxAnJg3ZOJFgkL/view?usp=drivesdk",
+      "ok": true,
+      "sha256": "3d8ed7655a855be01b65814160644db486fd50bf298cf014f6fd3864591a1f51",
+      "size": 287507,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "local_zip_crc": "PASS",
+  "pdf_visual": "PASS",
+  "html_embedded_bytes": "PASS"
+}

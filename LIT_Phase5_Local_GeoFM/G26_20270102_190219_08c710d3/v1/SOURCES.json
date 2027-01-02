@@ -1,0 +1,74 @@
+[
+  {
+    "id": "LIT-KC-RO-001-D02-02A",
+    "record": "RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+    "git_blob": "8558f75fa3be20d825b780b2827db5cd758a9066",
+    "epoch": "旧谷戸の調査時点未確定 / 2026-12-30公表版",
+    "support": "C11/C12地形、旧調査ラベル、150/500m文脈",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "LIT-KC-LI-001-F35",
+    "record": "RO_F35_PUBLIC_INDEX.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+    "git_blob": "ddecbf7c749c6637629ade558d89b56383a5d56f",
+    "epoch": "複数年代、日付未確定",
+    "support": "選定済み航空写真窓、境界位置精度未検証",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+    "record": "KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+    "git_blob": "47a016eb283aeaf8d9c5725895e8c71c71e4226f",
+    "epoch": "設計 2026-12-26",
+    "support": "変数・原単位の依存に関する方法論",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "LIT-KC-RO-001-E01-E03",
+    "record": "RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+    "git_blob": "750b67169ec0de3c213f48d4a552334ef6209e82",
+    "epoch": "旧調査年代不明、2000年表との関連",
+    "support": "旧調査8ポリゴン、内外枠・位置誤差未確定",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "LIT-VALID-G2-04-001",
+    "record": "G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+    "git_blob": "810e343c0a3b31c5479453a67392744156502712",
+    "epoch": "2015 H27 / 2017 S2 NDVI、2026年報告",
+    "support": "AE15の既存モデル出力とS2比較",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+    "record": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+    "git_blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8",
+    "epoch": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+    "support": "C11/C12の派生入力とG7契約",
+    "access": "PUBLIC_SAFE_INDEX"
+  },
+  {
+    "id": "G23_20270102_173745_9b443951",
+    "record": "G23_RUN_MANIFEST.json",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G23_20270102_173745_9b443951/v1/G23_RUN_MANIFEST.json",
+    "git_blob": "c2c65b056a5b4cd2fa97ae60eea1e7c7b0b93b17",
+    "epoch": "2027-01-02 実行日（観測日ではない）",
+    "support": "5局所窓352中心",
+    "access": "PUBLIC_SAFE_MANIFEST"
+  },
+  {
+    "id": "G24_20270102_173745_9b443951",
+    "record": "G24_RUN_MANIFEST.json",
+    "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G24_20270102_173745_9b443951/v1/G24_RUN_MANIFEST.json",
+    "git_blob": "f5002e11754c1ac15b8cf88549c1cb965694eb11",
+    "epoch": "2027-01-02 実行日（観測日ではない）",
+    "support": "G23内部診断と適格な独立景観境界0件",
+    "access": "PUBLIC_SAFE_MANIFEST"
+  }
+]

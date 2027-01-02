@@ -1,0 +1,734 @@
+{
+  "schema_version": "1.0",
+  "run_id": "G26_20270102_190219_08c710d3",
+  "source_run_id": "G23_20270102_173745_9b443951",
+  "science": {
+    "partition": "PROVISIONAL",
+    "landscape_accuracy": "NOT_TESTED",
+    "formal_adoption": "HOLD",
+    "independent_reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "graph_direction": "POSTHOC_READ_ONLY"
+  },
+  "sources": [
+    {
+      "id": "LIT-KC-RO-001-D02-02A",
+      "record": "RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+      "git_blob": "8558f75fa3be20d825b780b2827db5cd758a9066",
+      "epoch": "旧谷戸の調査時点未確定 / 2026-12-30公表版",
+      "support": "C11/C12地形、旧調査ラベル、150/500m文脈",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "LIT-KC-LI-001-F35",
+      "record": "RO_F35_PUBLIC_INDEX.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+      "git_blob": "ddecbf7c749c6637629ade558d89b56383a5d56f",
+      "epoch": "複数年代、日付未確定",
+      "support": "選定済み航空写真窓、境界位置精度未検証",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "record": "KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "git_blob": "47a016eb283aeaf8d9c5725895e8c71c71e4226f",
+      "epoch": "設計 2026-12-26",
+      "support": "変数・原単位の依存に関する方法論",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "LIT-KC-RO-001-E01-E03",
+      "record": "RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+      "git_blob": "750b67169ec0de3c213f48d4a552334ef6209e82",
+      "epoch": "旧調査年代不明、2000年表との関連",
+      "support": "旧調査8ポリゴン、内外枠・位置誤差未確定",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "LIT-VALID-G2-04-001",
+      "record": "G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+      "git_blob": "810e343c0a3b31c5479453a67392744156502712",
+      "epoch": "2015 H27 / 2017 S2 NDVI、2026年報告",
+      "support": "AE15の既存モデル出力とS2比較",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "record": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "git_blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8",
+      "epoch": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "support": "C11/C12の派生入力とG7契約",
+      "access": "PUBLIC_SAFE_INDEX"
+    },
+    {
+      "id": "G23_20270102_173745_9b443951",
+      "record": "G23_RUN_MANIFEST.json",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G23_20270102_173745_9b443951/v1/G23_RUN_MANIFEST.json",
+      "git_blob": "c2c65b056a5b4cd2fa97ae60eea1e7c7b0b93b17",
+      "epoch": "2027-01-02 実行日（観測日ではない）",
+      "support": "5局所窓352中心",
+      "access": "PUBLIC_SAFE_MANIFEST"
+    },
+    {
+      "id": "G24_20270102_173745_9b443951",
+      "record": "G24_RUN_MANIFEST.json",
+      "uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G24_20270102_173745_9b443951/v1/G24_RUN_MANIFEST.json",
+      "git_blob": "f5002e11754c1ac15b8cf88549c1cb965694eb11",
+      "epoch": "2027-01-02 実行日（観測日ではない）",
+      "support": "G23内部診断と適格な独立景観境界0件",
+      "access": "PUBLIC_SAFE_MANIFEST"
+    }
+  ],
+  "windows": [
+    {
+      "id": "Q1_UNION",
+      "n_centers": 96,
+      "same_edge_fraction": 0.8023255813953488,
+      "omitted_ari_min": 0.7331655962391578,
+      "omitted_ari_max": 1.0,
+      "schematic": [
+        [
+          0,
+          0,
+          0,
+          0.4375
+        ],
+        [
+          0,
+          1,
+          1,
+          0.625
+        ],
+        [
+          0,
+          2,
+          0,
+          0.6875
+        ],
+        [
+          1,
+          0,
+          0,
+          0.875
+        ],
+        [
+          1,
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          2,
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Q3_B1",
+      "n_centers": 64,
+      "same_edge_fraction": 0.7857142857142857,
+      "omitted_ari_min": 0.4178212620657955,
+      "omitted_ari_max": 1.0,
+      "schematic": [
+        [
+          0,
+          0,
+          1,
+          0.5625
+        ],
+        [
+          0,
+          1,
+          0,
+          0.5
+        ],
+        [
+          1,
+          0,
+          0,
+          0.9375
+        ],
+        [
+          1,
+          1,
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Q3_B2",
+      "n_centers": 64,
+      "same_edge_fraction": 0.9196428571428571,
+      "omitted_ari_min": -0.1611457619182984,
+      "omitted_ari_max": 1.0,
+      "schematic": [
+        [
+          0,
+          0,
+          0,
+          0.5625
+        ],
+        [
+          0,
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          0,
+          0,
+          1.0
+        ],
+        [
+          1,
+          1,
+          0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "id": "Q3_B3",
+      "n_centers": 64,
+      "same_edge_fraction": 0.8125,
+      "omitted_ari_min": 0.31959286669940895,
+      "omitted_ari_max": 1.0,
+      "schematic": [
+        [
+          0,
+          0,
+          1,
+          0.5
+        ],
+        [
+          0,
+          1,
+          1,
+          0.6875
+        ],
+        [
+          1,
+          0,
+          0,
+          1.0
+        ],
+        [
+          1,
+          1,
+          0,
+          0.8125
+        ]
+      ]
+    },
+    {
+      "id": "Q3_B4",
+      "n_centers": 64,
+      "same_edge_fraction": 0.7678571428571429,
+      "omitted_ari_min": 0.4326354006067539,
+      "omitted_ari_max": 1.0,
+      "schematic": [
+        [
+          0,
+          0,
+          0,
+          0.5
+        ],
+        [
+          0,
+          1,
+          1,
+          1.0
+        ],
+        [
+          1,
+          0,
+          0,
+          0.375
+        ],
+        [
+          1,
+          1,
+          1,
+          0.5625
+        ]
+      ]
+    }
+  ],
+  "clusters": [
+    {
+      "id": "Q1_UNION:0",
+      "window": "Q1_UNION",
+      "local_id": 0,
+      "n_centers": 70,
+      "fude_supported": 70,
+      "h27_supported": 70,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q1_UNION:1",
+      "window": "Q1_UNION",
+      "local_id": 1,
+      "n_centers": 20,
+      "fude_supported": 20,
+      "h27_supported": 20,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q1_UNION:2",
+      "window": "Q1_UNION",
+      "local_id": 2,
+      "n_centers": 6,
+      "fude_supported": 6,
+      "h27_supported": 6,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B1:0",
+      "window": "Q3_B1",
+      "local_id": 0,
+      "n_centers": 39,
+      "fude_supported": 39,
+      "h27_supported": 8,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B1:1",
+      "window": "Q3_B1",
+      "local_id": 1,
+      "n_centers": 10,
+      "fude_supported": 0,
+      "h27_supported": 0,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B1:2",
+      "window": "Q3_B1",
+      "local_id": 2,
+      "n_centers": 15,
+      "fude_supported": 15,
+      "h27_supported": 1,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B2:0",
+      "window": "Q3_B2",
+      "local_id": 0,
+      "n_centers": 57,
+      "fude_supported": 57,
+      "h27_supported": 0,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B2:1",
+      "window": "Q3_B2",
+      "local_id": 1,
+      "n_centers": 5,
+      "fude_supported": 5,
+      "h27_supported": 5,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B2:2",
+      "window": "Q3_B2",
+      "local_id": 2,
+      "n_centers": 2,
+      "fude_supported": 2,
+      "h27_supported": 2,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B3:0",
+      "window": "Q3_B3",
+      "local_id": 0,
+      "n_centers": 37,
+      "fude_supported": 37,
+      "h27_supported": 0,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B3:1",
+      "window": "Q3_B3",
+      "local_id": 1,
+      "n_centers": 19,
+      "fude_supported": 19,
+      "h27_supported": 19,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B3:2",
+      "window": "Q3_B3",
+      "local_id": 2,
+      "n_centers": 8,
+      "fude_supported": 8,
+      "h27_supported": 8,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B4:0",
+      "window": "Q3_B4",
+      "local_id": 0,
+      "n_centers": 21,
+      "fude_supported": 21,
+      "h27_supported": 21,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B4:1",
+      "window": "Q3_B4",
+      "local_id": 1,
+      "n_centers": 38,
+      "fude_supported": 38,
+      "h27_supported": 38,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    },
+    {
+      "id": "Q3_B4:2",
+      "window": "Q3_B4",
+      "local_id": 2,
+      "n_centers": 5,
+      "fude_supported": 0,
+      "h27_supported": 5,
+      "semantic_label": null,
+      "status": "PROVISIONAL"
+    }
+  ],
+  "relations": [
+    {
+      "local_cluster_id": "Q1_UNION:0",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 70、農地筆 70 / 70 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q1_UNION:1",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 20、農地筆 20 / 20 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q1_UNION:2",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 6、農地筆 6 / 6 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B1:0",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 8、農地筆 39 / 39 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B1:1",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 0、農地筆 0 / 10 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B1:2",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 1、農地筆 15 / 15 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B2:0",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 0、農地筆 57 / 57 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B2:1",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 5、農地筆 5 / 5 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B2:2",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 2、農地筆 2 / 2 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B3:0",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 0、農地筆 37 / 37 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B3:1",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 19、農地筆 19 / 19 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B3:2",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 8、農地筆 8 / 8 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B4:0",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 21、農地筆 21 / 21 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B4:1",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 38、農地筆 38 / 38 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": "Q3_B4:2",
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "LOCAL_10M_AGGREGATE",
+      "time_support": "2015建物 / 2017分光 / 2021農地筆、地形実測時点は未確定",
+      "source_asset_id": "P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_MODEL_INPUT",
+      "relation_basis": "G23集計の有効地物枠は建物 5、農地筆 0 / 5 中心。",
+      "validation_state": "VERIFIED_PROVENANCE_ONLY",
+      "limitations": "枠の0件は土地利用クラスや地物の不存在を意味しない。元分光は2017年、GEOでは近傍S2遮断。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "evidence_scope": "LOCAL_COHORT_PROVENANCE"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "旧谷戸の調査時点未確定 / 2026-12-30公表版",
+      "source_asset_id": "LIT-KC-RO-001-D02-02A",
+      "knowledge_assertion_id": null,
+      "relation_kind": "SHARED_INPUT_CONTEXT",
+      "evidence_independence": "SHARED_C11_C12_LINEAGE",
+      "relation_basis": "Regional Ontologyの地形文脈とG23の入力系譜はC11/C12を共有。",
+      "validation_state": "VERIFIED_DOCUMENT_SCOPE",
+      "limitations": "旧谷戸の単位、境界、個別区分との重なりは未確認。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "複数年代、日付未確定",
+      "source_asset_id": "LIT-KC-LI-001-F35",
+      "knowledge_assertion_id": null,
+      "relation_kind": "EVIDENCE_INSUFFICIENT",
+      "evidence_independence": "NOT_ESTABLISHED",
+      "relation_basis": "LIT-LIの航空写真は選定窓・複数年代の記録。",
+      "validation_state": "NOT_TESTED",
+      "limitations": "G23と同じ位置・時点・支持の境界を確認できない。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "設計 2026-12-26",
+      "source_asset_id": "KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "knowledge_assertion_id": null,
+      "relation_kind": "POSTHOC_INTERPRETATION_CANDIDATE",
+      "evidence_independence": "METHODOLOGY_ONLY",
+      "relation_basis": "LIT-ESの指標には対象・分母・時点・役割の一致が必要。",
+      "validation_state": "INTERPRETATION_ONLY",
+      "limitations": "G23区分から原単位・ES値・条件を推定していない。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "旧調査年代不明、2000年表との関連",
+      "source_asset_id": "LIT-KC-RO-001-E01-E03",
+      "knowledge_assertion_id": null,
+      "relation_kind": "TEMPORAL_MISMATCH",
+      "evidence_independence": "NOT_ESTABLISHED",
+      "relation_basis": "旧調査の枠と2000年表は2015基準の直接観測として使用できない。",
+      "validation_state": "NOT_TESTED",
+      "limitations": "観測日およびH12内外枠は未確定。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "2015 H27 / 2017 S2 NDVI、2026年報告",
+      "source_asset_id": "LIT-VALID-G2-04-001",
+      "knowledge_assertion_id": null,
+      "relation_kind": "POSTHOC_INTERPRETATION_CANDIDATE",
+      "evidence_independence": "NON_INDEPENDENT_MODEL_DERIVATIVE",
+      "relation_basis": "AE15とS2 NDVIの既存関係はモデル診断の文脈。",
+      "validation_state": "INTERPRETATION_ONLY",
+      "limitations": "AE15番号・既存分類をG23の局所IDに結合していない。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    },
+    {
+      "local_cluster_id": null,
+      "source_run_id": "G23_20270102_173745_9b443951",
+      "location_support_type": "DOCUMENTARY_NO_SPATIAL_JOIN",
+      "time_support": "2027-01-02 実行日（観測日ではない）",
+      "source_asset_id": "G24_20270102_173745_9b443951",
+      "knowledge_assertion_id": null,
+      "relation_kind": "EVIDENCE_INSUFFICIENT",
+      "evidence_independence": "NO_ELIGIBLE_INDEPENDENT_REFERENCE",
+      "relation_basis": "G24の選択探索で独立した適格境界は0件。",
+      "validation_state": "NOT_TESTED",
+      "limitations": "個別区分の外部分類精度はNOT_TESTED。",
+      "lineage_uri": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G24_20270102_173745_9b443951/v1/G24_RUN_MANIFEST.json",
+      "evidence_scope": "SNAPSHOT_DOCUMENTARY"
+    }
+  ]
+}
