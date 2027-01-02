@@ -1,0 +1,57 @@
+{
+  "state": "MODEL_INPUT_PASS",
+  "created": "2027-01-02T16:15:51.793+09:00",
+  "seconds": 1.253648,
+  "fold": "Q3",
+  "shape": [
+    4,
+    64,
+    13,
+    36
+  ],
+  "q3_normalizer_sha256": "2ce0f9fd8685630009fc3355c0a7161a5b1fbd1393de43f3b458b1abed60684b",
+  "checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+  "input_sha256": "032bcac5ad6131b5149c2f01a6abfabd88f66659d1855ad9775ee289e3400285",
+  "g16d_code_git_blob": "88d1f9d22036ee27d6356303ada8c09589287137",
+  "selection_sha256": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+  "blocks": [
+    {
+      "block": "B1",
+      "centers": 64,
+      "terrain": 64,
+      "s2_visible": 0,
+      "building": 9,
+      "fude": 54,
+      "text": 0
+    },
+    {
+      "block": "B2",
+      "centers": 64,
+      "terrain": 64,
+      "s2_visible": 0,
+      "building": 7,
+      "fude": 64,
+      "text": 0
+    },
+    {
+      "block": "B3",
+      "centers": 64,
+      "terrain": 64,
+      "s2_visible": 0,
+      "building": 27,
+      "fude": 64,
+      "text": 0
+    },
+    {
+      "block": "B4",
+      "centers": 64,
+      "terrain": 64,
+      "s2_visible": 0,
+      "building": 64,
+      "fude": 59,
+      "text": 0
+    }
+  ],
+  "zero_inference_calls": 0,
+  "active_text_slots": 0
+}

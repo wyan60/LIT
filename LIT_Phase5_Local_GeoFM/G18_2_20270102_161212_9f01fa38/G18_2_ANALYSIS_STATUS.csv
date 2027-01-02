@@ -1,0 +1,10 @@
+metric,status,value
+geo_fude_distance_adjusted_rho,NOT_RUN,
+geo_fude_terrain_matched_rho,NOT_RUN,
+geo_terrain_rho,NOT_RUN,
+geo_building_rho,NOT_RUN,
+geo_spectral_rho,NOT_RUN,
+geo_effective_rank,NOT_RUN,
+geo_pc1_share,NOT_RUN,
+geo_g17_comparison,NOT_RUN,
+knowledge_core_readback,NOT_RUN,

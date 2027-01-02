@@ -1,0 +1,5 @@
+block,center_cells,fude_positive_centers,distinct_fude_descriptors,pairs_with_positive_fude,distance_10,distance_10_20,distance_20_40,distance_40_60,distance_over_60,comparable
+B1,64,54,54,1431,90,154,491,459,237,True
+B2,64,64,64,2016,112,194,644,666,400,True
+B3,64,64,64,2016,112,194,644,666,400,True
+B4,64,59,59,1711,100,171,563,560,317,True

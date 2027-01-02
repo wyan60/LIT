@@ -1,0 +1,7 @@
+block_a,block_b,chebyshev_center_distance_m,terrain_halo_overlap_cells,shared_center_cells
+B1,B2,440,7144,0
+B1,B3,440,7752,0
+B1,B4,430,6006,0
+B2,B3,440,9120,0
+B2,B4,870,3432,0
+B3,B4,870,1980,0

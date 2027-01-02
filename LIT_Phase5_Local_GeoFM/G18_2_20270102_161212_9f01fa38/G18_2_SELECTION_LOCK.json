@@ -1,0 +1,10 @@
+{
+  "run_id": "G18_2_20270102_161212_9f01fa38",
+  "selection_sha256": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+  "protocol_sha256": "3f4089f2d9e417105eca6fa0ad3bde29db2d00656c8d683a0e2d402fc19d90df",
+  "frozen_at": "2027-01-02T16:14:08.654+09:00",
+  "script_sha256": "b1700695835f592fbc5b26ca44301e09cacdf76b3adc498536640fbabfa97931",
+  "tiles": 4,
+  "centers": 256,
+  "state": "FROZEN_BEFORE_OBJECT_QA_AND_LATENT_ACCESS"
+}

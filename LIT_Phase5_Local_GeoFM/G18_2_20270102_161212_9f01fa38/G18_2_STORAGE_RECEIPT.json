@@ -1,0 +1,42 @@
+{
+  "run_id": "G18_2_20270102_161212_9f01fa38",
+  "scope": "PREREGISTRATION_AND_INPUT_QA",
+  "drive": [
+    {
+      "file": "G18_2_REPORT_JA.pdf",
+      "id": "1lOMI_0jS3Fs7gtWy2bZPdFyPVR7mnXkT",
+      "sha256": "7fc0e8acb10f59b2a2302450db398910e8ea2d86e7045698279a4cf0a9116d1a",
+      "size": 219297,
+      "owner_only": true,
+      "byte_readback": "PASS"
+    },
+    {
+      "file": "G18_2_REPORT_JA.html",
+      "id": "1mUSsnK8D_vQI2zO04UjWNkWRUKW-vdNg",
+      "sha256": "ee65508a516f18f3c433f2b828a4598f4ce75dea8e398f5c7d0d24f76f639417",
+      "size": 67194,
+      "owner_only": true,
+      "byte_readback": "PASS"
+    },
+    {
+      "file": "SHA256SUMS",
+      "id": "1Lb7X0AFdAbza5r_77iKERP4s3Vk0jqlt",
+      "sha256": "bad0a039b2d17c87cc9ccf96b75ce3871e31aa9c5fd8a0f2b39272873adce736",
+      "size": 2200,
+      "owner_only": true,
+      "byte_readback": "PASS"
+    },
+    {
+      "file": "G18_2_20270102_161212_9f01fa38_source_safe.zip",
+      "id": "1pZ-suH8OP1y2q_YOsSETPsKvZBCRbYyi",
+      "sha256": "c3e9f53813f53d66b40fca5423cb59e0a009cd893958a9ab230445e36a032b29",
+      "size": 342528,
+      "owner_only": true,
+      "byte_readback": "PASS"
+    }
+  ],
+  "local_zip_crc": "PASS",
+  "html_embedded_image_bytes": "PASS",
+  "html_browser": "NOT_VERIFIED",
+  "native": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION"
+}

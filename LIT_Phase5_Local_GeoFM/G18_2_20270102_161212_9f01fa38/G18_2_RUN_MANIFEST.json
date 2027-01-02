@@ -1,0 +1,120 @@
+{
+  "run_id": "G18_2_20270102_161212_9f01fa38",
+  "fold": "Q3",
+  "arm": "TWO_GROUP_SIMULTANEOUS",
+  "stages": {
+    "G18-2.0": "PASS",
+    "G18-2.A_input": "MODEL_INPUT_PASS",
+    "G18-2.A_MPS": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+    "G18-2.B": "NOT_RUN"
+  },
+  "selected_centers": 256,
+  "selected_blocks": 4,
+  "actual_optimizer_updates": 0,
+  "actual_model_forward_calls": 0,
+  "actual_embeddings_read": 0,
+  "execution": {
+    "design_start": "2027-01-02T16:14:08.563+09:00",
+    "design_end": "2027-01-02T16:14:09.891+09:00",
+    "design_wall_seconds": 1.329235,
+    "input_accepted": "2027-01-02T16:15:51.793+09:00",
+    "input_wall_seconds": 1.253648,
+    "native_environment": "~/miniforge3/envs/lit_p5_mps/bin/python",
+    "sandbox_runtime_probe": {
+      "exit_code": 134,
+      "xbyak_error11": true,
+      "mps_confirmed": false,
+      "checkpoint_loaded": false,
+      "inferences": 0
+    }
+  },
+  "preregistration": {
+    "sha256": "3f4089f2d9e417105eca6fa0ad3bde29db2d00656c8d683a0e2d402fc19d90df",
+    "fixed_at": "2027-01-02T16:12:40.416831+09:00",
+    "stage": "BEFORE_SITE_SELECTION_OR_LATENT_ACCESS"
+  },
+  "execution_lock": {
+    "state": "CODE_INPUT_AND_ANALYSIS_FROZEN_BEFORE_MPS_MODEL_CALL",
+    "fixed_at": "2027-01-02T16:17:21.252947+09:00",
+    "sha256": {
+      "PRE_REGISTRATION.json": "3f4089f2d9e417105eca6fa0ad3bde29db2d00656c8d683a0e2d402fc19d90df",
+      "PRE_REGISTRATION_RECEIPT.json": "b8710522369fd07d0cf210cebd6b7572ba0463fa12742c05ba69f7cd24084d0d",
+      "G18_2_SELECTION_LOCK.json": "0a8fdb9bc129d3a92b649f535d7c0e0f22931e9bb3eb92858a2f23aaa362ded9",
+      "G18_2_INPUT_QA.json": "e19d3386aecc652487553261521568cbb1acfd39ac32807b66b586ee19d31a93",
+      "g18_2_design.py": "b1700695835f592fbc5b26ca44301e09cacdf76b3adc498536640fbabfa97931",
+      "g18_2_model.py": "a00c0c0a49a9f7d68b500569b907d3ebf3d75b5cc5fbfb86e8e0fd22f132fcac",
+      "g18_2_analysis.py": "1e3d5151872454749f8f98e4066a2fcf567972ed184815b7b34ca11c5a40e559",
+      "run_g18_2_native.sh": "5539b119fddd6c9192871fc744cdd56f5cfaab95297eb7294d3c373276d393d2"
+    }
+  },
+  "input_qa": {
+    "state": "MODEL_INPUT_PASS",
+    "created": "2027-01-02T16:15:51.793+09:00",
+    "seconds": 1.253648,
+    "fold": "Q3",
+    "shape": [
+      4,
+      64,
+      13,
+      36
+    ],
+    "q3_normalizer_sha256": "2ce0f9fd8685630009fc3355c0a7161a5b1fbd1393de43f3b458b1abed60684b",
+    "checkpoint_sha256": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40",
+    "input_sha256": "032bcac5ad6131b5149c2f01a6abfabd88f66659d1855ad9775ee289e3400285",
+    "g16d_code_git_blob": "88d1f9d22036ee27d6356303ada8c09589287137",
+    "selection_sha256": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+    "blocks": [
+      {
+        "block": "B1",
+        "centers": 64,
+        "terrain": 64,
+        "s2_visible": 0,
+        "building": 9,
+        "fude": 54,
+        "text": 0
+      },
+      {
+        "block": "B2",
+        "centers": 64,
+        "terrain": 64,
+        "s2_visible": 0,
+        "building": 7,
+        "fude": 64,
+        "text": 0
+      },
+      {
+        "block": "B3",
+        "centers": 64,
+        "terrain": 64,
+        "s2_visible": 0,
+        "building": 27,
+        "fude": 64,
+        "text": 0
+      },
+      {
+        "block": "B4",
+        "centers": 64,
+        "terrain": 64,
+        "s2_visible": 0,
+        "building": 64,
+        "fude": 59,
+        "text": 0
+      }
+    ],
+    "zero_inference_calls": 0,
+    "active_text_slots": 0
+  },
+  "training_membership_qa": {
+    "original_g17_centers": 96,
+    "q3_train_geographic_valid_mask": 96,
+    "q3_prepared_train_anchor_exact_matches": 1,
+    "q3_optimizer_schedule_unique_exact_matches": 1,
+    "q3_optimizer_schedule_matching_visits": 4,
+    "inference_scope": "Exact center matching does not rule out overlapping training input supports."
+  },
+  "scientific_status": "EXPLORATORY_PREREGISTERED_CROSS_FOLD_REPLICATION_PENDING",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "knowledge_core": "NOT_RUN",
+  "archive_readback": "SEPARATE_RECEIPT"
+}
