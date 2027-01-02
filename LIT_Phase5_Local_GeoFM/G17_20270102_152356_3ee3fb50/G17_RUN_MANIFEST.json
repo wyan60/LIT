@@ -1,0 +1,43 @@
+{
+  "run_id": "G17_20270102_152356_3ee3fb50",
+  "start": "2027-01-02T15:26:00.370+09:00",
+  "end": "2027-01-02T15:29:46.142373+09:00",
+  "technical_state": "G17-A_PASS_G17-B_EXPLORATORY_G17-C_DESIGN",
+  "science": "NOT_TESTED",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "new_training_updates": 0,
+  "new_inference_calls": 0,
+  "models_loaded": 0,
+  "full_region_cells_inferred": 0,
+  "input_centers": 96,
+  "saved_arrays_used": 3,
+  "environment": {
+    "numpy": "1.26.0",
+    "matplotlib": "3.8.4",
+    "device": "Mac CPU; archived G16D MPS arrays"
+  },
+  "a_sha": "087109cd5f9ca4649f4610ea0748dd7d4a52a96f092ad508caeb82e63a054519",
+  "b_sha": "d8861b89cb5b6c3b93145f7f9249073013e4524ccf164a5da70c23f5a2face92",
+  "evidence_matrix_sha": "502dfbc12ca51ca06eebe03f75e1881d671ef5e8b19db679c2fa5ee975d06696",
+  "source_receipt_sha": {
+    "policy": "4494884f92288eaf0a598eda4b8c35ba55bfba37",
+    "g12": "31a19724420c5788b74c314ae848ea13bc58afeb",
+    "g13": "9683942d3c996de0e3e80252204de49888b21df3",
+    "g15": "55a7cd894242657f43141a06855b663e12098465",
+    "g15s": "3aee88c16f8e81770bebca0a95eb486437feaefb",
+    "g14": "af08e948030b643fb6acdc070c21dfbbc163fe5c",
+    "d": "119f0aea6fbd86dba3d6b440659dc3401bb5b557",
+    "dc": "747f6889bb1fba433fc566a3fb94b54ad5592e66"
+  },
+  "elapsed_seconds": {
+    "a": 0.05954,
+    "b": 0.029138
+  },
+  "public_points": "4x4 block means only",
+  "private_maps": [
+    "G17_PRIVATE_CELL_PCA_AND_EDGES.png",
+    "G17_PRIVATE_CELL_PCA_AND_EDGES.svg"
+  ],
+  "knowledge_injection": false,
+  "archive_status": "LOCAL_BUILD_THEN_REMOTE_VERIFICATION"
+}

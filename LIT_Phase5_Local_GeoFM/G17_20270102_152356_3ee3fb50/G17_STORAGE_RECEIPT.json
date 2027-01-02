@@ -1,0 +1,75 @@
+{
+  "run_id": "G17_20270102_152356_3ee3fb50",
+  "mode": "PUBLIC_AGGREGATES_ONLY",
+  "status": {
+    "A": "PASS_AND_FROZEN",
+    "B": "EXPLORATORY",
+    "C": "DESIGN_ONLY",
+    "scientific_accuracy": "NOT_TESTED"
+  },
+  "source_reuse": "One G12 Q1 arm and G16D archived inference; coordinates and raw rows retained in Mac restricted",
+  "training_updates": 0,
+  "inferences": 0,
+  "drive_files": [
+    {
+      "n": "G17_EVIDENCE_MATRIX.csv",
+      "id": "169-gPvZ9D_6w2wl9DVjOnqq8heSrYlDW",
+      "url": "https://drive.google.com/file/d/169-gPvZ9D_6w2wl9DVjOnqq8heSrYlDW/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 5735,
+      "sha256": "502dfbc12ca51ca06eebe03f75e1881d671ef5e8b19db679c2fa5ee975d06696",
+      "pass": true
+    },
+    {
+      "n": "G17_REPORT_JA.html",
+      "id": "1IJf6w2ILmHUTub9wGFTzr4LTEzOQFzhf",
+      "url": "https://drive.google.com/file/d/1IJf6w2ILmHUTub9wGFTzr4LTEzOQFzhf/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 233951,
+      "sha256": "1a1e6e5a63914ad8c93eab4bf7f3354535d4fff1d89b6a5e190de19ff14893ed",
+      "pass": true
+    },
+    {
+      "n": "G17_REPORT_JA.pdf",
+      "id": "1jr_aQ4LfnDroiW4sGsvlJFmoT1gwyLMO",
+      "url": "https://drive.google.com/file/d/1jr_aQ4LfnDroiW4sGsvlJFmoT1gwyLMO/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 336421,
+      "sha256": "ce95485c313fd403884c1c693b58ecc469f8842f8f3c3050bb11e02baa5e3ee2",
+      "pass": true
+    },
+    {
+      "n": "G17_RUN_MANIFEST.json",
+      "id": "1nK_kIkr0JPWmnx8VYdXUaP0PDaxG7XB8",
+      "url": "https://drive.google.com/file/d/1nK_kIkr0JPWmnx8VYdXUaP0PDaxG7XB8/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 1608,
+      "sha256": "3b79afdc3c75f2ec1187efd3ef110cc16abd647a6af39528305cfe15bac1bd8a",
+      "pass": true
+    },
+    {
+      "n": "LIT-G17_20270102_152356_3ee3fb50-v0.1.zip.sha256",
+      "id": "19t2Io_WmErUruwZTKYbefpQUWtRjOnvy",
+      "url": "https://drive.google.com/file/d/19t2Io_WmErUruwZTKYbefpQUWtRjOnvy/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 108,
+      "sha256": "2e2f0b57b568bae3dd8b316e3f78f689d1ab99aaf6b27857581e302cd969442d",
+      "pass": true
+    },
+    {
+      "n": "LIT-G17_20270102_152356_3ee3fb50-v0.1.zip",
+      "id": "1pphn62bgTQJHP8XwVE4Sew_V9X41sFDt",
+      "url": "https://drive.google.com/file/d/1pphn62bgTQJHP8XwVE4Sew_V9X41sFDt/view",
+      "parent": "1Nn4xDGB3ehDptgl95l_-dcIaRDC6fuD7",
+      "size": 711600,
+      "sha256": "7709b0c25190022c87f405f81b5367f4b585a48a2d12b019355136e79936d03b",
+      "pass": true
+    }
+  ],
+  "visual_checks": {
+    "pdf_pages": 3,
+    "html_embedded_png_sha_matched": 3,
+    "html_browser_display": "NOT_VERIFIED"
+  },
+  "catalog_path": "LIT_Master_Catalog/G17_20270102_152356_3ee3fb50"
+}

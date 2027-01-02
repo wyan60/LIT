@@ -1,0 +1,32 @@
+{
+  "run_id": "G17_20270102_152356_3ee3fb50",
+  "protocol_sha256": "7ad15a5e5a1008434216420d327fff93eacefcdfc6ca197e656dd1703965680c",
+  "start": "2027-01-02T15:26:00.370+09:00",
+  "end": "2027-01-02T15:26:00.429+09:00",
+  "seconds": 0.05954,
+  "stage": "FROZEN_BEFORE_POSTHOC_KNOWLEDGE",
+  "n": 96,
+  "input_slots": [
+    13,
+    36
+  ],
+  "latents": 3,
+  "g16d_sha": {
+    "MODEL_INPUT_QA.json": "077e11045d86768f1ac2388ebad4b8f16f07958a50e2ad1a5def4fcfae118728",
+    "INFERENCE_RESULT.json": "8c6fac5259242b8b25aae409eff72aa68a919ffd63c01abe8435f809f1fe5afa",
+    "TILE_OVERLAP_QA.csv": "eb793a752365bd7884d02fc5c1fa25aeadbe70d1579cb2caafa17945655e7d5b",
+    "PRIVATE_INPUT_TILES.npz": "ad31ec65d01d25dd68a8651f702de9fc4c1df2ca8251c33b0841845c013d93c3",
+    "PRIVATE_TILE_EMBEDDINGS.npz": "637b772e1a3e60c6b6d4fbc6e51d7e6722e546b326b6be0c97867578652a319c"
+  },
+  "source_checkpoint_loaded": false,
+  "unique_cells_validated": true,
+  "exact_a_b_subset_of_union": true,
+  "full_grid_inference": 0,
+  "measured_sha256": {
+    "G17A_COARSE_BLOCKS.csv": "5a07688129a526438a7b4724af737b4f94ebc5ac7917aa34ce6044a572e8c056",
+    "G17A_CONDITIONS.csv": "3a59d2aefe962c19b6d0f859668727dec5f665519ff8516010750483295ce5ba",
+    "G17A_CROSS_CONTEXT.csv": "fc5aa7c180eca8aa50ceeafa229ca470f3179e66ab9fa96fdc0d9fbb774ad8d8",
+    "G17A_DISTANCE_BANDS.csv": "fb6d0583474a2aeaca64ea484ace51723c2013233ed8741d5d0a9c5d6b4d95f1",
+    "G17A_PCA_SPECTRUM.csv": "f57b563f93685693f99bd10afce2affb418d482e73eabe872dc5111b396eb93a"
+  }
+}

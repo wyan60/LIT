@@ -1,0 +1,50 @@
+{
+  "g2_policy": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_INDICATOR_SPECIFIC_TARGET_VARIABLE_POLICY_20261226.md",
+    "git_blob": "91e3ec050d67aa0a406a53c2585f0fe3556b5f90"
+  },
+  "g2_design": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/KNOWLEDGE_MODEL_DEPENDENCY_DESIGN.md",
+    "git_blob": "47a016eb283aeaf8d9c5725895e8c71c71e4226f"
+  },
+  "g2_closeout": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-VALID/G2-04/G2-04_CLOSEOUT_DECISION_v1.0_20261226.md",
+    "git_blob": "810e343c0a3b31c5479453a67392744156502712"
+  },
+  "kc_yato": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-02A_YATO_TERRAIN_CONTEXT_PUBLIC_INDEX.md",
+    "git_blob": "8558f75fa3be20d825b780b2827db5cd758a9066"
+  },
+  "li_historical": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F36_PUBLIC_INDEX.md",
+    "git_blob": "ba25825a2b795dd8390aefa9b6769248a727f5fb"
+  },
+  "li_slope": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F34_PUBLIC_INDEX.md",
+    "git_blob": "d7b52132ce6b76a0c2d0cb2da482f7c92251a1ea"
+  },
+  "li_photos": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+    "git_blob": "ddecbf7c749c6637629ade558d89b56383a5d56f"
+  },
+  "c11c12": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+    "git_blob": "8598a2bf0e050bba58115ed11a916a39bd96e0c8"
+  },
+  "g13": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G13_20270102_121353_65eabc20/G13_REPORT_JA.md",
+    "git_blob": "d3c5f74da669846ccafc792d2521cd35c4b72673"
+  },
+  "g15": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G15_SCIENTIFIC_ACCEPTANCE_AND_G16_RECOMMENDATION_20270102.md",
+    "git_blob": "3aee88c16f8e81770bebca0a95eb486437feaefb"
+  },
+  "g14": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G14_20270102_123742_a69254b4/G14_RUN_MANIFEST.json",
+    "git_blob": "af08e948030b643fb6acdc070c21dfbbc163fe5c"
+  },
+  "g12": {
+    "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G12_NATIVE_Q1_Q3_REPLICATION_SCIENCE_ACCEPTANCE_20270102.md",
+    "git_blob": "31a19724420c5788b74c314ae848ea13bc58afeb"
+  }
+}

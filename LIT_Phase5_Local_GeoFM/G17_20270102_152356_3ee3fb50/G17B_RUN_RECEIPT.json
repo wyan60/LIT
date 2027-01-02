@@ -1,0 +1,7 @@
+{
+  "status": "EXPLORATORY_NOT_TESTED",
+  "g17a_lock_sha": "087109cd5f9ca4649f4610ea0748dd7d4a52a96f092ad508caeb82e63a054519",
+  "seconds": 0.029138,
+  "knowledge_injection": false,
+  "train_or_infer_calls": 0
+}

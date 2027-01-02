@@ -1,0 +1,13 @@
+{
+  "embedded_png_sha256": {
+    "G17_PCA_BLOCKS.png": "5a0e22d090be1f93eff1228d6fb484d24f069f65d3b7c4c99f27865d53b67588",
+    "G17_LOCAL_DISTANCE.png": "22e53854fcfef9900f7b43971d9626fc038a0275f10e7c81763fb5a49d95abfc",
+    "G17_POSTHOC_ASSOCIATION.png": "a36c7ac0fb15fe801532a8a7d308629c51b0cca381dd5f09f0a888b05a788915"
+  },
+  "g17a_lock_verified_after_b": true,
+  "private_map_location": "Mac restricted, not archived in public ZIP",
+  "count_unique_centers": 96,
+  "html_browser_display": "NOT_VERIFIED",
+  "pdf_pages": 3,
+  "new_training_or_inference_calls": 0
+}

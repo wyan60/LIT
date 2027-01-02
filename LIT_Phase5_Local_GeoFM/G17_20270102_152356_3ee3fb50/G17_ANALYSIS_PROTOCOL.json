@@ -1,0 +1,57 @@
+{
+  "run_id": "G17_20270102_152356_3ee3fb50",
+  "upstream": {
+    "g16c": "G16C_20270102_143329_cd6c9900",
+    "g16d_archive": "G16D_ARCHIVE_20270102_145911_8c6fac52",
+    "g12": "G12_20270102_113825_748f0c01",
+    "g13": "G13_20270102_121353_65eabc20",
+    "g15": "G15_20270102_131539_a7292554",
+    "g14": "G14_20270102_123742_a69254b4",
+    "g17_runbook_blob": "46406ea6b6ab2ed16ce19f47ca8e21836fb4b41a",
+    "reference_git_blobs": {
+      "policy": "4494884f92288eaf0a598eda4b8c35ba55bfba37",
+      "g12": "31a19724420c5788b74c314ae848ea13bc58afeb",
+      "g13": "9683942d3c996de0e3e80252204de49888b21df3",
+      "g15": "55a7cd894242657f43141a06855b663e12098465",
+      "g15s": "3aee88c16f8e81770bebca0a95eb486437feaefb",
+      "g14": "af08e948030b643fb6acdc070c21dfbbc163fe5c",
+      "d": "119f0aea6fbd86dba3d6b440659dc3401bb5b557",
+      "dc": "747f6889bb1fba433fc566a3fb94b54ad5592e66"
+    }
+  },
+  "scope": {
+    "fold": "Q1",
+    "arm": "TWO_GROUP_SIMULTANEOUS",
+    "n": 96,
+    "width": 64,
+    "contexts": [
+      "VISIBLE_NEIGHBOR",
+      "TARGET_HIDDEN_GEO_CONTEXT",
+      "NO_CONTEXT_BLIND_CONTROL"
+    ],
+    "model_loaded": false,
+    "new_training": 0,
+    "new_inference": 0,
+    "no_label_inputs": true
+  },
+  "a": {
+    "order": "Derive sorted unique row/col centers from pinned tile receipt and prove A/B arrays align to union slices before measuring. Knowledge-blind until G17A byte lock.",
+    "effective_rank": "exp Shannon entropy of PCA variance shares; total centered variance at or below 1e-14 is degenerate",
+    "projection": "Centered within-window PCA; maximum absolute loading sign positive; subspace cosine minimum and PC1 absolute alignment under six 4x4 block deletions",
+    "distance": "Euclidean and centered cosine; 10m exactly as direct edges, remaining <=20m, (20,40], (40,60], >60. Scale by global RMS for within-condition comparisons.",
+    "spatial": "Moran I PC1 on 10m rook graph; empirical null 999 random site permutations, seed 171702. Descriptive reference only, no external inference.",
+    "neighbors": "4 nearest latent neighbors on full and PCA3; exact 10m hit rate vs 999 spatial permutations, plus 4NN Jaccard; stable index tie-break.",
+    "gradient": "Per-node mean incident normalized 10m edge distance and seam vs other horizontal edges. Seam means A/B membership transitions (col-offset3 to4, 7 to8), a technical cut, not a landscape boundary.",
+    "public_maps": "Six disjoint 4x4 cell means as local schematic with no original coordinates, cell IDs or per-cell scores. Exact point maps stay private."
+  },
+  "b": {
+    "inputs": "Use already recorded union x/masks only: 13 terrain center fields, 4x10 visible S2 neighborhood inputs, H27 and Fude geometry descriptor means over positive slots plus count. Standardize columns within the 96 points for diagnostic distances, not model inputs.",
+    "metrics": "Spearman of pair distances, and Spearman rank residual correlation after centering global ranks within the five prespecified geographic bins. Max 1 standardized factor association per field group; no independence assumption for shared anchors.",
+    "posthoc": "Match Knowledge Core by evidence identity, method, time and spatial support after A lock; no label join without required evidence; no scoring existing AE or ES classes."
+  },
+  "hard_limits": {
+    "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "science": "EXPLORATORY / NOT_TESTED",
+    "tile_scope": "intentionally selected 8x12 union of two 8x8 patches with 32 overlap; not population sample or transfer validation"
+  }
+}
