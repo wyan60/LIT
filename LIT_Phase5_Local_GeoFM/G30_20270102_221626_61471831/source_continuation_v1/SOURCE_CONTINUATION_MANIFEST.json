@@ -1,0 +1,26 @@
+{
+  "version": "v1-source-continuation",
+  "run_id": "G30_20270102_221626_61471831",
+  "roi": 167245,
+  "inferred": 39270,
+  "remaining": 127975,
+  "native_inferred_added": 0,
+  "eligible_added": 0,
+  "new_optimizer_updates": 0,
+  "pca": "G30_FINAL_REUSE",
+  "mission": "MISSION_OPEN",
+  "heldout_safe": 6360,
+  "landscape_accuracy": "NOT_TESTED",
+  "scientific_adoption": "HOLD",
+  "browser": "GUI_NOT_VERIFIED",
+  "native_source": "NOT_RUN_NO_ADMITTED_ADDITIONS",
+  "final_g30_report_sha256": "0af7338b1d3489f73847bec09881f0eec5b730edb8622b3110e55de4037129ef",
+  "final_g30_manifest_sha256": "cf4ae1c7967ccbcc60ed98883a3b80acfe2e0d6e29d8ce6c44a7ffdd82a304ca",
+  "private_merged_reference_sha256": "2ab8af2377d5d6a6b5663f4b28b9314f188cf99b80f883fcf55c31c4a237a55f",
+  "closed_evidence_sha256": {
+    "DEM_ALTERNATE_SUPPORT.npz": "f0196ffeaf821535c3dfcaf66592d8a7bfe985bfb3af32fe49a04490df367b76",
+    "OBJECT_NEW_LINK_CASES.csv": "58ccf1ed43adb0587fc55d1b812dd4003f26d4a70bd213ed9af94ae48c64dba1",
+    "OBJECT_PROVENANCE_CASES.json": "c835f8f3ef5c5067e3bea110a7e980da97604b35dcceff676497ef36f6c7a704",
+    "OBJECT_SUPPORT_AUDIT.npz": "b6a2b17997286e72c4ba8fc1ed4b7b928feffb3920e25ae789264bdddee7aece"
+  }
+}

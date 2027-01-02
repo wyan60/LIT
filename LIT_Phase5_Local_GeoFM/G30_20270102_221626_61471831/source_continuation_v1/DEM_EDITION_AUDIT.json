@@ -1,0 +1,18 @@
+{
+  "mission": "MISSION_OPEN",
+  "state": "HOLD_NONMATCHING_DEM_EDITION",
+  "source_archive_sha256": "96c64e725ed458ddfdf7b782de6d16cf982fa09fb0076b063424de931fa9bf4b",
+  "selected_gml_members": 49,
+  "member_filename_dates": {
+    "20231113": 48,
+    "20161001": 1
+  },
+  "overlap": 1506576,
+  "exactly_equal": 1,
+  "rmse_m": 0.14171474968717143,
+  "max_abs_m": 6.63041877746582,
+  "median_m": 0.0204010009765625,
+  "potential_missing_cells_covered": 29088,
+  "admitted_source_pixels": 0,
+  "reason": "Candidate edition does not establish a compatible vertical datum and does not meet original overlap parity. Preserve C11 DEM, T1b and T4b."
+}

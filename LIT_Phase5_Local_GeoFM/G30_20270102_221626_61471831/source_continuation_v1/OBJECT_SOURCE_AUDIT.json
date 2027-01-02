@@ -1,0 +1,195 @@
+{
+  "mission": "MISSION_OPEN",
+  "n": 8813,
+  "scope": "Natural-ready, object-unresolved centers only",
+  "admitted_positive_counts": {
+    "h27": 5558,
+    "fude2021": 2366
+  },
+  "raw_sources": [
+    {
+      "source": "h27",
+      "city_code": "205",
+      "n_raw_in_diagnostic_extent": 11846,
+      "source_crs": "EPSG:2451",
+      "overlap_ids": 0,
+      "fully_matched": 0,
+      "saved_in_scope": 11944,
+      "saved_geometry_matched_within_2cm": 11832,
+      "reference_missing_ids": 0,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": null,
+      "hausdorff_p99_m": null
+    },
+    {
+      "source": "h27",
+      "city_code": "207",
+      "n_raw_in_diagnostic_extent": 1055,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 0,
+      "fully_matched": 0,
+      "saved_in_scope": 1068,
+      "saved_geometry_matched_within_2cm": 1055,
+      "reference_missing_ids": 1068,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": null,
+      "hausdorff_p99_m": null
+    },
+    {
+      "source": "h27",
+      "city_code": "321",
+      "n_raw_in_diagnostic_extent": 1452,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 0,
+      "fully_matched": 0,
+      "saved_in_scope": 1489,
+      "saved_geometry_matched_within_2cm": 1450,
+      "reference_missing_ids": 1489,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": null,
+      "hausdorff_p99_m": null
+    },
+    {
+      "source": "fude2021",
+      "city_code": "205",
+      "n_raw_in_diagnostic_extent": 4373,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 4373,
+      "fully_matched": 4352,
+      "saved_in_scope": 4386,
+      "saved_geometry_matched_within_2cm": 4352,
+      "reference_missing_ids": 0,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": 51.09169977932141,
+      "hausdorff_p99_m": 2.850801854883922e-09
+    },
+    {
+      "source": "fude2021",
+      "city_code": "207",
+      "n_raw_in_diagnostic_extent": 877,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 877,
+      "fully_matched": 877,
+      "saved_in_scope": 880,
+      "saved_geometry_matched_within_2cm": 877,
+      "reference_missing_ids": 0,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": 3.636930918277546e-09,
+      "hausdorff_p99_m": 2.880991609364175e-09
+    },
+    {
+      "source": "fude2021",
+      "city_code": "215",
+      "n_raw_in_diagnostic_extent": 63,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 63,
+      "fully_matched": 60,
+      "saved_in_scope": 72,
+      "saved_geometry_matched_within_2cm": 60,
+      "reference_missing_ids": 0,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": 21.059007245913957,
+      "hausdorff_p99_m": 17.635111245068316
+    },
+    {
+      "source": "fude2021",
+      "city_code": "321",
+      "n_raw_in_diagnostic_extent": 444,
+      "source_crs": "EPSG:6677",
+      "overlap_ids": 444,
+      "fully_matched": 437,
+      "saved_in_scope": 450,
+      "saved_geometry_matched_within_2cm": 437,
+      "reference_missing_ids": 0,
+      "raw_missing_ids": 0,
+      "hausdorff_max_m": 122.62525843970255,
+      "hausdorff_p99_m": 4.479959069405136
+    }
+  ],
+  "source_sidecar_sha256": {
+    "h27_205": {
+      ".shp": "7de288c132f5cfe8cf3876005e21c68f4dfb108802010516e4dbcc560f6aa6f1",
+      ".shx": "381759979110339c9103c83fde148fa91f30785613edf52989f0802b78928fca",
+      ".dbf": "926440367133ddce88438e71ef1f1aaee9c4ee3984df51d9a5327ba4ea451ddb",
+      ".prj": "126a4d2b50ad1e365f7144eb1feb91f831c5e79fb2516d750cdd99dd43fc62fc"
+    },
+    "h27_207": {
+      ".shp": "230b4ecc64ee38727b40667607247c075f67b5bb262f3aa9780dace1d789d72a",
+      ".shx": "f027a0b226e98b0e480f8fbf28571f39181f704a9f666d6ae397f8bfaf45595d",
+      ".dbf": "6de68415548d2d2015da761744e92b2219eb309d8710d32ffa83882939c80499",
+      ".prj": "51b0fe4d0069671945c177c1435a339a09aab9bf714aef1ba86850ebd3e6b07f"
+    },
+    "h27_321": {
+      ".shp": "ca1ba1bef06c1bfebe6783071248a65cf64bef2d577346c71319b84aa96e60fe",
+      ".shx": "6aeac43f668dab98e6eeef1c427b7913ee42df7b6f412407f21d310f70a63f1d",
+      ".dbf": "4752ddb1c48b740cf216a6ae848fb95b1199b61f45f26aafd9af31d07a0bda56",
+      ".prj": "51b0fe4d0069671945c177c1435a339a09aab9bf714aef1ba86850ebd3e6b07f"
+    },
+    "fude2021_205": {
+      ".shp": "95e1fce414fa48a75fe9003326b4b8a83e81a0d60d4b96fd8ef0d907ebd5f55a",
+      ".shx": "ef80140ffebc720829aef046db0c164c397edac01e23af8e4f3eb8756d1980bc",
+      ".dbf": "55c45a555f5f5e2325bae7fab8e6aad96d3e94e2c2aa4d173e9e03d60f49926b",
+      ".prj": "df8698e49de93fcd4d0a5f8a16bdb1923b4e03a89fa32e7906c0029ecb660e89"
+    },
+    "fude2021_207": {
+      ".shp": "66acf1686aaa4bdf5f7fb32de9b0d97abe5f5643b9b504e4e3bb8467b6a060f6",
+      ".shx": "8891ad1df09142628bd20fb521eabad820f930077c1fcdd541f9d477b77131b2",
+      ".dbf": "a46bf4882407642ad0fa7e6ec5fb2d44cd666777157d5ccad12ad84821b1a19e",
+      ".prj": "df8698e49de93fcd4d0a5f8a16bdb1923b4e03a89fa32e7906c0029ecb660e89"
+    },
+    "fude2021_215": {
+      ".shp": "8eb04bcd6f7cf77e3a8da7f261c9de51d996438dc27c3d927f22c5005970b0db",
+      ".shx": "0e221f7fea3de8b67c14a3d89c3a4f700c2ba93a12d7c219bd44c2da16377de4",
+      ".dbf": "d914ced475269d13e1d4ab9ffc8606e97c07bf28288434d5fee69cb679845249",
+      ".prj": "df8698e49de93fcd4d0a5f8a16bdb1923b4e03a89fa32e7906c0029ecb660e89"
+    },
+    "fude2021_321": {
+      ".shp": "e9abf10a39cba591d67cd8d2419c551ef2fb731b433bb778df6941ea8ca682dc",
+      ".shx": "c5be6efe3b2aebc3c98b87bb0917801dadf7310353ab8f89eba38e26774625e6",
+      ".dbf": "1d4cb14b71d51fac9d5069b6cbf1f4da79e5164cb680496dd3ab369c3a2f6da3",
+      ".prj": "df8698e49de93fcd4d0a5f8a16bdb1923b4e03a89fa32e7906c0029ecb660e89"
+    },
+    "land2015_205": {
+      ".shp": "3d9876a52c1ca57cebf94a2db8b1372a7262bb5420d97e81878071b612fc6841",
+      ".shx": "d41cb41e1d7fcf778935f33c8bb94ef3c7b3c336be9eeca22eb16489f4fe993c",
+      ".dbf": "0b6b2b0826486431b43d1128e5b7a5fbf1a4a088204d3218c0fdbc927a007f3d",
+      ".prj": "126a4d2b50ad1e365f7144eb1feb91f831c5e79fb2516d750cdd99dd43fc62fc"
+    },
+    "land2015_207": {
+      ".shp": "caa71cf8effda4580bdde945b9d523325461c2b80fc2035734245c3cdfd36570",
+      ".shx": "b0d73b7b5df724ac300b605052b3eb775c262e6ce9c668f46c8571a9096ab64c",
+      ".dbf": "873829eb712e0b5f3dd9b56ea06f5b3bc75fcdc0b4f225ef1bfd90c2999dfc04",
+      ".prj": "51b0fe4d0069671945c177c1435a339a09aab9bf714aef1ba86850ebd3e6b07f"
+    },
+    "land2015_321": {
+      ".shp": "b424eb1f6a51b96a04fa842c964b1b94665107add3984fe11f1ae4a251115b4f",
+      ".shx": "328ede998ccf7f27ecf3f9445f61cb8933f08c112aee97ca81b619650ea00bd6",
+      ".dbf": "7b9f9fc986dd7fcea04a04203b888e57e384becc24864116ef81ba56435cceb4",
+      ".prj": "51b0fe4d0069671945c177c1435a339a09aab9bf714aef1ba86850ebd3e6b07f"
+    }
+  },
+  "results": {
+    "h27": {
+      "missing_admitted_slot": 3255,
+      "raw_positive": 5567,
+      "g7_link_present_but_no_admitted_slot": 0,
+      "raw_positive_without_g7_link": 12,
+      "raw_positive_without_admitted_slot": 12,
+      "missing_slot_without_raw_positive": 3243,
+      "h27_no_raw_link_within_companion_domain": 3013,
+      "h27_no_raw_link_outside_companion_domain": 233
+    },
+    "fude2021": {
+      "missing_admitted_slot": 6447,
+      "raw_positive": 2373,
+      "g7_link_present_but_no_admitted_slot": 0,
+      "raw_positive_without_g7_link": 8,
+      "raw_positive_without_admitted_slot": 8,
+      "missing_slot_without_raw_positive": 6439
+    }
+  },
+  "independent_domain": "H27 companion mapped land-use polygon union is survey-domain evidence, not building enumeration completeness. Fude release domain is municipal file scope, not field-by-field observation.",
+  "unknown_not_true_absence": true,
+  "new_input_eligible": 0,
+  "inference_calls": 0
+}

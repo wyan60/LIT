@@ -1,0 +1,41 @@
+{
+  "state": "HOLD_SOURCE_GEOMETRY_PARITY",
+  "distance_threshold_m": 30,
+  "results": {
+    "h27": {
+      "distance_m": {
+        "min": 29.88440152321636,
+        "max": 29.999190722807448
+      },
+      "nearest_g7_distance_m": {
+        "min": 30.008996256166636,
+        "max": 30.1318936556878
+      },
+      "maximum_fraction_overlapping_old_shape": {
+        "min": 0.9584058937216678,
+        "max": 0.9973537969665948
+      },
+      "centers": 8,
+      "exact_shape_pairs": 0
+    },
+    "fude2021": {
+      "distance_m": {
+        "min": 29.82972785795627,
+        "max": 29.997536616359167
+      },
+      "nearest_g7_distance_m": {
+        "min": 30.023030211610855,
+        "max": 30.236241472804398
+      },
+      "maximum_fraction_overlapping_old_shape": {
+        "min": 0.9804727581161821,
+        "max": 0.9959972671190711
+      },
+      "centers": 8,
+      "exact_shape_pairs": 0
+    }
+  },
+  "close_reason": "Every near-threshold original polygon overlaps an existing G7 polygon and none matches the already-frozen geometry within 2 cm. Replacing geometry or altering support would change the G7-based admission result.",
+  "eligible_added": 0,
+  "object_slot_semantics_changed": false
+}

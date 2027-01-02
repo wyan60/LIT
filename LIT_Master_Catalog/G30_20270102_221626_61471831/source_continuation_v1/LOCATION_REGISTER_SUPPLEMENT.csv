@@ -1,0 +1,4 @@
+asset_id,location_type,locator,role,verification
+LIT-P5-G30-001,GitHub,https://github.com/wyan60/LIT/tree/archive-G30-source-continuation-20270102-221626-61471831/LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/source_continuation_v1,source-safe diagnostics and existing final viewer,SHA256SUMS
+LIT-P5-G30-001,Google Drive,https://drive.google.com/file/d/1RaV8o7uRfm3ijukF5bUxMksJhzOqqeTm/view?usp=drivesdk,source-safe ZIP,Byte readback SHA PASS
+LIT-P5-G30-001,Mac,G30_20270102_221626_61471831/continuation_sources_v1/restricted,closed geometry and DEM checks,Mac-only source evidence

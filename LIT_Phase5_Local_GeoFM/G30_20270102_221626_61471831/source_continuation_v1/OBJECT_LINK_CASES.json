@@ -1,0 +1,16 @@
+{
+  "mission": "MISSION_OPEN",
+  "results": {
+    "h27": {
+      "raw_only": 12,
+      "whole_geometry_supported": 12,
+      "both_positive_with_unchanged_support": 8
+    },
+    "fude2021": {
+      "raw_only": 8,
+      "whole_geometry_supported": 8,
+      "both_positive_with_unchanged_support": 8
+    }
+  },
+  "receipt": "Whole-geometry Q1 or descriptive ROI gates measured prior to any object source admission."
+}

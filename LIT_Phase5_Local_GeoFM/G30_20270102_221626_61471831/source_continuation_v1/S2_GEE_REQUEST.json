@@ -1,0 +1,10 @@
+{
+  "mission": "MISSION_OPEN",
+  "state": "NOT_ACCESSIBLE",
+  "asset": "projects/japan-landscape/assets/C11_Spectral2017_Final10m",
+  "stage": "EE_INITIALIZE",
+  "exception_type": "TransportError",
+  "dns_failure": true,
+  "new_s2_pixels": 0,
+  "new_centers": 0
+}

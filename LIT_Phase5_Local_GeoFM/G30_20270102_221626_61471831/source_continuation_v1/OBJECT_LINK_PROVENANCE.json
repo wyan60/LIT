@@ -1,0 +1,30 @@
+{
+  "results": {
+    "h27": {
+      "affected_centers": 8,
+      "raw_features": 8,
+      "exact_shape_pairs": 0,
+      "same_id_existing_pairs": 0,
+      "overlapping_shape_pairs": 8,
+      "max_d_m": 29.999190722807448,
+      "nearest_archived_g7_min_m": 30.008996256166636,
+      "city_codes": [
+        "205",
+        "321"
+      ]
+    },
+    "fude2021": {
+      "affected_centers": 8,
+      "raw_features": 7,
+      "exact_shape_pairs": 0,
+      "same_id_existing_pairs": 8,
+      "overlapping_shape_pairs": 8,
+      "max_d_m": 29.997536616359167,
+      "nearest_archived_g7_min_m": 30.023030211610855,
+      "city_codes": [
+        "205"
+      ]
+    }
+  },
+  "values_private": true
+}

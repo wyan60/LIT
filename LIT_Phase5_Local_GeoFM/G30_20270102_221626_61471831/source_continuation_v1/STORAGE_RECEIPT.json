@@ -1,0 +1,45 @@
+{
+  "scope": "Post-final source acceptance diagnostics",
+  "mission": "MISSION_OPEN",
+  "run_id": "G30_20270102_221626_61471831",
+  "inferred": 39270,
+  "remaining": 127975,
+  "added": 0,
+  "drive": [
+    {
+      "name": "REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/1TTH_ydDUM_3Vit5AN5rfFdSpOWVSARL0/view?usp=drivesdk",
+      "size": 254191,
+      "sha256": "0472cb7283a3eb085f7e87504f0c27728288b105cff85db1b872ad1644e11837",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/1O2YISYFdGXroCHVnmGXc0Jn-rUkNQXCg/view?usp=drivesdk",
+      "size": 138430,
+      "sha256": "f5a3662750a36f3ccd90c02797f5312e58f30d9d43372955bb2865df158f91c6",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_VIEWER_PUBLIC.html",
+      "url": "https://drive.google.com/file/d/1fPEWrav_mQJdR9K8vXCphU_DWPrYQODi/view?usp=drivesdk",
+      "size": 3675,
+      "sha256": "c302f8369667e4b103f8959d38febfb3367b2adaf847c9873f66434ab22ec7e0",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "LIT-P5-G30-001_SOURCE_CONTINUATION_v1_PUBLIC.zip",
+      "url": "https://drive.google.com/file/d/1RaV8o7uRfm3ijukF5bUxMksJhzOqqeTm/view?usp=drivesdk",
+      "size": 489278,
+      "sha256": "4223c3d16a3231340c9f971bf139b4a5f0cbbcbbefd8396425ec44b011366de5",
+      "byte_readback": "PASS"
+    }
+  ],
+  "github": {
+    "branch": "archive-G30-source-continuation-20270102-221626-61471831",
+    "path": "LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/source_continuation_v1"
+  },
+  "zip_sha256": "4223c3d16a3231340c9f971bf139b4a5f0cbbcbbefd8396425ec44b011366de5",
+  "local_zip_crc": "PASS",
+  "browser": "GUI_NOT_VERIFIED"
+}
