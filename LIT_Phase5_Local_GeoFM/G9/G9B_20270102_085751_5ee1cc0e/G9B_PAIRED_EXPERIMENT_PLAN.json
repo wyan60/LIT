@@ -1,0 +1,56 @@
+{
+  "status": "GATE_D_HOLD",
+  "updates_performed": 0,
+  "stage": "design_only",
+  "arms": [
+    {
+      "id": "REF_T0",
+      "status": "REUSE_ARCHIVED_ONLY",
+      "definition": "既報Physical13-only。17モデル2720更新の先行結果を参照。基準条件の違いは注記し、今回の2方式との差分へ直接算入しない。"
+    },
+    {
+      "id": "STAGED",
+      "status": "HOLD",
+      "definition": "自然→自然＋複合→自然＋複合＋文字。三等分の更新計画を事前固定する案。"
+    },
+    {
+      "id": "SIMULTANEOUS",
+      "status": "HOLD",
+      "definition": "全承認群を初回から同時入力。段階方式と同じfold・seed・標本列・バッチ・固定形状・更新予算。"
+    }
+  ],
+  "core_fields": {
+    "natural_features": 23,
+    "physical": 13,
+    "sentinel_2": 10,
+    "lst_optional_separate": 2,
+    "building_variant": "one global chosen variant per paired pilot",
+    "parcel": "shape only",
+    "text": "support-aware approved subset only"
+  },
+  "comparison": {
+    "folds": {
+      "Q0": "96d096eda8003b4ff5dba0728411e102717189b75b7db0da861c1d17d1671845",
+      "Q1": "09fadca8f36dca9a004e7dab4ed518fa3d3ab2982b15cd02c5f424404f3565fb",
+      "Q2": "75e17a18d47eef056799cb1f4bacf4a96733ee177ad25c01c7fb591ebdfe4e71",
+      "Q3": "7515760d6c0dad5f0f48ee99f4112a7eb10bc8ad127befae167b681dbef1920f"
+    },
+    "purge_cells": 32,
+    "seed_proposed": 42,
+    "budget_proposed": 60,
+    "effective_support_rule": "Whole union of native footprint, smoothing/interpolation contributors, object context, text document/event group and model receptive field. Exclude ambiguous or cross-partition supports. Enlarge guard if needed and register derived split before optimizer.",
+    "parity": "Hash source/split/normalizer/init/sample-order and target masks; identical paired evaluation eligibility; preallocate modality slots with equal sequence/batch lengths, mask inactive slots; same optimizer/warmup/budget; log true elapsed time, effective tokens and max memory separately. No wall-time parity claim.",
+    "no_go": "No minimum sample/count threshold chosen by agent. If leakage, missing approvals, missing text in sufficient blocks or unsupported temporal scope appear, stop before training."
+  },
+  "preserves": "Never treat DEM file date, PLATEAU product year or assigned survey date as observation. Distinguish observation, edit, product and publication timestamps.",
+  "prohibited": [
+    "AlphaEarth",
+    "Global GeoFM",
+    "H27 land-use classes",
+    "KC/Regional Ontology",
+    "2020 population",
+    "AE-selected samples",
+    "S2 PC1–3",
+    "duplicate Morphology24 input"
+  ]
+}

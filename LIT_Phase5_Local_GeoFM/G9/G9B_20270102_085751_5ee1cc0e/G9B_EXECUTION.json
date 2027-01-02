@@ -1,0 +1,26 @@
+{
+  "run_id": "G9B_20270102_085751_5ee1cc0e",
+  "start_jst": "2027-01-02T09:00:37.765+09:00",
+  "computation_end_jst": "2027-01-02T09:00:37.768+09:00",
+  "total_seconds": 0.00316,
+  "python": "3.11.6",
+  "runner_pid": 36076,
+  "prepared_source_count": 9,
+  "scientific_approvals": 0,
+  "rights_confirmed": 0,
+  "executed_contract_tests": 33,
+  "expected_rejections": 23,
+  "all_pass": true,
+  "original_datasets_opened": 0,
+  "new_model_runs": 0,
+  "real_optimizer_steps": 0,
+  "synthetic_optimizer_steps": 0,
+  "command_template": "python3 -B g9b_prepare.py RUN_DIR NORMAL_MAC_G9A_RECEIPT_DIR",
+  "outcomes": {
+    "G9-A": "MPS_64D_SYNTHETIC_SMOKE_PASS_INHERITED",
+    "G9-B": "DECISION_PACK_AND_CONTRACT_QA_PASS",
+    "future_real_training": "GATE_D_HOLD",
+    "checkpoint_destination": "HOLD",
+    "research_public_release": "HOLD"
+  }
+}

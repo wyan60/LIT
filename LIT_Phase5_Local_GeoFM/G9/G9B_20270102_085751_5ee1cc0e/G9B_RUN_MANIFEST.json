@@ -1,0 +1,117 @@
+{
+  "run_id": "G9B_20270102_085751_5ee1cc0e",
+  "generated_jst": "2027-01-02T09:01:59+09:00",
+  "execution": {
+    "run_id": "G9B_20270102_085751_5ee1cc0e",
+    "start_jst": "2027-01-02T09:00:37.765+09:00",
+    "computation_end_jst": "2027-01-02T09:00:37.768+09:00",
+    "total_seconds": 0.00316,
+    "python": "3.11.6",
+    "runner_pid": 36076,
+    "prepared_source_count": 9,
+    "scientific_approvals": 0,
+    "rights_confirmed": 0,
+    "executed_contract_tests": 33,
+    "expected_rejections": 23,
+    "all_pass": true,
+    "original_datasets_opened": 0,
+    "new_model_runs": 0,
+    "real_optimizer_steps": 0,
+    "synthetic_optimizer_steps": 0,
+    "command_template": "python3 -B g9b_prepare.py RUN_DIR NORMAL_MAC_G9A_RECEIPT_DIR",
+    "outcomes": {
+      "G9-A": "MPS_64D_SYNTHETIC_SMOKE_PASS_INHERITED",
+      "G9-B": "DECISION_PACK_AND_CONTRACT_QA_PASS",
+      "future_real_training": "GATE_D_HOLD",
+      "checkpoint_destination": "HOLD",
+      "research_public_release": "HOLD"
+    }
+  },
+  "inherited_mps_json_sha256": "4106f253436a43f573178fd4efaaa3d59a821dced9991979af101a5eac302627",
+  "mps_script_git_blob": "c23fddf6ba6dd00da5bc82c710fefceaa3be1a8c",
+  "evidence_index_sha256": "c37c47c79f5ca957a3f22dcdd1a40d7adf7a8923b1e093b52aae79ef17691afe",
+  "packaging_command": "python3 -B g9b_report.py RUN_DIR",
+  "source_safe_members": {
+    "G9A_INHERITED_MPS_RECEIPT.json": {
+      "bytes": 1142,
+      "sha256": "9adfc2100193484becc04937121c14788b209f2920aa6ae88da2b2efd0014711"
+    },
+    "G9A_MPS_RESULT.png": {
+      "bytes": 35714,
+      "sha256": "efe2df2ae0139387891a168ce33fb93d9f6b92642722ade78319c83479e06c00"
+    },
+    "G9A_MPS_RESULT.svg": {
+      "bytes": 36765,
+      "sha256": "89bec0f73b4456351b8c5d65d8a97c22b1c2765b02b03583a2c91a1fc6df677d"
+    },
+    "G9B_ADMISSION_STATUS.png": {
+      "bytes": 25221,
+      "sha256": "7702b19dd2f0c7ff3889d143c343b72ddbfc834d630d3b607c8d0b7313decea7"
+    },
+    "G9B_ADMISSION_STATUS.svg": {
+      "bytes": 33778,
+      "sha256": "fa70bc8b240bd03d9e3e991dba8dd7cbb86826d31de3427d17575cd2d78d4a4d"
+    },
+    "G9B_CONTRACT_QA.csv": {
+      "bytes": 2081,
+      "sha256": "c0c64bc63a27eaa65d22d15bec1f0765b50c59a6950fbb8c7944c38ad5549538"
+    },
+    "G9B_DIRECTOR_DECISION_FORM.json": {
+      "bytes": 5510,
+      "sha256": "492f8006c0b909d8fa04db7483163e59c2d8d3280a0be893c7ea6e28b5ec7b6a"
+    },
+    "G9B_EVALUATION_PROTOCOL.json": {
+      "bytes": 1880,
+      "sha256": "1132c4e597868bbe2876e6855912a16b06251c99b4f0f8fec7199c40ba909bc4"
+    },
+    "G9B_EVIDENCE_INDEX.json": {
+      "bytes": 6673,
+      "sha256": "c37c47c79f5ca957a3f22dcdd1a40d7adf7a8923b1e093b52aae79ef17691afe"
+    },
+    "G9B_EXECUTION.json": {
+      "bytes": 841,
+      "sha256": "bbd0d4d99664ab5c0f7d803ecdd56a1f798c12c9ad13622009a847a7ea81cf10"
+    },
+    "G9B_INPUT_CONTRACT.json": {
+      "bytes": 1412,
+      "sha256": "89ad013842d3bd31bcb7fb9c026b68cfb37124deea49b959e44ad2727a1fe251"
+    },
+    "G9B_PAIRED_EXPERIMENT_PLAN.json": {
+      "bytes": 2679,
+      "sha256": "84bc19b093190ba32b7ca0491f08f8f22566f4fcd0c1761f02b1ee8b3776a435"
+    },
+    "G9B_QA_STATUS.png": {
+      "bytes": 25830,
+      "sha256": "d18b76e26ef6981b5763487783d2affc4a65adb14dbdc2d117e5634a0c6c3159"
+    },
+    "G9B_QA_STATUS.svg": {
+      "bytes": 30439,
+      "sha256": "1f1a3cd5a3b9cd52df6636d63d28a1aebad27b9e51338408b1ba55b8c5e3c826"
+    },
+    "G9B_REPORT_JA.html": {
+      "bytes": 122962,
+      "sha256": "5f7e74b37fa719244684db58ddb9e7ef1d4b1d5d2ce30ea1eb08514a4092a3f0"
+    },
+    "G9B_REPORT_JA.md": {
+      "bytes": 5804,
+      "sha256": "42c6eb8d04ddae202e2b852e1525e31b60a7952bec30867f1ad11538d4472d8c"
+    },
+    "G9B_REPORT_JA.pdf": {
+      "bytes": 282667,
+      "sha256": "7c819ff08ea3aecc240c88f1347ea130578a0052a14d9c23a6107ecc9574010f"
+    },
+    "G9B_SOURCE_DECISION_MATRIX.csv": {
+      "bytes": 12160,
+      "sha256": "304c23e8fa0de442224716f00881b922f7944046e1d3d2dda14359fad38c0e7f"
+    },
+    "g9b_prepare.py": {
+      "bytes": 22413,
+      "sha256": "c462c69d44efb798e89de9558f65478470069123fefd21f45cdaf0298ea1298a"
+    },
+    "g9b_report.py": {
+      "bytes": 11791,
+      "sha256": "02cf51d8ddf3f18d92abab56db2bea59c6e417043368e6c020d54a3e1f74012c"
+    }
+  },
+  "html_matched_embedded_pngs": 3
+}

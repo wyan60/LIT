@@ -1,0 +1,32 @@
+{
+  "observed": {
+    "run": "G9_SYNTHETIC_MPS_TRANSFORMER_SMOKE",
+    "utc": "2027-01-01T23:55:43.839933+00:00",
+    "status": "MPS_64D_SYNTHETIC_SMOKE_PASS",
+    "device": "mps",
+    "torch": "2.16.0",
+    "python": "3.11.11",
+    "machine": "arm64",
+    "steps": 3,
+    "dim": 64,
+    "layers": 2,
+    "heads": 4,
+    "batch": 8,
+    "sequence_tokens": 12,
+    "synthetic_optimizer_updates": 3,
+    "real_data_optimizer_updates": 0,
+    "losses": [
+      1.3154194355010986,
+      1.0958759784698486,
+      1.0651787519454956
+    ],
+    "elapsed_seconds": 0.815606,
+    "limitations": "Synthetic runtime test only. No G7 data or scientific model validation. G8-B source admission HOLD."
+  },
+  "json_sha256": "4106f253436a43f573178fd4efaaa3d59a821dced9991979af101a5eac302627",
+  "downloaded_script_matches_pinned_github": true,
+  "script_sha256": "7cbd7d735fe7ca02aef388ac09a32fc05a4f7e49201b937156d5031338f2afb9",
+  "script_git_blob": "c23fddf6ba6dd00da5bc82c710fefceaa3be1a8c",
+  "catalog_audit": "LIT-P5-G9-MPS-SMOKE-001",
+  "scope": "User normal Mac Terminal, inherited evidence readback. G9-B did not execute MPS or test capacity."
+}

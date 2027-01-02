@@ -1,0 +1,27 @@
+{
+  "status": "GATE_D_HOLD",
+  "primary_target": "Masked, source-approved natural observables. Score each native-support unit once or use explicit inverse multiplicity weights; report 10m and 20m by support. If admitted, LST evaluated separately at 100m.",
+  "protocols": [
+    {
+      "id": "V",
+      "label": "保留地域内の可視窓復元",
+      "available": "Only authorized local visible observations; withhold all target/support siblings and interpolation ancestors",
+      "baseline": "Matched visible-neighbor mean by field and native support",
+      "metrics": "Paired per-field MSE/MAE in native units and train-scaled metrics, paired coverage and missingness."
+    },
+    {
+      "id": "B",
+      "label": "空間盲検地域への転移",
+      "available": "No held-out natural target values, regional text carrying targets, or derived targets. Preregister allowlisted independent predictors used equally per arm.",
+      "baseline": "Training-fold field mean. Optional train-only spatial interpolator registered separately on the same inputs.",
+      "metrics": "Held-out block MSE/MAE and coverage per modality/scale. Use no holdout labels or stats for fitted steps."
+    }
+  ],
+  "decisions": [
+    "Predeclare practically meaningful improvement, bands/weights, seed handling and minimum eligible supports.",
+    "Report each fold and worst fold with paired effect sizes. Four geographic folds are not enough to claim broad significance from pixel-level tests.",
+    "If robust uncertainty is justified, resample geography blocks rather than pixels; otherwise report descriptive variation.",
+    "If neither wins over both relevant baselines, report negative result; do not infer a more meaningful embedding from loss alone."
+  ],
+  "history": "G7 synthetic: both modes lost to no-learning in both regimes. Reuse only. No new evaluation metrics measured."
+}

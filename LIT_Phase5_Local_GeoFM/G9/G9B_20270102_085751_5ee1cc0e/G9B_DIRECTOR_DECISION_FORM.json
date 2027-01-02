@@ -1,0 +1,159 @@
+{
+  "status": "GATE_D_HOLD",
+  "sources": [
+    {
+      "id": "N-01",
+      "required_evidence": "ENV版のバンド順・元窓対応表、DEM版と観測時点の記録、保管派生物に適用される利用条件。原TIFFの第13バンド確認記録は再利用。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "N-02",
+      "required_evidence": "C11の保存版・由来とCopernicus/Cloud Score+条件の対応、帰属と加工表記、年差と欠損の扱い。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "N-03",
+      "required_evidence": "USGS元データと保存派生物の対応、用途・加工帰属・尺度・時点、感度分析の承認。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "O-01",
+      "required_evidence": "選択版の原資料許諾と加工物の対応。PLATEAUの場合は藤沢部分・LOD0と元測量年の扱い。13,313組は暫定照合。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "O-02",
+      "required_evidence": "保管した2021版の取得元と利用規約・加工帰属の対応、後年情報の利用範囲。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "T-01",
+      "required_evidence": "原資料利用権、個人情報・匿名化、目的別対象列と処理環境の承認。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "T-02",
+      "required_evidence": "用途別利用権、個人情報・重複を扱う規則、列・件数差と時点の確定記録。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "T-03",
+      "required_evidence": "原資料権利、分母・系列・時空間支持の出典、学習に許す項目と用途。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    },
+    {
+      "id": "T-04",
+      "required_evidence": "原文権利の範囲、公開日・イベント時点の根拠、採用主張・経路/地域支持・文書束ねの承認。",
+      "decision_options": [
+        "APPROVE_DOCUMENTED_SCOPE",
+        "EXCLUDE_FROM_THIS_PLAN",
+        "HOLD"
+      ],
+      "decision": null,
+      "edition_or_asset_sha": null,
+      "allowed_fields_and_roles": null,
+      "rights_record": null,
+      "scientific_decision_record": null
+    }
+  ],
+  "cross_cutting": [
+    {
+      "id": "D-TIME",
+      "decision": "複合時点の表現を承認するか。2015as-ofが必須なら後年入力を外して別計画とする。",
+      "record": null
+    },
+    {
+      "id": "D-TEXT",
+      "decision": "原文・閉域処理・許容エンコーダ・固定版・外部通信の可否・テキストを持つ有効fold数を承認。",
+      "record": null
+    },
+    {
+      "id": "D-FOLD",
+      "decision": "支持漏洩がない範囲、対象集団、評価指標・実用最小改善幅・停止規則を固定。",
+      "record": null
+    },
+    {
+      "id": "D-STORE",
+      "decision": "モデル・ログ・重みの閉域保存先、アクセス、保存期間、削除・再開手順を承認。",
+      "record": null
+    },
+    {
+      "id": "D-RELEASE",
+      "decision": "公開を検討する場合は原資料・派生データ・モデルの公開範囲をそれぞれ別承認。",
+      "record": null
+    }
+  ],
+  "precondition": "Full paired trial stays on HOLD pending written rights + scientific approval for each active source and the shared prerequisites. Any scope revision is documented before trial."
+}
