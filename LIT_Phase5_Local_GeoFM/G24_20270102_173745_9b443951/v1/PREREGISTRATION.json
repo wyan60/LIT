@@ -1,0 +1,6 @@
+{
+  "search_scope": "G14 lineage, Master Catalog REFERENCE register, historical GIS and imagery indices, focused owner Drive searches; nonexhaustive",
+  "eligibility": "Independent observed relevant landscape boundary, dated 2015-support, CRS and adequate location accuracy, rights and holdout overlap verified, shared input/AE/KC sources excluded",
+  "fallback": "INDEPENDENT_REFERENCE_UNAVAILABLE and landscape accuracy NOT_TESTED; separate descriptive internal structure and synthesis",
+  "adoption": "HOLD"
+}

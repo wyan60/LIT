@@ -1,0 +1,75 @@
+{
+  "keyword_metadata": [
+    {
+      "query": "景観境界",
+      "state": "READ",
+      "candidates_on_reviewed_page": 25,
+      "more_pages": true
+    },
+    {
+      "query": "独立景観",
+      "state": "READ",
+      "candidates_on_reviewed_page": 25,
+      "more_pages": true
+    },
+    {
+      "query": "谷戸 境界",
+      "state": "READ",
+      "candidates_on_reviewed_page": 25,
+      "more_pages": true
+    },
+    {
+      "query": "景観区分",
+      "state": "READ",
+      "candidates_on_reviewed_page": 25,
+      "more_pages": true
+    }
+  ],
+  "filename_metadata": [
+    {
+      "filter": "name contains '景観境界'",
+      "count": 0,
+      "access": "READ",
+      "more_pages": false
+    },
+    {
+      "filter": "name contains '谷戸境界'",
+      "count": 0,
+      "access": "READ",
+      "more_pages": false
+    },
+    {
+      "filter": "name contains 'YatoBoundary'",
+      "count": 1,
+      "access": "READ",
+      "more_pages": false
+    },
+    {
+      "filter": "(name contains 'landscape_boundary' or name contains 'LandscapeBoundary')",
+      "count": 1,
+      "access": "READ",
+      "more_pages": false
+    }
+  ],
+  "catalog_reference_register_blob": "daf6d7b19405dd4baf4f1b6bf6e46295ae74c1a1",
+  "legacy_gis_index_blob": "750b67169ec0de3c213f48d4a552334ef6209e82",
+  "historical_imagery_index_blob": "ddecbf7c749c6637629ade558d89b56383a5d56f",
+  "issue85_policy_blob": "56ad7069bc4054a6d660a9fe8d3cdad864be9a9f",
+  "targeted_readback": [
+    {
+      "source": "Conceptual system boundaries report",
+      "evidence": "READ_TEXT",
+      "outcome": "Conceptual framework; no admissible observed landscape boundary"
+    },
+    {
+      "source": "C12 EV1a-5d YatoBoundary results",
+      "evidence": "READ_TEXT",
+      "outcome": "From shared DEM/AE support, exploratory thresholds, no independent boundary accuracy"
+    },
+    {
+      "source": "Legacy landscape ecology results spreadsheet",
+      "evidence": "FILE_READABLE_AS_BINARY_TEXT_NOT_VERIFIED",
+      "outcome": "No verified geometry, target geography, CRS, epoch or accuracy. Excluded pending actual spatial source."
+    }
+  ]
+}

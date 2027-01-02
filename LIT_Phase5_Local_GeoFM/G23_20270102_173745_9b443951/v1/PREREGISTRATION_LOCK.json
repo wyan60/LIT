@@ -1,0 +1,21 @@
+{
+  "fixed_at": "2027-01-02T17:40:08.971075+09:00",
+  "protocol_sha256": "7a99d2ef67c5f1dab0576f3562458dc792e64855dca16cc4b2e821ecda1fd739",
+  "code_sha256": "e8b5a277916ac9f4049aff36b529c717ce355daab8115fde6ccdc38845588914",
+  "g19_loader_sha256": "781ed050bbbdc07f84ab3a031e23ff8bcc9161404843e7d7f00e31eeb06c46c8",
+  "pinned_dense_source_sha256": {
+    "LIT_Phase5_G16_Runs/G16C_20270102_143329_cd6c9900/restricted/G16D_derived_product_tile_v01/PRIVATE_INPUT_TILES.npz": "ad31ec65d01d25dd68a8651f702de9fc4c1df2ca8251c33b0841845c013d93c3",
+    "LIT_Phase5_G16_Runs/G16C_20270102_143329_cd6c9900/restricted/G16D_derived_product_tile_v01/PRIVATE_TILE_EMBEDDINGS.npz": "637b772e1a3e60c6b6d4fbc6e51d7e6722e546b326b6be0c97867578652a319c",
+    "LIT_Phase5_G16_Runs/G16C_20270102_143329_cd6c9900/restricted/G16D_derived_product_tile_v01/MODEL_INPUT_QA.json": "077e11045d86768f1ac2388ebad4b8f16f07958a50e2ad1a5def4fcfae118728",
+    "LIT_Phase5_G16_Runs/G16C_20270102_143329_cd6c9900/restricted/TILE_SELECTION.json": "48d3405a36dd1301bdfea9cb475b7f3637d878ce3a01e2c80dc2d621fb832e85",
+    "LIT_Phase5_G17_Runs/G17_20270102_152356_3ee3fb50/safe/G17_ANALYSIS_PROTOCOL.json": "7ad15a5e5a1008434216420d327fff93eacefcdfc6ca197e656dd1703965680c",
+    "LIT_Phase5_G18_Runs/G18_2_20270102_161212_9f01fa38/restricted/G18_2_PRIVATE_GEO_INPUT.npz": "032bcac5ad6131b5149c2f01a6abfabd88f66659d1855ad9775ee289e3400285",
+    "LIT_Phase5_G18_Runs/G18_2_20270102_161212_9f01fa38/restricted/native_q3/GEO_PRIVATE_EMBEDDINGS.npz": "42471dca7922acd2bdac6ae5d2473e65f8ce3c362be3bc2f73747bff11f86b4d",
+    "LIT_Phase5_G18_Runs/G18_2_20270102_161212_9f01fa38/restricted/TILE_SELECTION.json": "3df78707515571eda63bf4fa49a295fd9cf08392f25778217c16a41458b36ac9",
+    "LIT_Phase5_G18_Runs/G18_2_20270102_161212_9f01fa38/restricted/native_q3/NATIVE_INFERENCE_RESULT.json": "86b70e07c06031413e028a448ce044fde8487cc9c111ca5af832d383918aeb49",
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q1/native_v1/TWO_GROUP_SIMULTANEOUS.pt": "01fe78afa04c5efa5d049b651c1e40bae307e62fba085079c8e7499f12afee35",
+    "LIT_Phase5_G12_Runs/G12_20270102_113825_748f0c01/restricted/Q3/native_v1/TWO_GROUP_SIMULTANEOUS.pt": "8fefd91c31fc809bc5895769923db3a5079d974f2df13321c9d906dab0382e40"
+  },
+  "g15_feasibility_sha256": "3e31b96d0ed7d6ee0033ad9bfcf7ef8806d8466759bcaeac3f3aeb99f32278d1",
+  "locked_before_dense_array_open": true
+}

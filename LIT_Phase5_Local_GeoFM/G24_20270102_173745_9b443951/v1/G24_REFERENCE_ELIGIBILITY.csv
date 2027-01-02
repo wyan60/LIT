@@ -1,0 +1,17 @@
+candidate,verification,source,temporal,geometry,accuracy,independence,eligible,notes
+C11_AE15,G14_LINEAGE_REUSE,C11_note / AE景観区分,AE観測2017・C11記事2026,AE由来の10 m分類格子/区分,10 mは格子間隔,NOT_INDEPENDENT,NO,比較用の別モデル出力
+C12_EV1a_5d,G14_LINEAGE_REUSE,C12 EV1a-5d,H27=2015・AE/S2=2017・報告版v1.0,DEM/TPI/傾斜の探索格子,谷幅実測と独立位置精度なし,NOT_INDEPENDENT,NO,地形感度の先行記録
+H27_LU,G14_LINEAGE_REUSE,LIT-DATA-H27-001 / -003,観測2015・C11統合は既存版,行政土地利用GISと10 m参照格子,境界絶対精度未確定。10 mは派生格子,PARTIALLY_INDEPENDENT,NO,土地利用の感度候補
+LU_1954_CLIP,G14_LINEAGE_REUSE,LIT-KC-LI-001-F36-D01,1954年版。再利用パッケージ2026,"CRS記述あり。旧Tokyo平面直角IX相当。1,324有効ポリゴン",原図縮尺・位置誤差未検収。凡例照合は位置精度の検証と別,UNVERIFIED,NO,年代を明示する歴史比較
+LU_2000_CLIP,G14_LINEAGE_REUSE,LIT-KC-LI-001-F36-D01,2000年版。再利用パッケージ2026,"EPSG:30169。6,334有効ポリゴン",原図縮尺・位置誤差未検収。H12区分の意味保留,UNVERIFIED,NO,年代を明示する歴史比較
+LU_2000_FULL,G14_LINEAGE_REUSE,LIT-KC-LI-001-F36B-D01〜D03,2000年版。CRS突合2026,"2版。提供版43,539形状にPRJ、DBFなし。別版52,053形状に属性",EPSG:2451の根拠あり。版差・細分類・絶対精度は未解決,UNVERIFIED,NO,歴史比較候補
+LEGACY_YATO_EIGHT,G14_LINEAGE_REUSE,LIT-KC-RO-001-E01-E03-D01,旧調査資料。2000年表と関連、2006年研究系。線の観測・作成日は未確定,原図・原GISの回収記録あり。既存EPSG:32654変換版で8有効ポリゴン,原図尺度と線の絶対位置誤差未確定。H12内外枠GISは未同定,UNVERIFIED,NO,最優先の既存候補。元の凡例・調査枠注記を照合
+HISTORICAL_FIG_LABELS,G14_LINEAGE_REUSE,LIT-KC-RO-001-D02-01,2006年論文図・2026年登録,図ラベル点8件。H27市町境界で位置合わせした既存版,保留点の残差10.0 mは市町境界との登録残差,UNVERIFIED,NO,位置参照。輪郭の位置精度に転用不可
+AERIAL_SURVEY,G14_LINEAGE_REUSE,LIT-KC-LI-001-F35,複数年代・2019年度等。詳細日付未確定,航空写真の既存切出しと現地文脈候補,景観境界の判読法・精度未確認,UNVERIFIED,NO,写真・現地の補助証拠
+MUNICIPAL_PLAN,G14_LINEAGE_REUSE,既存の自治体基本構想PDF,構想資料。実測観測年未確認,PDFの土地利用構想。対象の独立GIS未確認,GIS縮尺・精度未確認,UNVERIFIED,NO,計画の文脈
+CORE_SUPPORT,G14_LINEAGE_REUSE,LIT-P5-COREMASK01-001,Phase5登録版2027-01-01,元谷戸候補とC11グリッドからの派生支持,旧境界の位置誤差を検証した資料ではない,NOT_INDEPENDENT,NO,計算の支持範囲注記
+CONCEPT_BOUNDARY,NOT_APPLICABLE,Conceptual report,Research publication 2026,No observed landscape geometry,NOT_APPLICABLE,NOT_APPLICABLE,NO,Conceptual system boundaries
+C12_DRIVE_MATCH,READ_TEXT,C12 EV1a-5d,H27 2015 / AE S2 2017,Threshold-based DEM-derived partitions,No independent boundary accuracy,NOT_INDEPENDENT,NO,Same G14 shared lineage
+LEGACY_RESULT_TABLE,NOT_VERIFIED,Drive legacy results workbook,Unknown,No verified geometry or target region,Unknown,UNVERIFIED,NO,File present; no admissible GIS proof
+FOREIGN_STUDY,OUTSIDE_SCOPE,Filename metadata,2025 publication,Ethiopia/South Sudan,Outside target region,NOT_APPLICABLE,NO,Spatially irrelevant
+CENSUS2015_A08,METADATA_ONLY,Master Catalog REFERENCE,2015,Census reporting areas,No observed landscape boundary,TARGET_MISMATCH,NO,"Administrative support, not a landscape reference"

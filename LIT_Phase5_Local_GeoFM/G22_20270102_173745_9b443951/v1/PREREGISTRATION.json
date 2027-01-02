@@ -1,0 +1,11 @@
+{
+  "order": [
+    "Natural",
+    "Geometry",
+    "Regional text"
+  ],
+  "comparison": "Frozen G13/G12 GEO natural/simultaneous/staged and inference removals, all folds and raw/scaled exceptions",
+  "text": "Metadata only; no 10m assignment or 2006 as 2015; original rights, time/place support, heldout eligibility and matched split required",
+  "training": 0,
+  "inference": 0
+}

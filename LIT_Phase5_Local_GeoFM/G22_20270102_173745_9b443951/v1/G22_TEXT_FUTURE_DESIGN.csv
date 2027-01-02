@@ -1,0 +1,4 @@
+arm,input_scope,purpose,state
+T2_GEOMETRY_ONLY,Frozen T2,Primary matched baseline,DESIGN_ONLY
+MASKED_REGIONAL_TEXT,"Document/event/route support, acceptable time and permission",Fixed capacity paired weak alignment without 10m assignment,DESIGN_ONLY
+STRATIFIED_SHUFFLE,Permute documents across disjoint region/time supports,Control surface sharing or name leakage,DESIGN_ONLY

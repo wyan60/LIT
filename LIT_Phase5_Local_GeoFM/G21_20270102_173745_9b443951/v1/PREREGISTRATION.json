@@ -1,0 +1,6 @@
+{
+  "scope": "Frozen G20/G19 aggregate comparisons only; no G20 reprocessing",
+  "paired": "Same heldout fold and GEO; MSE/MAE raw and scaled; centered/scaled rank, PC1, 4NN, terrain; flag centered gain with any adverse error or terrain",
+  "dense": "G19 Q1/Q3 fixed CONTROL only, separate checkpoints; no dense AUX claims; read matched land-object support",
+  "decision": "parallel RESEARCH_CANDIDATE, adoption HOLD"
+}

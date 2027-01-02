@@ -1,0 +1,5 @@
+source,support,valid_time,source_class,historical_rights_record,decision,reason
+survey_txt,POINT,UNKNOWN,private,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL,NOT_TESTED_INPUT_ELIGIBILITY,No verified rights + time/support + matched heldout contract for this research use
+survey_xls,UNKNOWN,UNKNOWN,private,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL,NOT_TESTED_INPUT_ELIGIBILITY,No verified rights + time/support + matched heldout contract for this research use
+lexical_register,UNKNOWN,UNKNOWN,register_metadata,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL,NOT_TESTED_INPUT_ELIGIBILITY,No verified rights + time/support + matched heldout contract for this research use
+Y06,"['REGION', 'ROUTE']",per dated 2015 event,event_register,GATE_HOLD_NEEDS_DIRECTOR_APPROVAL,NOT_TESTED_INPUT_ELIGIBILITY,No verified rights + time/support + matched heldout contract for this research use

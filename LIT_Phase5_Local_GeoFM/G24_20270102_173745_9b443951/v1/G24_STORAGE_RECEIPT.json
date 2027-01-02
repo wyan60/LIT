@@ -1,0 +1,46 @@
+{
+  "run_id": "G24_20270102_173745_9b443951",
+  "version": "v1",
+  "drive": [
+    {
+      "stage": "G24",
+      "name": "G24_REPORT_JA.pdf",
+      "id": "1YF_LNmNAjej1yHzbo81WEjZC0yfQs2QL",
+      "url": "https://drive.google.com/file/d/1YF_LNmNAjej1yHzbo81WEjZC0yfQs2QL/view?usp=drivesdk",
+      "success": true,
+      "sha256": "1f54e3e9246452aee527a49dd8523b1b4b0d6240c20cdf6727d2f0c43fb115df",
+      "size": 184196,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "stage": "G24",
+      "name": "G24_REPORT_JA.html",
+      "id": "1lkRJa0F7DzgSL24pfmNStcV0I_yWLEij",
+      "url": "https://drive.google.com/file/d/1lkRJa0F7DzgSL24pfmNStcV0I_yWLEij/view?usp=drivesdk",
+      "success": true,
+      "sha256": "1738e14f235b98d3360506db15fe6075be13862137ef6bad1011bdab0456c33f",
+      "size": 40622,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    },
+    {
+      "stage": "G24",
+      "name": "G24_20270102_173745_9b443951_v1_source_safe.zip",
+      "id": "1-d0zaQ0_Gzrwhu3BnoJPqQ7cUOxGPKlf",
+      "url": "https://drive.google.com/file/d/1-d0zaQ0_Gzrwhu3BnoJPqQ7cUOxGPKlf/view?usp=drivesdk",
+      "success": true,
+      "sha256": "6e8314b58d2e361ba952dd110277b56362faef8a77de210a734b6799994da135",
+      "size": 257629,
+      "owner": true,
+      "exact": true,
+      "pass": true
+    }
+  ],
+  "local_crc_and_member_sha": "PASS",
+  "pdf_visual": "PASS",
+  "html_embedded_bytes": "PASS",
+  "html_browser": "NOT_VERIFIED"
+}

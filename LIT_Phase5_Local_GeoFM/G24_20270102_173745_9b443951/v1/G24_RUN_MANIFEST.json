@@ -1,0 +1,26 @@
+{
+  "run_id": "G24_20270102_173745_9b443951",
+  "stage": 24,
+  "start": "2027-01-02T17:41:27.858601+09:00",
+  "end": "2027-01-02T17:41:27.861724+09:00",
+  "decision": "INTERNAL_VALIDATION_COMPLETE_EXTERNAL_REFERENCE_UNAVAILABLE",
+  "reference": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "landscape_accuracy": "NOT_TESTED",
+  "formal_adoption": "HOLD",
+  "independent_boundary_pairs_evaluated": 0,
+  "prereg_lock_sha256": "0ec94429be3a2f7e54317ee32d345c235be3da4405769a0557c2e2ca6cf0cb17",
+  "centers": 352,
+  "windows": 5,
+  "candidates_reviewed": 16,
+  "eligible_reference": 0,
+  "same_edge_range": [
+    0.7678571428571429,
+    0.9196428571428571
+  ],
+  "omitted_ari_range": [
+    -0.1611457619182984,
+    1.0
+  ],
+  "new_training_updates": 0,
+  "new_inference_calls": 0
+}

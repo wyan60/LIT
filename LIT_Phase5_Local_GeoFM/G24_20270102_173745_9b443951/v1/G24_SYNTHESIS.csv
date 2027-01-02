@@ -1,0 +1,6 @@
+stage,run_id,finding,gate
+G20,G20_20270102_171058_f30d694f,FINAL_ARCHIVE_PASS; small metric-sensitive objective effect,Formal model adoption HOLD
+G21,G21_20270102_173745_9b443951,Q1/Q3 counterexamples; compare existing CONTROL and AUX,RESEARCH_CANDIDATES
+G22,G22_20270102_173745_9b443951,Natural and geometric stages reused; regional text not eligible for testing,NOT_TESTED_INPUT_ELIGIBILITY
+G23,G23_20270102_173745_9b443951,Five exploratory local partitions from archived 10m outputs,PROVISIONAL
+G24,G24_20270102_173745_9b443951,Internal structural assessment and targeted reference review completed,EXTERNAL_NOT_TESTED

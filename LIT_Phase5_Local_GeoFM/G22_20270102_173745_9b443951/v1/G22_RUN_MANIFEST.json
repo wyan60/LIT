@@ -1,0 +1,12 @@
+{
+  "run_id": "G22_20270102_173745_9b443951",
+  "stage": 22,
+  "decision": "NATURAL_GEOMETRY_REUSE_PASS_TEXT_NOT_TESTED_INPUT_ELIGIBILITY",
+  "prereg_lock_sha256": "c8cc918a2ff9c47e16356fc4532592bc7ad17512279191e2566ce200336dd543",
+  "end": "2027-01-02T17:39:09.829956+09:00",
+  "natural_to_simultaneous_gain": 3,
+  "new_training_updates": 0,
+  "new_inference_calls": 0,
+  "formal_adoption": "HOLD",
+  "recovery": "Frozen comparator wrote all CSVs; a local variable collision interrupted manifest naming; manifest finalized without rerunning comparisons."
+}

@@ -1,0 +1,19 @@
+{
+  "run_id": "G21_20270102_173745_9b443951",
+  "stage": 21,
+  "start": "2027-01-02T17:38:54.988235+09:00",
+  "end": "2027-01-02T17:38:54.992218+09:00",
+  "new_training_updates": 0,
+  "new_inference_calls": 0,
+  "prereg_lock_sha256": "42c045f434907b83ff463b8eea6df5ed99e9f28dcd6365a10c82ee5f6a54e9ad",
+  "science": "EXPLORATORY_DESCRIPTIVE",
+  "formal_adoption": "HOLD",
+  "decision": "PARALLEL_RESEARCH_CANDIDATES_NO_WINNER",
+  "counterexample_folds": [
+    "Q1",
+    "Q3"
+  ],
+  "q3_control_between_share": 0.612757005368686,
+  "dense_aux_comparison": "NOT_TESTED",
+  "g20_reprocessing": 0
+}

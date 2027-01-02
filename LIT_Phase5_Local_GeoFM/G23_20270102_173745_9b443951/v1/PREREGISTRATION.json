@@ -1,0 +1,8 @@
+{
+  "data": "G19 pinned Q1 96 center union deduplicated; Q3 four 64 center windows; GEO primary; Q1 visible paired; G12 CONTROL as research candidate",
+  "primary": "Each window separately, float64 centered 64D, KMeans k3 seed42 n_init10; labels window-local, nominal 10m cells 100m2",
+  "sensitivity": "k2 and k4 seed42, k3 seeds43–46, unwhitened first 3 PCA, rook-connected Ward k3, Q1 visible; no reference labels",
+  "stability": "RNG232024; ten replicates leave out two contiguous 4x4 blocks, fit remaining, classify omissions by centroid. Full and omitted ARI. 199 fixed-frequency edge permutations descriptive",
+  "structure": "Rook components; terrain difference on within and crossing edges; class size and mixing; coarse 4x4 schematics, no original location; no whole-region extrapolation",
+  "failure": "Report insufficient distinct vectors and every sensitivity; formal taxonomy HOLD"
+}

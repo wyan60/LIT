@@ -1,0 +1,21 @@
+{
+  "run_id": "G23_20270102_173745_9b443951",
+  "stage": 23,
+  "start": "2027-01-02T17:40:08.966139+09:00",
+  "end": "2027-01-02T17:40:09.148372+09:00",
+  "runtime_seconds": 0.18207408394664526,
+  "numpy": "2.5.5",
+  "sklearn": "1.10.0",
+  "stage_status": "LOCAL_PARTITIONS_FORMED_EXPLORATORY",
+  "centers": 352,
+  "n_windows": 5,
+  "nominal_roi": 167245,
+  "full_region": "NOT_RUN",
+  "raw_single_layer_fp32_bytes": 42814720,
+  "archive_labels_sha256": "7475d13d850a5fd11c1ca9e773f95859821a710ed67a0ff0c01592166bc52828",
+  "prereg_lock_sha256": "10de7da6a496a47c2d79ed196e37418a3b40464ba32bde0c640004dc397f63c9",
+  "new_model_training_updates": 0,
+  "new_model_inferences": 0,
+  "model_or_taxonomy_adoption": "HOLD",
+  "class_names": "NONE_LOCAL_IDS_ONLY"
+}
