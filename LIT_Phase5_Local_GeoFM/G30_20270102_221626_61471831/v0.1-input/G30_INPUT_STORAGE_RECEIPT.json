@@ -1,0 +1,61 @@
+{
+  "run_id": "G30_20270102_221626_61471831",
+  "asset": "LIT-P5-G30-001",
+  "release": "v0.1-input",
+  "payload_files": 29,
+  "local_qa": {
+    "sha256": "PASS",
+    "zip_crc": "PASS",
+    "report_embedded_figures": 3,
+    "private_arrays": "MAC_RESTRICTED",
+    "browser": "GUI_NOT_VERIFIED"
+  },
+  "drive": [
+    {
+      "name": "G30_20270102_221626_61471831_G30_INPUT_REPORT_JA.pdf",
+      "url": "https://drive.google.com/file/d/12AQfTBkoJ67BbJY1TpYbeSaTCyxT98DK/view?usp=drivesdk",
+      "size": 267841,
+      "sha256": "9659bd33a49a768479d2c0ed09ed1ffbd808b14cd6594a53ba94368b41b2e55a",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_20270102_221626_61471831_G30_INPUT_REPORT_JA.html",
+      "url": "https://drive.google.com/file/d/1KlyFVMQbKBMpPZVtxpnhr-L3n1IzTIEP/view?usp=drivesdk",
+      "size": 200798,
+      "sha256": "bd361e0a5fcc42f72bf746ce5c6fc70791da4bd9e50a7bfd8f2230da927acd0d",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_20270102_221626_61471831_G30_SUPPORT_VIEWER_PUBLIC.html",
+      "url": "https://drive.google.com/file/d/1oNeB_472G3QvRHE8MPHjuhmOW7EArI0S/view?usp=drivesdk",
+      "size": 197815,
+      "sha256": "32e46da810f1f0d20551f43f912e0924fa115d202b913bae5bce5d9dcb7b6d9e",
+      "byte_readback": "PASS"
+    },
+    {
+      "name": "G30_20270102_221626_61471831_LIT-P5-G30-001_v0.1_INPUT_PUBLIC.zip",
+      "url": "https://drive.google.com/file/d/1Snj5_i6EDMna17rQmpb8L4pA3z2r9Tjv/view?usp=drivesdk",
+      "size": 735074,
+      "sha256": "23e23c7db6b5126908f7bcfce1bfe8e92615ec9ab7dbff12eeefcb91225fe61a",
+      "byte_readback": "PASS"
+    }
+  ],
+  "github": {
+    "branch": "archive-G30-input-20270102-221626-61471831",
+    "archive_path": "LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/v0.1-input",
+    "zip_sha256": "23e23c7db6b5126908f7bcfce1bfe8e92615ec9ab7dbff12eeefcb91225fe61a",
+    "verification_record": "Mac qa/G30_INPUT_REMOTE_READBACK.json"
+  },
+  "scope": {
+    "roi": 167245,
+    "inferred_g28": 28494,
+    "additional_eligible": 10776,
+    "additional_inferred": 0
+  },
+  "mission": "MISSION_OPEN",
+  "scientific": {
+    "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+    "landscape_accuracy": "NOT_TESTED",
+    "adoption": "HOLD"
+  }
+}

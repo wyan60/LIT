@@ -1,0 +1,2 @@
+date_jst,asset_id,action,source_asset_ids,verification,evidence_ref,decision
+2027-01-02,LIT-P5-G30-001,Preserve G30 input acceptance,C11-T1b/C11-T4b/G7/G12/G16D/G28/G29,Physical13 parity and Drive byte receipt; GUI distinct,https://github.com/wyan60/LIT/blob/archive-G30-input-20270102-221626-61471831/LIT_Phase5_Local_GeoFM/G30_20270102_221626_61471831/v0.1-input/G30_INPUT_STORAGE_RECEIPT.json,MISSION_OPEN; Mac MPS pending; model adoption HOLD

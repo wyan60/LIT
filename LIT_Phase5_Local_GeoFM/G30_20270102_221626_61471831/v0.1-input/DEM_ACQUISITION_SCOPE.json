@@ -1,0 +1,10 @@
+{
+  "selected_third_meshes": 37,
+  "sha256_of_private_list": "ffbe81068f5c7050e673b1f7c35d463440617d5ac681a5f224812b86951752de",
+  "exact_same_edition_local_status": "NOT_FOUND_IN_REVIEWED_EXISTING_RAW",
+  "gee_status": "NOT_ACCESSIBLE_IN_AGENT_NETWORK",
+  "official_status": "CURRENT_EDITION_ONLY_IN_STANDARD_SERVICE",
+  "target": "C11 source edition marked 2025-06-20 or independently verified equivalent DEM5A height reference. Obtain only listed deficient mesh portions; preserve old observed cells and re-run overlap and band-mask parity.",
+  "official_help": "https://service.gsi.go.jp/kiban/app/faq/",
+  "legacy_alternate_state": "HOLD_NONMATCHING_ALTERNATE_DEM"
+}

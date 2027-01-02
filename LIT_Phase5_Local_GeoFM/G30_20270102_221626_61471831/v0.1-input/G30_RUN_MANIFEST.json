@@ -1,0 +1,20 @@
+{
+  "run_id": "G30_20270102_221626_61471831",
+  "version": "0.1-input-acceptance",
+  "g30_0": "PASS_SOURCE_EXTENT_MEASURED",
+  "g30_a": "PASS_PHYSICAL13_PARITY_AND_HALO",
+  "g30_b": "WAITING_FOR_NATIVE_TERMINAL_EXECUTION",
+  "g30_c": "INPUT_ACCEPTANCE_RELEASE_ONLY",
+  "mission": "MISSION_OPEN",
+  "new_mps_calls": 0,
+  "new_optimizer_updates": 0,
+  "roi": 167245,
+  "centers_already_inferred": 28494,
+  "new_input_eligible": 10776,
+  "remaining_after_candidate_inference": 127975,
+  "source_expansion": "HOLD_SOURCE_SCOPE",
+  "browser": "GUI_NOT_VERIFIED",
+  "landscape_accuracy": "NOT_TESTED",
+  "scientific_adoption": "HOLD",
+  "independent_boundary": "INDEPENDENT_REFERENCE_UNAVAILABLE"
+}

@@ -1,0 +1,24 @@
+{
+  "state": "HOLD_NONMATCHING_ALTERNATE_DEM",
+  "source_archives_sha256": {
+    "03": "08c295ff867c323c1669ee491fd900cab3d04dd2417b8cc694994b435dca1123",
+    "13": "a6f57048f0c83c9a78123c79bc5013fb4a0ed1e1118c4128b8e4299ee8ade675"
+  },
+  "selected_gml_members": 53,
+  "member_filename_dates": {
+    "20161001": 52,
+    "20200117": 1
+  },
+  "required_dem_pixels": 1539810,
+  "required_outside_extent": 29154,
+  "required_inside_extent_invalid": 3293,
+  "paired_overlap": 1389735,
+  "paired_equal": 8,
+  "median_difference_m": 0.037856101989746094,
+  "rmse_difference_m": 0.3894412267807836,
+  "max_abs_difference_m": 13.330703735351562,
+  "old_void_with_candidate": 792,
+  "outside_extent_with_candidate": 27611,
+  "admitted_new_dem_pixels": 0,
+  "decision": "Archive is an older candidate; overlap comparison and provenance do not establish the same observed surface. Candidate values never enter model inputs."
+}
