@@ -1,0 +1,18 @@
+{
+  "run_id": "G16D_ARCHIVE_20270102_145911_8c6fac52",
+  "technical_status": "TILE_OVERLAP_PASS",
+  "archive_status": "LOCAL_ONLY_REMOTE_NOT_VERIFIED",
+  "pdf_status": "GENERATED_VISUAL_NOT_VERIFIED",
+  "source_private_hashes": {
+    "MODEL_INPUT_QA.json": "077e11045d86768f1ac2388ebad4b8f16f07958a50e2ad1a5def4fcfae118728",
+    "INFERENCE_RESULT.json": "8c6fac5259242b8b25aae409eff72aa68a919ffd63c01abe8435f809f1fe5afa",
+    "TILE_OVERLAP_QA.csv": "eb793a752365bd7884d02fc5c1fa25aeadbe70d1579cb2caafa17945655e7d5b",
+    "PRIVATE_INPUT_TILES.npz": "ad31ec65d01d25dd68a8651f702de9fc4c1df2ca8251c33b0841845c013d93c3",
+    "PRIVATE_TILE_EMBEDDINGS.npz": "637b772e1a3e60c6b6d4fbc6e51d7e6722e546b326b6be0c97867578652a319c"
+  },
+  "n_overlap": 32,
+  "n_union": 96,
+  "comparison_rows": 6,
+  "new_optimizer_updates": 0,
+  "scientific_landscape_accuracy": "NOT_TESTED"
+}
