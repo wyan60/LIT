@@ -1,0 +1,57 @@
+{
+  "run_id": "G14_20270102_123742_a69254b4",
+  "decision": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "protocol": "NOT_RUN",
+  "pair_evaluation": "NOT_RUN",
+  "new_model_training": 0,
+  "verified_drive_files": [
+    {
+      "n": "G14_REPORT_JA.html",
+      "id": "1pKG13x5KL9V_KjbbX1a4ziC16t0KDIxD",
+      "url": "https://drive.google.com/file/d/1pKG13x5KL9V_KjbbX1a4ziC16t0KDIxD/view",
+      "hash": "7c05b95b7642e7cb11ead8c483783ed74e5b993e4ef1438852a04fb4a43b0ac6",
+      "bytes": 73188,
+      "pass": true
+    },
+    {
+      "n": "G14_REPORT_JA.pdf",
+      "id": "1Y_5Eyl_vqcgZTsdJD-EcZkeTCLF1tKXc",
+      "url": "https://drive.google.com/file/d/1Y_5Eyl_vqcgZTsdJD-EcZkeTCLF1tKXc/view",
+      "hash": "fe8c3d177418add683fda508ad0d2f0b2f9b9aee859592d849ea41220b88f631",
+      "bytes": 213690,
+      "pass": true
+    },
+    {
+      "n": "G14_RUN_MANIFEST.json",
+      "id": "153VoM_lolpIPgMBTwVxrnoa_PWQ_w-Pv",
+      "url": "https://drive.google.com/file/d/153VoM_lolpIPgMBTwVxrnoa_PWQ_w-Pv/view",
+      "hash": "a4fb3f4914cad2c3921d2a43052d7f4c2d65060644370f9775d37f3eac9fb526",
+      "bytes": 5363,
+      "pass": true
+    },
+    {
+      "n": "LIT-G14_20270102_123742_a69254b4-v0.1.zip",
+      "id": "1LxBgvbxA4P6hTZNr7n0HkZhxkTpGag6d",
+      "url": "https://drive.google.com/file/d/1LxBgvbxA4P6hTZNr7n0HkZhxkTpGag6d/view",
+      "hash": "4c48bd3749566c7c08d3524d45a1f2c4740d369a4e9134c866cefd3fa7de7959",
+      "bytes": 340624,
+      "pass": true
+    },
+    {
+      "n": "LIT-G14_20270102_123742_a69254b4-v0.1.zip.sha256",
+      "id": "13vDtjRYAAIpm-N47PwmTdWH8wsh1w5_v",
+      "url": "https://drive.google.com/file/d/13vDtjRYAAIpm-N47PwmTdWH8wsh1w5_v/view",
+      "hash": "c3c53f5610ecbace59bd1f2d272215fad9d2480a9918256b560874989548d0b4",
+      "bytes": 108,
+      "pass": true
+    }
+  ],
+  "local_qa": {
+    "html_images_hash_matched": 2,
+    "archive_members_byte_verified": 18,
+    "pdf_pages_visually_reviewed": 2,
+    "html_browser_display": "NOT_VERIFIED"
+  },
+  "master_catalog": "https://github.com/wyan60/LIT/tree/main/LIT_Master_Catalog/G14_20270102_123742_a69254b4",
+  "github_zip_storage": "Drive holds the original ZIP and checksum. The GitHub run directory has the individual files."
+}

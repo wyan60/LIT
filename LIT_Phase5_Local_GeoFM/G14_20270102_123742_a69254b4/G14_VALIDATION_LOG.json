@@ -1,0 +1,16 @@
+{
+  "reference_admission_status": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "reference_candidates": 11,
+  "gis_readback_seconds": 0.673512,
+  "gis_direct_readback_layers": 3,
+  "private_position_or_latents_exposed": false,
+  "matching": "NOT_RUN",
+  "protocol_lock": "NOT_CREATED",
+  "embedded_png_sha256": {
+    "G14_COVERAGE.png": "60cb5516199f40359c76313b12cf773ab917af892904e43afb922b1e93bc9590",
+    "G14_ADMISSION_FLOW.png": "0ec4f7761d67b628b264897941dd1b7a431d9d461eaa5d90becabe0c0e121b7e"
+  },
+  "runtime_recovery": "Local system ogrinfo could not start due to missing linked ICU; existing pyogrio used. G13 indices were converted using the G7 affine metadata.",
+  "html_browser_display": "NOT_VERIFIED",
+  "pdf_rendered_review_receipt": "See storage receipt"
+}

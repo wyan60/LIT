@@ -1,0 +1,2 @@
+date_jst,asset_id,action,source_asset_ids,verification,evidence_ref,decision
+2027-01-02,LIT-P5-G14_20270102_123742_A69254B4-001,G14_reference_admission_and_nondestructive_storage,LIT-P5-G14-BOUNDARY-001 | G13_20270102_121353_65eabc20,LOCAL_SHA256_AND_DRIVE_5_OF_5,https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G14_20270102_123742_a69254b4/G14_STORAGE_RECEIPT.json,INDEPENDENT_REFERENCE_UNAVAILABLE | PROTOCOL_AND_MATCHING_NOT_RUN | HTML_BROWSER_NOT_VERIFIED

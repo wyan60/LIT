@@ -1,0 +1,138 @@
+{
+  "run_id": "G14_20270102_123742_a69254b4",
+  "state": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "fold_holdout": {
+    "Q1": 90,
+    "Q2": 84,
+    "Q3": 90
+  },
+  "reference_candidates": 11,
+  "eligible_reference_count": 0,
+  "new_optimizer_updates": 0,
+  "new_checkpoint_inference": 0,
+  "latent_arrays_read": 0,
+  "geometry_readback": {
+    "geometry": {
+      "LU_1954_CLIP": {
+        "declared_epsg": null,
+        "features": 1324,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_polygon_features": 1324,
+        "fold_points_covered_by_valid_geometry": {
+          "Q1": 51,
+          "Q2": 36,
+          "Q3": 51
+        },
+        "position_accuracy_validated": false
+      },
+      "LU_2000_CLIP": {
+        "declared_epsg": 30169,
+        "features": 6334,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_polygon_features": 6334,
+        "fold_points_covered_by_valid_geometry": {
+          "Q1": 51,
+          "Q2": 36,
+          "Q3": 51
+        },
+        "position_accuracy_validated": false
+      },
+      "LEGACY_YATO_EIGHT": {
+        "declared_epsg": 32654,
+        "features": 8,
+        "geometry_types": [
+          "Polygon"
+        ],
+        "valid_polygon_features": 8,
+        "fold_points_covered_by_valid_geometry": {
+          "Q1": 23,
+          "Q2": 24,
+          "Q3": 33
+        },
+        "position_accuracy_validated": false
+      }
+    },
+    "scope": "read-only original footprints, before pair matching",
+    "seconds": 0.673512,
+    "pairs_generated": 0,
+    "model_arrays_read": 0
+  },
+  "source_references": {
+    "runbook": {
+      "title": "G14_INDEPENDENT_BOUNDARY_SPARSE_PAIR_AGENT_RUNBOOK_20270102.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G14_INDEPENDENT_BOUNDARY_SPARSE_PAIR_AGENT_RUNBOOK_20270102.md",
+      "git_blob": "87998bf8b3f4b4cc92bf7b8b220aaf4e64ab46ff"
+    },
+    "g12": {
+      "title": "G12_PREREGISTRATION.json",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G12_20270102_113825_748f0c01/G12_PREREGISTRATION.json",
+      "git_blob": "a44ea8133c803e5e81cdce5fa90760bd50a15de8"
+    },
+    "g13": {
+      "title": "G13_REPORT_JA.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G13_20270102_121353_65eabc20/G13_REPORT_JA.md",
+      "git_blob": "d3c5f74da669846ccafc792d2521cd35c4b72673"
+    },
+    "g13m": {
+      "title": "G13_METHOD_AND_LIMITATIONS.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G13_20270102_121353_65eabc20/G13_METHOD_AND_LIMITATIONS.md",
+      "git_blob": "b1b557db2776bca65afee90d7d56fb5137696533"
+    },
+    "g13r": {
+      "title": "G13_LATENT_RANK_CROSS_FOLD.csv",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/G13_20270102_121353_65eabc20/G13_LATENT_RANK_CROSS_FOLD.csv",
+      "git_blob": "719be5e443ad0d697d9aea7aecb8b8be615fbe08"
+    },
+    "c11": {
+      "title": "C11_note.md",
+      "url": "https://github.com/wyan60/note/blob/main/C_series_geofm_japan/C11_landscape_classification/README.md",
+      "git_blob": null
+    },
+    "c12": {
+      "title": "C12_EV1a_5d_YatoBoundary_Results_v01.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-04_G6D_C11_C12_EVIDENCE_REUSE_REVIEW_20270101.md",
+      "git_blob": null
+    },
+    "f36": {
+      "title": "RO_F36_PUBLIC_INDEX.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F36_PUBLIC_INDEX.md",
+      "git_blob": "ba25825a2b795dd8390aefa9b6769248a727f5fb"
+    },
+    "f36b": {
+      "title": "RO_F36B_PUBLIC_INDEX.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F36B_PUBLIC_INDEX.md",
+      "git_blob": "f9d56bad8c00e68f03759d097ab0fb8f5e071eca"
+    },
+    "e01": {
+      "title": "RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-E01_E03_REFINEMENT_PUBLIC_INDEX.md",
+      "git_blob": "750b67169ec0de3c213f48d4a552334ef6209e82"
+    },
+    "d02": {
+      "title": "RO-D02-01_HISTORICAL_GEOREFERENCE_PUBLIC_INDEX.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Regional_Ontology_v0.1_20261229/RO-D02-01_HISTORICAL_GEOREFERENCE_PUBLIC_INDEX.md",
+      "git_blob": "a772d1a1e337a10303cc0b5f5ada65baf50e9ef6"
+    },
+    "f35": {
+      "title": "RO_F35_PUBLIC_INDEX.md",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT-KC/Local_Intelligence_v0.1_20261230/RO_F35_PUBLIC_INDEX.md",
+      "git_blob": "ddecbf7c749c6637629ade558d89b56383a5d56f"
+    },
+    "core": {
+      "title": "P5-02_EIGHT_YATO_CORE_COVERAGE_REPORT_v0.1.html",
+      "url": "https://github.com/wyan60/LIT/blob/main/LIT_Phase5_Local_GeoFM/P5-02_EIGHT_YATO_CORE_COVERAGE_REPORT_v0.1.html",
+      "git_blob": "0ee3de68dc45dcc20c006c94d83947dd6748a7bc"
+    },
+    "admin": {
+      "title": "既存の都市計画基本構想PDF（閉域）",
+      "url": null,
+      "git_blob": null
+    }
+  },
+  "admission_scope": "Selected pre-existing project records and geometry; no claim of exhaustive absence",
+  "restricted_storage": "Only audit aggregates are published. Original documents and per-point materials remain in existing restricted storage. No historic original map reproduction."
+}

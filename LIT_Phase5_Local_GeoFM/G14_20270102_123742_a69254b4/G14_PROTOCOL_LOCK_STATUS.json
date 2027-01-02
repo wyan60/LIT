@@ -1,0 +1,6 @@
+{
+  "status": "NOT_RUN",
+  "reason": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "preregistration_created": false,
+  "decision": "Lock only once a qualified source and permissible footprint/uncertainty are known. No distances, matching thresholds or permutations selected."
+}

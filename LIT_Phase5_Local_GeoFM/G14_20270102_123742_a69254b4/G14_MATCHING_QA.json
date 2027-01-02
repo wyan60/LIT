@@ -1,0 +1,15 @@
+{
+  "state": "NOT_RUN",
+  "reason": "INDEPENDENT_REFERENCE_UNAVAILABLE",
+  "fold_heldout_inherited": {
+    "Q1": 90,
+    "Q2": 84,
+    "Q3": 90
+  },
+  "pairs_generated": 0,
+  "within_matched_pairs": null,
+  "cross_boundary_matched_pairs": null,
+  "topographic_balance": null,
+  "distances": null,
+  "latent_arrays_read": 0
+}
